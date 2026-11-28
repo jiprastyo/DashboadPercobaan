@@ -1,11 +1,11 @@
 {
   "date": "2026-11-28",
-  "totalArticles": 130,
-  "totalBatches": 13,
-  "expectedBatches": 44,
+  "totalArticles": 180,
+  "totalBatches": 18,
+  "expectedBatches": 50,
   "complete": false,
   "failedBatches": 0,
-  "totalTokensUsed": 94558,
+  "totalTokensUsed": 115301,
   "providerChain": [
     {
       "provider": "gemini",
@@ -3417,6 +3417,1214 @@
         "completionTokens": 2128,
         "totalTokens": 7181
       }
+    },
+    {
+      "batchIndex": 13,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Gubernur Wajib Tetapkan UMP 2027 Maksimal 21 November 2026, Ini Penjelasan Menaker - Haluan Riau - Haluan Riau",
+          "link": "https://riau.harianhaluan.com/nasional/1117918596/gubernur-wajib-tetapkan-ump-2027-maksimal-21-november-2026-ini-penjelasan-menaker",
+          "outlet": "Haluan (Sumbar)",
+          "ringkasan": "Menaker menegaskan bahwa gubernur wajib menetapkan UMP 2027 paling lambat 21 November 2026. Hal ini sesuai dengan peraturan yang berlaku untuk memastikan kepastian upah bagi pekerja.",
+          "dampak_tenaga_kerja": "Kepastian penetapan UMP memberikan stabilitas bagi pekerja dan perusahaan dalam perencanaan keuangan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "penetapan upah",
+            "gubernur"
+          ],
+          "_source_url": "https://riau.harianhaluan.com/nasional/1117918596/gubernur-wajib-tetapkan-ump-2027-maksimal-21-november-2026-ini-penjelasan-menaker",
+          "_scraped_at": "2026-11-28T21:08:32.542Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "PBPH RAPP Dicabut, Pemerintah Pastikan Operasional Berlanjut dan Tak Ada PHK - Haluan Riau - Haluan Riau",
+          "link": "https://riau.harianhaluan.com/nasional/1117933278/pbph-rapp-dicabut-pemerintah-pastikan-operasional-berlanjut-dan-tak-ada-phk",
+          "outlet": "Haluan (Sumbar)",
+          "ringkasan": "PBPH RAPP dicabut, namun pemerintah memastikan operasional perusahaan berlanjut dan tidak ada PHK. Hal ini bertujuan untuk menjaga stabilitas ketenagakerjaan.",
+          "dampak_tenaga_kerja": "Menghindari PHK menjaga lapangan kerja dan mengurangi kecemasan pekerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Kehutanan dan Industri Kertas"
+          ],
+          "kata_kunci": [
+            "PBPH",
+            "RAPP",
+            "PHK"
+          ],
+          "_source_url": "https://riau.harianhaluan.com/nasional/1117933278/pbph-rapp-dicabut-pemerintah-pastikan-operasional-berlanjut-dan-tak-ada-phk",
+          "_scraped_at": "2026-11-28T21:08:32.545Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "FSPMI Kuansing Apresiasi Perjuangan Dewan Pengupahan, UMK 2027 Disepakati Rp4,22 Juta - Haluan Riau - Haluan Riau",
+          "link": "https://riau.harianhaluan.com/daerah/1117930992/fspmi-kuansing-apresiasi-perjuangan-dewan-pengupahan-umk-2027-disepakati-rp422-juta",
+          "outlet": "Haluan (Sumbar)",
+          "ringkasan": "FSPMI Kuansing mengapresiasi perjuangan Dewan Pengupahan yang berhasil menetapkan UMK 2027 sebesar Rp4,22 juta. Ini dianggap sebagai kemenangan bagi pekerja.",
+          "dampak_tenaga_kerja": "Peningkatan UMK meningkatkan daya beli pekerja dan kesejahteraan mereka.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp4,22 juta"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor di Kuansing"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "FSPMI",
+            "Dewan Pengupahan"
+          ],
+          "_source_url": "https://riau.harianhaluan.com/daerah/1117930992/fspmi-kuansing-apresiasi-perjuangan-dewan-pengupahan-umk-2027-disepakati-rp422-juta",
+          "_scraped_at": "2026-11-28T21:08:32.545Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Plt Gubernur Riau Teken SK UMP 2027, Naik 6,63 Persen Menjadi Rp4.031.142 - Haluan Riau - Haluan Riau",
+          "link": "https://riau.harianhaluan.com/riau/1117936146/plt-gubernur-riau-teken-sk-ump-2027-naik-663-persen-menjadi-rp4031142",
+          "outlet": "Haluan (Sumbar)",
+          "ringkasan": "Plt Gubernur Riau menandatangani SK UMP 2027 dengan kenaikan 6,63% menjadi Rp4.031.142. Kenaikan ini disesuaikan dengan inflasi dan pertumbuhan ekonomi.",
+          "dampak_tenaga_kerja": "Kenaikan UMP meningkatkan pendapatan pekerja namun dapat membebani UMKM.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "6,63%",
+            "Rp4.031.142"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor di Riau"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "kenaikan upah",
+            "Plt Gubernur"
+          ],
+          "_source_url": "https://riau.harianhaluan.com/riau/1117936146/plt-gubernur-riau-teken-sk-ump-2027-naik-663-persen-menjadi-rp4031142",
+          "_scraped_at": "2026-11-28T21:08:32.545Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK Pekanbaru 2027 Resmi Ditetapkan Rp4.286.288, Naik Rp288 Ribu dari Tahun Lalu - Haluan Riau - Haluan Riau",
+          "link": "https://riau.harianhaluan.com/daerah/1117959666/umk-pekanbaru-2027-resmi-ditetapkan-rp4286288-naik-rp288-ribu-dari-tahun-lalu",
+          "outlet": "Haluan (Sumbar)",
+          "ringkasan": "UMK Pekanbaru 2027 ditetapkan sebesar Rp4.286.288, naik Rp288 ribu dari tahun sebelumnya. Kenaikan ini bertujuan untuk menyesuaikan dengan biaya hidup.",
+          "dampak_tenaga_kerja": "Peningkatan UMK meningkatkan daya beli pekerja di Pekanbaru.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp4.286.288",
+            "Rp288 ribu"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor di Pekanbaru"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Pekanbaru",
+            "kenaikan upah"
+          ],
+          "_source_url": "https://riau.harianhaluan.com/daerah/1117959666/umk-pekanbaru-2027-resmi-ditetapkan-rp4286288-naik-rp288-ribu-dari-tahun-lalu",
+          "_scraped_at": "2026-11-28T21:08:32.545Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pekerja KCN 2 Cemas Nasib Keluarga, Berharap RAPP Kembali Beroperasi Normal - Haluan Riau - Haluan Riau",
+          "link": "https://riau.harianhaluan.com/daerah/amp/1117964511/pekerja-kcn-2-cemas-nasib-keluarga-berharap-rapp-kembali-beroperasi-normal",
+          "outlet": "Haluan (Sumbar)",
+          "ringkasan": "Pekerja KCN 2 cemas akan nasib keluarga mereka dan berharap RAPP kembali beroperasi normal setelah pencabutan PBPH.",
+          "dampak_tenaga_kerja": "Ketidakpastian operasional perusahaan dapat meningkatkan kecemasan pekerja dan keluarga mereka.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Keutanan dan Industri Kertas"
+          ],
+          "kata_kunci": [
+            "RAPP",
+            "KCN 2",
+            "kecemasan pekerja"
+          ],
+          "_source_url": "https://riau.harianhaluan.com/daerah/amp/1117964511/pekerja-kcn-2-cemas-nasib-keluarga-berharap-rapp-kembali-beroperasi-normal",
+          "_scraped_at": "2026-11-28T21:08:32.546Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Dijanjikan Upah Rp90 Juta, Kurir Sabu 9 Kg Dibekuk Polda Riau di Kampar - Haluan Riau - Haluan Riau",
+          "link": "https://riau.harianhaluan.com/hukrim/1117925378/dijanjikan-upah-rp90-juta-kurir-sabu-9-kg-dibekuk-polda-riau-di-kampar",
+          "outlet": "Haluan (Sumbar)",
+          "ringkasan": "Kurir sabu 9 kg dibekuk Polda Riau di Kampar setelah dijanjikan upah Rp90 juta. Kasus ini menunjukkan eksploitasi tenaga kerja dalam kejahatan narkoba.",
+          "dampak_tenaga_kerja": "Eksploitasi tenaga kerja dalam kejahatan narkoba merusak citra tenaga kerja dan meningkatkan risiko hukum.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "9 kg",
+            "Rp90 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "kurir sabu",
+            "eksploitasi",
+            "narkoba"
+          ],
+          "_source_url": "https://riau.harianhaluan.com/hukrim/1117925378/dijanjikan-upah-rp90-juta-kurir-sabu-9-kg-dibekuk-polda-riau-di-kampar",
+          "_scraped_at": "2026-11-28T21:08:32.546Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pengusaha dan Buruh Sempat Berbeda Usulan, UMK Pelalawan 2027 Disepakati Rp4,13 Juta - Haluan Riau - Haluan Riau",
+          "link": "https://riau.harianhaluan.com/daerah/1117938192/pengusaha-dan-buruh-sempat-berbeda-usulan-umk-pelalawan-2027-disepakati-rp413-juta",
+          "outlet": "Haluan (Sumbar)",
+          "ringkasan": "UMK Pelalawan 2027 disepakati sebesar Rp4,13 juta setelah pengusaha dan buruh mencapai kesepakatan meski awalnya berbeda usulan.",
+          "dampak_tenaga_kerja": "Kesepakatan UMK mengurangi potensi konflik antara pengusaha dan buruh.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp4,13 juta"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor di Pelalawan"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Pelalawan",
+            "kesepakatan"
+          ],
+          "_source_url": "https://riau.harianhaluan.com/daerah/1117938192/pengusaha-dan-buruh-sempat-berbeda-usulan-umk-pelalawan-2027-disepakati-rp413-juta",
+          "_scraped_at": "2026-11-28T21:08:32.547Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Susun RTRW 25 Tahun ke Depan, Wako Fadly Amran Tekankan Mitigasi Bencana dan Pusat Ekonomi Baru di Padang - Harian Haluan - Harian Haluan",
+          "link": "https://www.harianhaluan.com/news/1017941897/susun-rtrw-25-tahun-ke-depan-wako-fadly-amran-tekankan-mitigasi-bencana-dan-pusat-ekonomi-baru-di-padang",
+          "outlet": "Haluan (Sumbar)",
+          "ringkasan": "Wako Fadly Amran menekankan pentingnya mitigasi bencana dan pengembangan pusat ekonomi baru di Padang dalam penyusunan RTRW 25 tahun ke depan.",
+          "dampak_tenaga_kerja": "Pengembangan pusat ekonomi baru dapat menciptakan lapangan kerja baru dan meningkatkan pertumbuhan ekonomi.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "25 tahun"
+          ],
+          "sektor_terdampak": [
+            "Konstruksi",
+            "Perdagangan"
+          ],
+          "kata_kunci": [
+            "RTRW",
+            "mitigasi bencana",
+            "pusat ekonomi"
+          ],
+          "_source_url": "https://www.harianhaluan.com/news/1017941897/susun-rtrw-25-tahun-ke-depan-wako-fadly-amran-tekankan-mitigasi-bencana-dan-pusat-ekonomi-baru-di-padang",
+          "_scraped_at": "2026-11-28T21:08:32.548Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Dana Cadangan Pesangon: Kadin Usul Dikelola Lembaga yang Sudah Ada - Harian Haluan - Harian Haluan",
+          "link": "https://www.harianhaluan.com/bisnis/1017932755/dana-cadangan-pesangon-kadin-usul-dikelola-lembaga-yang-sudah-ada",
+          "outlet": "Haluan (Sumbar)",
+          "ringkasan": "Kadin mengusulkan agar dana cadangan pesangon dikelola oleh lembaga yang sudah ada untuk meningkatkan efisiensi dan transparansi.",
+          "dampak_tenaga_kerja": "Pengelolaan dana pesangon yang efisien dapat melindungi hak pekerja yang di-PHK.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "dana pesangon",
+            "Kadin",
+            "efisiensi"
+          ],
+          "_source_url": "https://www.harianhaluan.com/bisnis/1017932755/dana-cadangan-pesangon-kadin-usul-dikelola-lembaga-yang-sudah-ada",
+          "_scraped_at": "2026-11-28T21:08:32.548Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2841,
+        "completionTokens": 1496,
+        "totalTokens": 4337
+      }
+    },
+    {
+      "batchIndex": 14,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "37 Kasus Perselisihan HI Terjadi di Rohul, 34 Tertangani, Hak Pekerja Paling Banyak Dipersoalkan - Riau Pos",
+          "link": "https://riaupos.jawapos.com/rokan-hulu/2611270063/37-kasus-perselisihan-hi-terjadi-di-rohul-34-tertangani-hak-pekerja-paling-banyak-dipersoalkan",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "Di Kabupaten Rokan Hulu (Rohul), tercatat 37 kasus perselisihan hubungan industrial (HI) pada 2026, dengan 34 kasus telah tertangani. Isu hak pekerja menjadi sorotan utama dalam perselisihan tersebut.",
+          "dampak_tenaga_kerja": "Meningkatkan kesadaran akan pentingnya perlindungan hak pekerja dan potensi peningkatan konflik industrial jika tidak ditangani dengan baik.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "37 kasus perselisihan HI",
+            "34 kasus tertangani"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "perselisihan HI",
+            "hak pekerja",
+            "konflik industrial"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/rokan-hulu/2611270063/37-kasus-perselisihan-hi-terjadi-di-rohul-34-tertangani-hak-pekerja-paling-banyak-dipersoalkan",
+          "_scraped_at": "2026-11-28T21:11:09.084Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Mayoritas Warga Lokal, 252 Pekerja KCN 2 Hadapi Ketidakpastian Pekerjaan - Riau Pos",
+          "link": "https://riaupos.jawapos.com/riau/2611280005/mayoritas-warga-lokal-252-pekerja-kcn-2-hadapi-ketidakpastian-pekerjaan",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "Sebanyak 252 pekerja di Kawasan Ekonomi Khusus (KEK) 2 Riau, mayoritas warga lokal, menghadapi ketidakpastian pekerjaan. Hal ini menimbulkan kekhawatiran akan dampak ekonomi bagi pekerja dan keluarga mereka.",
+          "dampak_tenaga_kerja": "Berpotensi meningkatkan angka pengangguran lokal dan mengurangi kesejahteraan pekerja di wilayah tersebut.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "252 pekerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "ketidakpastian pekerjaan",
+            "pengangguran",
+            "KEK"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/riau/2611280005/mayoritas-warga-lokal-252-pekerja-kcn-2-hadapi-ketidakpastian-pekerjaan",
+          "_scraped_at": "2026-11-28T21:11:09.085Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "The Premiere Hotel Dukung Jaminan Sosial Ketenagakerjaan - Riau Pos",
+          "link": "https://riaupos.jawapos.com/ekonomi/2611270025/the-premiere-hotel-dukung-jaminan-sosial-ketenagakerjaan",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "The Premiere Hotel mendukung program jaminan sosial ketenagakerjaan, menunjukkan komitmen perusahaan terhadap kesejahteraan karyawan.",
+          "dampak_tenaga_kerja": "Meningkatkan perlindungan sosial bagi pekerja di sektor akomodasi dan kesehatan, serta menjadi contoh bagi perusahaan lain.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Akomodasi & Makan Minum",
+            "Kesehatan & Sosial"
+          ],
+          "kata_kunci": [
+            "jaminan sosial",
+            "kesejahteraan karyawan"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/ekonomi/2611270025/the-premiere-hotel-dukung-jaminan-sosial-ketenagakerjaan",
+          "_scraped_at": "2026-11-28T21:11:09.085Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Realisasikan Investasi Rp69 Triliun, DIM Ciptakan 50.000 Lapangan Kerja - Riau Pos",
+          "link": "https://riaupos.jawapos.com/ekonomi/2611250046/realisasikan-investasi-rp69-triliun-dim-ciptakan-50000-lapangan-kerja",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "Investasi senilai Rp69 triliun oleh DIM diharapkan menciptakan 50.000 lapangan kerja baru, memberikan dampak positif bagi pasar tenaga kerja.",
+          "dampak_tenaga_kerja": "Berpotensi mengurangi angka pengangguran dan meningkatkan kesempatan kerja, terutama di sektor yang terkait dengan investasi tersebut.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp69 triliun",
+            "50.000 lapangan kerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "investasi",
+            "lapangan kerja",
+            "pengangguran"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/ekonomi/2611250046/realisasikan-investasi-rp69-triliun-dim-ciptakan-50000-lapangan-kerja",
+          "_scraped_at": "2026-11-28T21:11:09.085Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK 2027 Ditetapkan Rp4,286 Juta - Riau Pos",
+          "link": "https://riaupos.jawapos.com/ekonomi/2611260016/umk-2027-ditetapkan-rp4286-juta",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "Upah Minimum Kabupaten/Kota (UMK) 2027 ditetapkan sebesar Rp4,286 juta, menjadi acuan bagi perusahaan dalam menentukan upah pekerja.",
+          "dampak_tenaga_kerja": "Meningkatkan daya beli pekerja dan mengurangi kesenjangan upah, namun juga dapat mempengaruhi biaya operasional perusahaan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp4,286 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "upah minimum",
+            "daya beli"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/ekonomi/2611260016/umk-2027-ditetapkan-rp4286-juta",
+          "_scraped_at": "2026-11-28T21:11:09.086Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK Inhu 2027 Diusulkan Naik Jadi Rp4,2 Juta - Riau Pos",
+          "link": "https://riaupos.jawapos.com/ekonomi/2611250019/umk-inhu-2027-diusulkan-naik-jadi-rp42-juta",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "UMK Kabupaten Indragiri Hulu (Inhu) 2027 diusulkan naik menjadi Rp4,2 juta, sebagai upaya meningkatkan kesejahteraan pekerja.",
+          "dampak_tenaga_kerja": "Berpotensi meningkatkan pendapatan pekerja, namun juga perlu dipertimbangkan dampaknya terhadap kemampuan bayar perusahaan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp4,2 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "kesejahteraan pekerja",
+            "upah"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/ekonomi/2611250019/umk-inhu-2027-diusulkan-naik-jadi-rp42-juta",
+          "_scraped_at": "2026-11-28T21:11:09.086Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK 12 Kabupaten/Kota Disetujui, Dumai Masih Tertinggi - Riau Pos",
+          "link": "https://riaupos.jawapos.com/dumai/2611250033/umk-12-kabupatenkota-disetujui-dumai-masih-tertinggi",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "UMK di 12 kabupaten/kota di Riau disetujui, dengan Dumai memiliki UMK tertinggi. Hal ini mencerminkan perbedaan tingkat ekonomi antar wilayah.",
+          "dampak_tenaga_kerja": "Menciptakan disparitas upah antar wilayah, yang dapat mempengaruhi mobilitas tenaga kerja dan distribusi kesempatan kerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "12 kabupaten/kota"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "disparitas upah",
+            "mobilitas tenaga kerja"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/dumai/2611250033/umk-12-kabupatenkota-disetujui-dumai-masih-tertinggi",
+          "_scraped_at": "2026-11-28T21:11:09.086Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Hasil Rapat Dewan Pengupahan, UMK Inhu 2027 Diusulkan Naik Menjadi Rp4,2 Juta - Riau Pos",
+          "link": "https://riaupos.jawapos.com/indragiri-hulu/2611240061/hasil-rapat-dewan-pengupahan-umk-inhu-2027-diusulkan-naik-menjadi-rp42-juta",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "Hasil rapat Dewan Pengupahan Inhu mengusulkan kenaikan UMK 2027 menjadi Rp4,2 juta, sebagai respons terhadap kebutuhan hidup yang semakin meningkat.",
+          "dampak_tenaga_kerja": "Meningkatkan pendapatan pekerja, namun perlu diimbangi dengan peningkatan produktivitas dan daya saing perusahaan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp4,2 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "produktivitas",
+            "daya saing"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/indragiri-hulu/2611240061/hasil-rapat-dewan-pengupahan-umk-inhu-2027-diusulkan-naik-menjadi-rp42-juta",
+          "_scraped_at": "2026-11-28T21:11:09.086Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "DPRD Minta Pemko Perketat Penerapan UMK - Riau Pos",
+          "link": "https://riaupos.jawapos.com/pekanbaru/2611230029/dprd-minta-pemko-perketat-penerapan-umk",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "DPRD meminta Pemerintah Kota (Pemko) untuk memperketat penerapan UMK, memastikan kepatuhan perusahaan dalam pembayaran upah pekerja.",
+          "dampak_tenaga_kerja": "Meningkatkan perlindungan hak pekerja dan mengurangi praktik eksploitasi upah, namun juga memerlukan pengawasan yang ketat.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "hak pekerja",
+            "pengawasan"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/pekanbaru/2611230029/dprd-minta-pemko-perketat-penerapan-umk",
+          "_scraped_at": "2026-11-28T21:11:09.086Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK 12 Kabupaten/Kota di Provinsi Riau Disetujui, Dumai Tertinggi - Riau Pos",
+          "link": "https://riaupos.jawapos.com/riau/2611240026/umk-12-kabupatenkota-di-provinsi-riau-disetujui-dumai-tertinggi",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "UMK di 12 kabupaten/kota Riau disetujui, dengan Dumai tetap memiliki UMK tertinggi. Hal ini menunjukkan perbedaan tingkat ekonomi dan biaya hidup antar wilayah.",
+          "dampak_tenaga_kerja": "Menciptakan disparitas upah dan potensi migrasi tenaga kerja ke wilayah dengan UMK lebih tinggi, mempengaruhi distribusi tenaga kerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "12 kabupaten/kota"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "disparitas upah",
+            "migrasi tenaga kerja"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/riau/2611240026/umk-12-kabupatenkota-di-provinsi-riau-disetujui-dumai-tertinggi",
+          "_scraped_at": "2026-11-28T21:11:09.087Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2499,
+        "completionTokens": 1539,
+        "totalTokens": 4038
+      }
+    },
+    {
+      "batchIndex": 15,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "UMK 2027 Diusulkan Rp4,28 Juta, Naik Rp288 Ribu - Riau Pos",
+          "link": "https://riaupos.jawapos.com/ekonomi/2611240013/umk-2027-diusulkan-rp428-juta-naik-rp288-ribu",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "UMK Riau tahun 2027 diusulkan sebesar Rp4,28 juta, naik Rp288 ribu dari tahun sebelumnya.",
+          "dampak_tenaga_kerja": "Kenaikan UMK dapat meningkatkan daya beli pekerja, tetapi juga berpotensi meningkatkan biaya operasional perusahaan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp4,28 juta",
+            "Rp288 ribu"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "kenaikan upah",
+            "daya beli"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/ekonomi/2611240013/umk-2027-diusulkan-rp428-juta-naik-rp288-ribu",
+          "_scraped_at": "2026-11-28T21:13:59.105Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Bertemu Serikat Pekerja PT RAPP, Plt Gubri Pastikan Tidak Ada PHK - Riau Pos",
+          "link": "https://riaupos.jawapos.com/riau/2611230057/bertemu-serikat-pekerja-pt-rapp-plt-gubri-pastikan-tidak-ada-phk",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "Plt Gubernur Riau memastikan tidak ada PHK di PT RAPP setelah bertemu dengan serikat pekerja.",
+          "dampak_tenaga_kerja": "Menghindari PHK menjaga stabilitas ketenagakerjaan dan mengurangi pengangguran di sektor terkait.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "serikat pekerja",
+            "stabilitas ketenagakerjaan"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/riau/2611230057/bertemu-serikat-pekerja-pt-rapp-plt-gubri-pastikan-tidak-ada-phk",
+          "_scraped_at": "2026-11-28T21:13:59.105Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Upah Minimum Kabupaten Meranti 2027 Diusulkan Setara UMP Riau Rp4,03 Juta - Riau Pos",
+          "link": "https://riaupos.jawapos.com/kepulauan-meranti/2611230067/upah-minimum-kabupaten-meranti-2027-diusulkan-setara-ump-riau-rp403-juta",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "Upah Minimum Kabupaten Meranti 2027 diusulkan setara UMP Riau sebesar Rp4,03 juta.",
+          "dampak_tenaga_kerja": "Penyetaraan UMK dengan UMP Riau dapat mengurangi disparitas upah antar wilayah.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp4,03 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "UMP",
+            "disparitas upah"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/kepulauan-meranti/2611230067/upah-minimum-kabupaten-meranti-2027-diusulkan-setara-ump-riau-rp403-juta",
+          "_scraped_at": "2026-11-28T21:13:59.106Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK Pekanbaru 2027 Diusulkan Rp4,28 Juta, Naik Rp288 Ribu - Riau Pos",
+          "link": "https://riaupos.jawapos.com/pekanbaru/2611230053/umk-pekanbaru-2027-diusulkan-rp428-juta-naik-rp288-ribu",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "UMK Pekanbaru 2027 diusulkan Rp4,28 juta, naik Rp288 ribu dari tahun sebelumnya.",
+          "dampak_tenaga_kerja": "Kenaikan UMK dapat meningkatkan kesejahteraan pekerja, tetapi perlu diimbangi dengan pengendalian inflasi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp4,28 juta",
+            "Rp288 ribu"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "kenaikan upah",
+            "kesejahteraan pekerja"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/pekanbaru/2611230053/umk-pekanbaru-2027-diusulkan-rp428-juta-naik-rp288-ribu",
+          "_scraped_at": "2026-11-28T21:13:59.106Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kabar Baik, Usulan UMK Rohul 2027 Naik 7,54 Persen, Capai Rp4,1 Juta - Riau Pos",
+          "link": "https://riaupos.jawapos.com/rokan-hulu/2611230061/kabar-baik-usulan-umk-rohul-2027-naik-754-persen-capai-rp41-juta",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "Usulan UMK Rohul 2027 naik 7,54 persen, mencapai Rp4,1 juta.",
+          "dampak_tenaga_kerja": "Kenaikan UMK yang signifikan dapat meningkatkan daya beli pekerja, tetapi perlu diperhatikan dampaknya pada biaya produksi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "7,54 persen",
+            "Rp4,1 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "kenaikan upah",
+            "daya beli"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/rokan-hulu/2611230061/kabar-baik-usulan-umk-rohul-2027-naik-754-persen-capai-rp41-juta",
+          "_scraped_at": "2026-11-28T21:13:59.107Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kenaikan UMK Rohul 2027 Mulai Dibahas Besok, Ini Faktor Penentunya - Riau Pos",
+          "link": "https://riaupos.jawapos.com/rokan-hulu/2611220032/kenaikan-umk-rohul-2027-mulai-dibahas-besok-ini-faktor-penentunya",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "Pembahasan kenaikan UMK Rohul 2027 akan dimulai, dengan beberapa faktor penentu seperti inflasi dan pertumbuhan ekonomi.",
+          "dampak_tenaga_kerja": "Pembahasan UMK yang komprehensif dapat memastikan kenaikan upah yang adil dan berkelanjutan.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "pembahasan",
+            "faktor penentu"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/rokan-hulu/2611220032/kenaikan-umk-rohul-2027-mulai-dibahas-besok-ini-faktor-penentunya",
+          "_scraped_at": "2026-11-28T21:13:59.107Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Satgas Pastikan Tidak Ada PHK, Pemerintah Siapkan Keberlanjutan Operasional PT RAPP - Riau Pos",
+          "link": "https://riaupos.jawapos.com/riau/2611220011/satgas-pastikan-tidak-ada-phk-pemerintah-siapkan-keberlanjutan-operasional-pt-rapp",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "Satgas memastikan tidak ada PHK di PT RAPP, dan pemerintah menyiapkan keberlanjutan operasional perusahaan.",
+          "dampak_tenaga_kerja": "Menghindari PHK dan menjaga operasional perusahaan dapat stabilitas ketenagakerjaan dan ekonomi daerah.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "keberlanjutan operasional",
+            "stabilitas ketenagakerjaan"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/riau/2611220011/satgas-pastikan-tidak-ada-phk-pemerintah-siapkan-keberlanjutan-operasional-pt-rapp",
+          "_scraped_at": "2026-11-28T21:13:59.107Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tag# phk rapp - Riau Pos",
+          "link": "https://riaupos.jawapos.com/tag/phk-rapp",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "Tagar #phk rapp muncul di Riau Pos, menunjukkan perhatian publik terhadap isu PHK di PT RAPP.",
+          "dampak_tenaga_kerja": "Perhatian publik terhadap isu PHK dapat mendorong transparansi dan akuntabilitas perusahaan dalam pengelolaan SDM.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "transparansi",
+            "akuntabilitas"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/tag/phk-rapp",
+          "_scraped_at": "2026-11-28T21:13:59.108Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Perkuat Perlindungan Pengupahan Pekerja Buruh, Pemprov Gorontalo Tetapkan UMSP Tambang Rp3,8 Juta - Teras Gorontalo",
+          "link": "https://gorontalo.pikiran-rakyat.com/daerah/pr-19610581789/perkuat-perlindungan-pengupahan-pekerja-buruh-pemprov-gorontalo-tetapkan-umsp-tambang-rp38-juta",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Pemprov Gorontalo menetapkan UMSP Tambang sebesar Rp3,8 juta untuk memperkuat perlindungan pengupahan pekerja buruh.",
+          "dampak_tenaga_kerja": "Penetapan UMSP khusus sektor tambang dapat meningkatkan kesejahteraan pekerja di sektor tersebut.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp3,8 juta"
+          ],
+          "sektor_terdampak": [
+            "Pertambangan & Penggalian"
+          ],
+          "kata_kunci": [
+            "UMSP",
+            "perlindungan pengupahan",
+            "sektor tambang"
+          ],
+          "_source_url": "https://gorontalo.pikiran-rakyat.com/daerah/pr-19610581789/perkuat-perlindungan-pengupahan-pekerja-buruh-pemprov-gorontalo-tetapkan-umsp-tambang-rp38-juta",
+          "_scraped_at": "2026-11-28T21:13:59.108Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kenaikan UMP Harus Diimbangi Pengendalian Inflasi demi Jaga Daya Beli Pekerja - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/ekonomi/pr-30310581340/kenaikan-ump-harus-diimbangi-pengendalian-inflasi-demi-jaga-daya-beli-pekerja",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kenaikan UMP harus diimbangi dengan pengendalian inflasi untuk menjaga daya beli pekerja.",
+          "dampak_tenaga_kerja": "Pengendalian inflasi yang efektif dapat memastikan bahwa kenaikan UMP benar-benar meningkatkan kesejahteraan pekerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "inflasi",
+            "daya beli"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/ekonomi/pr-30310581340/kenaikan-ump-harus-diimbangi-pengendalian-inflasi-demi-jaga-daya-beli-pekerja",
+          "_scraped_at": "2026-11-28T21:13:59.108Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2558,
+        "completionTokens": 1419,
+        "totalTokens": 3977
+      }
+    },
+    {
+      "batchIndex": 16,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "UMK Kota Tasikmalaya 2027 Naik Jadi Rp3,23 Juta, Tertinggi di Priangan Timur - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/news/pr-30310582497/umk-kota-tasikmalaya-2027-naik-jadi-rp323-juta-tertinggi-di-priangan-timur",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "UMK Kota Tasikmalaya untuk tahun 2027 naik menjadi Rp3,23 juta, menjadi yang tertinggi di wilayah Priangan Timur.",
+          "dampak_tenaga_kerja": "Kenaikan UMK dapat meningkatkan daya beli pekerja dan mengurangi ketimpangan upah di wilayah tersebut.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp3,23 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Priangan Timur",
+            "kenaikan upah"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310582497/umk-kota-tasikmalaya-2027-naik-jadi-rp323-juta-tertinggi-di-priangan-timur",
+          "_scraped_at": "2026-11-28T21:16:09.550Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Laporan Bank Dunia Ungkap Rata-Rata Upah Sektor Pendidikan Kalah dari Konstruksi dan Transportasi - Portal Pekalongan",
+          "link": "https://portalpekalongan.pikiran-rakyat.com/pendidikan/pr-19110579790/laporan-bank-dunia-ungkap-rata-rata-upah-sektor-pendidikan-kalah-dari-konstruksi-dan-transportasi",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Laporan Bank Dunia menunjukkan bahwa rata-rata upah di sektor pendidikan lebih rendah dibandingkan sektor konstruksi dan transportasi.",
+          "dampak_tenaga_kerja": "Ketimpangan upah antar sektor dapat memengaruhi minat pekerja untuk memilih sektor tertentu, berdampak pada kualitas SDM di sektor pendidikan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Konstruksi",
+            "Transportasi",
+            "Pendidikan"
+          ],
+          "kata_kunci": [
+            "upah",
+            "sektor pendidikan",
+            "Bank Dunia"
+          ],
+          "_source_url": "https://portalpekalongan.pikiran-rakyat.com/pendidikan/pr-19110579790/laporan-bank-dunia-ungkap-rata-rata-upah-sektor-pendidikan-kalah-dari-konstruksi-dan-transportasi",
+          "_scraped_at": "2026-11-28T21:16:09.550Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Mengelola Dana Pesangon - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/opini/pr-30310579395/mengelola-dana-pesangon",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Artikel ini membahas pentingnya mengelola dana pesangon dengan bijak untuk menjamin kesejahteraan pasca-PHK.",
+          "dampak_tenaga_kerja": "Manajemen dana pesangon yang baik dapat mengurangi dampak negatif PHK terhadap pekerja dan keluarga mereka.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "dana pesangon",
+            "PHK",
+            "kesejahteraan"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/opini/pr-30310579395/mengelola-dana-pesangon",
+          "_scraped_at": "2026-11-28T21:16:09.551Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Beban Kerja Tinggi dan Upah Rendah: Dampak Langsung Kesejahteraan Guru terhadap Mutu Pendidikan - Portal Pekalongan",
+          "link": "https://portalpekalongan.pikiran-rakyat.com/pendidikan/pr-19110579828/beban-kerja-tinggi-dan-upah-rendah-dampak-langsung-kesejahteraan-guru-terhadap-mutu-pendidikan",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Beban kerja tinggi dan upah rendah berdampak langsung pada kesejahteraan guru, yang pada gilirannya mempengaruhi mutu pendidikan.",
+          "dampak_tenaga_kerja": "Kondisi ini dapat menyebabkan penurunan motivasi guru dan kualitas pengajaran, berdampak jangka panjang pada pendidikan nasional.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Pendidikan"
+          ],
+          "kata_kunci": [
+            "beban kerja",
+            "upah rendah",
+            "kesejahteraan guru"
+          ],
+          "_source_url": "https://portalpekalongan.pikiran-rakyat.com/pendidikan/pr-19110579828/beban-kerja-tinggi-dan-upah-rendah-dampak-langsung-kesejahteraan-guru-terhadap-mutu-pendidikan",
+          "_scraped_at": "2026-11-28T21:16:09.551Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "PHK Purwakarta Capai 1.364 Orang, UMK 2027 Naik Jadi Rp5,42 Juta - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/news/pr-30310578648/phk-purwakarta-capai-1364-orang-umk-2027-naik-jadi-rp542-juta",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "PHK di Purwakarta mencapai 1.364 orang, sementara UMK 2027 naik menjadi Rp5,42 juta.",
+          "dampak_tenaga_kerja": "Kenaikan UMK mungkin tidak langsung dirasakan oleh pekerja yang di-PHK, meningkatkan tekanan pada pasar kerja lokal.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "1.364 orang",
+            "Rp5,42 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "UMK",
+            "Purwakarta"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310578648/phk-purwakarta-capai-1364-orang-umk-2027-naik-jadi-rp542-juta",
+          "_scraped_at": "2026-11-28T21:16:09.551Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kepsek TK Raudlatussalafiyah Ciasem Subang Minta Maaf Soal Pekerja Tak Terapkan K3, Tegaskan Sudah Ditegur - Pikiran Rakyat Subang",
+          "link": "https://subang.pikiran-rakyat.com/subang-raya/pr-6510580457/kepsek-tk-raudlatussalafiyah-ciasem-subang-minta-maaf-soal-pekerja-tak-terapkan-k3-tegaskan-sudah-ditegur",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kepala Sekolah TK Raudlatussalafiyah Ciasem Subang meminta maaf atas ketidakpatuhan pekerja terhadap K3 dan menegaskan telah memberikan teguran.",
+          "dampak_tenaga_kerja": "Ketidakpatuhan terhadap K3 dapat meningkatkan risiko kecelakaan kerja dan berdampak pada produktivitas pekerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "K3",
+            "keselamatan kerja",
+            "teguran"
+          ],
+          "_source_url": "https://subang.pikiran-rakyat.com/subang-raya/pr-6510580457/kepsek-tk-raudlatussalafiyah-ciasem-subang-minta-maaf-soal-pekerja-tak-terapkan-k3-tegaskan-sudah-ditegur",
+          "_scraped_at": "2026-11-28T21:16:09.551Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pekerja Garmen Bangladesh Ditawari Kenaikan Upah 36% Usai Protes Berbulan-Bulan - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/news/pr-30310579275/pekerja-garmen-bangladesh-ditawari-kenaikan-upah-36-usai-protes-berbulan-bulan",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Pekerja garmen di Bangladesh mendapatkan kenaikan upah 36% setelah melakukan protes berbulan-bulan.",
+          "dampak_tenaga_kerja": "Kenaikan upah dapat meningkatkan kesejahteraan pekerja dan mengurangi ketimpangan upah, tetapi juga dapat memengaruhi daya saing industri.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "36%"
+          ],
+          "sektor_terdampak": [
+            "Industri Garmen"
+          ],
+          "kata_kunci": [
+            "kenaikan upah",
+            "protes pekerja",
+            "Bangladesh"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310579275/pekerja-garmen-bangladesh-ditawari-kenaikan-upah-36-usai-protes-berbulan-bulan",
+          "_scraped_at": "2026-11-28T21:16:09.551Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Mengapa Gaji Guru di Indonesia Cenderung Rendah? Tinjauan Ekonomi dan Ketimpangan Status Kepegawaian - Portal Pekalongan",
+          "link": "https://portalpekalongan.pikiran-rakyat.com/pendidikan/pr-19110579811/mengapa-gaji-guru-di-indonesia-cenderung-rendah-tinjauan-ekonomi-dan-ketimpangan-status-kepegawaian",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Artikel ini meninjau alasan di balik gaji guru di Indonesia yang cenderung rendah, termasuk faktor ekonomi dan ketimpangan status kepegawaian.",
+          "dampak_tenaga_kerja": "Gaji rendah dapat mengurangi minat menjadi guru dan berdampak pada kualitas pendidikan nasional.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Pendidikan"
+          ],
+          "kata_kunci": [
+            "gaji guru",
+            "ketimpangan upah",
+            "pendidikan"
+          ],
+          "_source_url": "https://portalpekalongan.pikiran-rakyat.com/pendidikan/pr-19110579811/mengapa-gaji-guru-di-indonesia-cenderung-rendah-tinjauan-ekonomi-dan-ketimpangan-status-kepegawaian",
+          "_scraped_at": "2026-11-28T21:16:09.552Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK Cimahi 2027 Naik Jadi Rp4,35 Juta, Buruh Nilai Belum Penuhi KHL - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/news/pr-30310578505/umk-cimahi-2027-naik-jadi-rp435-juta-buruh-nilai-belum-penuhi-khl",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "UMK Cimahi 2027 naik menjadi Rp4,35 juta, tetapi buruh menilai kenaikan ini belum memenuhi kebutuhan hidup layak (KHL).",
+          "dampak_tenaga_kerja": "Kenaikan UMK yang tidak sesuai KHL dapat menyebabkan ketidakpuasan pekerja dan potensi konflik industrial.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp4,35 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "KHL",
+            "Cimahi"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310578505/umk-cimahi-2027-naik-jadi-rp435-juta-buruh-nilai-belum-penuhi-khl",
+          "_scraped_at": "2026-11-28T21:16:09.552Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kapolri Soroti Kerawanan Perairan Kepri, Luncurkan Program Polisi Peduli Pengangguran - Saba Cirebon",
+          "link": "https://cirebon.pikiran-rakyat.com/nasional/pr-0410582436/kapolri-soroti-kerawanan-perairan-kepri-luncurkan-program-polisi-peduli-pengangguran",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kapolri meluncurkan program Polisi Peduli Pengangguran untuk mengatasi kerawanan di perairan Kepri.",
+          "dampak_tenaga_kerja": "Program ini dapat membantu mengurangi pengangguran dan meningkatkan keamanan di wilayah tersebut.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pengangguran",
+            "Kepri",
+            "Polisi Peduli"
+          ],
+          "_source_url": "https://cirebon.pikiran-rakyat.com/nasional/pr-0410582436/kapolri-soroti-kerawanan-perairan-kepri-luncurkan-program-polisi-peduli-pengangguran",
+          "_scraped_at": "2026-11-28T21:16:09.552Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2747,
+        "completionTokens": 1420,
+        "totalTokens": 4167
+      }
+    },
+    {
+      "batchIndex": 17,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Bappenas Soroti Kesenjangan Penyerapan Tenaga Kerja Disabilitas di Sektor Formal - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/pendidikan/pr-30310576730/bappenas-soroti-kesenjangan-penyerapan-tenaga-kerja-disabilitas-di-sektor-formal",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Bappenas menyoroti kesenjangan dalam penyerapan tenaga kerja disabilitas di sektor formal, menekankan perlunya inklusi yang lebih baik.",
+          "dampak_tenaga_kerja": "Mendorong inklusi tenaga kerja disabilitas dapat meningkatkan partisipasi mereka dalam pasar kerja dan mengurangi diskriminasi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "tenaga kerja disabilitas",
+            "inklusi",
+            "sektor formal"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/pendidikan/pr-30310576730/bappenas-soroti-kesenjangan-penyerapan-tenaga-kerja-disabilitas-di-sektor-formal",
+          "_scraped_at": "2026-11-28T21:18:31.047Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Serap 80 Persen Tenaga Kerja Lokal, Wali Kota Medan Apresiasi Investasi Depo Belawan-2 - Detak Sumut",
+          "link": "https://sumut.pikiran-rakyat.com/regional/pr-33810580432/serap-80-persen-tenaga-kerja-lokal-wali-kota-medan-apresiasi-investasi-depo-belawan-2",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Wali Kota Medan mengapresiasi investasi Depo Belawan-2 yang menyerap 80% tenaga kerja lokal, meningkatkan lapangan kerja di daerah.",
+          "dampak_tenaga_kerja": "Investasi ini berkontribusi positif pada pengurangan pengangguran lokal dan peningkatan ekonomi daerah.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "80% tenaga kerja lokal"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "tenaga kerja lokal",
+            "investasi",
+            "lapangan kerja"
+          ],
+          "_source_url": "https://sumut.pikiran-rakyat.com/regional/pr-33810580432/serap-80-persen-tenaga-kerja-lokal-wali-kota-medan-apresiasi-investasi-depo-belawan-2",
+          "_scraped_at": "2026-11-28T21:18:31.047Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK Bandung Barat 2027 Naik, Gaji PPPK Paruh Waktu Masih Rp2 Juta - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/news/pr-30310580456/umk-bandung-barat-2027-naik-gaji-pppk-paruh-waktu-masih-rp2-juta",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "UMK Bandung Barat 2027 naik, tetapi gaji PPPK paruh waktu tetap Rp2 juta, menunjukkan disparitas dalam kenaikan upah.",
+          "dampak_tenaga_kerja": "Kenaikan UMK dapat meningkatkan daya beli pekerja, tetapi disparitas upah dapat menimbulkan ketidakpuasan di kalangan PPPK.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp2 juta"
+          ],
+          "sektor_terdampak": [
+            "Administrasi Pemerintahan"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "gaji PPPK",
+            "disparitas upah"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310580456/umk-bandung-barat-2027-naik-gaji-pppk-paruh-waktu-masih-rp2-juta",
+          "_scraped_at": "2026-11-28T21:18:31.048Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kabar Gembira! Gubernur Gusnar Ismail Resmi Tetapkan UMP Gorontalo 2027 Sebesar Rp3,74 Juta - Teras Gorontalo",
+          "link": "https://gorontalo.pikiran-rakyat.com/daerah/pr-19610574513/kabar-gembira-gubernur-gusnar-ismail-resmi-tetapkan-ump-gorontalo-2027-sebesar-rp374-juta",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Gubernur Gusnar Ismail menetapkan UMP Gorontalo 2027 sebesar Rp3,74 juta, memberikan kepastian upah bagi pekerja.",
+          "dampak_tenaga_kerja": "Penetapan UMP yang jelas membantu pekerja merencanakan keuangan dan meningkatkan kesejahteraan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp3,74 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "upah minimum",
+            "kesejahteraan pekerja"
+          ],
+          "_source_url": "https://gorontalo.pikiran-rakyat.com/daerah/pr-19610574513/kabar-gembira-gubernur-gusnar-ismail-resmi-tetapkan-ump-gorontalo-2027-sebesar-rp374-juta",
+          "_scraped_at": "2026-11-28T21:18:31.048Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK Jawa Barat 2027 Bertambah Rata-Rata Rp378 Ribu, Pangandaran Naik Terbesar - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/news/pr-30310576686/umk-jawa-barat-2027-bertambah-rata-rata-rp378-ribu-pangandaran-naik-terbesar",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "UMK Jawa Barat 2027 naik rata-rata Rp378 ribu, dengan Pangandaran mengalami kenaikan terbesar.",
+          "dampak_tenaga_kerja": "Kenaikan UMK secara umum meningkatkan daya beli pekerja, terutama di daerah dengan kenaikan signifikan seperti Pangandaran.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp378 ribu"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "kenaikan upah",
+            "daya beli"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310576686/umk-jawa-barat-2027-bertambah-rata-rata-rp378-ribu-pangandaran-naik-terbesar",
+          "_scraped_at": "2026-11-28T21:18:31.049Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK Majalengka 2027 Alot, Apindo Tolak Tanda Tangani Rekomendasi Kenaikan - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/news/pr-30310574828/umk-majalengka-2027-alot-apindo-tolak-tanda-tangani-rekomendasi-kenaikan",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Apindo menolak menandatangani rekomendasi kenaikan UMK Majalengka 2027, menyebabkan proses alot.",
+          "dampak_tenaga_kerja": "Penolakan ini dapat memperlambat kenaikan upah pekerja dan menimbulkan ketegangan antara buruh dan pengusaha.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "penolakan",
+            "ketegangan buruh-pengusaha"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310574828/umk-majalengka-2027-alot-apindo-tolak-tanda-tangani-rekomendasi-kenaikan",
+          "_scraped_at": "2026-11-28T21:18:31.049Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "PHK Meningkat 1.364 di Purwakarta, Bagaimana Nasib Pekerja Saat UMK 2027 Naik? - Pikiran Rakyat Purwakarta",
+          "link": "https://purwakarta.pikiran-rakyat.com/purwakarta/pr-5510579221/phk-meningkat-1364-di-purwakarta-bagaimana-nasib-pekerja-saat-umk-2027-naik",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "PHK di Purwakarta meningkat 1.364 orang, menimbulkan kekhawatiran tentang dampak kenaikan UMK 2027.",
+          "dampak_tenaga_kerja": "Peningkatan PHK dapat memperburuk pengangguran dan mengurangi daya beli pekerja, meskipun UMK naik.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "1.364 PHK"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "pengangguran",
+            "UMK"
+          ],
+          "_source_url": "https://purwakarta.pikiran-rakyat.com/purwakarta/pr-5510579221/phk-meningkat-1364-di-purwakarta-bagaimana-nasib-pekerja-saat-umk-2027-naik",
+          "_scraped_at": "2026-11-28T21:18:31.049Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK Cianjur 2027 Alot Dibahas, Buruh Usulkan Naik Jadi Rp 3,6 Juta - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/news/pr-30310574827/umk-cianjur-2027-alot-dibahas-buruh-usulkan-naik-jadi-rp-36-juta",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Pembahasan UMK Cianjur 2027 alot, dengan buruh mengusulkan kenaikan menjadi Rp3,6 juta.",
+          "dampak_tenaga_kerja": "Usulan kenaikan upah yang signifikan dapat meningkatkan kesejahteraan buruh tetapi juga berisiko menimbulkan penolakan dari pengusaha.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp3,6 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "usulan kenaikan",
+            "kesejahteraan buruh"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310574827/umk-cianjur-2027-alot-dibahas-buruh-usulkan-naik-jadi-rp-36-juta",
+          "_scraped_at": "2026-11-28T21:18:31.050Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tak Sampai Separuh UMP Jakarta, UMK Kota Solo 2027 Ditetapkan Rp 2,79 Juta - Karanganyar News",
+          "link": "https://karanganyarnews.pikiran-rakyat.com/solo-raya/pr-19010577792/tak-sampai-separuh-ump-jakarta-umk-kota-solo-2027-ditetapkan-rp-279-juta?page=all",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "UMK Kota Solo 2027 ditetapkan Rp2,79 juta, jauh di bawah separuh UMP Jakarta.",
+          "dampak_tenaga_kerja": "Disparitas upah antar-daerah dapat memicu migrasi pekerja dan ketidakseimbangan ekonomi regional.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp2,79 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "disparitas upah",
+            "migrasi pekerja"
+          ],
+          "_source_url": "https://karanganyarnews.pikiran-rakyat.com/solo-raya/pr-19010577792/tak-sampai-separuh-ump-jakarta-umk-kota-solo-2027-ditetapkan-rp-279-juta?page=all",
+          "_scraped_at": "2026-11-28T21:18:31.050Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMSK Kota Bandung Mulai Dibahas, Wali Kota Cari Keseimbangan Upah dan Kemampuan Pengusaha - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/news/pr-30310574785/umsk-kota-bandung-mulai-dibahas-wali-kota-cari-keseimbangan-upah-dan-kemampuan-pengusaha",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Wali Kota Bandung mencari keseimbangan antara upah dan kemampuan pengusaha dalam pembahasan UMSK 2027.",
+          "dampak_tenaga_kerja": "Keseimbangan ini penting untuk menghindari PHK dan memastikan kelangsungan bisnis sambil meningkatkan upah pekerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMSK",
+            "keseimbangan upah",
+            "kelangsungan bisnis"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310574785/umsk-kota-bandung-mulai-dibahas-wali-kota-cari-keseimbangan-upah-dan-kemampuan-pengusaha",
+          "_scraped_at": "2026-11-28T21:18:31.050Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2776,
+        "completionTokens": 1448,
+        "totalTokens": 4224
+      }
     }
   ],
   "summaries": [
@@ -6632,8 +7840,1156 @@
       "_scraped_at": "2026-11-28T09:14:24.080Z",
       "_ai_provider": "gemini",
       "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Gubernur Wajib Tetapkan UMP 2027 Maksimal 21 November 2026, Ini Penjelasan Menaker - Haluan Riau - Haluan Riau",
+      "link": "https://riau.harianhaluan.com/nasional/1117918596/gubernur-wajib-tetapkan-ump-2027-maksimal-21-november-2026-ini-penjelasan-menaker",
+      "outlet": "Haluan (Sumbar)",
+      "ringkasan": "Menaker menegaskan bahwa gubernur wajib menetapkan UMP 2027 paling lambat 21 November 2026. Hal ini sesuai dengan peraturan yang berlaku untuk memastikan kepastian upah bagi pekerja.",
+      "dampak_tenaga_kerja": "Kepastian penetapan UMP memberikan stabilitas bagi pekerja dan perusahaan dalam perencanaan keuangan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "penetapan upah",
+        "gubernur"
+      ],
+      "_source_url": "https://riau.harianhaluan.com/nasional/1117918596/gubernur-wajib-tetapkan-ump-2027-maksimal-21-november-2026-ini-penjelasan-menaker",
+      "_scraped_at": "2026-11-28T21:08:32.542Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "PBPH RAPP Dicabut, Pemerintah Pastikan Operasional Berlanjut dan Tak Ada PHK - Haluan Riau - Haluan Riau",
+      "link": "https://riau.harianhaluan.com/nasional/1117933278/pbph-rapp-dicabut-pemerintah-pastikan-operasional-berlanjut-dan-tak-ada-phk",
+      "outlet": "Haluan (Sumbar)",
+      "ringkasan": "PBPH RAPP dicabut, namun pemerintah memastikan operasional perusahaan berlanjut dan tidak ada PHK. Hal ini bertujuan untuk menjaga stabilitas ketenagakerjaan.",
+      "dampak_tenaga_kerja": "Menghindari PHK menjaga lapangan kerja dan mengurangi kecemasan pekerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Kehutanan dan Industri Kertas"
+      ],
+      "kata_kunci": [
+        "PBPH",
+        "RAPP",
+        "PHK"
+      ],
+      "_source_url": "https://riau.harianhaluan.com/nasional/1117933278/pbph-rapp-dicabut-pemerintah-pastikan-operasional-berlanjut-dan-tak-ada-phk",
+      "_scraped_at": "2026-11-28T21:08:32.545Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "FSPMI Kuansing Apresiasi Perjuangan Dewan Pengupahan, UMK 2027 Disepakati Rp4,22 Juta - Haluan Riau - Haluan Riau",
+      "link": "https://riau.harianhaluan.com/daerah/1117930992/fspmi-kuansing-apresiasi-perjuangan-dewan-pengupahan-umk-2027-disepakati-rp422-juta",
+      "outlet": "Haluan (Sumbar)",
+      "ringkasan": "FSPMI Kuansing mengapresiasi perjuangan Dewan Pengupahan yang berhasil menetapkan UMK 2027 sebesar Rp4,22 juta. Ini dianggap sebagai kemenangan bagi pekerja.",
+      "dampak_tenaga_kerja": "Peningkatan UMK meningkatkan daya beli pekerja dan kesejahteraan mereka.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp4,22 juta"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor di Kuansing"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "FSPMI",
+        "Dewan Pengupahan"
+      ],
+      "_source_url": "https://riau.harianhaluan.com/daerah/1117930992/fspmi-kuansing-apresiasi-perjuangan-dewan-pengupahan-umk-2027-disepakati-rp422-juta",
+      "_scraped_at": "2026-11-28T21:08:32.545Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Plt Gubernur Riau Teken SK UMP 2027, Naik 6,63 Persen Menjadi Rp4.031.142 - Haluan Riau - Haluan Riau",
+      "link": "https://riau.harianhaluan.com/riau/1117936146/plt-gubernur-riau-teken-sk-ump-2027-naik-663-persen-menjadi-rp4031142",
+      "outlet": "Haluan (Sumbar)",
+      "ringkasan": "Plt Gubernur Riau menandatangani SK UMP 2027 dengan kenaikan 6,63% menjadi Rp4.031.142. Kenaikan ini disesuaikan dengan inflasi dan pertumbuhan ekonomi.",
+      "dampak_tenaga_kerja": "Kenaikan UMP meningkatkan pendapatan pekerja namun dapat membebani UMKM.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "6,63%",
+        "Rp4.031.142"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor di Riau"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "kenaikan upah",
+        "Plt Gubernur"
+      ],
+      "_source_url": "https://riau.harianhaluan.com/riau/1117936146/plt-gubernur-riau-teken-sk-ump-2027-naik-663-persen-menjadi-rp4031142",
+      "_scraped_at": "2026-11-28T21:08:32.545Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Pekanbaru 2027 Resmi Ditetapkan Rp4.286.288, Naik Rp288 Ribu dari Tahun Lalu - Haluan Riau - Haluan Riau",
+      "link": "https://riau.harianhaluan.com/daerah/1117959666/umk-pekanbaru-2027-resmi-ditetapkan-rp4286288-naik-rp288-ribu-dari-tahun-lalu",
+      "outlet": "Haluan (Sumbar)",
+      "ringkasan": "UMK Pekanbaru 2027 ditetapkan sebesar Rp4.286.288, naik Rp288 ribu dari tahun sebelumnya. Kenaikan ini bertujuan untuk menyesuaikan dengan biaya hidup.",
+      "dampak_tenaga_kerja": "Peningkatan UMK meningkatkan daya beli pekerja di Pekanbaru.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp4.286.288",
+        "Rp288 ribu"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor di Pekanbaru"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Pekanbaru",
+        "kenaikan upah"
+      ],
+      "_source_url": "https://riau.harianhaluan.com/daerah/1117959666/umk-pekanbaru-2027-resmi-ditetapkan-rp4286288-naik-rp288-ribu-dari-tahun-lalu",
+      "_scraped_at": "2026-11-28T21:08:32.545Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pekerja KCN 2 Cemas Nasib Keluarga, Berharap RAPP Kembali Beroperasi Normal - Haluan Riau - Haluan Riau",
+      "link": "https://riau.harianhaluan.com/daerah/amp/1117964511/pekerja-kcn-2-cemas-nasib-keluarga-berharap-rapp-kembali-beroperasi-normal",
+      "outlet": "Haluan (Sumbar)",
+      "ringkasan": "Pekerja KCN 2 cemas akan nasib keluarga mereka dan berharap RAPP kembali beroperasi normal setelah pencabutan PBPH.",
+      "dampak_tenaga_kerja": "Ketidakpastian operasional perusahaan dapat meningkatkan kecemasan pekerja dan keluarga mereka.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Keutanan dan Industri Kertas"
+      ],
+      "kata_kunci": [
+        "RAPP",
+        "KCN 2",
+        "kecemasan pekerja"
+      ],
+      "_source_url": "https://riau.harianhaluan.com/daerah/amp/1117964511/pekerja-kcn-2-cemas-nasib-keluarga-berharap-rapp-kembali-beroperasi-normal",
+      "_scraped_at": "2026-11-28T21:08:32.546Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Dijanjikan Upah Rp90 Juta, Kurir Sabu 9 Kg Dibekuk Polda Riau di Kampar - Haluan Riau - Haluan Riau",
+      "link": "https://riau.harianhaluan.com/hukrim/1117925378/dijanjikan-upah-rp90-juta-kurir-sabu-9-kg-dibekuk-polda-riau-di-kampar",
+      "outlet": "Haluan (Sumbar)",
+      "ringkasan": "Kurir sabu 9 kg dibekuk Polda Riau di Kampar setelah dijanjikan upah Rp90 juta. Kasus ini menunjukkan eksploitasi tenaga kerja dalam kejahatan narkoba.",
+      "dampak_tenaga_kerja": "Eksploitasi tenaga kerja dalam kejahatan narkoba merusak citra tenaga kerja dan meningkatkan risiko hukum.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "9 kg",
+        "Rp90 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "kurir sabu",
+        "eksploitasi",
+        "narkoba"
+      ],
+      "_source_url": "https://riau.harianhaluan.com/hukrim/1117925378/dijanjikan-upah-rp90-juta-kurir-sabu-9-kg-dibekuk-polda-riau-di-kampar",
+      "_scraped_at": "2026-11-28T21:08:32.546Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pengusaha dan Buruh Sempat Berbeda Usulan, UMK Pelalawan 2027 Disepakati Rp4,13 Juta - Haluan Riau - Haluan Riau",
+      "link": "https://riau.harianhaluan.com/daerah/1117938192/pengusaha-dan-buruh-sempat-berbeda-usulan-umk-pelalawan-2027-disepakati-rp413-juta",
+      "outlet": "Haluan (Sumbar)",
+      "ringkasan": "UMK Pelalawan 2027 disepakati sebesar Rp4,13 juta setelah pengusaha dan buruh mencapai kesepakatan meski awalnya berbeda usulan.",
+      "dampak_tenaga_kerja": "Kesepakatan UMK mengurangi potensi konflik antara pengusaha dan buruh.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp4,13 juta"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor di Pelalawan"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Pelalawan",
+        "kesepakatan"
+      ],
+      "_source_url": "https://riau.harianhaluan.com/daerah/1117938192/pengusaha-dan-buruh-sempat-berbeda-usulan-umk-pelalawan-2027-disepakati-rp413-juta",
+      "_scraped_at": "2026-11-28T21:08:32.547Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Susun RTRW 25 Tahun ke Depan, Wako Fadly Amran Tekankan Mitigasi Bencana dan Pusat Ekonomi Baru di Padang - Harian Haluan - Harian Haluan",
+      "link": "https://www.harianhaluan.com/news/1017941897/susun-rtrw-25-tahun-ke-depan-wako-fadly-amran-tekankan-mitigasi-bencana-dan-pusat-ekonomi-baru-di-padang",
+      "outlet": "Haluan (Sumbar)",
+      "ringkasan": "Wako Fadly Amran menekankan pentingnya mitigasi bencana dan pengembangan pusat ekonomi baru di Padang dalam penyusunan RTRW 25 tahun ke depan.",
+      "dampak_tenaga_kerja": "Pengembangan pusat ekonomi baru dapat menciptakan lapangan kerja baru dan meningkatkan pertumbuhan ekonomi.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "25 tahun"
+      ],
+      "sektor_terdampak": [
+        "Konstruksi",
+        "Perdagangan"
+      ],
+      "kata_kunci": [
+        "RTRW",
+        "mitigasi bencana",
+        "pusat ekonomi"
+      ],
+      "_source_url": "https://www.harianhaluan.com/news/1017941897/susun-rtrw-25-tahun-ke-depan-wako-fadly-amran-tekankan-mitigasi-bencana-dan-pusat-ekonomi-baru-di-padang",
+      "_scraped_at": "2026-11-28T21:08:32.548Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Dana Cadangan Pesangon: Kadin Usul Dikelola Lembaga yang Sudah Ada - Harian Haluan - Harian Haluan",
+      "link": "https://www.harianhaluan.com/bisnis/1017932755/dana-cadangan-pesangon-kadin-usul-dikelola-lembaga-yang-sudah-ada",
+      "outlet": "Haluan (Sumbar)",
+      "ringkasan": "Kadin mengusulkan agar dana cadangan pesangon dikelola oleh lembaga yang sudah ada untuk meningkatkan efisiensi dan transparansi.",
+      "dampak_tenaga_kerja": "Pengelolaan dana pesangon yang efisien dapat melindungi hak pekerja yang di-PHK.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "dana pesangon",
+        "Kadin",
+        "efisiensi"
+      ],
+      "_source_url": "https://www.harianhaluan.com/bisnis/1017932755/dana-cadangan-pesangon-kadin-usul-dikelola-lembaga-yang-sudah-ada",
+      "_scraped_at": "2026-11-28T21:08:32.548Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "37 Kasus Perselisihan HI Terjadi di Rohul, 34 Tertangani, Hak Pekerja Paling Banyak Dipersoalkan - Riau Pos",
+      "link": "https://riaupos.jawapos.com/rokan-hulu/2611270063/37-kasus-perselisihan-hi-terjadi-di-rohul-34-tertangani-hak-pekerja-paling-banyak-dipersoalkan",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "Di Kabupaten Rokan Hulu (Rohul), tercatat 37 kasus perselisihan hubungan industrial (HI) pada 2026, dengan 34 kasus telah tertangani. Isu hak pekerja menjadi sorotan utama dalam perselisihan tersebut.",
+      "dampak_tenaga_kerja": "Meningkatkan kesadaran akan pentingnya perlindungan hak pekerja dan potensi peningkatan konflik industrial jika tidak ditangani dengan baik.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "37 kasus perselisihan HI",
+        "34 kasus tertangani"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "perselisihan HI",
+        "hak pekerja",
+        "konflik industrial"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/rokan-hulu/2611270063/37-kasus-perselisihan-hi-terjadi-di-rohul-34-tertangani-hak-pekerja-paling-banyak-dipersoalkan",
+      "_scraped_at": "2026-11-28T21:11:09.084Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Mayoritas Warga Lokal, 252 Pekerja KCN 2 Hadapi Ketidakpastian Pekerjaan - Riau Pos",
+      "link": "https://riaupos.jawapos.com/riau/2611280005/mayoritas-warga-lokal-252-pekerja-kcn-2-hadapi-ketidakpastian-pekerjaan",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "Sebanyak 252 pekerja di Kawasan Ekonomi Khusus (KEK) 2 Riau, mayoritas warga lokal, menghadapi ketidakpastian pekerjaan. Hal ini menimbulkan kekhawatiran akan dampak ekonomi bagi pekerja dan keluarga mereka.",
+      "dampak_tenaga_kerja": "Berpotensi meningkatkan angka pengangguran lokal dan mengurangi kesejahteraan pekerja di wilayah tersebut.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "252 pekerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "ketidakpastian pekerjaan",
+        "pengangguran",
+        "KEK"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/riau/2611280005/mayoritas-warga-lokal-252-pekerja-kcn-2-hadapi-ketidakpastian-pekerjaan",
+      "_scraped_at": "2026-11-28T21:11:09.085Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "The Premiere Hotel Dukung Jaminan Sosial Ketenagakerjaan - Riau Pos",
+      "link": "https://riaupos.jawapos.com/ekonomi/2611270025/the-premiere-hotel-dukung-jaminan-sosial-ketenagakerjaan",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "The Premiere Hotel mendukung program jaminan sosial ketenagakerjaan, menunjukkan komitmen perusahaan terhadap kesejahteraan karyawan.",
+      "dampak_tenaga_kerja": "Meningkatkan perlindungan sosial bagi pekerja di sektor akomodasi dan kesehatan, serta menjadi contoh bagi perusahaan lain.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Akomodasi & Makan Minum",
+        "Kesehatan & Sosial"
+      ],
+      "kata_kunci": [
+        "jaminan sosial",
+        "kesejahteraan karyawan"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/ekonomi/2611270025/the-premiere-hotel-dukung-jaminan-sosial-ketenagakerjaan",
+      "_scraped_at": "2026-11-28T21:11:09.085Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Realisasikan Investasi Rp69 Triliun, DIM Ciptakan 50.000 Lapangan Kerja - Riau Pos",
+      "link": "https://riaupos.jawapos.com/ekonomi/2611250046/realisasikan-investasi-rp69-triliun-dim-ciptakan-50000-lapangan-kerja",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "Investasi senilai Rp69 triliun oleh DIM diharapkan menciptakan 50.000 lapangan kerja baru, memberikan dampak positif bagi pasar tenaga kerja.",
+      "dampak_tenaga_kerja": "Berpotensi mengurangi angka pengangguran dan meningkatkan kesempatan kerja, terutama di sektor yang terkait dengan investasi tersebut.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp69 triliun",
+        "50.000 lapangan kerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "investasi",
+        "lapangan kerja",
+        "pengangguran"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/ekonomi/2611250046/realisasikan-investasi-rp69-triliun-dim-ciptakan-50000-lapangan-kerja",
+      "_scraped_at": "2026-11-28T21:11:09.085Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK 2027 Ditetapkan Rp4,286 Juta - Riau Pos",
+      "link": "https://riaupos.jawapos.com/ekonomi/2611260016/umk-2027-ditetapkan-rp4286-juta",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "Upah Minimum Kabupaten/Kota (UMK) 2027 ditetapkan sebesar Rp4,286 juta, menjadi acuan bagi perusahaan dalam menentukan upah pekerja.",
+      "dampak_tenaga_kerja": "Meningkatkan daya beli pekerja dan mengurangi kesenjangan upah, namun juga dapat mempengaruhi biaya operasional perusahaan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp4,286 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "upah minimum",
+        "daya beli"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/ekonomi/2611260016/umk-2027-ditetapkan-rp4286-juta",
+      "_scraped_at": "2026-11-28T21:11:09.086Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Inhu 2027 Diusulkan Naik Jadi Rp4,2 Juta - Riau Pos",
+      "link": "https://riaupos.jawapos.com/ekonomi/2611250019/umk-inhu-2027-diusulkan-naik-jadi-rp42-juta",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "UMK Kabupaten Indragiri Hulu (Inhu) 2027 diusulkan naik menjadi Rp4,2 juta, sebagai upaya meningkatkan kesejahteraan pekerja.",
+      "dampak_tenaga_kerja": "Berpotensi meningkatkan pendapatan pekerja, namun juga perlu dipertimbangkan dampaknya terhadap kemampuan bayar perusahaan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp4,2 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "kesejahteraan pekerja",
+        "upah"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/ekonomi/2611250019/umk-inhu-2027-diusulkan-naik-jadi-rp42-juta",
+      "_scraped_at": "2026-11-28T21:11:09.086Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK 12 Kabupaten/Kota Disetujui, Dumai Masih Tertinggi - Riau Pos",
+      "link": "https://riaupos.jawapos.com/dumai/2611250033/umk-12-kabupatenkota-disetujui-dumai-masih-tertinggi",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "UMK di 12 kabupaten/kota di Riau disetujui, dengan Dumai memiliki UMK tertinggi. Hal ini mencerminkan perbedaan tingkat ekonomi antar wilayah.",
+      "dampak_tenaga_kerja": "Menciptakan disparitas upah antar wilayah, yang dapat mempengaruhi mobilitas tenaga kerja dan distribusi kesempatan kerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "12 kabupaten/kota"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "disparitas upah",
+        "mobilitas tenaga kerja"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/dumai/2611250033/umk-12-kabupatenkota-disetujui-dumai-masih-tertinggi",
+      "_scraped_at": "2026-11-28T21:11:09.086Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Hasil Rapat Dewan Pengupahan, UMK Inhu 2027 Diusulkan Naik Menjadi Rp4,2 Juta - Riau Pos",
+      "link": "https://riaupos.jawapos.com/indragiri-hulu/2611240061/hasil-rapat-dewan-pengupahan-umk-inhu-2027-diusulkan-naik-menjadi-rp42-juta",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "Hasil rapat Dewan Pengupahan Inhu mengusulkan kenaikan UMK 2027 menjadi Rp4,2 juta, sebagai respons terhadap kebutuhan hidup yang semakin meningkat.",
+      "dampak_tenaga_kerja": "Meningkatkan pendapatan pekerja, namun perlu diimbangi dengan peningkatan produktivitas dan daya saing perusahaan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp4,2 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "produktivitas",
+        "daya saing"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/indragiri-hulu/2611240061/hasil-rapat-dewan-pengupahan-umk-inhu-2027-diusulkan-naik-menjadi-rp42-juta",
+      "_scraped_at": "2026-11-28T21:11:09.086Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "DPRD Minta Pemko Perketat Penerapan UMK - Riau Pos",
+      "link": "https://riaupos.jawapos.com/pekanbaru/2611230029/dprd-minta-pemko-perketat-penerapan-umk",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "DPRD meminta Pemerintah Kota (Pemko) untuk memperketat penerapan UMK, memastikan kepatuhan perusahaan dalam pembayaran upah pekerja.",
+      "dampak_tenaga_kerja": "Meningkatkan perlindungan hak pekerja dan mengurangi praktik eksploitasi upah, namun juga memerlukan pengawasan yang ketat.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "hak pekerja",
+        "pengawasan"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/pekanbaru/2611230029/dprd-minta-pemko-perketat-penerapan-umk",
+      "_scraped_at": "2026-11-28T21:11:09.086Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK 12 Kabupaten/Kota di Provinsi Riau Disetujui, Dumai Tertinggi - Riau Pos",
+      "link": "https://riaupos.jawapos.com/riau/2611240026/umk-12-kabupatenkota-di-provinsi-riau-disetujui-dumai-tertinggi",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "UMK di 12 kabupaten/kota Riau disetujui, dengan Dumai tetap memiliki UMK tertinggi. Hal ini menunjukkan perbedaan tingkat ekonomi dan biaya hidup antar wilayah.",
+      "dampak_tenaga_kerja": "Menciptakan disparitas upah dan potensi migrasi tenaga kerja ke wilayah dengan UMK lebih tinggi, mempengaruhi distribusi tenaga kerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "12 kabupaten/kota"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "disparitas upah",
+        "migrasi tenaga kerja"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/riau/2611240026/umk-12-kabupatenkota-di-provinsi-riau-disetujui-dumai-tertinggi",
+      "_scraped_at": "2026-11-28T21:11:09.087Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK 2027 Diusulkan Rp4,28 Juta, Naik Rp288 Ribu - Riau Pos",
+      "link": "https://riaupos.jawapos.com/ekonomi/2611240013/umk-2027-diusulkan-rp428-juta-naik-rp288-ribu",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "UMK Riau tahun 2027 diusulkan sebesar Rp4,28 juta, naik Rp288 ribu dari tahun sebelumnya.",
+      "dampak_tenaga_kerja": "Kenaikan UMK dapat meningkatkan daya beli pekerja, tetapi juga berpotensi meningkatkan biaya operasional perusahaan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp4,28 juta",
+        "Rp288 ribu"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "kenaikan upah",
+        "daya beli"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/ekonomi/2611240013/umk-2027-diusulkan-rp428-juta-naik-rp288-ribu",
+      "_scraped_at": "2026-11-28T21:13:59.105Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Bertemu Serikat Pekerja PT RAPP, Plt Gubri Pastikan Tidak Ada PHK - Riau Pos",
+      "link": "https://riaupos.jawapos.com/riau/2611230057/bertemu-serikat-pekerja-pt-rapp-plt-gubri-pastikan-tidak-ada-phk",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "Plt Gubernur Riau memastikan tidak ada PHK di PT RAPP setelah bertemu dengan serikat pekerja.",
+      "dampak_tenaga_kerja": "Menghindari PHK menjaga stabilitas ketenagakerjaan dan mengurangi pengangguran di sektor terkait.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "serikat pekerja",
+        "stabilitas ketenagakerjaan"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/riau/2611230057/bertemu-serikat-pekerja-pt-rapp-plt-gubri-pastikan-tidak-ada-phk",
+      "_scraped_at": "2026-11-28T21:13:59.105Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Upah Minimum Kabupaten Meranti 2027 Diusulkan Setara UMP Riau Rp4,03 Juta - Riau Pos",
+      "link": "https://riaupos.jawapos.com/kepulauan-meranti/2611230067/upah-minimum-kabupaten-meranti-2027-diusulkan-setara-ump-riau-rp403-juta",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "Upah Minimum Kabupaten Meranti 2027 diusulkan setara UMP Riau sebesar Rp4,03 juta.",
+      "dampak_tenaga_kerja": "Penyetaraan UMK dengan UMP Riau dapat mengurangi disparitas upah antar wilayah.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp4,03 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "UMP",
+        "disparitas upah"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/kepulauan-meranti/2611230067/upah-minimum-kabupaten-meranti-2027-diusulkan-setara-ump-riau-rp403-juta",
+      "_scraped_at": "2026-11-28T21:13:59.106Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Pekanbaru 2027 Diusulkan Rp4,28 Juta, Naik Rp288 Ribu - Riau Pos",
+      "link": "https://riaupos.jawapos.com/pekanbaru/2611230053/umk-pekanbaru-2027-diusulkan-rp428-juta-naik-rp288-ribu",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "UMK Pekanbaru 2027 diusulkan Rp4,28 juta, naik Rp288 ribu dari tahun sebelumnya.",
+      "dampak_tenaga_kerja": "Kenaikan UMK dapat meningkatkan kesejahteraan pekerja, tetapi perlu diimbangi dengan pengendalian inflasi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp4,28 juta",
+        "Rp288 ribu"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "kenaikan upah",
+        "kesejahteraan pekerja"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/pekanbaru/2611230053/umk-pekanbaru-2027-diusulkan-rp428-juta-naik-rp288-ribu",
+      "_scraped_at": "2026-11-28T21:13:59.106Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kabar Baik, Usulan UMK Rohul 2027 Naik 7,54 Persen, Capai Rp4,1 Juta - Riau Pos",
+      "link": "https://riaupos.jawapos.com/rokan-hulu/2611230061/kabar-baik-usulan-umk-rohul-2027-naik-754-persen-capai-rp41-juta",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "Usulan UMK Rohul 2027 naik 7,54 persen, mencapai Rp4,1 juta.",
+      "dampak_tenaga_kerja": "Kenaikan UMK yang signifikan dapat meningkatkan daya beli pekerja, tetapi perlu diperhatikan dampaknya pada biaya produksi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "7,54 persen",
+        "Rp4,1 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "kenaikan upah",
+        "daya beli"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/rokan-hulu/2611230061/kabar-baik-usulan-umk-rohul-2027-naik-754-persen-capai-rp41-juta",
+      "_scraped_at": "2026-11-28T21:13:59.107Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kenaikan UMK Rohul 2027 Mulai Dibahas Besok, Ini Faktor Penentunya - Riau Pos",
+      "link": "https://riaupos.jawapos.com/rokan-hulu/2611220032/kenaikan-umk-rohul-2027-mulai-dibahas-besok-ini-faktor-penentunya",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "Pembahasan kenaikan UMK Rohul 2027 akan dimulai, dengan beberapa faktor penentu seperti inflasi dan pertumbuhan ekonomi.",
+      "dampak_tenaga_kerja": "Pembahasan UMK yang komprehensif dapat memastikan kenaikan upah yang adil dan berkelanjutan.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "pembahasan",
+        "faktor penentu"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/rokan-hulu/2611220032/kenaikan-umk-rohul-2027-mulai-dibahas-besok-ini-faktor-penentunya",
+      "_scraped_at": "2026-11-28T21:13:59.107Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Satgas Pastikan Tidak Ada PHK, Pemerintah Siapkan Keberlanjutan Operasional PT RAPP - Riau Pos",
+      "link": "https://riaupos.jawapos.com/riau/2611220011/satgas-pastikan-tidak-ada-phk-pemerintah-siapkan-keberlanjutan-operasional-pt-rapp",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "Satgas memastikan tidak ada PHK di PT RAPP, dan pemerintah menyiapkan keberlanjutan operasional perusahaan.",
+      "dampak_tenaga_kerja": "Menghindari PHK dan menjaga operasional perusahaan dapat stabilitas ketenagakerjaan dan ekonomi daerah.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "keberlanjutan operasional",
+        "stabilitas ketenagakerjaan"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/riau/2611220011/satgas-pastikan-tidak-ada-phk-pemerintah-siapkan-keberlanjutan-operasional-pt-rapp",
+      "_scraped_at": "2026-11-28T21:13:59.107Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tag# phk rapp - Riau Pos",
+      "link": "https://riaupos.jawapos.com/tag/phk-rapp",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "Tagar #phk rapp muncul di Riau Pos, menunjukkan perhatian publik terhadap isu PHK di PT RAPP.",
+      "dampak_tenaga_kerja": "Perhatian publik terhadap isu PHK dapat mendorong transparansi dan akuntabilitas perusahaan dalam pengelolaan SDM.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "transparansi",
+        "akuntabilitas"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/tag/phk-rapp",
+      "_scraped_at": "2026-11-28T21:13:59.108Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Perkuat Perlindungan Pengupahan Pekerja Buruh, Pemprov Gorontalo Tetapkan UMSP Tambang Rp3,8 Juta - Teras Gorontalo",
+      "link": "https://gorontalo.pikiran-rakyat.com/daerah/pr-19610581789/perkuat-perlindungan-pengupahan-pekerja-buruh-pemprov-gorontalo-tetapkan-umsp-tambang-rp38-juta",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Pemprov Gorontalo menetapkan UMSP Tambang sebesar Rp3,8 juta untuk memperkuat perlindungan pengupahan pekerja buruh.",
+      "dampak_tenaga_kerja": "Penetapan UMSP khusus sektor tambang dapat meningkatkan kesejahteraan pekerja di sektor tersebut.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp3,8 juta"
+      ],
+      "sektor_terdampak": [
+        "Pertambangan & Penggalian"
+      ],
+      "kata_kunci": [
+        "UMSP",
+        "perlindungan pengupahan",
+        "sektor tambang"
+      ],
+      "_source_url": "https://gorontalo.pikiran-rakyat.com/daerah/pr-19610581789/perkuat-perlindungan-pengupahan-pekerja-buruh-pemprov-gorontalo-tetapkan-umsp-tambang-rp38-juta",
+      "_scraped_at": "2026-11-28T21:13:59.108Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kenaikan UMP Harus Diimbangi Pengendalian Inflasi demi Jaga Daya Beli Pekerja - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/ekonomi/pr-30310581340/kenaikan-ump-harus-diimbangi-pengendalian-inflasi-demi-jaga-daya-beli-pekerja",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kenaikan UMP harus diimbangi dengan pengendalian inflasi untuk menjaga daya beli pekerja.",
+      "dampak_tenaga_kerja": "Pengendalian inflasi yang efektif dapat memastikan bahwa kenaikan UMP benar-benar meningkatkan kesejahteraan pekerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "inflasi",
+        "daya beli"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/ekonomi/pr-30310581340/kenaikan-ump-harus-diimbangi-pengendalian-inflasi-demi-jaga-daya-beli-pekerja",
+      "_scraped_at": "2026-11-28T21:13:59.108Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Kota Tasikmalaya 2027 Naik Jadi Rp3,23 Juta, Tertinggi di Priangan Timur - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/news/pr-30310582497/umk-kota-tasikmalaya-2027-naik-jadi-rp323-juta-tertinggi-di-priangan-timur",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "UMK Kota Tasikmalaya untuk tahun 2027 naik menjadi Rp3,23 juta, menjadi yang tertinggi di wilayah Priangan Timur.",
+      "dampak_tenaga_kerja": "Kenaikan UMK dapat meningkatkan daya beli pekerja dan mengurangi ketimpangan upah di wilayah tersebut.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp3,23 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Priangan Timur",
+        "kenaikan upah"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310582497/umk-kota-tasikmalaya-2027-naik-jadi-rp323-juta-tertinggi-di-priangan-timur",
+      "_scraped_at": "2026-11-28T21:16:09.550Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Laporan Bank Dunia Ungkap Rata-Rata Upah Sektor Pendidikan Kalah dari Konstruksi dan Transportasi - Portal Pekalongan",
+      "link": "https://portalpekalongan.pikiran-rakyat.com/pendidikan/pr-19110579790/laporan-bank-dunia-ungkap-rata-rata-upah-sektor-pendidikan-kalah-dari-konstruksi-dan-transportasi",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Laporan Bank Dunia menunjukkan bahwa rata-rata upah di sektor pendidikan lebih rendah dibandingkan sektor konstruksi dan transportasi.",
+      "dampak_tenaga_kerja": "Ketimpangan upah antar sektor dapat memengaruhi minat pekerja untuk memilih sektor tertentu, berdampak pada kualitas SDM di sektor pendidikan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Konstruksi",
+        "Transportasi",
+        "Pendidikan"
+      ],
+      "kata_kunci": [
+        "upah",
+        "sektor pendidikan",
+        "Bank Dunia"
+      ],
+      "_source_url": "https://portalpekalongan.pikiran-rakyat.com/pendidikan/pr-19110579790/laporan-bank-dunia-ungkap-rata-rata-upah-sektor-pendidikan-kalah-dari-konstruksi-dan-transportasi",
+      "_scraped_at": "2026-11-28T21:16:09.550Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Mengelola Dana Pesangon - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/opini/pr-30310579395/mengelola-dana-pesangon",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Artikel ini membahas pentingnya mengelola dana pesangon dengan bijak untuk menjamin kesejahteraan pasca-PHK.",
+      "dampak_tenaga_kerja": "Manajemen dana pesangon yang baik dapat mengurangi dampak negatif PHK terhadap pekerja dan keluarga mereka.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "dana pesangon",
+        "PHK",
+        "kesejahteraan"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/opini/pr-30310579395/mengelola-dana-pesangon",
+      "_scraped_at": "2026-11-28T21:16:09.551Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Beban Kerja Tinggi dan Upah Rendah: Dampak Langsung Kesejahteraan Guru terhadap Mutu Pendidikan - Portal Pekalongan",
+      "link": "https://portalpekalongan.pikiran-rakyat.com/pendidikan/pr-19110579828/beban-kerja-tinggi-dan-upah-rendah-dampak-langsung-kesejahteraan-guru-terhadap-mutu-pendidikan",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Beban kerja tinggi dan upah rendah berdampak langsung pada kesejahteraan guru, yang pada gilirannya mempengaruhi mutu pendidikan.",
+      "dampak_tenaga_kerja": "Kondisi ini dapat menyebabkan penurunan motivasi guru dan kualitas pengajaran, berdampak jangka panjang pada pendidikan nasional.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Pendidikan"
+      ],
+      "kata_kunci": [
+        "beban kerja",
+        "upah rendah",
+        "kesejahteraan guru"
+      ],
+      "_source_url": "https://portalpekalongan.pikiran-rakyat.com/pendidikan/pr-19110579828/beban-kerja-tinggi-dan-upah-rendah-dampak-langsung-kesejahteraan-guru-terhadap-mutu-pendidikan",
+      "_scraped_at": "2026-11-28T21:16:09.551Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "PHK Purwakarta Capai 1.364 Orang, UMK 2027 Naik Jadi Rp5,42 Juta - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/news/pr-30310578648/phk-purwakarta-capai-1364-orang-umk-2027-naik-jadi-rp542-juta",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "PHK di Purwakarta mencapai 1.364 orang, sementara UMK 2027 naik menjadi Rp5,42 juta.",
+      "dampak_tenaga_kerja": "Kenaikan UMK mungkin tidak langsung dirasakan oleh pekerja yang di-PHK, meningkatkan tekanan pada pasar kerja lokal.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "1.364 orang",
+        "Rp5,42 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "UMK",
+        "Purwakarta"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310578648/phk-purwakarta-capai-1364-orang-umk-2027-naik-jadi-rp542-juta",
+      "_scraped_at": "2026-11-28T21:16:09.551Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kepsek TK Raudlatussalafiyah Ciasem Subang Minta Maaf Soal Pekerja Tak Terapkan K3, Tegaskan Sudah Ditegur - Pikiran Rakyat Subang",
+      "link": "https://subang.pikiran-rakyat.com/subang-raya/pr-6510580457/kepsek-tk-raudlatussalafiyah-ciasem-subang-minta-maaf-soal-pekerja-tak-terapkan-k3-tegaskan-sudah-ditegur",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kepala Sekolah TK Raudlatussalafiyah Ciasem Subang meminta maaf atas ketidakpatuhan pekerja terhadap K3 dan menegaskan telah memberikan teguran.",
+      "dampak_tenaga_kerja": "Ketidakpatuhan terhadap K3 dapat meningkatkan risiko kecelakaan kerja dan berdampak pada produktivitas pekerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "K3",
+        "keselamatan kerja",
+        "teguran"
+      ],
+      "_source_url": "https://subang.pikiran-rakyat.com/subang-raya/pr-6510580457/kepsek-tk-raudlatussalafiyah-ciasem-subang-minta-maaf-soal-pekerja-tak-terapkan-k3-tegaskan-sudah-ditegur",
+      "_scraped_at": "2026-11-28T21:16:09.551Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pekerja Garmen Bangladesh Ditawari Kenaikan Upah 36% Usai Protes Berbulan-Bulan - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/news/pr-30310579275/pekerja-garmen-bangladesh-ditawari-kenaikan-upah-36-usai-protes-berbulan-bulan",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Pekerja garmen di Bangladesh mendapatkan kenaikan upah 36% setelah melakukan protes berbulan-bulan.",
+      "dampak_tenaga_kerja": "Kenaikan upah dapat meningkatkan kesejahteraan pekerja dan mengurangi ketimpangan upah, tetapi juga dapat memengaruhi daya saing industri.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "36%"
+      ],
+      "sektor_terdampak": [
+        "Industri Garmen"
+      ],
+      "kata_kunci": [
+        "kenaikan upah",
+        "protes pekerja",
+        "Bangladesh"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310579275/pekerja-garmen-bangladesh-ditawari-kenaikan-upah-36-usai-protes-berbulan-bulan",
+      "_scraped_at": "2026-11-28T21:16:09.551Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Mengapa Gaji Guru di Indonesia Cenderung Rendah? Tinjauan Ekonomi dan Ketimpangan Status Kepegawaian - Portal Pekalongan",
+      "link": "https://portalpekalongan.pikiran-rakyat.com/pendidikan/pr-19110579811/mengapa-gaji-guru-di-indonesia-cenderung-rendah-tinjauan-ekonomi-dan-ketimpangan-status-kepegawaian",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Artikel ini meninjau alasan di balik gaji guru di Indonesia yang cenderung rendah, termasuk faktor ekonomi dan ketimpangan status kepegawaian.",
+      "dampak_tenaga_kerja": "Gaji rendah dapat mengurangi minat menjadi guru dan berdampak pada kualitas pendidikan nasional.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Pendidikan"
+      ],
+      "kata_kunci": [
+        "gaji guru",
+        "ketimpangan upah",
+        "pendidikan"
+      ],
+      "_source_url": "https://portalpekalongan.pikiran-rakyat.com/pendidikan/pr-19110579811/mengapa-gaji-guru-di-indonesia-cenderung-rendah-tinjauan-ekonomi-dan-ketimpangan-status-kepegawaian",
+      "_scraped_at": "2026-11-28T21:16:09.552Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Cimahi 2027 Naik Jadi Rp4,35 Juta, Buruh Nilai Belum Penuhi KHL - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/news/pr-30310578505/umk-cimahi-2027-naik-jadi-rp435-juta-buruh-nilai-belum-penuhi-khl",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "UMK Cimahi 2027 naik menjadi Rp4,35 juta, tetapi buruh menilai kenaikan ini belum memenuhi kebutuhan hidup layak (KHL).",
+      "dampak_tenaga_kerja": "Kenaikan UMK yang tidak sesuai KHL dapat menyebabkan ketidakpuasan pekerja dan potensi konflik industrial.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp4,35 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "KHL",
+        "Cimahi"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310578505/umk-cimahi-2027-naik-jadi-rp435-juta-buruh-nilai-belum-penuhi-khl",
+      "_scraped_at": "2026-11-28T21:16:09.552Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kapolri Soroti Kerawanan Perairan Kepri, Luncurkan Program Polisi Peduli Pengangguran - Saba Cirebon",
+      "link": "https://cirebon.pikiran-rakyat.com/nasional/pr-0410582436/kapolri-soroti-kerawanan-perairan-kepri-luncurkan-program-polisi-peduli-pengangguran",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kapolri meluncurkan program Polisi Peduli Pengangguran untuk mengatasi kerawanan di perairan Kepri.",
+      "dampak_tenaga_kerja": "Program ini dapat membantu mengurangi pengangguran dan meningkatkan keamanan di wilayah tersebut.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pengangguran",
+        "Kepri",
+        "Polisi Peduli"
+      ],
+      "_source_url": "https://cirebon.pikiran-rakyat.com/nasional/pr-0410582436/kapolri-soroti-kerawanan-perairan-kepri-luncurkan-program-polisi-peduli-pengangguran",
+      "_scraped_at": "2026-11-28T21:16:09.552Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Bappenas Soroti Kesenjangan Penyerapan Tenaga Kerja Disabilitas di Sektor Formal - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/pendidikan/pr-30310576730/bappenas-soroti-kesenjangan-penyerapan-tenaga-kerja-disabilitas-di-sektor-formal",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Bappenas menyoroti kesenjangan dalam penyerapan tenaga kerja disabilitas di sektor formal, menekankan perlunya inklusi yang lebih baik.",
+      "dampak_tenaga_kerja": "Mendorong inklusi tenaga kerja disabilitas dapat meningkatkan partisipasi mereka dalam pasar kerja dan mengurangi diskriminasi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "tenaga kerja disabilitas",
+        "inklusi",
+        "sektor formal"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/pendidikan/pr-30310576730/bappenas-soroti-kesenjangan-penyerapan-tenaga-kerja-disabilitas-di-sektor-formal",
+      "_scraped_at": "2026-11-28T21:18:31.047Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Serap 80 Persen Tenaga Kerja Lokal, Wali Kota Medan Apresiasi Investasi Depo Belawan-2 - Detak Sumut",
+      "link": "https://sumut.pikiran-rakyat.com/regional/pr-33810580432/serap-80-persen-tenaga-kerja-lokal-wali-kota-medan-apresiasi-investasi-depo-belawan-2",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Wali Kota Medan mengapresiasi investasi Depo Belawan-2 yang menyerap 80% tenaga kerja lokal, meningkatkan lapangan kerja di daerah.",
+      "dampak_tenaga_kerja": "Investasi ini berkontribusi positif pada pengurangan pengangguran lokal dan peningkatan ekonomi daerah.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "80% tenaga kerja lokal"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "tenaga kerja lokal",
+        "investasi",
+        "lapangan kerja"
+      ],
+      "_source_url": "https://sumut.pikiran-rakyat.com/regional/pr-33810580432/serap-80-persen-tenaga-kerja-lokal-wali-kota-medan-apresiasi-investasi-depo-belawan-2",
+      "_scraped_at": "2026-11-28T21:18:31.047Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Bandung Barat 2027 Naik, Gaji PPPK Paruh Waktu Masih Rp2 Juta - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/news/pr-30310580456/umk-bandung-barat-2027-naik-gaji-pppk-paruh-waktu-masih-rp2-juta",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "UMK Bandung Barat 2027 naik, tetapi gaji PPPK paruh waktu tetap Rp2 juta, menunjukkan disparitas dalam kenaikan upah.",
+      "dampak_tenaga_kerja": "Kenaikan UMK dapat meningkatkan daya beli pekerja, tetapi disparitas upah dapat menimbulkan ketidakpuasan di kalangan PPPK.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp2 juta"
+      ],
+      "sektor_terdampak": [
+        "Administrasi Pemerintahan"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "gaji PPPK",
+        "disparitas upah"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310580456/umk-bandung-barat-2027-naik-gaji-pppk-paruh-waktu-masih-rp2-juta",
+      "_scraped_at": "2026-11-28T21:18:31.048Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kabar Gembira! Gubernur Gusnar Ismail Resmi Tetapkan UMP Gorontalo 2027 Sebesar Rp3,74 Juta - Teras Gorontalo",
+      "link": "https://gorontalo.pikiran-rakyat.com/daerah/pr-19610574513/kabar-gembira-gubernur-gusnar-ismail-resmi-tetapkan-ump-gorontalo-2027-sebesar-rp374-juta",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Gubernur Gusnar Ismail menetapkan UMP Gorontalo 2027 sebesar Rp3,74 juta, memberikan kepastian upah bagi pekerja.",
+      "dampak_tenaga_kerja": "Penetapan UMP yang jelas membantu pekerja merencanakan keuangan dan meningkatkan kesejahteraan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp3,74 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "upah minimum",
+        "kesejahteraan pekerja"
+      ],
+      "_source_url": "https://gorontalo.pikiran-rakyat.com/daerah/pr-19610574513/kabar-gembira-gubernur-gusnar-ismail-resmi-tetapkan-ump-gorontalo-2027-sebesar-rp374-juta",
+      "_scraped_at": "2026-11-28T21:18:31.048Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Jawa Barat 2027 Bertambah Rata-Rata Rp378 Ribu, Pangandaran Naik Terbesar - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/news/pr-30310576686/umk-jawa-barat-2027-bertambah-rata-rata-rp378-ribu-pangandaran-naik-terbesar",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "UMK Jawa Barat 2027 naik rata-rata Rp378 ribu, dengan Pangandaran mengalami kenaikan terbesar.",
+      "dampak_tenaga_kerja": "Kenaikan UMK secara umum meningkatkan daya beli pekerja, terutama di daerah dengan kenaikan signifikan seperti Pangandaran.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp378 ribu"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "kenaikan upah",
+        "daya beli"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310576686/umk-jawa-barat-2027-bertambah-rata-rata-rp378-ribu-pangandaran-naik-terbesar",
+      "_scraped_at": "2026-11-28T21:18:31.049Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Majalengka 2027 Alot, Apindo Tolak Tanda Tangani Rekomendasi Kenaikan - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/news/pr-30310574828/umk-majalengka-2027-alot-apindo-tolak-tanda-tangani-rekomendasi-kenaikan",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Apindo menolak menandatangani rekomendasi kenaikan UMK Majalengka 2027, menyebabkan proses alot.",
+      "dampak_tenaga_kerja": "Penolakan ini dapat memperlambat kenaikan upah pekerja dan menimbulkan ketegangan antara buruh dan pengusaha.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "penolakan",
+        "ketegangan buruh-pengusaha"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310574828/umk-majalengka-2027-alot-apindo-tolak-tanda-tangani-rekomendasi-kenaikan",
+      "_scraped_at": "2026-11-28T21:18:31.049Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "PHK Meningkat 1.364 di Purwakarta, Bagaimana Nasib Pekerja Saat UMK 2027 Naik? - Pikiran Rakyat Purwakarta",
+      "link": "https://purwakarta.pikiran-rakyat.com/purwakarta/pr-5510579221/phk-meningkat-1364-di-purwakarta-bagaimana-nasib-pekerja-saat-umk-2027-naik",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "PHK di Purwakarta meningkat 1.364 orang, menimbulkan kekhawatiran tentang dampak kenaikan UMK 2027.",
+      "dampak_tenaga_kerja": "Peningkatan PHK dapat memperburuk pengangguran dan mengurangi daya beli pekerja, meskipun UMK naik.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "1.364 PHK"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "pengangguran",
+        "UMK"
+      ],
+      "_source_url": "https://purwakarta.pikiran-rakyat.com/purwakarta/pr-5510579221/phk-meningkat-1364-di-purwakarta-bagaimana-nasib-pekerja-saat-umk-2027-naik",
+      "_scraped_at": "2026-11-28T21:18:31.049Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Cianjur 2027 Alot Dibahas, Buruh Usulkan Naik Jadi Rp 3,6 Juta - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/news/pr-30310574827/umk-cianjur-2027-alot-dibahas-buruh-usulkan-naik-jadi-rp-36-juta",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Pembahasan UMK Cianjur 2027 alot, dengan buruh mengusulkan kenaikan menjadi Rp3,6 juta.",
+      "dampak_tenaga_kerja": "Usulan kenaikan upah yang signifikan dapat meningkatkan kesejahteraan buruh tetapi juga berisiko menimbulkan penolakan dari pengusaha.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp3,6 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "usulan kenaikan",
+        "kesejahteraan buruh"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310574827/umk-cianjur-2027-alot-dibahas-buruh-usulkan-naik-jadi-rp-36-juta",
+      "_scraped_at": "2026-11-28T21:18:31.050Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tak Sampai Separuh UMP Jakarta, UMK Kota Solo 2027 Ditetapkan Rp 2,79 Juta - Karanganyar News",
+      "link": "https://karanganyarnews.pikiran-rakyat.com/solo-raya/pr-19010577792/tak-sampai-separuh-ump-jakarta-umk-kota-solo-2027-ditetapkan-rp-279-juta?page=all",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "UMK Kota Solo 2027 ditetapkan Rp2,79 juta, jauh di bawah separuh UMP Jakarta.",
+      "dampak_tenaga_kerja": "Disparitas upah antar-daerah dapat memicu migrasi pekerja dan ketidakseimbangan ekonomi regional.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp2,79 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "disparitas upah",
+        "migrasi pekerja"
+      ],
+      "_source_url": "https://karanganyarnews.pikiran-rakyat.com/solo-raya/pr-19010577792/tak-sampai-separuh-ump-jakarta-umk-kota-solo-2027-ditetapkan-rp-279-juta?page=all",
+      "_scraped_at": "2026-11-28T21:18:31.050Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMSK Kota Bandung Mulai Dibahas, Wali Kota Cari Keseimbangan Upah dan Kemampuan Pengusaha - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/news/pr-30310574785/umsk-kota-bandung-mulai-dibahas-wali-kota-cari-keseimbangan-upah-dan-kemampuan-pengusaha",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Wali Kota Bandung mencari keseimbangan antara upah dan kemampuan pengusaha dalam pembahasan UMSK 2027.",
+      "dampak_tenaga_kerja": "Keseimbangan ini penting untuk menghindari PHK dan memastikan kelangsungan bisnis sambil meningkatkan upah pekerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMSK",
+        "keseimbangan upah",
+        "kelangsungan bisnis"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310574785/umsk-kota-bandung-mulai-dibahas-wali-kota-cari-keseimbangan-upah-dan-kemampuan-pengusaha",
+      "_scraped_at": "2026-11-28T21:18:31.050Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
     }
   ],
   "_source_url": "/home/runner/work/DashboadPercobaan/DashboadPercobaan/data/news/2026-11-28.json",
-  "_scraped_at": "2026-11-28T09:14:27.084Z"
+  "_scraped_at": "2026-11-28T21:18:34.055Z"
 }
