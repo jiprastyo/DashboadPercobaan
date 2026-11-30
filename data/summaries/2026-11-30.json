@@ -1,0 +1,3707 @@
+{
+  "date": "2026-11-30",
+  "totalArticles": 80,
+  "totalBatches": 8,
+  "expectedBatches": 32,
+  "complete": false,
+  "failedBatches": 0,
+  "totalTokensUsed": 31261,
+  "providerChain": [
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "provider": "cohere",
+      "model": "command-a-03-2025"
+    },
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    }
+  ],
+  "batches": [
+    {
+      "batchIndex": 0,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "MagangHub Buka 14.000 Kuota Baru, Ada Risiko Menggeser Pekerja Formal - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/maganghub-buka-14000-kuota-baru-ada-risiko-menggeser-pekerja-formal",
+          "outlet": "Kontan",
+          "ringkasan": "MagangHub membuka 14.000 kuota magang baru, tetapi ada kekhawatiran bahwa program ini dapat menggeser pekerja formal.",
+          "dampak_tenaga_kerja": "Potensi penggeseran pekerja formal oleh peserta magang, yang dapat memengaruhi stabilitas pekerjaan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "14.000 kuota magang"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "magang",
+            "pekerja formal",
+            "penggeseran"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/maganghub-buka-14000-kuota-baru-ada-risiko-menggeser-pekerja-formal",
+          "_scraped_at": "2026-11-30T10:03:51.192Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Harga Emas Dunia Lanjutkan Penguatan Senin (30/11), Tunggu Data Tenaga Kerja AS - kontan.co.id",
+          "link": "https://internasional.kontan.co.id/news/harga-emas-dunia-lanjutkan-penguatan-senin-3011-tunggu-data-tenaga-kerja-as",
+          "outlet": "Kontan",
+          "ringkasan": "Harga emas dunia menguat menunggu data tenaga kerja AS, yang dapat memengaruhi pasar global.",
+          "dampak_tenaga_kerja": "Dampak tidak langsung terhadap pasar kerja Indonesia melalui fluktuasi ekonomi global.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "harga emas",
+            "data tenaga kerja AS"
+          ],
+          "_source_url": "https://internasional.kontan.co.id/news/harga-emas-dunia-lanjutkan-penguatan-senin-3011-tunggu-data-tenaga-kerja-as",
+          "_scraped_at": "2026-11-30T10:03:51.195Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Harga Emas Dunia Terancam Turun Tiga Bulan Beruntun, Tunggu Data Tenaga Kerja AS - kontan.co.id",
+          "link": "https://internasional.kontan.co.id/news/harga-emas-dunia-terancam-turun-tiga-bulan-beruntun-tunggu-data-tenaga-kerja-as",
+          "outlet": "Kontan",
+          "ringkasan": "Harga emas dunia berisiko turun tiga bulan beruntun, tergantung pada data tenaga kerja AS.",
+          "dampak_tenaga_kerja": "Dampak tidak langsung terhadap pasar kerja Indonesia melalui fluktuasi ekonomi global.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "harga emas",
+            "data tenaga kerja AS"
+          ],
+          "_source_url": "https://internasional.kontan.co.id/news/harga-emas-dunia-terancam-turun-tiga-bulan-beruntun-tunggu-data-tenaga-kerja-as",
+          "_scraped_at": "2026-11-30T10:03:51.195Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Agrinas Palma Buka Jalan Para Mantan Pekerja Migran ke Perkebunan Sawit - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/agrinas-palma-buka-jalan-para-mantan-pekerja-migran-ke-perkebunan-sawit",
+          "outlet": "Kontan",
+          "ringkasan": "Agrinas Palma membuka kesempatan bagi mantan pekerja migran untuk bekerja di perkebunan sawit.",
+          "dampak_tenaga_kerja": "Menciptakan kesempatan kerja baru bagi mantan pekerja migran di sektor perkebunan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pertanian"
+          ],
+          "kata_kunci": [
+            "pekerja migran",
+            "perkebunan sawit"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/agrinas-palma-buka-jalan-para-mantan-pekerja-migran-ke-perkebunan-sawit",
+          "_scraped_at": "2026-11-30T10:03:51.195Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kemnaker Siapkan 14.000 Kuota Magang Nasional Batch 3B, Mulai 14 Desember 2026 - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/kemnaker-siapkan-14000-kuota-magang-nasional-batch-3b-mulai-14-desember-2026",
+          "outlet": "Kontan",
+          "ringkasan": "Kemnaker menyiapkan 14.000 kuota magang nasional batch 3B mulai 14 Desember 2026.",
+          "dampak_tenaga_kerja": "Meningkatkan keterampilan dan pengalaman kerja bagi peserta magang, tetapi potensi dampak terhadap pekerja formal perlu diwaspadai.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "14.000 kuota magang"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "magang nasional",
+            "keterampilan kerja"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/kemnaker-siapkan-14000-kuota-magang-nasional-batch-3b-mulai-14-desember-2026",
+          "_scraped_at": "2026-11-30T10:03:51.195Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Grup Barito Pacific Dorong Hilirisasi Indonesia dan Serap Tenaga Kerja - kontan.co.id",
+          "link": "https://industri.kontan.co.id/news/grup-barito-pacific-dorong-hilirisasi-indonesia-dan-serap-tenaga-kerja",
+          "outlet": "Kontan",
+          "ringkasan": "Grup Barito Pacific mendorong hilirisasi industri di Indonesia dan menyerap tenaga kerja.",
+          "dampak_tenaga_kerja": "Menciptakan lapangan kerja baru melalui hilirisasi industri, terutama di sektor pertambangan dan penggalian.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pertambangan & Penggalian"
+          ],
+          "kata_kunci": [
+            "hilirisasi",
+            "penyerapan tenaga kerja"
+          ],
+          "_source_url": "https://industri.kontan.co.id/news/grup-barito-pacific-dorong-hilirisasi-indonesia-dan-serap-tenaga-kerja",
+          "_scraped_at": "2026-11-30T10:03:51.196Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Industri Rokok Elektronik Legal Terancam, Pokja 30 Samarinda Soroti Potensi PHK - kontan.co.id",
+          "link": "https://industri.kontan.co.id/news/industri-rokok-elektronik-legal-terancam-pokja-30-samarinda-soroti-potensi-phk",
+          "outlet": "Kontan",
+          "ringkasan": "Industri rokok elektronik legal terancam, dan Pokja 30 Samarinda menyoroti potensi PHK.",
+          "dampak_tenaga_kerja": "Potensi PHK bagi pekerja di industri rokok elektronik akibat ancaman terhadap industri tersebut.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Industri"
+          ],
+          "kata_kunci": [
+            "rokok elektronik",
+            "PHK"
+          ],
+          "_source_url": "https://industri.kontan.co.id/news/industri-rokok-elektronik-legal-terancam-pokja-30-samarinda-soroti-potensi-phk",
+          "_scraped_at": "2026-11-30T10:03:51.196Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Ganggu Ekspansi Industri, Menperin Soroti Ormas hingga Percaloan Tenaga Kerja - kontan.co.id",
+          "link": "https://industri.kontan.co.id/news/menperin-minta-ormas-dan-calo-tenaga-kerja-tak-ganggu-industri",
+          "outlet": "Kontan",
+          "ringkasan": "Menperin menyoroti gangguan ormas dan percaloan tenaga kerja terhadap ekspansi industri.",
+          "dampak_tenaga_kerja": "Gangguan terhadap ekspansi industri dapat menghambat penciptaan lapangan kerja baru.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Industri"
+          ],
+          "kata_kunci": [
+            "ormas",
+            "percaloan tenaga kerja"
+          ],
+          "_source_url": "https://industri.kontan.co.id/news/menperin-minta-ormas-dan-calo-tenaga-kerja-tak-ganggu-industri",
+          "_scraped_at": "2026-11-30T10:03:51.196Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Bank Tetap Berikan Kredit ke Sektor Padat Karya Meski Upah Minimum Naik Tinggi - kontan.co.id",
+          "link": "https://keuangan.kontan.co.id/news/bank-tetap-berikan-kredit-ke-sektor-padat-karya-meski-upah-minimum-naik-tinggi",
+          "outlet": "Kontan",
+          "ringkasan": "Bank tetap memberikan kredit ke sektor padat karya meski upah minimum naik tinggi.",
+          "dampak_tenaga_kerja": "Mendukung sektor padat karya dalam menghadapi kenaikan upah minimum, sehingga menjaga stabilitas lapangan kerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Keuangan & Asuransi",
+            "Industri"
+          ],
+          "kata_kunci": [
+            "kredit",
+            "upah minimum"
+          ],
+          "_source_url": "https://keuangan.kontan.co.id/news/bank-tetap-berikan-kredit-ke-sektor-padat-karya-meski-upah-minimum-naik-tinggi",
+          "_scraped_at": "2026-11-30T10:03:51.196Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Apindo Ingatkan Risiko Kenaikan UMK 2027 terhadap Daya Saing Industri - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/apindo-ingatkan-risiko-kenaikan-umk-2027-terhadap-daya-saing-industri",
+          "outlet": "Kontan",
+          "ringkasan": "Apindo mengingatkan risiko kenaikan UMK 2027 terhadap daya saing industri.",
+          "dampak_tenaga_kerja": "Kenaikan UMK dapat memengaruhi daya saing industri, yang berpotensi berdampak pada lapangan kerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Industri"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "daya saing industri"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/apindo-ingatkan-risiko-kenaikan-umk-2027-terhadap-daya-saing-industri",
+          "_scraped_at": "2026-11-30T10:03:51.196Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2471,
+        "completionTokens": 1277,
+        "totalTokens": 3748
+      }
+    },
+    {
+      "batchIndex": 1,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "UMP 2027 Naik Hingga 42%, Pengusaha Memasuki Mode Bertahan Hidup - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/ump-2027-naik-hingga-42-pengusaha-memasuki-mode-bertahan-hidup",
+          "outlet": "Kontan",
+          "ringkasan": "UMP 2027 naik hingga 42%, menyebabkan pengusaha memasuki mode bertahan hidup. Kenaikan ini memicu kekhawatiran tentang kelangsungan bisnis, terutama UMKM.",
+          "dampak_tenaga_kerja": "Kenaikan UMP dapat meningkatkan daya beli pekerja tetapi juga berisiko mengurangi penyerapan tenaga kerja baru dan memicu PHK jika pengusaha kesulitan menyesuaikan biaya operasional.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "42% kenaikan UMP"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "pengusaha",
+            "bertahan hidup"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/ump-2027-naik-hingga-42-pengusaha-memasuki-mode-bertahan-hidup",
+          "_scraped_at": "2026-11-30T10:05:39.857Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Perlindungan Pekerja Rentan, Pemerintah Diminta Segera Siapkan Skema Iuran JKK-JKM - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/perlindungan-pekerja-rentan-pemerintah-diminta-segera-siapkan-skema-iuran-jkk-jkm",
+          "outlet": "Kontan",
+          "ringkasan": "Pemerintah diminta segera siapkan skema iuran JKK-JKM untuk melindungi pekerja rentan. Ini bertujuan meningkatkan jaminan sosial bagi pekerja informal dan harian.",
+          "dampak_tenaga_kerja": "Skema ini dapat meningkatkan perlindungan sosial pekerja rentan, mengurangi risiko kemiskinan akibat kecelakaan kerja atau kematian.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "JKK-JKM",
+            "pekerja rentan",
+            "jaminan sosial"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/perlindungan-pekerja-rentan-pemerintah-diminta-segera-siapkan-skema-iuran-jkk-jkm",
+          "_scraped_at": "2026-11-30T10:05:39.857Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pemerintah Kejar Perampingan BUMN Jadi 300 Entitas, Pegawai Tak Kena PHK - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/pemerintah-kejar-perampingan-bumn-jadi-300-entitas-pegawai-tak-kena-phk",
+          "outlet": "Kontan",
+          "ringkasan": "Pemerintah merampingkan BUMN menjadi 300 entitas tanpa PHK. Proses ini bertujuan meningkatkan efisiensi dan produktivitas BUMN.",
+          "dampak_tenaga_kerja": "Tidak ada PHK, tetapi kemungkinan terjadi relokasi atau perubahan peran pekerja. Dampak positif jangka panjang diharapkan dari efisiensi BUMN.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "300 entitas BUMN"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BUMN",
+            "perampingan",
+            "tanpa PHK"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/pemerintah-kejar-perampingan-bumn-jadi-300-entitas-pegawai-tak-kena-phk",
+          "_scraped_at": "2026-11-30T10:05:39.857Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Daftar Lengkap Kenaikan UMK 2027 di Jawa Barat: Bekasi Naik Tertinggi, Capai 8,01% - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/daftar-lengkap-kenaikan-umk-2027-di-jawa-barat-bekasi-naik-tertinggi-capai-801",
+          "outlet": "Kontan",
+          "ringkasan": "UMK 2027 di Jawa Barat naik, dengan Bekasi tertinggi mencapai 8,01%. Kenaikan ini disesuaikan dengan inflasi dan pertumbuhan ekonomi.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja di Bekasi, tetapi dapat memengaruhi daya saing industri jika biaya produksi naik signifikan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "8,01% kenaikan UMK Bekasi"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Jawa Barat",
+            "Bekasi"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/daftar-lengkap-kenaikan-umk-2027-di-jawa-barat-bekasi-naik-tertinggi-capai-801",
+          "_scraped_at": "2026-11-30T10:05:39.858Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Rata-Rata UMK Naik 6% hingga 10%, Pengusaha Khawatir Investasi Kabur - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/rata-rata-umk-naik-6-hingga-10-pengusaha-khawatir-investasi-kabur",
+          "outlet": "Kontan",
+          "ringkasan": "Rata-rata UMK naik 6-10%, pengusaha khawatir investasi kabur. Kenaikan upah dianggap membebani biaya produksi.",
+          "dampak_tenaga_kerja": "Potensi penurunan investasi dapat mengurangi lapangan kerja baru. Namun, kenaikan upah meningkatkan daya beli pekerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "6-10% kenaikan UMK"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "investasi",
+            "biaya produksi"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/rata-rata-umk-naik-6-hingga-10-pengusaha-khawatir-investasi-kabur",
+          "_scraped_at": "2026-11-30T10:05:39.859Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Sudah Ditetapkan KDM, Ini Daftar UMK 2027 Jabar, Kota Bekasi Paling Tinggi - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/sudah-ditetapkan-kdm-ini-daftar-umk-2027-jabar-kota-bekasi-paling-tinggi",
+          "outlet": "Kontan",
+          "ringkasan": "UMK 2027 Jabar ditetapkan, Kota Bekasi tertinggi. Penetapan ini berdasarkan KDM dan pertumbuhan ekonomi daerah.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja di Bekasi, tetapi dapat memengaruhi daya saing industri lokal.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Jabar",
+            "Bekasi"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/sudah-ditetapkan-kdm-ini-daftar-umk-2027-jabar-kota-bekasi-paling-tinggi",
+          "_scraped_at": "2026-11-30T10:05:39.859Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Daftar UMP 2027 Di 33 Provinsi & Kenaikan-Perbandingan dengan 2026, 2025 - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/daftar-ump-2027-di-33-provinsi-kenaikan-perbandingan-dengan-2026-2025",
+          "outlet": "Kontan",
+          "ringkasan": "Daftar UMP 2027 di 33 provinsi menunjukkan kenaikan dibandingkan 2026 dan 2025. Jakarta memiliki UMP tertinggi.",
+          "dampak_tenaga_kerja": "Meningkatkan daya beli pekerja di seluruh provinsi, tetapi dapat memengaruhi investasi di daerah dengan UMP tinggi.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "33 provinsi",
+            "Jakarta"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/daftar-ump-2027-di-33-provinsi-kenaikan-perbandingan-dengan-2026-2025",
+          "_scraped_at": "2026-11-30T10:05:39.859Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kebakaran Pabrik Permen di Cikande, Ombudsman Desak Hak Pekerja dan Audit K3 - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/kebakaran-pabrik-permen-di-cikande-ombudsman-desak-hak-pekerja-dan-audit-k3",
+          "outlet": "Kontan",
+          "ringkasan": "Kebakaran pabrik permen di Cikande, Ombudsman desak audit K3 dan perlindungan hak pekerja. Insiden ini mengungkap kekurangan dalam keselamatan kerja.",
+          "dampak_tenaga_kerja": "Meningkatkan kesadaran akan pentingnya K3 dan perlindungan pekerja, terutama di sektor industri.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Industri"
+          ],
+          "kata_kunci": [
+            "kebakaran",
+            "K3",
+            "hak pekerja"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/kebakaran-pabrik-permen-di-cikande-ombudsman-desak-hak-pekerja-dan-audit-k3",
+          "_scraped_at": "2026-11-30T10:05:39.859Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMP 2027 Tertinggi Di Jakarta, Terendah Jabar, Ini Hukuman Jika Gaji Di Bawah UMP - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/ump-2027-tertinggi-di-jakarta-terendah-jabar-ini-hukuman-jika-gaji-di-bawah-ump",
+          "outlet": "Kontan",
+          "ringkasan": "UMP 2027 tertinggi di Jakarta, terendah di Jabar. Ada hukuman bagi perusahaan yang membayar di bawah UMP.",
+          "dampak_tenaga_kerja": "Mendorong kepatuhan perusahaan dalam membayar upah layak, tetapi dapat memengaruhi biaya operasional UMKM.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "Jakarta",
+            "Jabar"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/ump-2027-tertinggi-di-jakarta-terendah-jabar-ini-hukuman-jika-gaji-di-bawah-ump",
+          "_scraped_at": "2026-11-30T10:05:39.859Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "RAPP Buka Suara soal Pencabutan Izin Konsesi Hutan di Riau, 41.000 Pekerja Terancam Terdampak? - Kontan TV",
+          "link": "https://tv.kontan.co.id/video/dMOmQSJwJas",
+          "outlet": "Kontan",
+          "ringkasan": "Pencabutan izin konsesi hutan RAPP di Riau ancam 41.000 pekerja. Perusahaan buka suara terkait dampak kebijakan ini.",
+          "dampak_tenaga_kerja": "Potensi PHK massal jika izin tidak dikembalikan, memengaruhi mata pencaharian ribuan pekerja dan keluarga.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "41.000 pekerja terdampak"
+          ],
+          "sektor_terdampak": [
+            "Kehutanan"
+          ],
+          "kata_kunci": [
+            "RAPP",
+            "konsesi hutan",
+            "PHK"
+          ],
+          "_source_url": "https://tv.kontan.co.id/video/dMOmQSJwJas",
+          "_scraped_at": "2026-11-30T10:05:39.860Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2532,
+        "completionTokens": 1487,
+        "totalTokens": 4019
+      }
+    },
+    {
+      "batchIndex": 2,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "UMP Sudah, Besok (25/11) UMK 2027 Wajib Ditetapkan, Ini Cara Penghitungannya - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/ump-sudah-besok-2511-umk-2027-wajib-ditetapkan-ini-cara-penghitungannya",
+          "outlet": "Kontan",
+          "ringkasan": "Artikel ini membahas tentang penetapan UMK 2027 yang wajib ditetapkan pada 25 November 2026, beserta cara penghitungannya.",
+          "dampak_tenaga_kerja": "Penetapan UMK memengaruhi upah pekerja di berbagai daerah, berpotensi meningkatkan daya beli namun juga dapat membebani pengusaha.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "25 November 2027"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "penetapan upah",
+            "2027"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/ump-sudah-besok-2511-umk-2027-wajib-ditetapkan-ini-cara-penghitungannya",
+          "_scraped_at": "2026-11-30T10:06:45.433Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Bayar Gaji di Bawah UMR, Perusahaan Terancam Denda Rp2 Miliar! - Kontan TV",
+          "link": "https://tv.kontan.co.id/video/RMLozV6XdAU",
+          "outlet": "Kontan",
+          "ringkasan": "Perusahaan yang membayar gaji di bawah UMR terancam denda hingga Rp2 miliar.",
+          "dampak_tenaga_kerja": "Mendorong perusahaan mematuhi standar upah minimum, melindungi hak pekerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp2 miliar"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMR",
+            "denda",
+            "hak pekerja"
+          ],
+          "_source_url": "https://tv.kontan.co.id/video/RMLozV6XdAU",
+          "_scraped_at": "2026-11-30T10:06:45.433Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Bali Melesat 42%, Jawa Barat 29%: Peta Kenaikan UMP 2027 dan Keluhan Pengusaha - Kontan TV",
+          "link": "https://tv.kontan.co.id/video/7_kYL9ls0gw",
+          "outlet": "Kontan",
+          "ringkasan": "UMP 2027 mengalami kenaikan signifikan di Bali (42%) dan Jawa Barat (29%), dengan keluhan dari pengusaha.",
+          "dampak_tenaga_kerja": "Kenaikan UMP meningkatkan pendapatan pekerja tetapi dapat mengurangi daya saing usaha kecil.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "42%",
+            "29%"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "kenaikan upah",
+            "pengusaha"
+          ],
+          "_source_url": "https://tv.kontan.co.id/video/7_kYL9ls0gw",
+          "_scraped_at": "2026-11-30T10:06:45.433Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pengusaha RI China Sepakati 35 Kerjasama Bisnis Senilai Rp274 triliun, Serap 30 Ribu Lapangan Kerja - Kontan TV",
+          "link": "https://tv.kontan.co.id/video/3l8rm2PTbUU",
+          "outlet": "Kontan",
+          "ringkasan": "Pengusaha Indonesia dan China sepakati 35 kerjasama bisnis senilai Rp274 triliun, menyerap 30 ribu lapangan kerja.",
+          "dampak_tenaga_kerja": "Menciptakan lapangan kerja baru dan meningkatkan investasi asing di Indonesia.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp274 triliun",
+            "30 ribu"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "kerjasama bisnis",
+            "lapangan kerja",
+            "investasi"
+          ],
+          "_source_url": "https://tv.kontan.co.id/video/3l8rm2PTbUU",
+          "_scraped_at": "2026-11-30T10:06:45.434Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BI Pangkas GWM, Bank Didorong Kucurkan Kredit ke Sektor Padat Karya - kontan.co.id",
+          "link": "https://keuangan.kontan.co.id/news/bi-pangkas-gwm-bank-didorong-kucurkan-kredit-ke-sektor-padat-karya",
+          "outlet": "Kontan",
+          "ringkasan": "Bank Indonesia memangkas GWM untuk mendorong bank menyalurkan kredit ke sektor padat karya.",
+          "dampak_tenaga_kerja": "Meningkatkan akses kredit untuk sektor yang menyerap banyak tenaga kerja, berpotensi mengurangi pengangguran.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Keuangan & Asuransi",
+            "Padat Karya"
+          ],
+          "kata_kunci": [
+            "GWM",
+            "kredit",
+            "padat karya"
+          ],
+          "_source_url": "https://keuangan.kontan.co.id/news/bi-pangkas-gwm-bank-didorong-kucurkan-kredit-ke-sektor-padat-karya",
+          "_scraped_at": "2026-11-30T10:06:45.434Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK Bali 2027 Lengkap, Badung Tertinggi Capai Rp4,9 Juta per Bulan - KONTAN",
+          "link": "https://regional.kontan.co.id/news/umk-bali-2027-lengkap-badung-tertinggi-capai-rp49-juta-per-bulan",
+          "outlet": "Kontan",
+          "ringkasan": "UMK Bali 2027 tertinggi di Badung mencapai Rp4,9 juta per bulan.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja di Bali, terutama di Badung.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp4,9 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Bali",
+            "Badung"
+          ],
+          "_source_url": "https://regional.kontan.co.id/news/umk-bali-2027-lengkap-badung-tertinggi-capai-rp49-juta-per-bulan",
+          "_scraped_at": "2026-11-30T10:06:45.434Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "PMI Manufaktur China Masih Kontraksi pada November, Permintaan Domestik Lemah - kontan.co.id",
+          "link": "https://internasional.kontan.co.id/news/pmi-manufaktur-china-masih-kontraksi-pada-november-permintaan-domestik-lemah",
+          "outlet": "Kontan",
+          "ringkasan": "PMI Manufaktur China masih mengalami kontraksi pada November akibat permintaan domestik yang lemah.",
+          "dampak_tenaga_kerja": "Dapat memengaruhi ekspor Indonesia ke China dan sektor manufaktur terkait.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Industri Manufaktur"
+          ],
+          "kata_kunci": [
+            "PMI",
+            "manufaktur",
+            "kontraksi"
+          ],
+          "_source_url": "https://internasional.kontan.co.id/news/pmi-manufaktur-china-masih-kontraksi-pada-november-permintaan-domestik-lemah",
+          "_scraped_at": "2026-11-30T10:06:45.435Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK Kalimantan 2027 Ada yang Tembus Rp4,6 Juta, Cek Juga UMSP & UMSK - KONTAN",
+          "link": "https://regional.kontan.co.id/news/umk-kalimantan-2027-ada-yang-tembus-rp46-juta-cek-juga-umsp-umsk",
+          "outlet": "Kontan",
+          "ringkasan": "UMK Kalimantan 2027 mencapai Rp4,6 juta, dengan informasi tambahan tentang UMSP dan UMSK.",
+          "dampak_tenaga_kerja": "Meningkatkan upah minimum di Kalimantan, berdampak pada kesejahteraan pekerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp4,6 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Kalimantan",
+            "UMSP"
+          ],
+          "_source_url": "https://regional.kontan.co.id/news/umk-kalimantan-2027-ada-yang-tembus-rp46-juta-cek-juga-umsp-umsk",
+          "_scraped_at": "2026-11-30T10:06:45.435Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMP Nusa Tenggara 2027 Naik, NTB Tembus Rp2,9 Juta per Bulan - KONTAN",
+          "link": "https://regional.kontan.co.id/news/ump-nusa-tenggara-2027-naik-ntb-tembus-rp29-juta-per-bulan",
+          "outlet": "Kontan",
+          "ringkasan": "UMP Nusa Tenggara 2027 naik, dengan NTB mencapai Rp2,9 juta per bulan.",
+          "dampak_tenaga_kerja": "Meningkatkan pendapatan pekerja di Nusa Tenggara, terutama NTB.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp2,9 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "Nusa Tenggara",
+            "NTB"
+          ],
+          "_source_url": "https://regional.kontan.co.id/news/ump-nusa-tenggara-2027-naik-ntb-tembus-rp29-juta-per-bulan",
+          "_scraped_at": "2026-11-30T10:06:45.435Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Update Jadwal Pencairan BSU 2026 Kemnaker, Cek Verifikasi Penerima, Link & Status - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261130/243/2025376/update-jadwal-pencairan-bsu-2026-kemnaker-cek-verifikasi-penerima-link-status",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Update jadwal pencairan BSU 2026 dari Kemnaker, termasuk verifikasi penerima dan status.",
+          "dampak_tenaga_kerja": "Meningkatkan transparansi dan efisiensi dalam penyaluran bantuan sosial untuk pekerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "pencairan",
+            "Kemnaker"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261130/243/2025376/update-jadwal-pencairan-bsu-2026-kemnaker-cek-verifikasi-penerima-link-status",
+          "_scraped_at": "2026-11-30T10:06:45.435Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2452,
+        "completionTokens": 1346,
+        "totalTokens": 3798
+      }
+    },
+    {
+      "batchIndex": 3,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Sektor Penerbangan Kekurangan SDM, IAA Pacu Cetak Tenaga Kerja Aviasi - Bisnis.com - Ekonomi",
+          "link": "https://ekonomi.bisnis.com/read/20261130/98/2025449/sektor-penerbangan-kekurangan-sdm-iaa-pacu-cetak-tenaga-kerja-aviasi",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Sektor penerbangan Indonesia mengalami kekurangan SDM, mendorong IAA untuk mempercepat pelatihan tenaga kerja aviasi.",
+          "dampak_tenaga_kerja": "Program ini diharapkan dapat memenuhi kebutuhan tenaga kerja di sektor aviasi dan mengurangi kesenjangan keterampilan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Transportasi & Penyimpanan"
+          ],
+          "kata_kunci": [
+            "kekurangan SDM",
+            "pelatihan aviasi",
+            "sektor penerbangan"
+          ],
+          "_source_url": "https://ekonomi.bisnis.com/read/20261130/98/2025449/sektor-penerbangan-kekurangan-sdm-iaa-pacu-cetak-tenaga-kerja-aviasi",
+          "_scraped_at": "2026-11-30T10:08:22.208Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pro Kontra UMK Jatim 2027: Pertimbangkan Standar Hidup Layak Buruh atau Daya Tahan Industri? - Bisnis.com - Surabaya",
+          "link": "https://surabaya.bisnis.com/read/20261128/531/2025145/pro-kontra-umk-jatim-2027-pertimbangkan-standar-hidup-layak-buruh-atau-daya-tahan-industri",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Debat mengenai UMK Jatim 2027 memicu pro dan kontra antara kebutuhan standar hidup layak buruh dan daya tahan industri.",
+          "dampak_tenaga_kerja": "Keputusan UMK memengaruhi daya beli buruh dan kelangsungan bisnis, terutama di sektor industri.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Industri"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "standar hidup",
+            "daya tahan industri"
+          ],
+          "_source_url": "https://surabaya.bisnis.com/read/20261128/531/2025145/pro-kontra-umk-jatim-2027-pertimbangkan-standar-hidup-layak-buruh-atau-daya-tahan-industri",
+          "_scraped_at": "2026-11-30T10:08:22.208Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Benarkah BSU 2026 Rp900.000 Baru Cair Akhir 2027? Ini Penjelasan Kemnaker - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261128/243/2025178/benarkah-bsu-2026-rp900000-baru-cair-akhir-2027-ini-penjelasan-kemnaker",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Kemnaker menjelaskan kemungkinan pencairan BSU 2026 sebesar Rp900.000 baru akhir 2027.",
+          "dampak_tenaga_kerja": "Penundaan pencairan BSU dapat memengaruhi kesejahteraan pekerja yang bergantung pada bantuan ini.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp900.000"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "pencairan",
+            "kesejahteraan pekerja"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261128/243/2025178/benarkah-bsu-2026-rp900000-baru-cair-akhir-2027-ini-penjelasan-kemnaker",
+          "_scraped_at": "2026-11-30T10:08:22.208Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kemnaker Gandeng Polri Beri Pelatihan 5.100 Orang, Tekan Pengangguran - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261128/15/2025132/kemnaker-gandeng-polri-beri-pelatihan-5100-orang-tekan-pengangguran",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Kemnaker bekerja sama dengan Polri untuk melatih 5.100 orang guna menekan angka pengangguran.",
+          "dampak_tenaga_kerja": "Pelatihan ini diharapkan meningkatkan keterampilan dan kesempatan kerja, mengurangi pengangguran.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "5.100 orang"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pelatihan",
+            "pengangguran",
+            "kerja sama Kemnaker-Polri"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261128/15/2025132/kemnaker-gandeng-polri-beri-pelatihan-5100-orang-tekan-pengangguran",
+          "_scraped_at": "2026-11-30T10:08:22.209Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Mayoritas UMK Jatim di Bawah KHL, Buruh Siapkan Gugatan - Bisnis Indonesia e-Paper",
+          "link": "https://epaper.bisnis.com/articles/read/20261127/436/2024831/mayoritas-umk-jatim-di-bawah-khl-buruh-siapkan-gugatan",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Mayoritas UMK di Jatim berada di bawah KHL, mendorong buruh untuk menyiapkan gugatan.",
+          "dampak_tenaga_kerja": "Gugatan ini dapat memengaruhi kebijakan upah dan kesejahteraan buruh di Jatim.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "KHL",
+            "gugatan buruh"
+          ],
+          "_source_url": "https://epaper.bisnis.com/articles/read/20261127/436/2024831/mayoritas-umk-jatim-di-bawah-khl-buruh-siapkan-gugatan",
+          "_scraped_at": "2026-11-30T10:08:22.209Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Selisih UMK 2027 Bekasi dan Daerah Terendah Tembus Rp3 Jutaan - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261128/15/2024964/selisih-umk-2027-bekasi-dan-daerah-terendah-tembus-rp3-jutaan",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Selisih UMK 2027 antara Bekasi dan daerah terendah mencapai Rp3 jutaan.",
+          "dampak_tenaga_kerja": "Disparitas upah dapat memengaruhi mobilitas tenaga kerja dan daya saing daerah.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp3 jutaan"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "disparitas upah",
+            "daya saing"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261128/15/2024964/selisih-umk-2027-bekasi-dan-daerah-terendah-tembus-rp3-jutaan",
+          "_scraped_at": "2026-11-30T10:08:22.209Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pengangguran Lulusan SMK Tembus 8,2%, Bisnis Bengkel Motor jadi Alternatif Usaha - Bisnis.com - Otomotif",
+          "link": "https://otomotif.bisnis.com/read/20261127/273/2025101/pengangguran-lulusan-smk-tembus-82-bisnis-bengkel-motor-jadi-alternatif-usaha",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Pengangguran lulusan SMK mencapai 8,2%, mendorong bisnis bengkel motor sebagai alternatif usaha.",
+          "dampak_tenaga_kerja": "Alternatif usaha ini dapat menyerap tenaga kerja SMK dan mengurangi pengangguran.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "8,2%"
+          ],
+          "sektor_terdampak": [
+            "Industri"
+          ],
+          "kata_kunci": [
+            "pengangguran",
+            "lulusan SMK",
+            "bengkel motor"
+          ],
+          "_source_url": "https://otomotif.bisnis.com/read/20261127/273/2025101/pengangguran-lulusan-smk-tembus-82-bisnis-bengkel-motor-jadi-alternatif-usaha",
+          "_scraped_at": "2026-11-30T10:08:22.210Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK Kaltim 2027 Naik di Seluruh Daerah, Balikpapan Lompat Hampir 12% - Bisnis.com",
+          "link": "https://kalimantan.bisnis.com/read/20261130/408/2025433/umk-kaltim-2027-naik-di-seluruh-daerah-balikpapan-lompat-hampir-12",
+          "outlet": "Bisnis.com",
+          "ringkasan": "UMK Kaltim 2027 naik di seluruh daerah, dengan Balikpapan mengalami kenaikan hampir 12%.",
+          "dampak_tenaga_kerja": "Kenaikan UMK dapat meningkatkan kesejahteraan buruh tetapi juga memengaruhi biaya operasional perusahaan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "12%"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "kenaikan upah",
+            "Kaltim"
+          ],
+          "_source_url": "https://kalimantan.bisnis.com/read/20261130/408/2025433/umk-kaltim-2027-naik-di-seluruh-daerah-balikpapan-lompat-hampir-12",
+          "_scraped_at": "2026-11-30T10:08:22.210Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pengusaha di Bali Restrukturisasi dan Efisiensi Respons Kenaikan UMP - Bisnis.com",
+          "link": "https://bali.bisnis.com/read/20261129/538/2025227/pengusaha-di-bali-restrukturisasi-dan-efisiensi-respons-kenaikan-ump",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Pengusaha di Bali merespons kenaikan UMP dengan restrukturisasi dan efisiensi.",
+          "dampak_tenaga_kerja": "Restrukturisasi dapat memengaruhi jumlah tenaga kerja dan produktivitas di Bali.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "restrukturisasi",
+            "efisiensi"
+          ],
+          "_source_url": "https://bali.bisnis.com/read/20261129/538/2025227/pengusaha-di-bali-restrukturisasi-dan-efisiensi-respons-kenaikan-ump",
+          "_scraped_at": "2026-11-30T10:08:22.210Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Sektor Pertanian Dominasi Pekerja Sumsel - Bisnis Indonesia e-Paper",
+          "link": "https://epaper.bisnis.com/articles/read/20261126/436/2024505/sektor-pertanian-dominasi-pekerja-sumsel",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Sektor pertanian mendominasi pekerja di Sumsel.",
+          "dampak_tenaga_kerja": "Dominasi sektor pertanian menunjukkan ketergantungan ekonomi daerah pada sektor ini.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Pertanian"
+          ],
+          "kata_kunci": [
+            "sektor pertanian",
+            "pekerja Sumsel",
+            "dominasi"
+          ],
+          "_source_url": "https://epaper.bisnis.com/articles/read/20261126/436/2024505/sektor-pertanian-dominasi-pekerja-sumsel",
+          "_scraped_at": "2026-11-30T10:08:22.210Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2623,
+        "completionTokens": 1339,
+        "totalTokens": 3962
+      }
+    },
+    {
+      "batchIndex": 4,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Upah Buruh di Kawasan Rebana Jomplang - Bisnis Indonesia e-Paper",
+          "link": "https://epaper.bisnis.com/articles/read/20261126/436/2024503/upah-buruh-di-kawasan-rebana-jomplang",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Artikel membahas upah buruh di Kawasan Rebana Jomplang, namun detail spesifik tentang besaran upah atau perbandingannya dengan standar belum diungkapkan.",
+          "dampak_tenaga_kerja": "Dampak terhadap tenaga kerja belum dapat ditentukan karena kurangnya informasi detail tentang upah dan sektor yang terlibat.",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [],
+          "kata_kunci": [
+            "upah buruh",
+            "Kawasan Rebana Jomplang"
+          ],
+          "_source_url": "https://epaper.bisnis.com/articles/read/20261126/436/2024503/upah-buruh-di-kawasan-rebana-jomplang",
+          "_scraped_at": "2026-11-30T10:10:41.335Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Datang ke Batam, Kapolri Dorong Pemberantasan Narkoba dan Penyerapan Tenaga Kerja - Bisnis.com - Semarang",
+          "link": "https://sumatra.bisnis.com/read/20261127/533/2024957/datang-ke-batam-kapolri-dorong-pemberantasan-narkoba-dan-penyerapan-tenaga-kerja",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Kapolri mengunjungi Batam untuk mendorong pemberantasan narkoba dan meningkatkan penyerapan tenaga kerja di wilayah tersebut.",
+          "dampak_tenaga_kerja": "Upaya ini diharapkan dapat meningkatkan kesempatan kerja dan mengurangi pengangguran di Batam.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pemberantasan narkoba",
+            "penyerapan tenaga kerja",
+            "Batam"
+          ],
+          "_source_url": "https://sumatra.bisnis.com/read/20261127/533/2024957/datang-ke-batam-kapolri-dorong-pemberantasan-narkoba-dan-penyerapan-tenaga-kerja",
+          "_scraped_at": "2026-11-30T10:10:41.335Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMSK Jabar 2027 Resmi Ditetapkan, Ini Daerah dengan Upah Tertinggi - Bisnis.com",
+          "link": "https://bandung.bisnis.com/read/20261129/549/2025245/umsk-jabar-2027-resmi-ditetapkan-ini-daerah-dengan-upah-tertinggi",
+          "outlet": "Bisnis.com",
+          "ringkasan": "UMSK (Upah Minimum Sektoral Kabupaten/Kota) Jawa Barat untuk tahun 2027 telah ditetapkan, dengan beberapa daerah memiliki upah tertinggi.",
+          "dampak_tenaga_kerja": "Penetapan UMSK dapat meningkatkan kesejahteraan pekerja di Jabar, namun dampaknya tergantung pada kemampuan perusahaan untuk menyesuaikan biaya tenaga kerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMSK Jabar 2027",
+            "upah tertinggi"
+          ],
+          "_source_url": "https://bandung.bisnis.com/read/20261129/549/2025245/umsk-jabar-2027-resmi-ditetapkan-ini-daerah-dengan-upah-tertinggi",
+          "_scraped_at": "2026-11-30T10:10:41.335Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Buruh Jatim Kecewa Atas UMK 2027, Sebut Banyak Daerah Masih di Bawah KHL Rp3,7 Juta - Bisnis.com - Surabaya",
+          "link": "https://surabaya.bisnis.com/read/20261126/532/2024657/buruh-jatim-kecewa-atas-umk-2027-sebut-banyak-daerah-masih-di-bawah-khl-rp37-juta",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Buruh di Jawa Timur kecewa dengan UMK (Upah Minimum Kabupaten/Kota) 2027 karena banyak daerah masih di bawah KHL (Kebutuhan Hidup Layak) Rp3,7 juta.",
+          "dampak_tenaga_kerja": "Kecewa buruh dapat memicu tuntutan kenaikan upah dan potensi konflik industrial, namun juga mencerminkan tekanan ekonomi pada pekerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp3,7 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK 2027",
+            "KHL",
+            "buruh Jatim"
+          ],
+          "_source_url": "https://surabaya.bisnis.com/read/20261126/532/2024657/buruh-jatim-kecewa-atas-umk-2027-sebut-banyak-daerah-masih-di-bawah-khl-rp37-juta",
+          "_scraped_at": "2026-11-30T10:10:41.336Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Gubernur BI Destry Soroti Hilirisasi SDA, Kunci Ekonomi dan Sumber Lapangan Kerja - Bisnis.com",
+          "link": "https://finansial.bisnis.com/read/20261127/11/2025070/gubernur-bi-destry-soroti-hilirisasi-sda-kunci-ekonomi-dan-sumber-lapangan-kerja",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Gubernur BI Destry menekankan pentingnya hilirisasi SDA (Sumber Daya Alam) sebagai kunci pertumbuhan ekonomi dan penciptaan lapangan kerja.",
+          "dampak_tenaga_kerja": "Hilirisasi SDA dapat membuka lapangan kerja baru di sektor pertambangan dan penggalian serta industri terkait.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pertambangan & Penggalian"
+          ],
+          "kata_kunci": [
+            "hilirisasi SDA",
+            "penciptaan lapangan kerja"
+          ],
+          "_source_url": "https://finansial.bisnis.com/read/20261127/11/2025070/gubernur-bi-destry-soroti-hilirisasi-sda-kunci-ekonomi-dan-sumber-lapangan-kerja",
+          "_scraped_at": "2026-11-30T10:10:41.336Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Perbandingan UMK Jatim 2027, 30 Daerah Masih di Bawah Standar KHL - Bisnis.com - Surabaya",
+          "link": "https://surabaya.bisnis.com/read/20261126/531/2024702/perbandingan-umk-jatim-2027-30-daerah-masih-di-bawah-standar-khl",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Perbandingan UMK Jatim 2027 menunjukkan 30 daerah masih di bawah standar KHL, mencerminkan kesenjangan upah di wilayah tersebut.",
+          "dampak_tenaga_kerja": "Kesenjangan upah dapat memperburuk kesejahteraan pekerja dan meningkatkan ketimpangan ekonomi di Jatim.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "30 daerah"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK Jatim 2027",
+            "KHL",
+            "kesenjangan upah"
+          ],
+          "_source_url": "https://surabaya.bisnis.com/read/20261126/531/2024702/perbandingan-umk-jatim-2027-30-daerah-masih-di-bawah-standar-khl",
+          "_scraped_at": "2026-11-30T10:10:41.336Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Update BSU Rp900.000 Kemnaker per 25 November 2026, Sampai Tahap Apa? - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261126/243/2024741/update-bsu-rp900000-kemnaker-per-25-november-2026-sampai-tahap-apa",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Artikel membahas update BSU (Bantuan Sosial UMKM) Rp900.000 dari Kemnaker per 25 November 2026, namun tahapannya belum jelas.",
+          "dampak_tenaga_kerja": "BSU dapat membantu UMKM dan pekerja informal, namun dampaknya tergantung pada efektivitas distribusi dan jumlah penerima.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp900.000"
+          ],
+          "sektor_terdampak": [
+            "UMKM"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "Kemnaker",
+            "UMKM"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261126/243/2024741/update-bsu-rp900000-kemnaker-per-25-november-2026-sampai-tahap-apa",
+          "_scraped_at": "2026-11-30T10:10:41.336Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Raksasa Teknologi SAP Berencana PHK 10.000 Karyawan Imbas Percepatan AI - Bisnis Tekno",
+          "link": "https://teknologi.bisnis.com/read/20261130/84/2025440/raksasa-teknologi-sap-berencana-phk-10000-karyawan-imbas-percepatan-ai",
+          "outlet": "Bisnis.com",
+          "ringkasan": "SAP, raksasa teknologi, berencana PHK 10.000 karyawan akibat percepatan adopsi AI dalam operasinya.",
+          "dampak_tenaga_kerja": "PHK大规模 dapat meningkatkan pengangguran di sektor teknologi dan IT, serta memicu kekhawatiran akan dampak AI pada lapangan kerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "10.000 karyawan"
+          ],
+          "sektor_terdampak": [
+            "Telekomunikasi & IT"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "AI",
+            "SAP"
+          ],
+          "_source_url": "https://teknologi.bisnis.com/read/20261130/84/2025440/raksasa-teknologi-sap-berencana-phk-10000-karyawan-imbas-percepatan-ai",
+          "_scraped_at": "2026-11-30T10:10:41.336Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Daftar Lengkap Upah Minimum Kab/Kota Jatim 2027, Trenggalek Terendah - Bisnis.com - Surabaya",
+          "link": "https://surabaya.bisnis.com/read/20261125/532/2024485/daftar-lengkap-upah-minimum-kabkota-jatim-2027-trenggalek-terendah",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Daftar upah minimum kab/kota di Jatim 2027 dirilis, dengan Trenggalek memiliki upah terendah.",
+          "dampak_tenaga_kerja": "Upah terendah di Trenggalek dapat mencerminkan tantangan ekonomi di daerah tersebut dan perlu intervensi kebijakan untuk meningkatkan kesejahteraan pekerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "upah minimum Jatim 2027",
+            "Trenggalek"
+          ],
+          "_source_url": "https://surabaya.bisnis.com/read/20261125/532/2024485/daftar-lengkap-upah-minimum-kabkota-jatim-2027-trenggalek-terendah",
+          "_scraped_at": "2026-11-30T10:10:41.336Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kemnaker dan BPJS-TK Serahkan Santunan Rp396,5 Juta untuk Korban Kebakaran Cikande - Bisnis.com",
+          "link": "https://finansial.bisnis.com/read/20261129/215/2025243/kemnaker-dan-bpjs-tk-serahkan-santunan-rp3965-juta-untuk-korban-kebakaran-cikande",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Kemnaker dan BPJS-TK menyerahkan santunan Rp396,5 juta untuk korban kebakaran Cikande sebagai bentuk dukungan sosial.",
+          "dampak_tenaga_kerja": "Santunan ini membantu meringankan beban korban dan keluarga, namun dampaknya terbatas pada kasus spesifik.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Rp396,5 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "santunan",
+            "korban kebakaran",
+            "Cikande"
+          ],
+          "_source_url": "https://finansial.bisnis.com/read/20261129/215/2025243/kemnaker-dan-bpjs-tk-serahkan-santunan-rp3965-juta-untuk-korban-kebakaran-cikande",
+          "_scraped_at": "2026-11-30T10:10:41.337Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2689,
+        "completionTokens": 1482,
+        "totalTokens": 4171
+      }
+    },
+    {
+      "batchIndex": 5,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Atur Keuangan Pasca-PHK - Bisnis Indonesia e-Paper",
+          "link": "https://epaper.bisnis.com/articles/read/20261125/445/2024150/atur-keuangan-pasca-phk",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Artikel ini memberikan tips pengelolaan keuangan bagi pekerja yang baru di-PHK, termasuk strategi penghematan dan investasi.",
+          "dampak_tenaga_kerja": "Membantu pekerja yang di-PHK mengelola keuangan dengan lebih baik, mengurangi risiko kesulitan finansial.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Keuangan & Asuransi"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "keuangan",
+            "investasi"
+          ],
+          "_source_url": "https://epaper.bisnis.com/articles/read/20261125/445/2024150/atur-keuangan-pasca-phk",
+          "_scraped_at": "2026-11-30T10:13:16.099Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMP Kaltim 2027 Disepakati, Upah Sektor Tambang Tertinggi Rp4,29 Juta - Bisnis.com",
+          "link": "https://kalimantan.bisnis.com/read/20261125/408/2024329/ump-kaltim-2027-disepakati-upah-sektor-tambang-tertinggi-rp429-juta",
+          "outlet": "Bisnis.com",
+          "ringkasan": "UMP Kaltim 2027 disepakati dengan upah tertinggi di sektor tambang sebesar Rp4,29 juta.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja di sektor tambang, tetapi mungkin meningkatkan biaya operasional perusahaan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp4,29 juta"
+          ],
+          "sektor_terdampak": [
+            "Pertambangan & Penggalian"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "upah",
+            "tambang"
+          ],
+          "_source_url": "https://kalimantan.bisnis.com/read/20261125/408/2024329/ump-kaltim-2027-disepakati-upah-sektor-tambang-tertinggi-rp429-juta",
+          "_scraped_at": "2026-11-30T10:13:16.099Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Wacana KPR Subsidi Kelas Menengah, Sasar Pekerja Bergaji Rp20 Juta - Bisnis.com - Ekonomi",
+          "link": "https://ekonomi.bisnis.com/read/20261126/47/2024613/wacana-kpr-subsidi-kelas-menengah-sasar-pekerja-bergaji-rp20-juta",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Ada wacana KPR subsidi untuk kelas menengah dengan gaji Rp20 juta per bulan.",
+          "dampak_tenaga_kerja": "Memfasilitasi pekerja kelas menengah untuk memiliki rumah, meningkatkan daya beli dan stabilitas finansial.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp20 juta"
+          ],
+          "sektor_terdampak": [
+            "Real Estat"
+          ],
+          "kata_kunci": [
+            "KPR",
+            "subsidi",
+            "kelas menengah"
+          ],
+          "_source_url": "https://ekonomi.bisnis.com/read/20261126/47/2024613/wacana-kpr-subsidi-kelas-menengah-sasar-pekerja-bergaji-rp20-juta",
+          "_scraped_at": "2026-11-30T10:13:16.099Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pemerintah Godok Skema KPR Subsidi Pekerja Gaji Tanggung, Berlaku 2027 - Bisnis.com - Ekonomi",
+          "link": "https://ekonomi.bisnis.com/read/20261126/47/2024811/pemerintah-godok-skema-kpr-subsidi-pekerja-gaji-tanggung-berlaku-2027",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Pemerintah sedang menyiapkan skema KPR subsidi untuk pekerja dengan gaji tanggung, berlaku mulai 2027.",
+          "dampak_tenaga_kerja": "Membantu pekerja berpenghasilan menengah bawah memiliki rumah, meningkatkan kesejahteraan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "2027"
+          ],
+          "sektor_terdampak": [
+            "Real Estat"
+          ],
+          "kata_kunci": [
+            "KPR",
+            "subsidi",
+            "gaji tanggung"
+          ],
+          "_source_url": "https://ekonomi.bisnis.com/read/20261126/47/2024811/pemerintah-godok-skema-kpr-subsidi-pekerja-gaji-tanggung-berlaku-2027",
+          "_scraped_at": "2026-11-30T10:13:16.099Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Bekasi vs. Karawang: Mana Punya UMK Lebih Tinggi di 2026? - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261126/15/2024673/bekasi-vs-karawang-mana-punya-umk-lebih-tinggi-di-2026",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Perbandingan UMK antara Bekasi dan Karawang pada tahun 2026.",
+          "dampak_tenaga_kerja": "Mempengaruhi daya tarik investasi dan kesejahteraan pekerja di kedua daerah.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Bekasi",
+            "Karawang"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261126/15/2024673/bekasi-vs-karawang-mana-punya-umk-lebih-tinggi-di-2026",
+          "_scraped_at": "2026-11-30T10:13:16.100Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Industri Padat Karya Diuntungkan IEU-CEPA, Ekonom Ingatkan Risiko Pekerjaan Berkualitas Rendah - Bisnis.com - Ekonomi",
+          "link": "https://ekonomi.bisnis.com/read/20261125/9/2024376/industri-padat-karya-diuntungkan-ieu-cepa-ekonom-ingatkan-risiko-pekerjaan-berkualitas-rendah",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Industri padat karya diuntungkan oleh IEU-CEPA, tetapi ekonom mengingatkan risiko pekerjaan berkualitas rendah.",
+          "dampak_tenaga_kerja": "Meningkatkan kesempatan kerja tetapi mungkin dengan kualitas rendah, perlu peningkatan keterampilan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Industri"
+          ],
+          "kata_kunci": [
+            "IEU-CEPA",
+            "industri padat karya",
+            "pekerjaan berkualitas rendah"
+          ],
+          "_source_url": "https://ekonomi.bisnis.com/read/20261125/9/2024376/industri-padat-karya-diuntungkan-ieu-cepa-ekonom-ingatkan-risiko-pekerjaan-berkualitas-rendah",
+          "_scraped_at": "2026-11-30T10:13:16.101Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kementerian PU Sertifikasi 41.824 Tenaga Kerja Konstruksi - Bisnis.com - Foto",
+          "link": "https://foto.bisnis.com/view/20261124/2023930/kementerian-pu-sertifikasi-41824-tenaga-kerja-konstruksi",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Kementerian PU telah mensertifikasi 41.824 tenaga kerja konstruksi.",
+          "dampak_tenaga_kerja": "Meningkatkan kualitas dan kompetensi tenaga kerja konstruksi, mendukung proyek infrastruktur.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "41.824"
+          ],
+          "sektor_terdampak": [
+            "Konstruksi",
+            "Administrasi Pemerintahan"
+          ],
+          "kata_kunci": [
+            "sertifikasi",
+            "tenaga kerja konstruksi"
+          ],
+          "_source_url": "https://foto.bisnis.com/view/20261124/2023930/kementerian-pu-sertifikasi-41824-tenaga-kerja-konstruksi",
+          "_scraped_at": "2026-11-30T10:13:16.101Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Festival Musikal Indonesia 2026 Libatkan 14 Komunitas dan 950 Pekerja Seni - Bisnis Style",
+          "link": "https://lifestyle.bisnis.com/read/20261127/254/2024823/festival-musikal-indonesia-2026-libatkan-14-komunitas-dan-950-pekerja-seni",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Festival Musikal Indonesia 2026 melibatkan 14 komunitas dan 950 pekerja seni.",
+          "dampak_tenaga_kerja": "Menciptakan lapangan kerja sementara bagi pekerja seni dan mendukung industri kreatif.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "950"
+          ],
+          "sektor_terdampak": [
+            "Jasa Lainnya"
+          ],
+          "kata_kunci": [
+            "festival",
+            "pekerja seni",
+            "industri kreatif"
+          ],
+          "_source_url": "https://lifestyle.bisnis.com/read/20261127/254/2024823/festival-musikal-indonesia-2026-libatkan-14-komunitas-dan-950-pekerja-seni",
+          "_scraped_at": "2026-11-30T10:13:16.101Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK Jatim 2027, Surabaya Tertinggi Rp5,65 Juta, Terendah Rp2,73 Juta - Bisnis.com - Surabaya",
+          "link": "https://surabaya.bisnis.com/read/20261125/532/2024479/umk-jatim-2027-surabaya-tertinggi-rp565-juta-terendah-rp273-juta",
+          "outlet": "Bisnis.com",
+          "ringkasan": "UMK Jatim 2027 bervariasi, dengan Surabaya tertinggi Rp5,65 juta dan terendah Rp2,73 juta.",
+          "dampak_tenaga_kerja": "Mempengaruhi daya beli dan kesejahteraan pekerja di Jawa Timur, terutama di Surabaya.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp5,65 juta",
+            "Rp2,73 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Jatim",
+            "Surabaya"
+          ],
+          "_source_url": "https://surabaya.bisnis.com/read/20261125/532/2024479/umk-jatim-2027-surabaya-tertinggi-rp565-juta-terendah-rp273-juta",
+          "_scraped_at": "2026-11-30T10:13:16.101Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "12,7 Juta Rokok Ilegal Masuk RI, Mau Diedarkan ke Pekerja China - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261130125102-4-789688/127-juta-rokok-ilegal-masuk-ri-mau-diedarkan-ke-pekerja-china",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "12,7 juta rokok ilegal masuk Indonesia dan akan diedarkan ke pekerja China.",
+          "dampak_tenaga_kerja": "Berisiko terhadap kesehatan pekerja dan dapat mempengaruhi produktivitas, serta merugikan pendapatan negara.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "12,7 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "rokok ilegal",
+            "pekerja China"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261130125102-4-789688/127-juta-rokok-ilegal-masuk-ri-mau-diedarkan-ke-pekerja-china",
+          "_scraped_at": "2026-11-30T10:13:16.101Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2612,
+        "completionTokens": 1320,
+        "totalTokens": 3932
+      }
+    },
+    {
+      "batchIndex": 6,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "10 Jurusan Kuliah Buat Dapat Gaji Tertinggi, Jarang Jadi Pengangguran - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/lifestyle/20261129101629-33-789437/10-jurusan-kuliah-buat-dapat-gaji-tertinggi-jarang-jadi-pengangguran",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Artikel ini membahas 10 jurusan kuliah yang menawarkan gaji tertinggi dan peluang kerja yang baik, mengurangi risiko pengangguran.",
+          "dampak_tenaga_kerja": "Mendorong mahasiswa untuk memilih jurusan yang relevan dengan kebutuhan pasar kerja, mengurangi kesenjangan antara lulusan dan lapangan kerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pendidikan",
+            "Berbagai Sektor Industri"
+          ],
+          "kata_kunci": [
+            "jurusan kuliah",
+            "gaji tinggi",
+            "pengangguran"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/lifestyle/20261129101629-33-789437/10-jurusan-kuliah-buat-dapat-gaji-tertinggi-jarang-jadi-pengangguran",
+          "_scraped_at": "2026-11-30T10:14:23.068Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Berita Tentang Kontribusi Tenaga Kerja Terkini Dan Terlengkap - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/tag/kontribusi-tenaga-kerja",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Kumpulan berita tentang kontribusi tenaga kerja, mencakup berbagai aspek seperti produktivitas, keterampilan, dan peran dalam ekonomi.",
+          "dampak_tenaga_kerja": "Menyoroti pentingnya tenaga kerja dalam pembangunan ekonomi dan perluasan lapangan kerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Berbagai Sektor Ekonomi"
+          ],
+          "kata_kunci": [
+            "kontribusi tenaga kerja",
+            "produktivitas",
+            "keterampilan"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/tag/kontribusi-tenaga-kerja",
+          "_scraped_at": "2026-11-30T10:14:23.069Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Berita Tentang Standar Upah Pekerja Terkini Dan Terlengkap - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/tag/standar-upah-pekerja",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Berita tentang standar upah pekerja, termasuk pembaruan kebijakan dan dampak terhadap kesejahteraan pekerja.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja dan mengurangi kesenjangan upah, tetapi mungkin mempengaruhi biaya operasional perusahaan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Berbagai Sektor Industri"
+          ],
+          "kata_kunci": [
+            "standar upah",
+            "kesejahteraan pekerja",
+            "kebijakan upah"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/tag/standar-upah-pekerja",
+          "_scraped_at": "2026-11-30T10:14:23.069Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Begini Jomplangnya Upah Buruh di Surabaya Vs Pacitan-Situbondo Cs - CNBC Indonesia",
+          "link": "https://cnbcindonesia.com/news/20261130105837-4-789643/begini-jomplangnya-upah-buruh-di-surabaya-vs-pacitan-situbondo-cs",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Perbandingan upah buruh di Surabaya dengan daerah sekitarnya (Pacitan-Situbondo) menunjukkan disparitas yang signifikan.",
+          "dampak_tenaga_kerja": "Mencerminkan ketimpangan upah antar wilayah, yang dapat memengaruhi mobilitas tenaga kerja dan perkembangan ekonomi daerah.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Industri Manufaktur",
+            "Konstruksi"
+          ],
+          "kata_kunci": [
+            "upah buruh",
+            "disparitas upah",
+            "Surabaya"
+          ],
+          "_source_url": "https://cnbcindonesia.com/news/20261130105837-4-789643/begini-jomplangnya-upah-buruh-di-surabaya-vs-pacitan-situbondo-cs",
+          "_scraped_at": "2026-11-30T10:14:23.069Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Perusahaan Ini PHK 10.000 Karyawan Gara-Gara Program AI - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/market/20261129175133-17-789499/perusahaan-ini-phk-10000-karyawan-gara-gara-program-ai",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Sebuah perusahaan melakukan PHK massal terhadap 10.000 karyawan akibat implementasi program AI.",
+          "dampak_tenaga_kerja": "Meningkatkan pengangguran dan mencerminkan dampak otomatisasi pada lapangan kerja, terutama di sektor teknologi.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "10.000 pekerja di-PHK"
+          ],
+          "sektor_terdampak": [
+            "Telekomunikasi & IT"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "otomatisasi",
+            "AI"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/market/20261129175133-17-789499/perusahaan-ini-phk-10000-karyawan-gara-gara-program-ai",
+          "_scraped_at": "2026-11-30T10:14:23.069Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Berita Tentang Aksi Mogok Mendadak Pekerja Kereta Cepat Terkini Dan Terlengkap - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/tag/aksi-mogok-mendadak-pekerja-kereta-cepat",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Berita tentang aksi mogok mendadak pekerja kereta cepat, termasuk tuntutan dan dampaknya terhadap layanan transportasi.",
+          "dampak_tenaga_kerja": "Mengganggu layanan transportasi dan mencerminkan ketegangan hubungan industrial, tetapi juga mendorong perbaikan kondisi kerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Transportasi & Penyimpanan"
+          ],
+          "kata_kunci": [
+            "aksi mogok",
+            "kereta cepat",
+            "hubungan industrial"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/tag/aksi-mogok-mendadak-pekerja-kereta-cepat",
+          "_scraped_at": "2026-11-30T10:14:23.069Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Raksasa Teknologi Jerman Mau PHK 10.000 Orang-Manajemen Mulai Bergerak - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/tech/20261128195757-37-789374/raksasa-teknologi-jerman-mau-phk-10000-orang-manajemen-mulai-bergerak",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Raksasa teknologi Jerman berencana PHK 10.000 karyawan, dengan manajemen mulai mengambil langkah-langkah persiapan.",
+          "dampak_tenaga_kerja": "Meningkatkan pengangguran di sektor teknologi dan mencerminkan restrukturisasi global dalam industri ini.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "10.000 pekerja di-PHK"
+          ],
+          "sektor_terdampak": [
+            "Telekomunikasi & IT"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "teknologi",
+            "restrukturisasi"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/tech/20261128195757-37-789374/raksasa-teknologi-jerman-mau-phk-10000-orang-manajemen-mulai-bergerak",
+          "_scraped_at": "2026-11-30T10:14:23.070Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Berita Tentang Inflasi Upah Terkini Dan Terlengkap - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/tag/inflasi-upah",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Kumpulan berita tentang inflasi upah, termasuk penyebab dan dampaknya terhadap daya beli pekerja.",
+          "dampak_tenaga_kerja": "Mempengaruhi daya beli pekerja dan kebijakan upah, tetapi juga mencerminkan pertumbuhan ekonomi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Berbagai Sektor Ekonomi"
+          ],
+          "kata_kunci": [
+            "inflasi upah",
+            "daya beli",
+            "pertumbuhan ekonomi"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/tag/inflasi-upah",
+          "_scraped_at": "2026-11-30T10:14:23.070Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Berita Tentang Krisis Buruh Terkini Dan Terlengkap - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/tag/krisis-buruh",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Berita tentang krisis buruh, termasuk penyebab, dampak, dan upaya penanganan.",
+          "dampak_tenaga_kerja": "Mencerminkan tantangan dalam pasar kerja, seperti kekurangan tenaga kerja terampil dan ketidakseimbangan antara permintaan dan penawaran.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Berbagai Sektor Industri"
+          ],
+          "kata_kunci": [
+            "krisis buruh",
+            "tenaga kerja terampil",
+            "pasar kerja"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/tag/krisis-buruh",
+          "_scraped_at": "2026-11-30T10:14:23.071Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tok! Segini Upah Minimum Karyawan Hotel di Bali, Resmi Berlaku 2027 - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261128165654-4-789341/tok-segini-upah-minimum-karyawan-hotel-di-bali-resmi-berlaku-2027",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Pengumuman upah minimum untuk karyawan hotel di Bali yang akan berlaku tahun 2027.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja di sektor pariwisata Bali, tetapi mungkin mempengaruhi biaya operasional hotel.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Akomodasi & Makan Minum"
+          ],
+          "kata_kunci": [
+            "upah minimum",
+            "karyawan hotel",
+            "Bali"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261128165654-4-789341/tok-segini-upah-minimum-karyawan-hotel-di-bali-resmi-berlaku-2027",
+          "_scraped_at": "2026-11-30T10:14:23.071Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2355,
+        "completionTokens": 1398,
+        "totalTokens": 3753
+      }
+    },
+    {
+      "batchIndex": 7,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Jateng Perkuat Akses Daycare Dorong Produktivitas Pekerja Perempuan - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261127173211-8-789175/jateng-perkuat-akses-daycare-dorong-produktivitas-pekerja-perempuan",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Pemerintah Jawa Tengah memperkuat akses daycare untuk meningkatkan produktivitas pekerja perempuan.",
+          "dampak_tenaga_kerja": "Meningkatkan partisipasi kerja perempuan dengan menyediakan fasilitas penitipan anak yang terjangkau.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Layanan Sosial",
+            "Tenaga Kerja Perempuan"
+          ],
+          "kata_kunci": [
+            "daycare",
+            "produktivitas",
+            "pekerja perempuan"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261127173211-8-789175/jateng-perkuat-akses-daycare-dorong-produktivitas-pekerja-perempuan",
+          "_scraped_at": "2026-11-30T10:17:27.159Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Eks CEO Perusahaan Baja Dihukum Penjara karena Kematian Pekerja - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261127125729-4-789036/eks-ceo-perusahaan-baja-dihukum-penjara-karena-kematian-pekerja",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Eks CEO perusahaan baja dihukum penjara karena kelalaian yang menyebabkan kematian pekerja.",
+          "dampak_tenaga_kerja": "Meningkatkan kesadaran akan pentingnya keselamatan kerja dan tanggung jawab perusahaan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Industri Manufaktur",
+            "Baja"
+          ],
+          "kata_kunci": [
+            "keselamatan kerja",
+            "hukum",
+            "kematian pekerja"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261127125729-4-789036/eks-ceo-perusahaan-baja-dihukum-penjara-karena-kematian-pekerja",
+          "_scraped_at": "2026-11-30T10:17:27.159Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Daftar UMK Kab/Kota 2027, Bekasi Tertinggi - Banjarnegara Melesat - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/research/20261128131211-128-789313/daftar-umk-kab-kota-2027-bekasi-tertinggi--banjarnegara-melesat",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Daftar UMK 2027 untuk kabupaten/kota di Indonesia diumumkan, dengan Bekasi sebagai yang tertinggi dan Banjarnegara mengalami kenaikan signifikan.",
+          "dampak_tenaga_kerja": "Meningkatkan daya beli pekerja dan memengaruhi biaya operasional perusahaan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "UMK Bekasi tertinggi"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "upah minimum",
+            "daya beli"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/research/20261128131211-128-789313/daftar-umk-kab-kota-2027-bekasi-tertinggi--banjarnegara-melesat",
+          "_scraped_at": "2026-11-30T10:17:27.159Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tok! Ini Daftar Resmi UMK 2027 di Jawa Timur: Surabaya Tertinggi - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261127105809-4-788978/tok-ini-daftar-resmi-umk-2027-di-jawa-timur-surabaya-tertinggi",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Daftar resmi UMK 2027 di Jawa Timur diumumkan, dengan Surabaya sebagai yang tertinggi.",
+          "dampak_tenaga_kerja": "Meningkatkan pendapatan pekerja di Jawa Timur, terutama di Surabaya.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "UMK Surabaya tertinggi"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor di Jawa Timur"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Jawa Timur",
+            "upah minimum"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261127105809-4-788978/tok-ini-daftar-resmi-umk-2027-di-jawa-timur-surabaya-tertinggi",
+          "_scraped_at": "2026-11-30T10:17:27.159Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Perdana! UMK Yogyakarta Tembus Rp3 Juta, Gunungkidul Naik Tertinggi - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261127111345-4-788992/perdana-umk-yogyakarta-tembus-rp3-juta-gunungkidul-naik-tertinggi",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "UMK Yogyakarta mencapai Rp3 juta untuk pertama kalinya, dengan Gunungkidul mengalami kenaikan tertinggi.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja di Yogyakarta, terutama di Gunungkidul.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp3 juta",
+            "Gunungkidul naik tertinggi"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor di Yogyakarta"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Yogyakarta",
+            "kesejahteraan pekerja"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261127111345-4-788992/perdana-umk-yogyakarta-tembus-rp3-juta-gunungkidul-naik-tertinggi",
+          "_scraped_at": "2026-11-30T10:17:27.159Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Sah! Gubernur Kaltim Ketok UMK 2027, Tertinggi di Kabupaten Ini - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261127164024-4-789141/sah-gubernur-kaltim-ketok-umk-2027-tertinggi-di-kabupaten-ini",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Gubernur Kalimantan Timur menetapkan UMK 2027, dengan salah satu kabupaten memiliki UMK tertinggi.",
+          "dampak_tenaga_kerja": "Meningkatkan pendapatan pekerja di Kalimantan Timur.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Semua Sektor di Kalimantan Timur"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Kalimantan Timur",
+            "upah minimum"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261127164024-4-789141/sah-gubernur-kaltim-ketok-umk-2027-tertinggi-di-kabupaten-ini",
+          "_scraped_at": "2026-11-30T10:17:27.160Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK di Semua Wilayah Bali Tembus Rp4,5 Juta, Daerah Ini Naik 42,15% - CNBC Indonesia",
+          "link": "https://cnbcindonesia.com/news/20261127171347-4-789163/umk-di-semua-wilayah-bali-tembus-rp45-juta-daerah-ini-naik-4215",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "UMK di semua wilayah Bali mencapai Rp4,5 juta, dengan salah satu daerah mengalami kenaikan 42,15%.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja di Bali secara signifikan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp4,5 juta",
+            "42,15% kenaikan"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor di Bali"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Bali",
+            "kesejahteraan pekerja"
+          ],
+          "_source_url": "https://cnbcindonesia.com/news/20261127171347-4-789163/umk-di-semua-wilayah-bali-tembus-rp45-juta-daerah-ini-naik-4215",
+          "_scraped_at": "2026-11-30T10:17:27.160Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Sah! Bali Ketok UMK 2027, Tertinggi Rp4,9 Juta-Bukan di Denpasar - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261127110454-4-788982/sah-bali-ketok-umk-2027-tertinggi-rp49-juta-bukan-di-denpasar",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Bali menetapkan UMK 2027 dengan nilai tertinggi Rp4,9 juta, tidak di Denpasar.",
+          "dampak_tenaga_kerja": "Meningkatkan pendapatan pekerja di Bali, terutama di luar Denpasar.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp4,9 juta"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor di Bali"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Bali",
+            "upah minimum"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261127110454-4-788982/sah-bali-ketok-umk-2027-tertinggi-rp49-juta-bukan-di-denpasar",
+          "_scraped_at": "2026-11-30T10:17:27.160Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Video: Jawa Tengah Umumkan UMK 2027, Kota Semarang UMK Tertinggi - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261126124551-8-788684/video-jawa-tengah-umumkan-umk-2027-kota-semarang-umk-tertinggi",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Jawa Tengah mengumumkan UMK 2027, dengan Kota Semarang sebagai yang tertinggi.",
+          "dampak_tenaga_kerja": "Meningkatkan pendapatan pekerja di Jawa Tengah, terutama di Semarang.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Semua Sektor di Jawa Tengah"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Jawa Tengah",
+            "upah minimum"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261126124551-8-788684/video-jawa-tengah-umumkan-umk-2027-kota-semarang-umk-tertinggi",
+          "_scraped_at": "2026-11-30T10:17:27.160Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK Banten 2027 Resmi Diketok, Upah di Kota Cilegon Mepet Jakarta - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261126121919-4-788663/umk-banten-2027-resmi-diketok-upah-di-kota-cilegon-mepet-jakarta",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "UMK Banten 2027 ditetapkan, dengan upah di Kota Cilegon hampir setara dengan Jakarta.",
+          "dampak_tenaga_kerja": "Meningkatkan daya saing upah di Banten, terutama di Cilegon.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Semua Sektor di Banten"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Banten",
+            "upah minimum"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261126121919-4-788663/umk-banten-2027-resmi-diketok-upah-di-kota-cilegon-mepet-jakarta",
+          "_scraped_at": "2026-11-30T10:17:27.160Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2566,
+        "completionTokens": 1312,
+        "totalTokens": 3878
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "title": "MagangHub Buka 14.000 Kuota Baru, Ada Risiko Menggeser Pekerja Formal - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/maganghub-buka-14000-kuota-baru-ada-risiko-menggeser-pekerja-formal",
+      "outlet": "Kontan",
+      "ringkasan": "MagangHub membuka 14.000 kuota magang baru, tetapi ada kekhawatiran bahwa program ini dapat menggeser pekerja formal.",
+      "dampak_tenaga_kerja": "Potensi penggeseran pekerja formal oleh peserta magang, yang dapat memengaruhi stabilitas pekerjaan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "14.000 kuota magang"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "magang",
+        "pekerja formal",
+        "penggeseran"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/maganghub-buka-14000-kuota-baru-ada-risiko-menggeser-pekerja-formal",
+      "_scraped_at": "2026-11-30T10:03:51.192Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Harga Emas Dunia Lanjutkan Penguatan Senin (30/11), Tunggu Data Tenaga Kerja AS - kontan.co.id",
+      "link": "https://internasional.kontan.co.id/news/harga-emas-dunia-lanjutkan-penguatan-senin-3011-tunggu-data-tenaga-kerja-as",
+      "outlet": "Kontan",
+      "ringkasan": "Harga emas dunia menguat menunggu data tenaga kerja AS, yang dapat memengaruhi pasar global.",
+      "dampak_tenaga_kerja": "Dampak tidak langsung terhadap pasar kerja Indonesia melalui fluktuasi ekonomi global.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "harga emas",
+        "data tenaga kerja AS"
+      ],
+      "_source_url": "https://internasional.kontan.co.id/news/harga-emas-dunia-lanjutkan-penguatan-senin-3011-tunggu-data-tenaga-kerja-as",
+      "_scraped_at": "2026-11-30T10:03:51.195Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Harga Emas Dunia Terancam Turun Tiga Bulan Beruntun, Tunggu Data Tenaga Kerja AS - kontan.co.id",
+      "link": "https://internasional.kontan.co.id/news/harga-emas-dunia-terancam-turun-tiga-bulan-beruntun-tunggu-data-tenaga-kerja-as",
+      "outlet": "Kontan",
+      "ringkasan": "Harga emas dunia berisiko turun tiga bulan beruntun, tergantung pada data tenaga kerja AS.",
+      "dampak_tenaga_kerja": "Dampak tidak langsung terhadap pasar kerja Indonesia melalui fluktuasi ekonomi global.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "harga emas",
+        "data tenaga kerja AS"
+      ],
+      "_source_url": "https://internasional.kontan.co.id/news/harga-emas-dunia-terancam-turun-tiga-bulan-beruntun-tunggu-data-tenaga-kerja-as",
+      "_scraped_at": "2026-11-30T10:03:51.195Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Agrinas Palma Buka Jalan Para Mantan Pekerja Migran ke Perkebunan Sawit - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/agrinas-palma-buka-jalan-para-mantan-pekerja-migran-ke-perkebunan-sawit",
+      "outlet": "Kontan",
+      "ringkasan": "Agrinas Palma membuka kesempatan bagi mantan pekerja migran untuk bekerja di perkebunan sawit.",
+      "dampak_tenaga_kerja": "Menciptakan kesempatan kerja baru bagi mantan pekerja migran di sektor perkebunan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pertanian"
+      ],
+      "kata_kunci": [
+        "pekerja migran",
+        "perkebunan sawit"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/agrinas-palma-buka-jalan-para-mantan-pekerja-migran-ke-perkebunan-sawit",
+      "_scraped_at": "2026-11-30T10:03:51.195Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kemnaker Siapkan 14.000 Kuota Magang Nasional Batch 3B, Mulai 14 Desember 2026 - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/kemnaker-siapkan-14000-kuota-magang-nasional-batch-3b-mulai-14-desember-2026",
+      "outlet": "Kontan",
+      "ringkasan": "Kemnaker menyiapkan 14.000 kuota magang nasional batch 3B mulai 14 Desember 2026.",
+      "dampak_tenaga_kerja": "Meningkatkan keterampilan dan pengalaman kerja bagi peserta magang, tetapi potensi dampak terhadap pekerja formal perlu diwaspadai.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "14.000 kuota magang"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "magang nasional",
+        "keterampilan kerja"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/kemnaker-siapkan-14000-kuota-magang-nasional-batch-3b-mulai-14-desember-2026",
+      "_scraped_at": "2026-11-30T10:03:51.195Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Grup Barito Pacific Dorong Hilirisasi Indonesia dan Serap Tenaga Kerja - kontan.co.id",
+      "link": "https://industri.kontan.co.id/news/grup-barito-pacific-dorong-hilirisasi-indonesia-dan-serap-tenaga-kerja",
+      "outlet": "Kontan",
+      "ringkasan": "Grup Barito Pacific mendorong hilirisasi industri di Indonesia dan menyerap tenaga kerja.",
+      "dampak_tenaga_kerja": "Menciptakan lapangan kerja baru melalui hilirisasi industri, terutama di sektor pertambangan dan penggalian.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pertambangan & Penggalian"
+      ],
+      "kata_kunci": [
+        "hilirisasi",
+        "penyerapan tenaga kerja"
+      ],
+      "_source_url": "https://industri.kontan.co.id/news/grup-barito-pacific-dorong-hilirisasi-indonesia-dan-serap-tenaga-kerja",
+      "_scraped_at": "2026-11-30T10:03:51.196Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Industri Rokok Elektronik Legal Terancam, Pokja 30 Samarinda Soroti Potensi PHK - kontan.co.id",
+      "link": "https://industri.kontan.co.id/news/industri-rokok-elektronik-legal-terancam-pokja-30-samarinda-soroti-potensi-phk",
+      "outlet": "Kontan",
+      "ringkasan": "Industri rokok elektronik legal terancam, dan Pokja 30 Samarinda menyoroti potensi PHK.",
+      "dampak_tenaga_kerja": "Potensi PHK bagi pekerja di industri rokok elektronik akibat ancaman terhadap industri tersebut.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Industri"
+      ],
+      "kata_kunci": [
+        "rokok elektronik",
+        "PHK"
+      ],
+      "_source_url": "https://industri.kontan.co.id/news/industri-rokok-elektronik-legal-terancam-pokja-30-samarinda-soroti-potensi-phk",
+      "_scraped_at": "2026-11-30T10:03:51.196Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Ganggu Ekspansi Industri, Menperin Soroti Ormas hingga Percaloan Tenaga Kerja - kontan.co.id",
+      "link": "https://industri.kontan.co.id/news/menperin-minta-ormas-dan-calo-tenaga-kerja-tak-ganggu-industri",
+      "outlet": "Kontan",
+      "ringkasan": "Menperin menyoroti gangguan ormas dan percaloan tenaga kerja terhadap ekspansi industri.",
+      "dampak_tenaga_kerja": "Gangguan terhadap ekspansi industri dapat menghambat penciptaan lapangan kerja baru.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Industri"
+      ],
+      "kata_kunci": [
+        "ormas",
+        "percaloan tenaga kerja"
+      ],
+      "_source_url": "https://industri.kontan.co.id/news/menperin-minta-ormas-dan-calo-tenaga-kerja-tak-ganggu-industri",
+      "_scraped_at": "2026-11-30T10:03:51.196Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Bank Tetap Berikan Kredit ke Sektor Padat Karya Meski Upah Minimum Naik Tinggi - kontan.co.id",
+      "link": "https://keuangan.kontan.co.id/news/bank-tetap-berikan-kredit-ke-sektor-padat-karya-meski-upah-minimum-naik-tinggi",
+      "outlet": "Kontan",
+      "ringkasan": "Bank tetap memberikan kredit ke sektor padat karya meski upah minimum naik tinggi.",
+      "dampak_tenaga_kerja": "Mendukung sektor padat karya dalam menghadapi kenaikan upah minimum, sehingga menjaga stabilitas lapangan kerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Keuangan & Asuransi",
+        "Industri"
+      ],
+      "kata_kunci": [
+        "kredit",
+        "upah minimum"
+      ],
+      "_source_url": "https://keuangan.kontan.co.id/news/bank-tetap-berikan-kredit-ke-sektor-padat-karya-meski-upah-minimum-naik-tinggi",
+      "_scraped_at": "2026-11-30T10:03:51.196Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Apindo Ingatkan Risiko Kenaikan UMK 2027 terhadap Daya Saing Industri - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/apindo-ingatkan-risiko-kenaikan-umk-2027-terhadap-daya-saing-industri",
+      "outlet": "Kontan",
+      "ringkasan": "Apindo mengingatkan risiko kenaikan UMK 2027 terhadap daya saing industri.",
+      "dampak_tenaga_kerja": "Kenaikan UMK dapat memengaruhi daya saing industri, yang berpotensi berdampak pada lapangan kerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Industri"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "daya saing industri"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/apindo-ingatkan-risiko-kenaikan-umk-2027-terhadap-daya-saing-industri",
+      "_scraped_at": "2026-11-30T10:03:51.196Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMP 2027 Naik Hingga 42%, Pengusaha Memasuki Mode Bertahan Hidup - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/ump-2027-naik-hingga-42-pengusaha-memasuki-mode-bertahan-hidup",
+      "outlet": "Kontan",
+      "ringkasan": "UMP 2027 naik hingga 42%, menyebabkan pengusaha memasuki mode bertahan hidup. Kenaikan ini memicu kekhawatiran tentang kelangsungan bisnis, terutama UMKM.",
+      "dampak_tenaga_kerja": "Kenaikan UMP dapat meningkatkan daya beli pekerja tetapi juga berisiko mengurangi penyerapan tenaga kerja baru dan memicu PHK jika pengusaha kesulitan menyesuaikan biaya operasional.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "42% kenaikan UMP"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "pengusaha",
+        "bertahan hidup"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/ump-2027-naik-hingga-42-pengusaha-memasuki-mode-bertahan-hidup",
+      "_scraped_at": "2026-11-30T10:05:39.857Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Perlindungan Pekerja Rentan, Pemerintah Diminta Segera Siapkan Skema Iuran JKK-JKM - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/perlindungan-pekerja-rentan-pemerintah-diminta-segera-siapkan-skema-iuran-jkk-jkm",
+      "outlet": "Kontan",
+      "ringkasan": "Pemerintah diminta segera siapkan skema iuran JKK-JKM untuk melindungi pekerja rentan. Ini bertujuan meningkatkan jaminan sosial bagi pekerja informal dan harian.",
+      "dampak_tenaga_kerja": "Skema ini dapat meningkatkan perlindungan sosial pekerja rentan, mengurangi risiko kemiskinan akibat kecelakaan kerja atau kematian.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "JKK-JKM",
+        "pekerja rentan",
+        "jaminan sosial"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/perlindungan-pekerja-rentan-pemerintah-diminta-segera-siapkan-skema-iuran-jkk-jkm",
+      "_scraped_at": "2026-11-30T10:05:39.857Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pemerintah Kejar Perampingan BUMN Jadi 300 Entitas, Pegawai Tak Kena PHK - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/pemerintah-kejar-perampingan-bumn-jadi-300-entitas-pegawai-tak-kena-phk",
+      "outlet": "Kontan",
+      "ringkasan": "Pemerintah merampingkan BUMN menjadi 300 entitas tanpa PHK. Proses ini bertujuan meningkatkan efisiensi dan produktivitas BUMN.",
+      "dampak_tenaga_kerja": "Tidak ada PHK, tetapi kemungkinan terjadi relokasi atau perubahan peran pekerja. Dampak positif jangka panjang diharapkan dari efisiensi BUMN.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "300 entitas BUMN"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BUMN",
+        "perampingan",
+        "tanpa PHK"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/pemerintah-kejar-perampingan-bumn-jadi-300-entitas-pegawai-tak-kena-phk",
+      "_scraped_at": "2026-11-30T10:05:39.857Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Daftar Lengkap Kenaikan UMK 2027 di Jawa Barat: Bekasi Naik Tertinggi, Capai 8,01% - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/daftar-lengkap-kenaikan-umk-2027-di-jawa-barat-bekasi-naik-tertinggi-capai-801",
+      "outlet": "Kontan",
+      "ringkasan": "UMK 2027 di Jawa Barat naik, dengan Bekasi tertinggi mencapai 8,01%. Kenaikan ini disesuaikan dengan inflasi dan pertumbuhan ekonomi.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja di Bekasi, tetapi dapat memengaruhi daya saing industri jika biaya produksi naik signifikan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "8,01% kenaikan UMK Bekasi"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Jawa Barat",
+        "Bekasi"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/daftar-lengkap-kenaikan-umk-2027-di-jawa-barat-bekasi-naik-tertinggi-capai-801",
+      "_scraped_at": "2026-11-30T10:05:39.858Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Rata-Rata UMK Naik 6% hingga 10%, Pengusaha Khawatir Investasi Kabur - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/rata-rata-umk-naik-6-hingga-10-pengusaha-khawatir-investasi-kabur",
+      "outlet": "Kontan",
+      "ringkasan": "Rata-rata UMK naik 6-10%, pengusaha khawatir investasi kabur. Kenaikan upah dianggap membebani biaya produksi.",
+      "dampak_tenaga_kerja": "Potensi penurunan investasi dapat mengurangi lapangan kerja baru. Namun, kenaikan upah meningkatkan daya beli pekerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "6-10% kenaikan UMK"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "investasi",
+        "biaya produksi"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/rata-rata-umk-naik-6-hingga-10-pengusaha-khawatir-investasi-kabur",
+      "_scraped_at": "2026-11-30T10:05:39.859Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Sudah Ditetapkan KDM, Ini Daftar UMK 2027 Jabar, Kota Bekasi Paling Tinggi - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/sudah-ditetapkan-kdm-ini-daftar-umk-2027-jabar-kota-bekasi-paling-tinggi",
+      "outlet": "Kontan",
+      "ringkasan": "UMK 2027 Jabar ditetapkan, Kota Bekasi tertinggi. Penetapan ini berdasarkan KDM dan pertumbuhan ekonomi daerah.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja di Bekasi, tetapi dapat memengaruhi daya saing industri lokal.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Jabar",
+        "Bekasi"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/sudah-ditetapkan-kdm-ini-daftar-umk-2027-jabar-kota-bekasi-paling-tinggi",
+      "_scraped_at": "2026-11-30T10:05:39.859Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Daftar UMP 2027 Di 33 Provinsi & Kenaikan-Perbandingan dengan 2026, 2025 - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/daftar-ump-2027-di-33-provinsi-kenaikan-perbandingan-dengan-2026-2025",
+      "outlet": "Kontan",
+      "ringkasan": "Daftar UMP 2027 di 33 provinsi menunjukkan kenaikan dibandingkan 2026 dan 2025. Jakarta memiliki UMP tertinggi.",
+      "dampak_tenaga_kerja": "Meningkatkan daya beli pekerja di seluruh provinsi, tetapi dapat memengaruhi investasi di daerah dengan UMP tinggi.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "33 provinsi",
+        "Jakarta"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/daftar-ump-2027-di-33-provinsi-kenaikan-perbandingan-dengan-2026-2025",
+      "_scraped_at": "2026-11-30T10:05:39.859Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kebakaran Pabrik Permen di Cikande, Ombudsman Desak Hak Pekerja dan Audit K3 - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/kebakaran-pabrik-permen-di-cikande-ombudsman-desak-hak-pekerja-dan-audit-k3",
+      "outlet": "Kontan",
+      "ringkasan": "Kebakaran pabrik permen di Cikande, Ombudsman desak audit K3 dan perlindungan hak pekerja. Insiden ini mengungkap kekurangan dalam keselamatan kerja.",
+      "dampak_tenaga_kerja": "Meningkatkan kesadaran akan pentingnya K3 dan perlindungan pekerja, terutama di sektor industri.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Industri"
+      ],
+      "kata_kunci": [
+        "kebakaran",
+        "K3",
+        "hak pekerja"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/kebakaran-pabrik-permen-di-cikande-ombudsman-desak-hak-pekerja-dan-audit-k3",
+      "_scraped_at": "2026-11-30T10:05:39.859Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMP 2027 Tertinggi Di Jakarta, Terendah Jabar, Ini Hukuman Jika Gaji Di Bawah UMP - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/ump-2027-tertinggi-di-jakarta-terendah-jabar-ini-hukuman-jika-gaji-di-bawah-ump",
+      "outlet": "Kontan",
+      "ringkasan": "UMP 2027 tertinggi di Jakarta, terendah di Jabar. Ada hukuman bagi perusahaan yang membayar di bawah UMP.",
+      "dampak_tenaga_kerja": "Mendorong kepatuhan perusahaan dalam membayar upah layak, tetapi dapat memengaruhi biaya operasional UMKM.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "Jakarta",
+        "Jabar"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/ump-2027-tertinggi-di-jakarta-terendah-jabar-ini-hukuman-jika-gaji-di-bawah-ump",
+      "_scraped_at": "2026-11-30T10:05:39.859Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "RAPP Buka Suara soal Pencabutan Izin Konsesi Hutan di Riau, 41.000 Pekerja Terancam Terdampak? - Kontan TV",
+      "link": "https://tv.kontan.co.id/video/dMOmQSJwJas",
+      "outlet": "Kontan",
+      "ringkasan": "Pencabutan izin konsesi hutan RAPP di Riau ancam 41.000 pekerja. Perusahaan buka suara terkait dampak kebijakan ini.",
+      "dampak_tenaga_kerja": "Potensi PHK massal jika izin tidak dikembalikan, memengaruhi mata pencaharian ribuan pekerja dan keluarga.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "41.000 pekerja terdampak"
+      ],
+      "sektor_terdampak": [
+        "Kehutanan"
+      ],
+      "kata_kunci": [
+        "RAPP",
+        "konsesi hutan",
+        "PHK"
+      ],
+      "_source_url": "https://tv.kontan.co.id/video/dMOmQSJwJas",
+      "_scraped_at": "2026-11-30T10:05:39.860Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMP Sudah, Besok (25/11) UMK 2027 Wajib Ditetapkan, Ini Cara Penghitungannya - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/ump-sudah-besok-2511-umk-2027-wajib-ditetapkan-ini-cara-penghitungannya",
+      "outlet": "Kontan",
+      "ringkasan": "Artikel ini membahas tentang penetapan UMK 2027 yang wajib ditetapkan pada 25 November 2026, beserta cara penghitungannya.",
+      "dampak_tenaga_kerja": "Penetapan UMK memengaruhi upah pekerja di berbagai daerah, berpotensi meningkatkan daya beli namun juga dapat membebani pengusaha.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "25 November 2027"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "penetapan upah",
+        "2027"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/ump-sudah-besok-2511-umk-2027-wajib-ditetapkan-ini-cara-penghitungannya",
+      "_scraped_at": "2026-11-30T10:06:45.433Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Bayar Gaji di Bawah UMR, Perusahaan Terancam Denda Rp2 Miliar! - Kontan TV",
+      "link": "https://tv.kontan.co.id/video/RMLozV6XdAU",
+      "outlet": "Kontan",
+      "ringkasan": "Perusahaan yang membayar gaji di bawah UMR terancam denda hingga Rp2 miliar.",
+      "dampak_tenaga_kerja": "Mendorong perusahaan mematuhi standar upah minimum, melindungi hak pekerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp2 miliar"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMR",
+        "denda",
+        "hak pekerja"
+      ],
+      "_source_url": "https://tv.kontan.co.id/video/RMLozV6XdAU",
+      "_scraped_at": "2026-11-30T10:06:45.433Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Bali Melesat 42%, Jawa Barat 29%: Peta Kenaikan UMP 2027 dan Keluhan Pengusaha - Kontan TV",
+      "link": "https://tv.kontan.co.id/video/7_kYL9ls0gw",
+      "outlet": "Kontan",
+      "ringkasan": "UMP 2027 mengalami kenaikan signifikan di Bali (42%) dan Jawa Barat (29%), dengan keluhan dari pengusaha.",
+      "dampak_tenaga_kerja": "Kenaikan UMP meningkatkan pendapatan pekerja tetapi dapat mengurangi daya saing usaha kecil.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "42%",
+        "29%"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "kenaikan upah",
+        "pengusaha"
+      ],
+      "_source_url": "https://tv.kontan.co.id/video/7_kYL9ls0gw",
+      "_scraped_at": "2026-11-30T10:06:45.433Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pengusaha RI China Sepakati 35 Kerjasama Bisnis Senilai Rp274 triliun, Serap 30 Ribu Lapangan Kerja - Kontan TV",
+      "link": "https://tv.kontan.co.id/video/3l8rm2PTbUU",
+      "outlet": "Kontan",
+      "ringkasan": "Pengusaha Indonesia dan China sepakati 35 kerjasama bisnis senilai Rp274 triliun, menyerap 30 ribu lapangan kerja.",
+      "dampak_tenaga_kerja": "Menciptakan lapangan kerja baru dan meningkatkan investasi asing di Indonesia.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp274 triliun",
+        "30 ribu"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "kerjasama bisnis",
+        "lapangan kerja",
+        "investasi"
+      ],
+      "_source_url": "https://tv.kontan.co.id/video/3l8rm2PTbUU",
+      "_scraped_at": "2026-11-30T10:06:45.434Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BI Pangkas GWM, Bank Didorong Kucurkan Kredit ke Sektor Padat Karya - kontan.co.id",
+      "link": "https://keuangan.kontan.co.id/news/bi-pangkas-gwm-bank-didorong-kucurkan-kredit-ke-sektor-padat-karya",
+      "outlet": "Kontan",
+      "ringkasan": "Bank Indonesia memangkas GWM untuk mendorong bank menyalurkan kredit ke sektor padat karya.",
+      "dampak_tenaga_kerja": "Meningkatkan akses kredit untuk sektor yang menyerap banyak tenaga kerja, berpotensi mengurangi pengangguran.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Keuangan & Asuransi",
+        "Padat Karya"
+      ],
+      "kata_kunci": [
+        "GWM",
+        "kredit",
+        "padat karya"
+      ],
+      "_source_url": "https://keuangan.kontan.co.id/news/bi-pangkas-gwm-bank-didorong-kucurkan-kredit-ke-sektor-padat-karya",
+      "_scraped_at": "2026-11-30T10:06:45.434Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Bali 2027 Lengkap, Badung Tertinggi Capai Rp4,9 Juta per Bulan - KONTAN",
+      "link": "https://regional.kontan.co.id/news/umk-bali-2027-lengkap-badung-tertinggi-capai-rp49-juta-per-bulan",
+      "outlet": "Kontan",
+      "ringkasan": "UMK Bali 2027 tertinggi di Badung mencapai Rp4,9 juta per bulan.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja di Bali, terutama di Badung.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp4,9 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Bali",
+        "Badung"
+      ],
+      "_source_url": "https://regional.kontan.co.id/news/umk-bali-2027-lengkap-badung-tertinggi-capai-rp49-juta-per-bulan",
+      "_scraped_at": "2026-11-30T10:06:45.434Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "PMI Manufaktur China Masih Kontraksi pada November, Permintaan Domestik Lemah - kontan.co.id",
+      "link": "https://internasional.kontan.co.id/news/pmi-manufaktur-china-masih-kontraksi-pada-november-permintaan-domestik-lemah",
+      "outlet": "Kontan",
+      "ringkasan": "PMI Manufaktur China masih mengalami kontraksi pada November akibat permintaan domestik yang lemah.",
+      "dampak_tenaga_kerja": "Dapat memengaruhi ekspor Indonesia ke China dan sektor manufaktur terkait.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Industri Manufaktur"
+      ],
+      "kata_kunci": [
+        "PMI",
+        "manufaktur",
+        "kontraksi"
+      ],
+      "_source_url": "https://internasional.kontan.co.id/news/pmi-manufaktur-china-masih-kontraksi-pada-november-permintaan-domestik-lemah",
+      "_scraped_at": "2026-11-30T10:06:45.435Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Kalimantan 2027 Ada yang Tembus Rp4,6 Juta, Cek Juga UMSP & UMSK - KONTAN",
+      "link": "https://regional.kontan.co.id/news/umk-kalimantan-2027-ada-yang-tembus-rp46-juta-cek-juga-umsp-umsk",
+      "outlet": "Kontan",
+      "ringkasan": "UMK Kalimantan 2027 mencapai Rp4,6 juta, dengan informasi tambahan tentang UMSP dan UMSK.",
+      "dampak_tenaga_kerja": "Meningkatkan upah minimum di Kalimantan, berdampak pada kesejahteraan pekerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp4,6 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Kalimantan",
+        "UMSP"
+      ],
+      "_source_url": "https://regional.kontan.co.id/news/umk-kalimantan-2027-ada-yang-tembus-rp46-juta-cek-juga-umsp-umsk",
+      "_scraped_at": "2026-11-30T10:06:45.435Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMP Nusa Tenggara 2027 Naik, NTB Tembus Rp2,9 Juta per Bulan - KONTAN",
+      "link": "https://regional.kontan.co.id/news/ump-nusa-tenggara-2027-naik-ntb-tembus-rp29-juta-per-bulan",
+      "outlet": "Kontan",
+      "ringkasan": "UMP Nusa Tenggara 2027 naik, dengan NTB mencapai Rp2,9 juta per bulan.",
+      "dampak_tenaga_kerja": "Meningkatkan pendapatan pekerja di Nusa Tenggara, terutama NTB.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp2,9 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "Nusa Tenggara",
+        "NTB"
+      ],
+      "_source_url": "https://regional.kontan.co.id/news/ump-nusa-tenggara-2027-naik-ntb-tembus-rp29-juta-per-bulan",
+      "_scraped_at": "2026-11-30T10:06:45.435Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Update Jadwal Pencairan BSU 2026 Kemnaker, Cek Verifikasi Penerima, Link & Status - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261130/243/2025376/update-jadwal-pencairan-bsu-2026-kemnaker-cek-verifikasi-penerima-link-status",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Update jadwal pencairan BSU 2026 dari Kemnaker, termasuk verifikasi penerima dan status.",
+      "dampak_tenaga_kerja": "Meningkatkan transparansi dan efisiensi dalam penyaluran bantuan sosial untuk pekerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "pencairan",
+        "Kemnaker"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261130/243/2025376/update-jadwal-pencairan-bsu-2026-kemnaker-cek-verifikasi-penerima-link-status",
+      "_scraped_at": "2026-11-30T10:06:45.435Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Sektor Penerbangan Kekurangan SDM, IAA Pacu Cetak Tenaga Kerja Aviasi - Bisnis.com - Ekonomi",
+      "link": "https://ekonomi.bisnis.com/read/20261130/98/2025449/sektor-penerbangan-kekurangan-sdm-iaa-pacu-cetak-tenaga-kerja-aviasi",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Sektor penerbangan Indonesia mengalami kekurangan SDM, mendorong IAA untuk mempercepat pelatihan tenaga kerja aviasi.",
+      "dampak_tenaga_kerja": "Program ini diharapkan dapat memenuhi kebutuhan tenaga kerja di sektor aviasi dan mengurangi kesenjangan keterampilan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Transportasi & Penyimpanan"
+      ],
+      "kata_kunci": [
+        "kekurangan SDM",
+        "pelatihan aviasi",
+        "sektor penerbangan"
+      ],
+      "_source_url": "https://ekonomi.bisnis.com/read/20261130/98/2025449/sektor-penerbangan-kekurangan-sdm-iaa-pacu-cetak-tenaga-kerja-aviasi",
+      "_scraped_at": "2026-11-30T10:08:22.208Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pro Kontra UMK Jatim 2027: Pertimbangkan Standar Hidup Layak Buruh atau Daya Tahan Industri? - Bisnis.com - Surabaya",
+      "link": "https://surabaya.bisnis.com/read/20261128/531/2025145/pro-kontra-umk-jatim-2027-pertimbangkan-standar-hidup-layak-buruh-atau-daya-tahan-industri",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Debat mengenai UMK Jatim 2027 memicu pro dan kontra antara kebutuhan standar hidup layak buruh dan daya tahan industri.",
+      "dampak_tenaga_kerja": "Keputusan UMK memengaruhi daya beli buruh dan kelangsungan bisnis, terutama di sektor industri.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Industri"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "standar hidup",
+        "daya tahan industri"
+      ],
+      "_source_url": "https://surabaya.bisnis.com/read/20261128/531/2025145/pro-kontra-umk-jatim-2027-pertimbangkan-standar-hidup-layak-buruh-atau-daya-tahan-industri",
+      "_scraped_at": "2026-11-30T10:08:22.208Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Benarkah BSU 2026 Rp900.000 Baru Cair Akhir 2027? Ini Penjelasan Kemnaker - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261128/243/2025178/benarkah-bsu-2026-rp900000-baru-cair-akhir-2027-ini-penjelasan-kemnaker",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Kemnaker menjelaskan kemungkinan pencairan BSU 2026 sebesar Rp900.000 baru akhir 2027.",
+      "dampak_tenaga_kerja": "Penundaan pencairan BSU dapat memengaruhi kesejahteraan pekerja yang bergantung pada bantuan ini.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp900.000"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "pencairan",
+        "kesejahteraan pekerja"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261128/243/2025178/benarkah-bsu-2026-rp900000-baru-cair-akhir-2027-ini-penjelasan-kemnaker",
+      "_scraped_at": "2026-11-30T10:08:22.208Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kemnaker Gandeng Polri Beri Pelatihan 5.100 Orang, Tekan Pengangguran - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261128/15/2025132/kemnaker-gandeng-polri-beri-pelatihan-5100-orang-tekan-pengangguran",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Kemnaker bekerja sama dengan Polri untuk melatih 5.100 orang guna menekan angka pengangguran.",
+      "dampak_tenaga_kerja": "Pelatihan ini diharapkan meningkatkan keterampilan dan kesempatan kerja, mengurangi pengangguran.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "5.100 orang"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pelatihan",
+        "pengangguran",
+        "kerja sama Kemnaker-Polri"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261128/15/2025132/kemnaker-gandeng-polri-beri-pelatihan-5100-orang-tekan-pengangguran",
+      "_scraped_at": "2026-11-30T10:08:22.209Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Mayoritas UMK Jatim di Bawah KHL, Buruh Siapkan Gugatan - Bisnis Indonesia e-Paper",
+      "link": "https://epaper.bisnis.com/articles/read/20261127/436/2024831/mayoritas-umk-jatim-di-bawah-khl-buruh-siapkan-gugatan",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Mayoritas UMK di Jatim berada di bawah KHL, mendorong buruh untuk menyiapkan gugatan.",
+      "dampak_tenaga_kerja": "Gugatan ini dapat memengaruhi kebijakan upah dan kesejahteraan buruh di Jatim.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "KHL",
+        "gugatan buruh"
+      ],
+      "_source_url": "https://epaper.bisnis.com/articles/read/20261127/436/2024831/mayoritas-umk-jatim-di-bawah-khl-buruh-siapkan-gugatan",
+      "_scraped_at": "2026-11-30T10:08:22.209Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Selisih UMK 2027 Bekasi dan Daerah Terendah Tembus Rp3 Jutaan - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261128/15/2024964/selisih-umk-2027-bekasi-dan-daerah-terendah-tembus-rp3-jutaan",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Selisih UMK 2027 antara Bekasi dan daerah terendah mencapai Rp3 jutaan.",
+      "dampak_tenaga_kerja": "Disparitas upah dapat memengaruhi mobilitas tenaga kerja dan daya saing daerah.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp3 jutaan"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "disparitas upah",
+        "daya saing"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261128/15/2024964/selisih-umk-2027-bekasi-dan-daerah-terendah-tembus-rp3-jutaan",
+      "_scraped_at": "2026-11-30T10:08:22.209Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pengangguran Lulusan SMK Tembus 8,2%, Bisnis Bengkel Motor jadi Alternatif Usaha - Bisnis.com - Otomotif",
+      "link": "https://otomotif.bisnis.com/read/20261127/273/2025101/pengangguran-lulusan-smk-tembus-82-bisnis-bengkel-motor-jadi-alternatif-usaha",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Pengangguran lulusan SMK mencapai 8,2%, mendorong bisnis bengkel motor sebagai alternatif usaha.",
+      "dampak_tenaga_kerja": "Alternatif usaha ini dapat menyerap tenaga kerja SMK dan mengurangi pengangguran.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "8,2%"
+      ],
+      "sektor_terdampak": [
+        "Industri"
+      ],
+      "kata_kunci": [
+        "pengangguran",
+        "lulusan SMK",
+        "bengkel motor"
+      ],
+      "_source_url": "https://otomotif.bisnis.com/read/20261127/273/2025101/pengangguran-lulusan-smk-tembus-82-bisnis-bengkel-motor-jadi-alternatif-usaha",
+      "_scraped_at": "2026-11-30T10:08:22.210Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Kaltim 2027 Naik di Seluruh Daerah, Balikpapan Lompat Hampir 12% - Bisnis.com",
+      "link": "https://kalimantan.bisnis.com/read/20261130/408/2025433/umk-kaltim-2027-naik-di-seluruh-daerah-balikpapan-lompat-hampir-12",
+      "outlet": "Bisnis.com",
+      "ringkasan": "UMK Kaltim 2027 naik di seluruh daerah, dengan Balikpapan mengalami kenaikan hampir 12%.",
+      "dampak_tenaga_kerja": "Kenaikan UMK dapat meningkatkan kesejahteraan buruh tetapi juga memengaruhi biaya operasional perusahaan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "12%"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "kenaikan upah",
+        "Kaltim"
+      ],
+      "_source_url": "https://kalimantan.bisnis.com/read/20261130/408/2025433/umk-kaltim-2027-naik-di-seluruh-daerah-balikpapan-lompat-hampir-12",
+      "_scraped_at": "2026-11-30T10:08:22.210Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pengusaha di Bali Restrukturisasi dan Efisiensi Respons Kenaikan UMP - Bisnis.com",
+      "link": "https://bali.bisnis.com/read/20261129/538/2025227/pengusaha-di-bali-restrukturisasi-dan-efisiensi-respons-kenaikan-ump",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Pengusaha di Bali merespons kenaikan UMP dengan restrukturisasi dan efisiensi.",
+      "dampak_tenaga_kerja": "Restrukturisasi dapat memengaruhi jumlah tenaga kerja dan produktivitas di Bali.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "restrukturisasi",
+        "efisiensi"
+      ],
+      "_source_url": "https://bali.bisnis.com/read/20261129/538/2025227/pengusaha-di-bali-restrukturisasi-dan-efisiensi-respons-kenaikan-ump",
+      "_scraped_at": "2026-11-30T10:08:22.210Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Sektor Pertanian Dominasi Pekerja Sumsel - Bisnis Indonesia e-Paper",
+      "link": "https://epaper.bisnis.com/articles/read/20261126/436/2024505/sektor-pertanian-dominasi-pekerja-sumsel",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Sektor pertanian mendominasi pekerja di Sumsel.",
+      "dampak_tenaga_kerja": "Dominasi sektor pertanian menunjukkan ketergantungan ekonomi daerah pada sektor ini.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Pertanian"
+      ],
+      "kata_kunci": [
+        "sektor pertanian",
+        "pekerja Sumsel",
+        "dominasi"
+      ],
+      "_source_url": "https://epaper.bisnis.com/articles/read/20261126/436/2024505/sektor-pertanian-dominasi-pekerja-sumsel",
+      "_scraped_at": "2026-11-30T10:08:22.210Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Upah Buruh di Kawasan Rebana Jomplang - Bisnis Indonesia e-Paper",
+      "link": "https://epaper.bisnis.com/articles/read/20261126/436/2024503/upah-buruh-di-kawasan-rebana-jomplang",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Artikel membahas upah buruh di Kawasan Rebana Jomplang, namun detail spesifik tentang besaran upah atau perbandingannya dengan standar belum diungkapkan.",
+      "dampak_tenaga_kerja": "Dampak terhadap tenaga kerja belum dapat ditentukan karena kurangnya informasi detail tentang upah dan sektor yang terlibat.",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [],
+      "kata_kunci": [
+        "upah buruh",
+        "Kawasan Rebana Jomplang"
+      ],
+      "_source_url": "https://epaper.bisnis.com/articles/read/20261126/436/2024503/upah-buruh-di-kawasan-rebana-jomplang",
+      "_scraped_at": "2026-11-30T10:10:41.335Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Datang ke Batam, Kapolri Dorong Pemberantasan Narkoba dan Penyerapan Tenaga Kerja - Bisnis.com - Semarang",
+      "link": "https://sumatra.bisnis.com/read/20261127/533/2024957/datang-ke-batam-kapolri-dorong-pemberantasan-narkoba-dan-penyerapan-tenaga-kerja",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Kapolri mengunjungi Batam untuk mendorong pemberantasan narkoba dan meningkatkan penyerapan tenaga kerja di wilayah tersebut.",
+      "dampak_tenaga_kerja": "Upaya ini diharapkan dapat meningkatkan kesempatan kerja dan mengurangi pengangguran di Batam.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pemberantasan narkoba",
+        "penyerapan tenaga kerja",
+        "Batam"
+      ],
+      "_source_url": "https://sumatra.bisnis.com/read/20261127/533/2024957/datang-ke-batam-kapolri-dorong-pemberantasan-narkoba-dan-penyerapan-tenaga-kerja",
+      "_scraped_at": "2026-11-30T10:10:41.335Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMSK Jabar 2027 Resmi Ditetapkan, Ini Daerah dengan Upah Tertinggi - Bisnis.com",
+      "link": "https://bandung.bisnis.com/read/20261129/549/2025245/umsk-jabar-2027-resmi-ditetapkan-ini-daerah-dengan-upah-tertinggi",
+      "outlet": "Bisnis.com",
+      "ringkasan": "UMSK (Upah Minimum Sektoral Kabupaten/Kota) Jawa Barat untuk tahun 2027 telah ditetapkan, dengan beberapa daerah memiliki upah tertinggi.",
+      "dampak_tenaga_kerja": "Penetapan UMSK dapat meningkatkan kesejahteraan pekerja di Jabar, namun dampaknya tergantung pada kemampuan perusahaan untuk menyesuaikan biaya tenaga kerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMSK Jabar 2027",
+        "upah tertinggi"
+      ],
+      "_source_url": "https://bandung.bisnis.com/read/20261129/549/2025245/umsk-jabar-2027-resmi-ditetapkan-ini-daerah-dengan-upah-tertinggi",
+      "_scraped_at": "2026-11-30T10:10:41.335Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Buruh Jatim Kecewa Atas UMK 2027, Sebut Banyak Daerah Masih di Bawah KHL Rp3,7 Juta - Bisnis.com - Surabaya",
+      "link": "https://surabaya.bisnis.com/read/20261126/532/2024657/buruh-jatim-kecewa-atas-umk-2027-sebut-banyak-daerah-masih-di-bawah-khl-rp37-juta",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Buruh di Jawa Timur kecewa dengan UMK (Upah Minimum Kabupaten/Kota) 2027 karena banyak daerah masih di bawah KHL (Kebutuhan Hidup Layak) Rp3,7 juta.",
+      "dampak_tenaga_kerja": "Kecewa buruh dapat memicu tuntutan kenaikan upah dan potensi konflik industrial, namun juga mencerminkan tekanan ekonomi pada pekerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp3,7 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK 2027",
+        "KHL",
+        "buruh Jatim"
+      ],
+      "_source_url": "https://surabaya.bisnis.com/read/20261126/532/2024657/buruh-jatim-kecewa-atas-umk-2027-sebut-banyak-daerah-masih-di-bawah-khl-rp37-juta",
+      "_scraped_at": "2026-11-30T10:10:41.336Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Gubernur BI Destry Soroti Hilirisasi SDA, Kunci Ekonomi dan Sumber Lapangan Kerja - Bisnis.com",
+      "link": "https://finansial.bisnis.com/read/20261127/11/2025070/gubernur-bi-destry-soroti-hilirisasi-sda-kunci-ekonomi-dan-sumber-lapangan-kerja",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Gubernur BI Destry menekankan pentingnya hilirisasi SDA (Sumber Daya Alam) sebagai kunci pertumbuhan ekonomi dan penciptaan lapangan kerja.",
+      "dampak_tenaga_kerja": "Hilirisasi SDA dapat membuka lapangan kerja baru di sektor pertambangan dan penggalian serta industri terkait.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pertambangan & Penggalian"
+      ],
+      "kata_kunci": [
+        "hilirisasi SDA",
+        "penciptaan lapangan kerja"
+      ],
+      "_source_url": "https://finansial.bisnis.com/read/20261127/11/2025070/gubernur-bi-destry-soroti-hilirisasi-sda-kunci-ekonomi-dan-sumber-lapangan-kerja",
+      "_scraped_at": "2026-11-30T10:10:41.336Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Perbandingan UMK Jatim 2027, 30 Daerah Masih di Bawah Standar KHL - Bisnis.com - Surabaya",
+      "link": "https://surabaya.bisnis.com/read/20261126/531/2024702/perbandingan-umk-jatim-2027-30-daerah-masih-di-bawah-standar-khl",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Perbandingan UMK Jatim 2027 menunjukkan 30 daerah masih di bawah standar KHL, mencerminkan kesenjangan upah di wilayah tersebut.",
+      "dampak_tenaga_kerja": "Kesenjangan upah dapat memperburuk kesejahteraan pekerja dan meningkatkan ketimpangan ekonomi di Jatim.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "30 daerah"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK Jatim 2027",
+        "KHL",
+        "kesenjangan upah"
+      ],
+      "_source_url": "https://surabaya.bisnis.com/read/20261126/531/2024702/perbandingan-umk-jatim-2027-30-daerah-masih-di-bawah-standar-khl",
+      "_scraped_at": "2026-11-30T10:10:41.336Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Update BSU Rp900.000 Kemnaker per 25 November 2026, Sampai Tahap Apa? - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261126/243/2024741/update-bsu-rp900000-kemnaker-per-25-november-2026-sampai-tahap-apa",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Artikel membahas update BSU (Bantuan Sosial UMKM) Rp900.000 dari Kemnaker per 25 November 2026, namun tahapannya belum jelas.",
+      "dampak_tenaga_kerja": "BSU dapat membantu UMKM dan pekerja informal, namun dampaknya tergantung pada efektivitas distribusi dan jumlah penerima.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp900.000"
+      ],
+      "sektor_terdampak": [
+        "UMKM"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "Kemnaker",
+        "UMKM"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261126/243/2024741/update-bsu-rp900000-kemnaker-per-25-november-2026-sampai-tahap-apa",
+      "_scraped_at": "2026-11-30T10:10:41.336Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Raksasa Teknologi SAP Berencana PHK 10.000 Karyawan Imbas Percepatan AI - Bisnis Tekno",
+      "link": "https://teknologi.bisnis.com/read/20261130/84/2025440/raksasa-teknologi-sap-berencana-phk-10000-karyawan-imbas-percepatan-ai",
+      "outlet": "Bisnis.com",
+      "ringkasan": "SAP, raksasa teknologi, berencana PHK 10.000 karyawan akibat percepatan adopsi AI dalam operasinya.",
+      "dampak_tenaga_kerja": "PHK大规模 dapat meningkatkan pengangguran di sektor teknologi dan IT, serta memicu kekhawatiran akan dampak AI pada lapangan kerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "10.000 karyawan"
+      ],
+      "sektor_terdampak": [
+        "Telekomunikasi & IT"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "AI",
+        "SAP"
+      ],
+      "_source_url": "https://teknologi.bisnis.com/read/20261130/84/2025440/raksasa-teknologi-sap-berencana-phk-10000-karyawan-imbas-percepatan-ai",
+      "_scraped_at": "2026-11-30T10:10:41.336Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Daftar Lengkap Upah Minimum Kab/Kota Jatim 2027, Trenggalek Terendah - Bisnis.com - Surabaya",
+      "link": "https://surabaya.bisnis.com/read/20261125/532/2024485/daftar-lengkap-upah-minimum-kabkota-jatim-2027-trenggalek-terendah",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Daftar upah minimum kab/kota di Jatim 2027 dirilis, dengan Trenggalek memiliki upah terendah.",
+      "dampak_tenaga_kerja": "Upah terendah di Trenggalek dapat mencerminkan tantangan ekonomi di daerah tersebut dan perlu intervensi kebijakan untuk meningkatkan kesejahteraan pekerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "upah minimum Jatim 2027",
+        "Trenggalek"
+      ],
+      "_source_url": "https://surabaya.bisnis.com/read/20261125/532/2024485/daftar-lengkap-upah-minimum-kabkota-jatim-2027-trenggalek-terendah",
+      "_scraped_at": "2026-11-30T10:10:41.336Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kemnaker dan BPJS-TK Serahkan Santunan Rp396,5 Juta untuk Korban Kebakaran Cikande - Bisnis.com",
+      "link": "https://finansial.bisnis.com/read/20261129/215/2025243/kemnaker-dan-bpjs-tk-serahkan-santunan-rp3965-juta-untuk-korban-kebakaran-cikande",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Kemnaker dan BPJS-TK menyerahkan santunan Rp396,5 juta untuk korban kebakaran Cikande sebagai bentuk dukungan sosial.",
+      "dampak_tenaga_kerja": "Santunan ini membantu meringankan beban korban dan keluarga, namun dampaknya terbatas pada kasus spesifik.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Rp396,5 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "santunan",
+        "korban kebakaran",
+        "Cikande"
+      ],
+      "_source_url": "https://finansial.bisnis.com/read/20261129/215/2025243/kemnaker-dan-bpjs-tk-serahkan-santunan-rp3965-juta-untuk-korban-kebakaran-cikande",
+      "_scraped_at": "2026-11-30T10:10:41.337Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Atur Keuangan Pasca-PHK - Bisnis Indonesia e-Paper",
+      "link": "https://epaper.bisnis.com/articles/read/20261125/445/2024150/atur-keuangan-pasca-phk",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Artikel ini memberikan tips pengelolaan keuangan bagi pekerja yang baru di-PHK, termasuk strategi penghematan dan investasi.",
+      "dampak_tenaga_kerja": "Membantu pekerja yang di-PHK mengelola keuangan dengan lebih baik, mengurangi risiko kesulitan finansial.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Keuangan & Asuransi"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "keuangan",
+        "investasi"
+      ],
+      "_source_url": "https://epaper.bisnis.com/articles/read/20261125/445/2024150/atur-keuangan-pasca-phk",
+      "_scraped_at": "2026-11-30T10:13:16.099Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMP Kaltim 2027 Disepakati, Upah Sektor Tambang Tertinggi Rp4,29 Juta - Bisnis.com",
+      "link": "https://kalimantan.bisnis.com/read/20261125/408/2024329/ump-kaltim-2027-disepakati-upah-sektor-tambang-tertinggi-rp429-juta",
+      "outlet": "Bisnis.com",
+      "ringkasan": "UMP Kaltim 2027 disepakati dengan upah tertinggi di sektor tambang sebesar Rp4,29 juta.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja di sektor tambang, tetapi mungkin meningkatkan biaya operasional perusahaan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp4,29 juta"
+      ],
+      "sektor_terdampak": [
+        "Pertambangan & Penggalian"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "upah",
+        "tambang"
+      ],
+      "_source_url": "https://kalimantan.bisnis.com/read/20261125/408/2024329/ump-kaltim-2027-disepakati-upah-sektor-tambang-tertinggi-rp429-juta",
+      "_scraped_at": "2026-11-30T10:13:16.099Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Wacana KPR Subsidi Kelas Menengah, Sasar Pekerja Bergaji Rp20 Juta - Bisnis.com - Ekonomi",
+      "link": "https://ekonomi.bisnis.com/read/20261126/47/2024613/wacana-kpr-subsidi-kelas-menengah-sasar-pekerja-bergaji-rp20-juta",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Ada wacana KPR subsidi untuk kelas menengah dengan gaji Rp20 juta per bulan.",
+      "dampak_tenaga_kerja": "Memfasilitasi pekerja kelas menengah untuk memiliki rumah, meningkatkan daya beli dan stabilitas finansial.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp20 juta"
+      ],
+      "sektor_terdampak": [
+        "Real Estat"
+      ],
+      "kata_kunci": [
+        "KPR",
+        "subsidi",
+        "kelas menengah"
+      ],
+      "_source_url": "https://ekonomi.bisnis.com/read/20261126/47/2024613/wacana-kpr-subsidi-kelas-menengah-sasar-pekerja-bergaji-rp20-juta",
+      "_scraped_at": "2026-11-30T10:13:16.099Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pemerintah Godok Skema KPR Subsidi Pekerja Gaji Tanggung, Berlaku 2027 - Bisnis.com - Ekonomi",
+      "link": "https://ekonomi.bisnis.com/read/20261126/47/2024811/pemerintah-godok-skema-kpr-subsidi-pekerja-gaji-tanggung-berlaku-2027",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Pemerintah sedang menyiapkan skema KPR subsidi untuk pekerja dengan gaji tanggung, berlaku mulai 2027.",
+      "dampak_tenaga_kerja": "Membantu pekerja berpenghasilan menengah bawah memiliki rumah, meningkatkan kesejahteraan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "2027"
+      ],
+      "sektor_terdampak": [
+        "Real Estat"
+      ],
+      "kata_kunci": [
+        "KPR",
+        "subsidi",
+        "gaji tanggung"
+      ],
+      "_source_url": "https://ekonomi.bisnis.com/read/20261126/47/2024811/pemerintah-godok-skema-kpr-subsidi-pekerja-gaji-tanggung-berlaku-2027",
+      "_scraped_at": "2026-11-30T10:13:16.099Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Bekasi vs. Karawang: Mana Punya UMK Lebih Tinggi di 2026? - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261126/15/2024673/bekasi-vs-karawang-mana-punya-umk-lebih-tinggi-di-2026",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Perbandingan UMK antara Bekasi dan Karawang pada tahun 2026.",
+      "dampak_tenaga_kerja": "Mempengaruhi daya tarik investasi dan kesejahteraan pekerja di kedua daerah.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Bekasi",
+        "Karawang"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261126/15/2024673/bekasi-vs-karawang-mana-punya-umk-lebih-tinggi-di-2026",
+      "_scraped_at": "2026-11-30T10:13:16.100Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Industri Padat Karya Diuntungkan IEU-CEPA, Ekonom Ingatkan Risiko Pekerjaan Berkualitas Rendah - Bisnis.com - Ekonomi",
+      "link": "https://ekonomi.bisnis.com/read/20261125/9/2024376/industri-padat-karya-diuntungkan-ieu-cepa-ekonom-ingatkan-risiko-pekerjaan-berkualitas-rendah",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Industri padat karya diuntungkan oleh IEU-CEPA, tetapi ekonom mengingatkan risiko pekerjaan berkualitas rendah.",
+      "dampak_tenaga_kerja": "Meningkatkan kesempatan kerja tetapi mungkin dengan kualitas rendah, perlu peningkatan keterampilan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Industri"
+      ],
+      "kata_kunci": [
+        "IEU-CEPA",
+        "industri padat karya",
+        "pekerjaan berkualitas rendah"
+      ],
+      "_source_url": "https://ekonomi.bisnis.com/read/20261125/9/2024376/industri-padat-karya-diuntungkan-ieu-cepa-ekonom-ingatkan-risiko-pekerjaan-berkualitas-rendah",
+      "_scraped_at": "2026-11-30T10:13:16.101Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kementerian PU Sertifikasi 41.824 Tenaga Kerja Konstruksi - Bisnis.com - Foto",
+      "link": "https://foto.bisnis.com/view/20261124/2023930/kementerian-pu-sertifikasi-41824-tenaga-kerja-konstruksi",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Kementerian PU telah mensertifikasi 41.824 tenaga kerja konstruksi.",
+      "dampak_tenaga_kerja": "Meningkatkan kualitas dan kompetensi tenaga kerja konstruksi, mendukung proyek infrastruktur.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "41.824"
+      ],
+      "sektor_terdampak": [
+        "Konstruksi",
+        "Administrasi Pemerintahan"
+      ],
+      "kata_kunci": [
+        "sertifikasi",
+        "tenaga kerja konstruksi"
+      ],
+      "_source_url": "https://foto.bisnis.com/view/20261124/2023930/kementerian-pu-sertifikasi-41824-tenaga-kerja-konstruksi",
+      "_scraped_at": "2026-11-30T10:13:16.101Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Festival Musikal Indonesia 2026 Libatkan 14 Komunitas dan 950 Pekerja Seni - Bisnis Style",
+      "link": "https://lifestyle.bisnis.com/read/20261127/254/2024823/festival-musikal-indonesia-2026-libatkan-14-komunitas-dan-950-pekerja-seni",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Festival Musikal Indonesia 2026 melibatkan 14 komunitas dan 950 pekerja seni.",
+      "dampak_tenaga_kerja": "Menciptakan lapangan kerja sementara bagi pekerja seni dan mendukung industri kreatif.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "950"
+      ],
+      "sektor_terdampak": [
+        "Jasa Lainnya"
+      ],
+      "kata_kunci": [
+        "festival",
+        "pekerja seni",
+        "industri kreatif"
+      ],
+      "_source_url": "https://lifestyle.bisnis.com/read/20261127/254/2024823/festival-musikal-indonesia-2026-libatkan-14-komunitas-dan-950-pekerja-seni",
+      "_scraped_at": "2026-11-30T10:13:16.101Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Jatim 2027, Surabaya Tertinggi Rp5,65 Juta, Terendah Rp2,73 Juta - Bisnis.com - Surabaya",
+      "link": "https://surabaya.bisnis.com/read/20261125/532/2024479/umk-jatim-2027-surabaya-tertinggi-rp565-juta-terendah-rp273-juta",
+      "outlet": "Bisnis.com",
+      "ringkasan": "UMK Jatim 2027 bervariasi, dengan Surabaya tertinggi Rp5,65 juta dan terendah Rp2,73 juta.",
+      "dampak_tenaga_kerja": "Mempengaruhi daya beli dan kesejahteraan pekerja di Jawa Timur, terutama di Surabaya.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp5,65 juta",
+        "Rp2,73 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Jatim",
+        "Surabaya"
+      ],
+      "_source_url": "https://surabaya.bisnis.com/read/20261125/532/2024479/umk-jatim-2027-surabaya-tertinggi-rp565-juta-terendah-rp273-juta",
+      "_scraped_at": "2026-11-30T10:13:16.101Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "12,7 Juta Rokok Ilegal Masuk RI, Mau Diedarkan ke Pekerja China - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261130125102-4-789688/127-juta-rokok-ilegal-masuk-ri-mau-diedarkan-ke-pekerja-china",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "12,7 juta rokok ilegal masuk Indonesia dan akan diedarkan ke pekerja China.",
+      "dampak_tenaga_kerja": "Berisiko terhadap kesehatan pekerja dan dapat mempengaruhi produktivitas, serta merugikan pendapatan negara.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "12,7 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "rokok ilegal",
+        "pekerja China"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261130125102-4-789688/127-juta-rokok-ilegal-masuk-ri-mau-diedarkan-ke-pekerja-china",
+      "_scraped_at": "2026-11-30T10:13:16.101Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "10 Jurusan Kuliah Buat Dapat Gaji Tertinggi, Jarang Jadi Pengangguran - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/lifestyle/20261129101629-33-789437/10-jurusan-kuliah-buat-dapat-gaji-tertinggi-jarang-jadi-pengangguran",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Artikel ini membahas 10 jurusan kuliah yang menawarkan gaji tertinggi dan peluang kerja yang baik, mengurangi risiko pengangguran.",
+      "dampak_tenaga_kerja": "Mendorong mahasiswa untuk memilih jurusan yang relevan dengan kebutuhan pasar kerja, mengurangi kesenjangan antara lulusan dan lapangan kerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pendidikan",
+        "Berbagai Sektor Industri"
+      ],
+      "kata_kunci": [
+        "jurusan kuliah",
+        "gaji tinggi",
+        "pengangguran"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/lifestyle/20261129101629-33-789437/10-jurusan-kuliah-buat-dapat-gaji-tertinggi-jarang-jadi-pengangguran",
+      "_scraped_at": "2026-11-30T10:14:23.068Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Berita Tentang Kontribusi Tenaga Kerja Terkini Dan Terlengkap - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/tag/kontribusi-tenaga-kerja",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Kumpulan berita tentang kontribusi tenaga kerja, mencakup berbagai aspek seperti produktivitas, keterampilan, dan peran dalam ekonomi.",
+      "dampak_tenaga_kerja": "Menyoroti pentingnya tenaga kerja dalam pembangunan ekonomi dan perluasan lapangan kerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Berbagai Sektor Ekonomi"
+      ],
+      "kata_kunci": [
+        "kontribusi tenaga kerja",
+        "produktivitas",
+        "keterampilan"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/tag/kontribusi-tenaga-kerja",
+      "_scraped_at": "2026-11-30T10:14:23.069Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Berita Tentang Standar Upah Pekerja Terkini Dan Terlengkap - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/tag/standar-upah-pekerja",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Berita tentang standar upah pekerja, termasuk pembaruan kebijakan dan dampak terhadap kesejahteraan pekerja.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja dan mengurangi kesenjangan upah, tetapi mungkin mempengaruhi biaya operasional perusahaan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Berbagai Sektor Industri"
+      ],
+      "kata_kunci": [
+        "standar upah",
+        "kesejahteraan pekerja",
+        "kebijakan upah"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/tag/standar-upah-pekerja",
+      "_scraped_at": "2026-11-30T10:14:23.069Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Begini Jomplangnya Upah Buruh di Surabaya Vs Pacitan-Situbondo Cs - CNBC Indonesia",
+      "link": "https://cnbcindonesia.com/news/20261130105837-4-789643/begini-jomplangnya-upah-buruh-di-surabaya-vs-pacitan-situbondo-cs",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Perbandingan upah buruh di Surabaya dengan daerah sekitarnya (Pacitan-Situbondo) menunjukkan disparitas yang signifikan.",
+      "dampak_tenaga_kerja": "Mencerminkan ketimpangan upah antar wilayah, yang dapat memengaruhi mobilitas tenaga kerja dan perkembangan ekonomi daerah.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Industri Manufaktur",
+        "Konstruksi"
+      ],
+      "kata_kunci": [
+        "upah buruh",
+        "disparitas upah",
+        "Surabaya"
+      ],
+      "_source_url": "https://cnbcindonesia.com/news/20261130105837-4-789643/begini-jomplangnya-upah-buruh-di-surabaya-vs-pacitan-situbondo-cs",
+      "_scraped_at": "2026-11-30T10:14:23.069Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Perusahaan Ini PHK 10.000 Karyawan Gara-Gara Program AI - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/market/20261129175133-17-789499/perusahaan-ini-phk-10000-karyawan-gara-gara-program-ai",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Sebuah perusahaan melakukan PHK massal terhadap 10.000 karyawan akibat implementasi program AI.",
+      "dampak_tenaga_kerja": "Meningkatkan pengangguran dan mencerminkan dampak otomatisasi pada lapangan kerja, terutama di sektor teknologi.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "10.000 pekerja di-PHK"
+      ],
+      "sektor_terdampak": [
+        "Telekomunikasi & IT"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "otomatisasi",
+        "AI"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/market/20261129175133-17-789499/perusahaan-ini-phk-10000-karyawan-gara-gara-program-ai",
+      "_scraped_at": "2026-11-30T10:14:23.069Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Berita Tentang Aksi Mogok Mendadak Pekerja Kereta Cepat Terkini Dan Terlengkap - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/tag/aksi-mogok-mendadak-pekerja-kereta-cepat",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Berita tentang aksi mogok mendadak pekerja kereta cepat, termasuk tuntutan dan dampaknya terhadap layanan transportasi.",
+      "dampak_tenaga_kerja": "Mengganggu layanan transportasi dan mencerminkan ketegangan hubungan industrial, tetapi juga mendorong perbaikan kondisi kerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Transportasi & Penyimpanan"
+      ],
+      "kata_kunci": [
+        "aksi mogok",
+        "kereta cepat",
+        "hubungan industrial"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/tag/aksi-mogok-mendadak-pekerja-kereta-cepat",
+      "_scraped_at": "2026-11-30T10:14:23.069Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Raksasa Teknologi Jerman Mau PHK 10.000 Orang-Manajemen Mulai Bergerak - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/tech/20261128195757-37-789374/raksasa-teknologi-jerman-mau-phk-10000-orang-manajemen-mulai-bergerak",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Raksasa teknologi Jerman berencana PHK 10.000 karyawan, dengan manajemen mulai mengambil langkah-langkah persiapan.",
+      "dampak_tenaga_kerja": "Meningkatkan pengangguran di sektor teknologi dan mencerminkan restrukturisasi global dalam industri ini.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "10.000 pekerja di-PHK"
+      ],
+      "sektor_terdampak": [
+        "Telekomunikasi & IT"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "teknologi",
+        "restrukturisasi"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/tech/20261128195757-37-789374/raksasa-teknologi-jerman-mau-phk-10000-orang-manajemen-mulai-bergerak",
+      "_scraped_at": "2026-11-30T10:14:23.070Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Berita Tentang Inflasi Upah Terkini Dan Terlengkap - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/tag/inflasi-upah",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Kumpulan berita tentang inflasi upah, termasuk penyebab dan dampaknya terhadap daya beli pekerja.",
+      "dampak_tenaga_kerja": "Mempengaruhi daya beli pekerja dan kebijakan upah, tetapi juga mencerminkan pertumbuhan ekonomi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Berbagai Sektor Ekonomi"
+      ],
+      "kata_kunci": [
+        "inflasi upah",
+        "daya beli",
+        "pertumbuhan ekonomi"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/tag/inflasi-upah",
+      "_scraped_at": "2026-11-30T10:14:23.070Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Berita Tentang Krisis Buruh Terkini Dan Terlengkap - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/tag/krisis-buruh",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Berita tentang krisis buruh, termasuk penyebab, dampak, dan upaya penanganan.",
+      "dampak_tenaga_kerja": "Mencerminkan tantangan dalam pasar kerja, seperti kekurangan tenaga kerja terampil dan ketidakseimbangan antara permintaan dan penawaran.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Berbagai Sektor Industri"
+      ],
+      "kata_kunci": [
+        "krisis buruh",
+        "tenaga kerja terampil",
+        "pasar kerja"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/tag/krisis-buruh",
+      "_scraped_at": "2026-11-30T10:14:23.071Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tok! Segini Upah Minimum Karyawan Hotel di Bali, Resmi Berlaku 2027 - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261128165654-4-789341/tok-segini-upah-minimum-karyawan-hotel-di-bali-resmi-berlaku-2027",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Pengumuman upah minimum untuk karyawan hotel di Bali yang akan berlaku tahun 2027.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja di sektor pariwisata Bali, tetapi mungkin mempengaruhi biaya operasional hotel.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Akomodasi & Makan Minum"
+      ],
+      "kata_kunci": [
+        "upah minimum",
+        "karyawan hotel",
+        "Bali"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261128165654-4-789341/tok-segini-upah-minimum-karyawan-hotel-di-bali-resmi-berlaku-2027",
+      "_scraped_at": "2026-11-30T10:14:23.071Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Jateng Perkuat Akses Daycare Dorong Produktivitas Pekerja Perempuan - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261127173211-8-789175/jateng-perkuat-akses-daycare-dorong-produktivitas-pekerja-perempuan",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Pemerintah Jawa Tengah memperkuat akses daycare untuk meningkatkan produktivitas pekerja perempuan.",
+      "dampak_tenaga_kerja": "Meningkatkan partisipasi kerja perempuan dengan menyediakan fasilitas penitipan anak yang terjangkau.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Layanan Sosial",
+        "Tenaga Kerja Perempuan"
+      ],
+      "kata_kunci": [
+        "daycare",
+        "produktivitas",
+        "pekerja perempuan"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261127173211-8-789175/jateng-perkuat-akses-daycare-dorong-produktivitas-pekerja-perempuan",
+      "_scraped_at": "2026-11-30T10:17:27.159Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Eks CEO Perusahaan Baja Dihukum Penjara karena Kematian Pekerja - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261127125729-4-789036/eks-ceo-perusahaan-baja-dihukum-penjara-karena-kematian-pekerja",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Eks CEO perusahaan baja dihukum penjara karena kelalaian yang menyebabkan kematian pekerja.",
+      "dampak_tenaga_kerja": "Meningkatkan kesadaran akan pentingnya keselamatan kerja dan tanggung jawab perusahaan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Industri Manufaktur",
+        "Baja"
+      ],
+      "kata_kunci": [
+        "keselamatan kerja",
+        "hukum",
+        "kematian pekerja"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261127125729-4-789036/eks-ceo-perusahaan-baja-dihukum-penjara-karena-kematian-pekerja",
+      "_scraped_at": "2026-11-30T10:17:27.159Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Daftar UMK Kab/Kota 2027, Bekasi Tertinggi - Banjarnegara Melesat - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/research/20261128131211-128-789313/daftar-umk-kab-kota-2027-bekasi-tertinggi--banjarnegara-melesat",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Daftar UMK 2027 untuk kabupaten/kota di Indonesia diumumkan, dengan Bekasi sebagai yang tertinggi dan Banjarnegara mengalami kenaikan signifikan.",
+      "dampak_tenaga_kerja": "Meningkatkan daya beli pekerja dan memengaruhi biaya operasional perusahaan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "UMK Bekasi tertinggi"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "upah minimum",
+        "daya beli"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/research/20261128131211-128-789313/daftar-umk-kab-kota-2027-bekasi-tertinggi--banjarnegara-melesat",
+      "_scraped_at": "2026-11-30T10:17:27.159Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tok! Ini Daftar Resmi UMK 2027 di Jawa Timur: Surabaya Tertinggi - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261127105809-4-788978/tok-ini-daftar-resmi-umk-2027-di-jawa-timur-surabaya-tertinggi",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Daftar resmi UMK 2027 di Jawa Timur diumumkan, dengan Surabaya sebagai yang tertinggi.",
+      "dampak_tenaga_kerja": "Meningkatkan pendapatan pekerja di Jawa Timur, terutama di Surabaya.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "UMK Surabaya tertinggi"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor di Jawa Timur"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Jawa Timur",
+        "upah minimum"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261127105809-4-788978/tok-ini-daftar-resmi-umk-2027-di-jawa-timur-surabaya-tertinggi",
+      "_scraped_at": "2026-11-30T10:17:27.159Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Perdana! UMK Yogyakarta Tembus Rp3 Juta, Gunungkidul Naik Tertinggi - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261127111345-4-788992/perdana-umk-yogyakarta-tembus-rp3-juta-gunungkidul-naik-tertinggi",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "UMK Yogyakarta mencapai Rp3 juta untuk pertama kalinya, dengan Gunungkidul mengalami kenaikan tertinggi.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja di Yogyakarta, terutama di Gunungkidul.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp3 juta",
+        "Gunungkidul naik tertinggi"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor di Yogyakarta"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Yogyakarta",
+        "kesejahteraan pekerja"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261127111345-4-788992/perdana-umk-yogyakarta-tembus-rp3-juta-gunungkidul-naik-tertinggi",
+      "_scraped_at": "2026-11-30T10:17:27.159Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Sah! Gubernur Kaltim Ketok UMK 2027, Tertinggi di Kabupaten Ini - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261127164024-4-789141/sah-gubernur-kaltim-ketok-umk-2027-tertinggi-di-kabupaten-ini",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Gubernur Kalimantan Timur menetapkan UMK 2027, dengan salah satu kabupaten memiliki UMK tertinggi.",
+      "dampak_tenaga_kerja": "Meningkatkan pendapatan pekerja di Kalimantan Timur.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Semua Sektor di Kalimantan Timur"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Kalimantan Timur",
+        "upah minimum"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261127164024-4-789141/sah-gubernur-kaltim-ketok-umk-2027-tertinggi-di-kabupaten-ini",
+      "_scraped_at": "2026-11-30T10:17:27.160Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK di Semua Wilayah Bali Tembus Rp4,5 Juta, Daerah Ini Naik 42,15% - CNBC Indonesia",
+      "link": "https://cnbcindonesia.com/news/20261127171347-4-789163/umk-di-semua-wilayah-bali-tembus-rp45-juta-daerah-ini-naik-4215",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "UMK di semua wilayah Bali mencapai Rp4,5 juta, dengan salah satu daerah mengalami kenaikan 42,15%.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja di Bali secara signifikan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp4,5 juta",
+        "42,15% kenaikan"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor di Bali"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Bali",
+        "kesejahteraan pekerja"
+      ],
+      "_source_url": "https://cnbcindonesia.com/news/20261127171347-4-789163/umk-di-semua-wilayah-bali-tembus-rp45-juta-daerah-ini-naik-4215",
+      "_scraped_at": "2026-11-30T10:17:27.160Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Sah! Bali Ketok UMK 2027, Tertinggi Rp4,9 Juta-Bukan di Denpasar - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261127110454-4-788982/sah-bali-ketok-umk-2027-tertinggi-rp49-juta-bukan-di-denpasar",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Bali menetapkan UMK 2027 dengan nilai tertinggi Rp4,9 juta, tidak di Denpasar.",
+      "dampak_tenaga_kerja": "Meningkatkan pendapatan pekerja di Bali, terutama di luar Denpasar.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp4,9 juta"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor di Bali"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Bali",
+        "upah minimum"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261127110454-4-788982/sah-bali-ketok-umk-2027-tertinggi-rp49-juta-bukan-di-denpasar",
+      "_scraped_at": "2026-11-30T10:17:27.160Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Video: Jawa Tengah Umumkan UMK 2027, Kota Semarang UMK Tertinggi - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261126124551-8-788684/video-jawa-tengah-umumkan-umk-2027-kota-semarang-umk-tertinggi",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Jawa Tengah mengumumkan UMK 2027, dengan Kota Semarang sebagai yang tertinggi.",
+      "dampak_tenaga_kerja": "Meningkatkan pendapatan pekerja di Jawa Tengah, terutama di Semarang.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Semua Sektor di Jawa Tengah"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Jawa Tengah",
+        "upah minimum"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261126124551-8-788684/video-jawa-tengah-umumkan-umk-2027-kota-semarang-umk-tertinggi",
+      "_scraped_at": "2026-11-30T10:17:27.160Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Banten 2027 Resmi Diketok, Upah di Kota Cilegon Mepet Jakarta - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261126121919-4-788663/umk-banten-2027-resmi-diketok-upah-di-kota-cilegon-mepet-jakarta",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "UMK Banten 2027 ditetapkan, dengan upah di Kota Cilegon hampir setara dengan Jakarta.",
+      "dampak_tenaga_kerja": "Meningkatkan daya saing upah di Banten, terutama di Cilegon.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Semua Sektor di Banten"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Banten",
+        "upah minimum"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261126121919-4-788663/umk-banten-2027-resmi-diketok-upah-di-kota-cilegon-mepet-jakarta",
+      "_scraped_at": "2026-11-30T10:17:27.160Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    }
+  ],
+  "_source_url": "/home/runner/work/DashboadPercobaan/DashboadPercobaan/data/news/2026-11-30.json",
+  "_scraped_at": "2026-11-30T10:17:30.161Z"
+}
