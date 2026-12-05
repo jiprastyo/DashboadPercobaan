@@ -38,5 +38,19 @@
     "errors": [],
     "_source_url": "ops:bps-html",
     "_scraped_at": "2026-12-05T14:21:22.649Z"
+  },
+  {
+    "scraper": "news-aggregator",
+    "status": "partial",
+    "started_at": "2026-12-05T21:21:00.178Z",
+    "finished_at": "2026-12-05T21:22:42.727Z",
+    "latency_ms": 102549,
+    "items_fetched": 379,
+    "items_new": 36,
+    "errors": [
+      "1 source request(s) failed (Kabar Makassar)"
+    ],
+    "_source_url": "ops:news-aggregator",
+    "_scraped_at": "2026-12-05T21:22:42.727Z"
   }
 ]
