@@ -1,11 +1,11 @@
 {
   "date": "2026-12-06",
-  "totalArticles": 251,
-  "totalBatches": 26,
-  "expectedBatches": 26,
+  "totalArticles": 274,
+  "totalBatches": 29,
+  "expectedBatches": 29,
   "complete": true,
   "failedBatches": 0,
-  "totalTokensUsed": 181222,
+  "totalTokensUsed": 191089,
   "providerChain": [
     {
       "provider": "gemini",
@@ -6456,6 +6456,563 @@
         "completionTokens": 259,
         "totalTokens": 1713
       }
+    },
+    {
+      "batchIndex": 26,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Berita Tentang Pekerja/buruh Terkini Dan Terlengkap - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/tag/pekerja+buruh",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "CNBC Indonesia menyediakan berita terkini dan terlengkap tentang pekerja/buruh, mencakup berbagai isu ketenagakerjaan.",
+          "dampak_tenaga_kerja": "Tidak tersedia",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Penerbitan & Penyiaran"
+          ],
+          "kata_kunci": [
+            "pekerja",
+            "buruh",
+            "berita terkini"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/tag/pekerja+buruh",
+          "_scraped_at": "2026-12-06T21:25:12.150Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Berita Tentang Penyandaraan Pekerja Tambang Emas Paksitan Terkini Dan Terlengkap - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/tag/penyandaraan-pekerja-tambang-emas-paksitan",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Berita tentang penyandaraan pekerja tambang emas di Pakistan, dengan fokus pada keamanan pekerja di sektor pertambangan.",
+          "dampak_tenaga_kerja": "Meningkatkan kesadaran akan risiko keamanan pekerja di sektor pertambangan, terutama di luar negeri.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pertambangan & Penggalian",
+            "Penerbitan & Penyiaran"
+          ],
+          "kata_kunci": [
+            "penyandaraan",
+            "pekerja tambang",
+            "keamanan kerja"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/tag/penyandaraan-pekerja-tambang-emas-paksitan",
+          "_scraped_at": "2026-12-06T21:25:12.153Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pekerja Disabilitas Alfamidi Motivasi dan Kenalkan Dunia Kerja ke Siswa SLB di Kota Medan - Waspada Online",
+          "link": "https://waspada.co.id/pekerja-disabilitas-alfamidi-motivasi-dan-kenalkan-dunia-kerja-ke-siswa-slb-di-kota-medan/",
+          "outlet": "Waspada (Sumut)",
+          "ringkasan": "Pekerja disabilitas Alfamidi memberikan motivasi dan memperkenalkan dunia kerja kepada siswa SLB di Kota Medan.",
+          "dampak_tenaga_kerja": "Mendorong inklusi pekerja disabilitas dan meningkatkan kesadaran akan kesempatan kerja bagi mereka.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pekerja disabilitas",
+            "inklusi",
+            "motivasi"
+          ],
+          "_source_url": "https://waspada.co.id/pekerja-disabilitas-alfamidi-motivasi-dan-kenalkan-dunia-kerja-ke-siswa-slb-di-kota-medan/",
+          "_scraped_at": "2026-12-06T21:25:12.154Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "PPBM-KI Dorong Praktisi HR Perkuat Pemahaman Regulasi Ketenagakerjaan Lewat Kupas Tuntas UU - Jurnal Makassar",
+          "link": "https://jurnalmakassar.pikiran-rakyat.com/trending/pr-8210598097/ppbm-ki-dorong-praktisi-hr-perkuat-pemahaman-regulasi-ketenagakerjaan-lewat-kupas-tuntas-uu",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "PPBM-KI mendorong praktisi HR untuk memperkuat pemahaman regulasi ketenagakerjaan melalui pembahasan UU.",
+          "dampak_tenaga_kerja": "Meningkatkan kompetensi praktisi HR dalam memahami dan menerapkan regulasi ketenagakerjaan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "regulasi ketenagakerjaan",
+            "praktisi HR",
+            "pendidikan"
+          ],
+          "_source_url": "https://jurnalmakassar.pikiran-rakyat.com/trending/pr-8210598097/ppbm-ki-dorong-praktisi-hr-perkuat-pemahaman-regulasi-ketenagakerjaan-lewat-kupas-tuntas-uu",
+          "_scraped_at": "2026-12-06T21:25:12.154Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Prabowo Klaim Pemerintah Ciptakan 5 Juta Lapangan Kerja dalam Dua Tahun - Halaman 2 - Pikiran-Rakyat.com",
+          "link": "https://www.pikiran-rakyat.com/news/pr-0110597980/prabowo-klaim-pemerintah-ciptakan-5-juta-lapangan-kerja-dalam-dua-tahun?utm_source=msn&utm_medium=msn&utm_campaign=partner&page=2",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Prabowo mengklaim pemerintah telah menciptakan 5 juta lapangan kerja dalam dua tahun.",
+          "dampak_tenaga_kerja": "Mencerminkan upaya pemerintah dalam mengurangi pengangguran dan meningkatkan kesempatan kerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "5 juta lapangan kerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "lapangan kerja",
+            "pengangguran",
+            "kebijakan pemerintah"
+          ],
+          "_source_url": "https://www.pikiran-rakyat.com/news/pr-0110597980/prabowo-klaim-pemerintah-ciptakan-5-juta-lapangan-kerja-dalam-dua-tahun?utm_source=msn&utm_medium=msn&utm_campaign=partner&page=2",
+          "_scraped_at": "2026-12-06T21:25:12.154Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kemnaker Raih Dua Penghargaan Di PRMN Award 2026 - Kilas Cimahi",
+          "link": "https://cimahi.pikiran-rakyat.com/nasional/pr-5110598148/kemnaker-raih-dua-penghargaan-di-prmn-award-2026",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kemnaker meraih dua penghargaan di PRMN Award 2026 atas kontribusinya dalam bidang ketenagakerjaan.",
+          "dampak_tenaga_kerja": "Meningkatkan kepercayaan publik terhadap kinerja Kemnaker dalam mengelola isu ketenagakerjaan.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "penghargaan",
+            "Kemnaker",
+            "ketenagakerjaan"
+          ],
+          "_source_url": "https://cimahi.pikiran-rakyat.com/nasional/pr-5110598148/kemnaker-raih-dua-penghargaan-di-prmn-award-2026",
+          "_scraped_at": "2026-12-06T21:25:12.155Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kemnaker Ajak Pencari Kerja Manfaatkan Karirhub untuk Akses Lowongan - Kilas Cimahi",
+          "link": "https://cimahi.pikiran-rakyat.com/nasional/pr-5110598158/kemnaker-ajak-pencari-kerja-manfaatkan-karirhub-untuk-akses-lowongan",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kemnaker mengajak pencari kerja untuk memanfaatkan platform Karirhub dalam mengakses lowongan pekerjaan.",
+          "dampak_tenaga_kerja": "Mempermudah akses informasi lowongan kerja bagi pencari kerja, potensial mengurangi pengangguran.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "Karirhub",
+            "lowongan kerja",
+            "pencari kerja"
+          ],
+          "_source_url": "https://cimahi.pikiran-rakyat.com/nasional/pr-5110598158/kemnaker-ajak-pencari-kerja-manfaatkan-karirhub-untuk-akses-lowongan",
+          "_scraped_at": "2026-12-06T21:25:12.155Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Harga Kedelai Melonjak, Perajin Tahu Tempe Jabar Mogok Produksi Tiga Hari - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/ekonomi/pr-30310590377/harga-kedelai-melonjak-perajin-tahu-tempe-jabar-mogok-produksi-tiga-hari",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Perajin tahu tempe di Jabar mogok produksi selama tiga hari akibat melonjaknya harga kedelai.",
+          "dampak_tenaga_kerja": "Mengganggu mata pencaharian perajin tahu tempe dan berpotensi meningkatkan pengangguran sementara.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Industri Pengolahan"
+          ],
+          "kata_kunci": [
+            "mogok produksi",
+            "harga kedelai",
+            "perajin tahu tempe"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/ekonomi/pr-30310590377/harga-kedelai-melonjak-perajin-tahu-tempe-jabar-mogok-produksi-tiga-hari",
+          "_scraped_at": "2026-12-06T21:25:12.156Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Subsidi Kedelai Rp 2.000 Belum Turun, Perajin Tahu Tempe Jakarta Mogok Produksi 14–16 Desember - Portal Pati",
+          "link": "https://portalpati.pikiran-rakyat.com/nasional/pr-19310597781/subsidi-kedelai-rp-2000-belum-turun-perajin-tahu-tempe-jakarta-mogok-produksi-1416-desember",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Perajin tahu tempe di Jakarta mogok produksi pada 14–16 Desember karena subsidi kedelai Rp 2.000 belum turun.",
+          "dampak_tenaga_kerja": "Mengganggu produksi dan mata pencaharian perajin tahu tempe di Jakarta.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp 2.000 subsidi"
+          ],
+          "sektor_terdampak": [
+            "Industri Pengolahan"
+          ],
+          "kata_kunci": [
+            "mogok produksi",
+            "subsidi kedelai",
+            "perajin tahu tempe"
+          ],
+          "_source_url": "https://portalpati.pikiran-rakyat.com/nasional/pr-19310597781/subsidi-kedelai-rp-2000-belum-turun-perajin-tahu-tempe-jakarta-mogok-produksi-1416-desember",
+          "_scraped_at": "2026-12-06T21:25:12.160Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kemnaker Tetapkan BSU 2026 Sebesar Rp600 Ribu, Cek Kriteria Penerimanya - Trust Banten",
+          "link": "https://banten.pikiran-rakyat.com/nasional/pr-32710597689/kemnaker-tetapkan-bsu-2026-sebesar-rp600-ribu-cek-kriteria-penerimanya",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kemnaker menetapkan BSU 2026 sebesar Rp600 ribu, dengan kriteria penerima tertentu.",
+          "dampak_tenaga_kerja": "Menyediakan bantuan keuangan bagi pekerja yang memenuhi kriteria, mengurangi beban ekonomi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp600 ribu"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "bantuan keuangan",
+            "pekerja"
+          ],
+          "_source_url": "https://banten.pikiran-rakyat.com/nasional/pr-32710597689/kemnaker-tetapkan-bsu-2026-sebesar-rp600-ribu-cek-kriteria-penerimanya",
+          "_scraped_at": "2026-12-06T21:25:12.161Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2586,
+        "completionTokens": 1343,
+        "totalTokens": 3929
+      }
+    },
+    {
+      "batchIndex": 27,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Belanja Oleh-Oleh Jemaah Haji Indonesia Capai Rp 4 Triliun, Kemenhaj Bidik Ekosistem Ekonomi Baru - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/news/pr-30310594211/belanja-oleh-oleh-jemaah-haji-indonesia-capai-rp-4-triliun-kemenhaj-bidik-ekosistem-ekonomi-baru",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Belanja oleh-oleh jemaah haji Indonesia mencapai Rp 4 triliun, dan Kemenhaj berencana mengembangkan ekosistem ekonomi baru terkait hal ini.",
+          "dampak_tenaga_kerja": "Potensi penciptaan lapangan kerja baru di sektor perdagangan dan UMKM, terutama di daerah tujuan oleh-oleh.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp 4 triliun"
+          ],
+          "sektor_terdampak": [
+            "Perdagangan",
+            "UMKM"
+          ],
+          "kata_kunci": [
+            "belanja oleh-oleh",
+            "ekosistem ekonomi",
+            "jemaah haji"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310594211/belanja-oleh-oleh-jemaah-haji-indonesia-capai-rp-4-triliun-kemenhaj-bidik-ekosistem-ekonomi-baru",
+          "_scraped_at": "2026-12-06T21:25:37.905Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Presiden Prabowo Bicara Ketahanan Ekonomi RI: 5 Juta Lapangan Kerja Tercipta hingga Tak Impor Solar Lagi - Suara Merdeka Pekalongan - Suara Merdeka Pekalongan",
+          "link": "https://pekalongan.suaramerdeka.com/ekonomi/18118004067/presiden-prabowo-bicara-ketahanan-ekonomi-ri-5-juta-lapangan-kerja-tercipta-hingga-tak-impor-solar-lagi",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Presiden Prabowo membahas ketahanan ekonomi RI, mengklaim 5 juta lapangan kerja baru dan penghentian impor solar.",
+          "dampak_tenaga_kerja": "Penciptaan lapangan kerja dalam berbagai sektor, terutama yang terkait dengan ketahanan energi dan industri.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "5 juta lapangan kerja"
+          ],
+          "sektor_terdampak": [
+            "Perdagangan",
+            "Energi",
+            "Industri"
+          ],
+          "kata_kunci": [
+            "ketahanan ekonomi",
+            "lapangan kerja",
+            "impor solar"
+          ],
+          "_source_url": "https://pekalongan.suaramerdeka.com/ekonomi/18118004067/presiden-prabowo-bicara-ketahanan-ekonomi-ri-5-juta-lapangan-kerja-tercipta-hingga-tak-impor-solar-lagi",
+          "_scraped_at": "2026-12-06T21:25:37.906Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Poliran di Polres Purbalingga, 41 Tenaga Kerja Ikuti Rekrutmen, Pembekalan dan Pelatihan - Suara Merdeka Purbalingga - Suara Merdeka Purbalingga",
+          "link": "https://purbalingga.suaramerdeka.com/purbalingga/107717992722/poliran-di-polres-purbalingga-41-tenaga-kerja-ikuti-rekrutmen-pembekalan-dan-pelatihan",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "41 tenaga kerja mengikuti rekrutmen, pembekalan, dan pelatihan di Polres Purbalingga.",
+          "dampak_tenaga_kerja": "Peningkatan keterampilan dan kesempatan kerja bagi peserta pelatihan.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "41 tenaga kerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "rekrutmen",
+            "pembekalan",
+            "pelatihan"
+          ],
+          "_source_url": "https://purbalingga.suaramerdeka.com/purbalingga/107717992722/poliran-di-polres-purbalingga-41-tenaga-kerja-ikuti-rekrutmen-pembekalan-dan-pelatihan",
+          "_scraped_at": "2026-12-06T21:25:37.906Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tak Serta Merta Kenaikan Gaji Ikuti Persentase UMP 2027, Ini Skema Pengupahan Pekerja di Bali - BALIPOST.com",
+          "link": "https://www.balipost.com/news/2026/12/06/602821/Tak-Serta-Merta-Kenaikan-Gaji...html",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "Kenaikan gaji di Bali tidak selalu mengikuti persentase UMP 2027, dengan skema pengupahan yang berbeda.",
+          "dampak_tenaga_kerja": "Dampak pada daya beli pekerja dan potensi ketidakpuasan jika kenaikan gaji tidak sesuai harapan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "kenaikan gaji",
+            "UMP 2027",
+            "skema pengupahan"
+          ],
+          "_source_url": "https://www.balipost.com/news/2026/12/06/602821/Tak-Serta-Merta-Kenaikan-Gaji...html",
+          "_scraped_at": "2026-12-06T21:25:37.906Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Prabowo Klaim 5 Juta Lapangan Kerja Tercipta dalam Dua Tahun - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/ekonomi/2612060042/prabowo-klaim-5-juta-lapangan-kerja-tercipta-dalam-dua-tahun",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Presiden Prabowo mengklaim 5 juta lapangan kerja baru telah diciptakan dalam dua tahun.",
+          "dampak_tenaga_kerja": "Pengurangan angka pengangguran dan peningkatan kesempatan kerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "5 juta lapangan kerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "lapangan kerja",
+            "pengangguran",
+            "penciptaan kerja"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/ekonomi/2612060042/prabowo-klaim-5-juta-lapangan-kerja-tercipta-dalam-dua-tahun",
+          "_scraped_at": "2026-12-06T21:25:37.907Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Gubernur Kalbar Dorong WHW Perkuat Penyerapan Tenaga Kerja Lokal dan Kontribusi untuk Daerah - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/metropolis/2612050072/gubernur-kalbar-dorong-whw-perkuat-penyerapan-tenaga-kerja-lokal-dan-kontribusi-untuk-daerah",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Gubernur Kalbar mendorong WHW untuk memperkuat penyerapan tenaga kerja lokal dan kontribusi bagi daerah.",
+          "dampak_tenaga_kerja": "Peningkatan kesempatan kerja bagi tenaga kerja lokal dan pengembangan ekonomi daerah.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "tenaga kerja lokal",
+            "kontribusi daerah",
+            "penyerapan tenaga kerja"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/metropolis/2612050072/gubernur-kalbar-dorong-whw-perkuat-penyerapan-tenaga-kerja-lokal-dan-kontribusi-untuk-daerah",
+          "_scraped_at": "2026-12-06T21:25:37.907Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Investasi Kalbar Capai Rp27,03 Triliun hingga Triwulan III 2026, Serap 12.541 Tenaga Kerja - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/ekonomi/2612050086/investasi-kalbar-capai-rp2703-triliun-hingga-triwulan-iii-2026-serap-12541-tenaga-kerja",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Investasi di Kalbar mencapai Rp 27,03 triliun hingga triwulan III 2026, menyerap 12.541 tenaga kerja.",
+          "dampak_tenaga_kerja": "Penciptaan lapangan kerja baru dan peningkatan aktivitas ekonomi di Kalbar.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp 27,03 triliun",
+            "12.541 tenaga kerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "investasi",
+            "penyerapan tenaga kerja",
+            "perekonomian daerah"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/ekonomi/2612050086/investasi-kalbar-capai-rp2703-triliun-hingga-triwulan-iii-2026-serap-12541-tenaga-kerja",
+          "_scraped_at": "2026-12-06T21:25:37.907Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Anggaran BSU 2026 Sudah Siap, Pencairan Rp900 Ribu Tinggal Menunggu Proses Kemnaker - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/ekonomi/2612040116/anggaran-bsu-2026-sudah-siap-pencairan-rp900-ribu-tinggal-menunggu-proses-kemnaker",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Anggaran BSU 2026 telah siap, dengan pencairan Rp 900 ribu menunggu proses Kemnaker.",
+          "dampak_tenaga_kerja": "Dukungan finansial bagi pekerja yang memenuhi syarat, meskipun nominalnya relatif kecil.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Rp 900 ribu"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "anggaran BSU",
+            "pencairan dana",
+            "Kemnaker"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/ekonomi/2612040116/anggaran-bsu-2026-sudah-siap-pencairan-rp900-ribu-tinggal-menunggu-proses-kemnaker",
+          "_scraped_at": "2026-12-06T21:25:37.907Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Bantu Stok PMI, FJPI Kalbar dan PLN Gelar Donor Darah - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/amp/metropolis/2612060044/bantu-stok-pmi-fjpi-kalbar-dan-pln-gelar-donor-darah",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "FJPI Kalbar dan PLN menggelar donor darah untuk membantu stok PMI.",
+          "dampak_tenaga_kerja": "Tidak ada dampak langsung terhadap tenaga kerja, namun menunjukkan tanggung jawab sosial perusahaan.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Pengadaan Listrik & Gas"
+          ],
+          "kata_kunci": [
+            "donor darah",
+            "tanggung jawab sosial",
+            "PLN"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/amp/metropolis/2612060044/bantu-stok-pmi-fjpi-kalbar-dan-pln-gelar-donor-darah",
+          "_scraped_at": "2026-12-06T21:25:37.908Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Klaim Ciptakan 5 Juta Lapangan Kerja dalam 2 Tahun, Prabowo: Mereka Sudah di Mana-mana Sekarang",
+          "link": "https://fajar.co.id/2026/12/06/klaim-ciptakan-5-juta-lapangan-kerja-dalam-2-tahun-prabowo-mereka-sudah-di-mana-mana-sekarang/",
+          "outlet": "Fajar (Sulsel)",
+          "ringkasan": "Presiden Prabowo mengklaim 5 juta lapangan kerja baru telah diciptakan dalam 2 tahun, dengan pekerja tersebar di berbagai daerah.",
+          "dampak_tenaga_kerja": "Pengurangan pengangguran dan peningkatan kesempatan kerja di seluruh Indonesia.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "5 juta lapangan kerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "lapangan kerja",
+            "pengangguran",
+            "penciptaan kerja"
+          ],
+          "_source_url": "https://fajar.co.id/2026/12/06/klaim-ciptakan-5-juta-lapangan-kerja-dalam-2-tahun-prabowo-mereka-sudah-di-mana-mana-sekarang/",
+          "_scraped_at": "2026-12-06T21:25:37.908Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2748,
+        "completionTokens": 1388,
+        "totalTokens": 4136
+      }
+    },
+    {
+      "batchIndex": 28,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Terjepit Rupiah Rp18.400 dan UMP 2027, Pengusaha Masuk Mode Bertahan Hidup",
+          "link": "https://fajar.co.id/2026/12/06/terjepit-rupiah-rp18-400-dan-ump-2027-pengusaha-masuk-mode-bertahan-hidup/",
+          "outlet": "Fajar (Sulsel)",
+          "ringkasan": "Pengusaha Indonesia menghadapi tekanan akibat pelemahan rupiah yang mencapai Rp18.400 per USD dan kenaikan Upah Minimum Provinsi (UMP) 2027, memaksa mereka memasuki mode bertahan hidup.",
+          "dampak_tenaga_kerja": "Kondisi ini berpotensi menyebabkan pengurangan tenaga kerja atau penundaan rekrutmen baru karena pengusaha fokus pada efisiensi biaya.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp18.400 (nilai tukar rupiah)"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "rupiah",
+            "UMP",
+            "pengusaha",
+            "bertahan hidup"
+          ],
+          "_source_url": "https://fajar.co.id/2026/12/06/terjepit-rupiah-rp18-400-dan-ump-2027-pengusaha-masuk-mode-bertahan-hidup/",
+          "_scraped_at": "2026-12-06T21:25:52.109Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Sari Yuliati: Lapangan Kerja yang Luas Bentengi Pemuda dari Bahaya Narkoba",
+          "link": "https://katadata.co.id/berita/nasional/6b1558405bc16/sari-yuliati-lapangan-kerja-yang-luas-bentengi-pemuda-dari-bahaya-narkoba",
+          "outlet": "Katadata",
+          "ringkasan": "Sari Yuliati menekankan bahwa penciptaan lapangan kerja yang luas dapat menjadi benteng bagi pemuda dari bahaya narkoba, melengkapi upaya sosialisasi pencegahan.",
+          "dampak_tenaga_kerja": "Peningkatan lapangan kerja dapat mengurangi pengangguran di kalangan pemuda, sehingga menurunkan risiko keterlibatan mereka dalam narkoba.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "lapangan kerja",
+            "narkoba",
+            "pemuda",
+            "pencegahan"
+          ],
+          "_source_url": "https://katadata.co.id/berita/nasional/6b1558405bc16/sari-yuliati-lapangan-kerja-yang-luas-bentengi-pemuda-dari-bahaya-narkoba",
+          "_scraped_at": "2026-12-06T21:25:52.109Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Prabowo Sebut Pemerintah Berhasil Ciptakan 5 Juta Lapangan Kerja dalam 2 Tahun",
+          "link": "https://katadata.co.id/berita/nasional/6b150f1704f05/prabowo-sebut-pemerintah-berhasil-ciptakan-5-juta-lapangan-kerja-dalam-2-tahun",
+          "outlet": "Katadata",
+          "ringkasan": "Presiden Prabowo Subianto mengklaim pemerintah telah menciptakan 5 juta lapangan kerja dalam dua tahun kepemimpinannya.",
+          "dampak_tenaga_kerja": "Penciptaan lapangan kerja dalam skala besar ini dapat mengurangi angka pengangguran dan meningkatkan kesejahteraan masyarakat.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "5 juta lapangan kerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "lapangan kerja",
+            "pengangguran",
+            "pemerintah",
+            "Prabowo Subianto"
+          ],
+          "_source_url": "https://katadata.co.id/berita/nasional/6b150f1704f05/prabowo-sebut-pemerintah-berhasil-ciptakan-5-juta-lapangan-kerja-dalam-2-tahun",
+          "_scraped_at": "2026-12-06T21:25:52.109Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 1326,
+        "completionTokens": 476,
+        "totalTokens": 1802
+      }
     }
   ],
   "summaries": [
@@ -12554,8 +13111,529 @@
       "_scraped_at": "2026-12-06T09:13:16.575Z",
       "_ai_provider": "gemini",
       "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Berita Tentang Pekerja/buruh Terkini Dan Terlengkap - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/tag/pekerja+buruh",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "CNBC Indonesia menyediakan berita terkini dan terlengkap tentang pekerja/buruh, mencakup berbagai isu ketenagakerjaan.",
+      "dampak_tenaga_kerja": "Tidak tersedia",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Penerbitan & Penyiaran"
+      ],
+      "kata_kunci": [
+        "pekerja",
+        "buruh",
+        "berita terkini"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/tag/pekerja+buruh",
+      "_scraped_at": "2026-12-06T21:25:12.150Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Berita Tentang Penyandaraan Pekerja Tambang Emas Paksitan Terkini Dan Terlengkap - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/tag/penyandaraan-pekerja-tambang-emas-paksitan",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Berita tentang penyandaraan pekerja tambang emas di Pakistan, dengan fokus pada keamanan pekerja di sektor pertambangan.",
+      "dampak_tenaga_kerja": "Meningkatkan kesadaran akan risiko keamanan pekerja di sektor pertambangan, terutama di luar negeri.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pertambangan & Penggalian",
+        "Penerbitan & Penyiaran"
+      ],
+      "kata_kunci": [
+        "penyandaraan",
+        "pekerja tambang",
+        "keamanan kerja"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/tag/penyandaraan-pekerja-tambang-emas-paksitan",
+      "_scraped_at": "2026-12-06T21:25:12.153Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pekerja Disabilitas Alfamidi Motivasi dan Kenalkan Dunia Kerja ke Siswa SLB di Kota Medan - Waspada Online",
+      "link": "https://waspada.co.id/pekerja-disabilitas-alfamidi-motivasi-dan-kenalkan-dunia-kerja-ke-siswa-slb-di-kota-medan/",
+      "outlet": "Waspada (Sumut)",
+      "ringkasan": "Pekerja disabilitas Alfamidi memberikan motivasi dan memperkenalkan dunia kerja kepada siswa SLB di Kota Medan.",
+      "dampak_tenaga_kerja": "Mendorong inklusi pekerja disabilitas dan meningkatkan kesadaran akan kesempatan kerja bagi mereka.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pekerja disabilitas",
+        "inklusi",
+        "motivasi"
+      ],
+      "_source_url": "https://waspada.co.id/pekerja-disabilitas-alfamidi-motivasi-dan-kenalkan-dunia-kerja-ke-siswa-slb-di-kota-medan/",
+      "_scraped_at": "2026-12-06T21:25:12.154Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "PPBM-KI Dorong Praktisi HR Perkuat Pemahaman Regulasi Ketenagakerjaan Lewat Kupas Tuntas UU - Jurnal Makassar",
+      "link": "https://jurnalmakassar.pikiran-rakyat.com/trending/pr-8210598097/ppbm-ki-dorong-praktisi-hr-perkuat-pemahaman-regulasi-ketenagakerjaan-lewat-kupas-tuntas-uu",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "PPBM-KI mendorong praktisi HR untuk memperkuat pemahaman regulasi ketenagakerjaan melalui pembahasan UU.",
+      "dampak_tenaga_kerja": "Meningkatkan kompetensi praktisi HR dalam memahami dan menerapkan regulasi ketenagakerjaan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "regulasi ketenagakerjaan",
+        "praktisi HR",
+        "pendidikan"
+      ],
+      "_source_url": "https://jurnalmakassar.pikiran-rakyat.com/trending/pr-8210598097/ppbm-ki-dorong-praktisi-hr-perkuat-pemahaman-regulasi-ketenagakerjaan-lewat-kupas-tuntas-uu",
+      "_scraped_at": "2026-12-06T21:25:12.154Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Prabowo Klaim Pemerintah Ciptakan 5 Juta Lapangan Kerja dalam Dua Tahun - Halaman 2 - Pikiran-Rakyat.com",
+      "link": "https://www.pikiran-rakyat.com/news/pr-0110597980/prabowo-klaim-pemerintah-ciptakan-5-juta-lapangan-kerja-dalam-dua-tahun?utm_source=msn&utm_medium=msn&utm_campaign=partner&page=2",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Prabowo mengklaim pemerintah telah menciptakan 5 juta lapangan kerja dalam dua tahun.",
+      "dampak_tenaga_kerja": "Mencerminkan upaya pemerintah dalam mengurangi pengangguran dan meningkatkan kesempatan kerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "5 juta lapangan kerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "lapangan kerja",
+        "pengangguran",
+        "kebijakan pemerintah"
+      ],
+      "_source_url": "https://www.pikiran-rakyat.com/news/pr-0110597980/prabowo-klaim-pemerintah-ciptakan-5-juta-lapangan-kerja-dalam-dua-tahun?utm_source=msn&utm_medium=msn&utm_campaign=partner&page=2",
+      "_scraped_at": "2026-12-06T21:25:12.154Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kemnaker Raih Dua Penghargaan Di PRMN Award 2026 - Kilas Cimahi",
+      "link": "https://cimahi.pikiran-rakyat.com/nasional/pr-5110598148/kemnaker-raih-dua-penghargaan-di-prmn-award-2026",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kemnaker meraih dua penghargaan di PRMN Award 2026 atas kontribusinya dalam bidang ketenagakerjaan.",
+      "dampak_tenaga_kerja": "Meningkatkan kepercayaan publik terhadap kinerja Kemnaker dalam mengelola isu ketenagakerjaan.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "penghargaan",
+        "Kemnaker",
+        "ketenagakerjaan"
+      ],
+      "_source_url": "https://cimahi.pikiran-rakyat.com/nasional/pr-5110598148/kemnaker-raih-dua-penghargaan-di-prmn-award-2026",
+      "_scraped_at": "2026-12-06T21:25:12.155Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kemnaker Ajak Pencari Kerja Manfaatkan Karirhub untuk Akses Lowongan - Kilas Cimahi",
+      "link": "https://cimahi.pikiran-rakyat.com/nasional/pr-5110598158/kemnaker-ajak-pencari-kerja-manfaatkan-karirhub-untuk-akses-lowongan",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kemnaker mengajak pencari kerja untuk memanfaatkan platform Karirhub dalam mengakses lowongan pekerjaan.",
+      "dampak_tenaga_kerja": "Mempermudah akses informasi lowongan kerja bagi pencari kerja, potensial mengurangi pengangguran.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "Karirhub",
+        "lowongan kerja",
+        "pencari kerja"
+      ],
+      "_source_url": "https://cimahi.pikiran-rakyat.com/nasional/pr-5110598158/kemnaker-ajak-pencari-kerja-manfaatkan-karirhub-untuk-akses-lowongan",
+      "_scraped_at": "2026-12-06T21:25:12.155Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Harga Kedelai Melonjak, Perajin Tahu Tempe Jabar Mogok Produksi Tiga Hari - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/ekonomi/pr-30310590377/harga-kedelai-melonjak-perajin-tahu-tempe-jabar-mogok-produksi-tiga-hari",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Perajin tahu tempe di Jabar mogok produksi selama tiga hari akibat melonjaknya harga kedelai.",
+      "dampak_tenaga_kerja": "Mengganggu mata pencaharian perajin tahu tempe dan berpotensi meningkatkan pengangguran sementara.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Industri Pengolahan"
+      ],
+      "kata_kunci": [
+        "mogok produksi",
+        "harga kedelai",
+        "perajin tahu tempe"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/ekonomi/pr-30310590377/harga-kedelai-melonjak-perajin-tahu-tempe-jabar-mogok-produksi-tiga-hari",
+      "_scraped_at": "2026-12-06T21:25:12.156Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Subsidi Kedelai Rp 2.000 Belum Turun, Perajin Tahu Tempe Jakarta Mogok Produksi 14–16 Desember - Portal Pati",
+      "link": "https://portalpati.pikiran-rakyat.com/nasional/pr-19310597781/subsidi-kedelai-rp-2000-belum-turun-perajin-tahu-tempe-jakarta-mogok-produksi-1416-desember",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Perajin tahu tempe di Jakarta mogok produksi pada 14–16 Desember karena subsidi kedelai Rp 2.000 belum turun.",
+      "dampak_tenaga_kerja": "Mengganggu produksi dan mata pencaharian perajin tahu tempe di Jakarta.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp 2.000 subsidi"
+      ],
+      "sektor_terdampak": [
+        "Industri Pengolahan"
+      ],
+      "kata_kunci": [
+        "mogok produksi",
+        "subsidi kedelai",
+        "perajin tahu tempe"
+      ],
+      "_source_url": "https://portalpati.pikiran-rakyat.com/nasional/pr-19310597781/subsidi-kedelai-rp-2000-belum-turun-perajin-tahu-tempe-jakarta-mogok-produksi-1416-desember",
+      "_scraped_at": "2026-12-06T21:25:12.160Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kemnaker Tetapkan BSU 2026 Sebesar Rp600 Ribu, Cek Kriteria Penerimanya - Trust Banten",
+      "link": "https://banten.pikiran-rakyat.com/nasional/pr-32710597689/kemnaker-tetapkan-bsu-2026-sebesar-rp600-ribu-cek-kriteria-penerimanya",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kemnaker menetapkan BSU 2026 sebesar Rp600 ribu, dengan kriteria penerima tertentu.",
+      "dampak_tenaga_kerja": "Menyediakan bantuan keuangan bagi pekerja yang memenuhi kriteria, mengurangi beban ekonomi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp600 ribu"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "bantuan keuangan",
+        "pekerja"
+      ],
+      "_source_url": "https://banten.pikiran-rakyat.com/nasional/pr-32710597689/kemnaker-tetapkan-bsu-2026-sebesar-rp600-ribu-cek-kriteria-penerimanya",
+      "_scraped_at": "2026-12-06T21:25:12.161Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Belanja Oleh-Oleh Jemaah Haji Indonesia Capai Rp 4 Triliun, Kemenhaj Bidik Ekosistem Ekonomi Baru - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/news/pr-30310594211/belanja-oleh-oleh-jemaah-haji-indonesia-capai-rp-4-triliun-kemenhaj-bidik-ekosistem-ekonomi-baru",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Belanja oleh-oleh jemaah haji Indonesia mencapai Rp 4 triliun, dan Kemenhaj berencana mengembangkan ekosistem ekonomi baru terkait hal ini.",
+      "dampak_tenaga_kerja": "Potensi penciptaan lapangan kerja baru di sektor perdagangan dan UMKM, terutama di daerah tujuan oleh-oleh.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp 4 triliun"
+      ],
+      "sektor_terdampak": [
+        "Perdagangan",
+        "UMKM"
+      ],
+      "kata_kunci": [
+        "belanja oleh-oleh",
+        "ekosistem ekonomi",
+        "jemaah haji"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/news/pr-30310594211/belanja-oleh-oleh-jemaah-haji-indonesia-capai-rp-4-triliun-kemenhaj-bidik-ekosistem-ekonomi-baru",
+      "_scraped_at": "2026-12-06T21:25:37.905Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Presiden Prabowo Bicara Ketahanan Ekonomi RI: 5 Juta Lapangan Kerja Tercipta hingga Tak Impor Solar Lagi - Suara Merdeka Pekalongan - Suara Merdeka Pekalongan",
+      "link": "https://pekalongan.suaramerdeka.com/ekonomi/18118004067/presiden-prabowo-bicara-ketahanan-ekonomi-ri-5-juta-lapangan-kerja-tercipta-hingga-tak-impor-solar-lagi",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Presiden Prabowo membahas ketahanan ekonomi RI, mengklaim 5 juta lapangan kerja baru dan penghentian impor solar.",
+      "dampak_tenaga_kerja": "Penciptaan lapangan kerja dalam berbagai sektor, terutama yang terkait dengan ketahanan energi dan industri.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "5 juta lapangan kerja"
+      ],
+      "sektor_terdampak": [
+        "Perdagangan",
+        "Energi",
+        "Industri"
+      ],
+      "kata_kunci": [
+        "ketahanan ekonomi",
+        "lapangan kerja",
+        "impor solar"
+      ],
+      "_source_url": "https://pekalongan.suaramerdeka.com/ekonomi/18118004067/presiden-prabowo-bicara-ketahanan-ekonomi-ri-5-juta-lapangan-kerja-tercipta-hingga-tak-impor-solar-lagi",
+      "_scraped_at": "2026-12-06T21:25:37.906Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Poliran di Polres Purbalingga, 41 Tenaga Kerja Ikuti Rekrutmen, Pembekalan dan Pelatihan - Suara Merdeka Purbalingga - Suara Merdeka Purbalingga",
+      "link": "https://purbalingga.suaramerdeka.com/purbalingga/107717992722/poliran-di-polres-purbalingga-41-tenaga-kerja-ikuti-rekrutmen-pembekalan-dan-pelatihan",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "41 tenaga kerja mengikuti rekrutmen, pembekalan, dan pelatihan di Polres Purbalingga.",
+      "dampak_tenaga_kerja": "Peningkatan keterampilan dan kesempatan kerja bagi peserta pelatihan.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "41 tenaga kerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "rekrutmen",
+        "pembekalan",
+        "pelatihan"
+      ],
+      "_source_url": "https://purbalingga.suaramerdeka.com/purbalingga/107717992722/poliran-di-polres-purbalingga-41-tenaga-kerja-ikuti-rekrutmen-pembekalan-dan-pelatihan",
+      "_scraped_at": "2026-12-06T21:25:37.906Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tak Serta Merta Kenaikan Gaji Ikuti Persentase UMP 2027, Ini Skema Pengupahan Pekerja di Bali - BALIPOST.com",
+      "link": "https://www.balipost.com/news/2026/12/06/602821/Tak-Serta-Merta-Kenaikan-Gaji...html",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "Kenaikan gaji di Bali tidak selalu mengikuti persentase UMP 2027, dengan skema pengupahan yang berbeda.",
+      "dampak_tenaga_kerja": "Dampak pada daya beli pekerja dan potensi ketidakpuasan jika kenaikan gaji tidak sesuai harapan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "kenaikan gaji",
+        "UMP 2027",
+        "skema pengupahan"
+      ],
+      "_source_url": "https://www.balipost.com/news/2026/12/06/602821/Tak-Serta-Merta-Kenaikan-Gaji...html",
+      "_scraped_at": "2026-12-06T21:25:37.906Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Prabowo Klaim 5 Juta Lapangan Kerja Tercipta dalam Dua Tahun - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/ekonomi/2612060042/prabowo-klaim-5-juta-lapangan-kerja-tercipta-dalam-dua-tahun",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Presiden Prabowo mengklaim 5 juta lapangan kerja baru telah diciptakan dalam dua tahun.",
+      "dampak_tenaga_kerja": "Pengurangan angka pengangguran dan peningkatan kesempatan kerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "5 juta lapangan kerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "lapangan kerja",
+        "pengangguran",
+        "penciptaan kerja"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/ekonomi/2612060042/prabowo-klaim-5-juta-lapangan-kerja-tercipta-dalam-dua-tahun",
+      "_scraped_at": "2026-12-06T21:25:37.907Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Gubernur Kalbar Dorong WHW Perkuat Penyerapan Tenaga Kerja Lokal dan Kontribusi untuk Daerah - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/metropolis/2612050072/gubernur-kalbar-dorong-whw-perkuat-penyerapan-tenaga-kerja-lokal-dan-kontribusi-untuk-daerah",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Gubernur Kalbar mendorong WHW untuk memperkuat penyerapan tenaga kerja lokal dan kontribusi bagi daerah.",
+      "dampak_tenaga_kerja": "Peningkatan kesempatan kerja bagi tenaga kerja lokal dan pengembangan ekonomi daerah.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "tenaga kerja lokal",
+        "kontribusi daerah",
+        "penyerapan tenaga kerja"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/metropolis/2612050072/gubernur-kalbar-dorong-whw-perkuat-penyerapan-tenaga-kerja-lokal-dan-kontribusi-untuk-daerah",
+      "_scraped_at": "2026-12-06T21:25:37.907Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Investasi Kalbar Capai Rp27,03 Triliun hingga Triwulan III 2026, Serap 12.541 Tenaga Kerja - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/ekonomi/2612050086/investasi-kalbar-capai-rp2703-triliun-hingga-triwulan-iii-2026-serap-12541-tenaga-kerja",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Investasi di Kalbar mencapai Rp 27,03 triliun hingga triwulan III 2026, menyerap 12.541 tenaga kerja.",
+      "dampak_tenaga_kerja": "Penciptaan lapangan kerja baru dan peningkatan aktivitas ekonomi di Kalbar.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp 27,03 triliun",
+        "12.541 tenaga kerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "investasi",
+        "penyerapan tenaga kerja",
+        "perekonomian daerah"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/ekonomi/2612050086/investasi-kalbar-capai-rp2703-triliun-hingga-triwulan-iii-2026-serap-12541-tenaga-kerja",
+      "_scraped_at": "2026-12-06T21:25:37.907Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Anggaran BSU 2026 Sudah Siap, Pencairan Rp900 Ribu Tinggal Menunggu Proses Kemnaker - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/ekonomi/2612040116/anggaran-bsu-2026-sudah-siap-pencairan-rp900-ribu-tinggal-menunggu-proses-kemnaker",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Anggaran BSU 2026 telah siap, dengan pencairan Rp 900 ribu menunggu proses Kemnaker.",
+      "dampak_tenaga_kerja": "Dukungan finansial bagi pekerja yang memenuhi syarat, meskipun nominalnya relatif kecil.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Rp 900 ribu"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "anggaran BSU",
+        "pencairan dana",
+        "Kemnaker"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/ekonomi/2612040116/anggaran-bsu-2026-sudah-siap-pencairan-rp900-ribu-tinggal-menunggu-proses-kemnaker",
+      "_scraped_at": "2026-12-06T21:25:37.907Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Bantu Stok PMI, FJPI Kalbar dan PLN Gelar Donor Darah - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/amp/metropolis/2612060044/bantu-stok-pmi-fjpi-kalbar-dan-pln-gelar-donor-darah",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "FJPI Kalbar dan PLN menggelar donor darah untuk membantu stok PMI.",
+      "dampak_tenaga_kerja": "Tidak ada dampak langsung terhadap tenaga kerja, namun menunjukkan tanggung jawab sosial perusahaan.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Pengadaan Listrik & Gas"
+      ],
+      "kata_kunci": [
+        "donor darah",
+        "tanggung jawab sosial",
+        "PLN"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/amp/metropolis/2612060044/bantu-stok-pmi-fjpi-kalbar-dan-pln-gelar-donor-darah",
+      "_scraped_at": "2026-12-06T21:25:37.908Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Klaim Ciptakan 5 Juta Lapangan Kerja dalam 2 Tahun, Prabowo: Mereka Sudah di Mana-mana Sekarang",
+      "link": "https://fajar.co.id/2026/12/06/klaim-ciptakan-5-juta-lapangan-kerja-dalam-2-tahun-prabowo-mereka-sudah-di-mana-mana-sekarang/",
+      "outlet": "Fajar (Sulsel)",
+      "ringkasan": "Presiden Prabowo mengklaim 5 juta lapangan kerja baru telah diciptakan dalam 2 tahun, dengan pekerja tersebar di berbagai daerah.",
+      "dampak_tenaga_kerja": "Pengurangan pengangguran dan peningkatan kesempatan kerja di seluruh Indonesia.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "5 juta lapangan kerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "lapangan kerja",
+        "pengangguran",
+        "penciptaan kerja"
+      ],
+      "_source_url": "https://fajar.co.id/2026/12/06/klaim-ciptakan-5-juta-lapangan-kerja-dalam-2-tahun-prabowo-mereka-sudah-di-mana-mana-sekarang/",
+      "_scraped_at": "2026-12-06T21:25:37.908Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Terjepit Rupiah Rp18.400 dan UMP 2027, Pengusaha Masuk Mode Bertahan Hidup",
+      "link": "https://fajar.co.id/2026/12/06/terjepit-rupiah-rp18-400-dan-ump-2027-pengusaha-masuk-mode-bertahan-hidup/",
+      "outlet": "Fajar (Sulsel)",
+      "ringkasan": "Pengusaha Indonesia menghadapi tekanan akibat pelemahan rupiah yang mencapai Rp18.400 per USD dan kenaikan Upah Minimum Provinsi (UMP) 2027, memaksa mereka memasuki mode bertahan hidup.",
+      "dampak_tenaga_kerja": "Kondisi ini berpotensi menyebabkan pengurangan tenaga kerja atau penundaan rekrutmen baru karena pengusaha fokus pada efisiensi biaya.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp18.400 (nilai tukar rupiah)"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "rupiah",
+        "UMP",
+        "pengusaha",
+        "bertahan hidup"
+      ],
+      "_source_url": "https://fajar.co.id/2026/12/06/terjepit-rupiah-rp18-400-dan-ump-2027-pengusaha-masuk-mode-bertahan-hidup/",
+      "_scraped_at": "2026-12-06T21:25:52.109Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Sari Yuliati: Lapangan Kerja yang Luas Bentengi Pemuda dari Bahaya Narkoba",
+      "link": "https://katadata.co.id/berita/nasional/6b1558405bc16/sari-yuliati-lapangan-kerja-yang-luas-bentengi-pemuda-dari-bahaya-narkoba",
+      "outlet": "Katadata",
+      "ringkasan": "Sari Yuliati menekankan bahwa penciptaan lapangan kerja yang luas dapat menjadi benteng bagi pemuda dari bahaya narkoba, melengkapi upaya sosialisasi pencegahan.",
+      "dampak_tenaga_kerja": "Peningkatan lapangan kerja dapat mengurangi pengangguran di kalangan pemuda, sehingga menurunkan risiko keterlibatan mereka dalam narkoba.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "lapangan kerja",
+        "narkoba",
+        "pemuda",
+        "pencegahan"
+      ],
+      "_source_url": "https://katadata.co.id/berita/nasional/6b1558405bc16/sari-yuliati-lapangan-kerja-yang-luas-bentengi-pemuda-dari-bahaya-narkoba",
+      "_scraped_at": "2026-12-06T21:25:52.109Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Prabowo Sebut Pemerintah Berhasil Ciptakan 5 Juta Lapangan Kerja dalam 2 Tahun",
+      "link": "https://katadata.co.id/berita/nasional/6b150f1704f05/prabowo-sebut-pemerintah-berhasil-ciptakan-5-juta-lapangan-kerja-dalam-2-tahun",
+      "outlet": "Katadata",
+      "ringkasan": "Presiden Prabowo Subianto mengklaim pemerintah telah menciptakan 5 juta lapangan kerja dalam dua tahun kepemimpinannya.",
+      "dampak_tenaga_kerja": "Penciptaan lapangan kerja dalam skala besar ini dapat mengurangi angka pengangguran dan meningkatkan kesejahteraan masyarakat.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "5 juta lapangan kerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "lapangan kerja",
+        "pengangguran",
+        "pemerintah",
+        "Prabowo Subianto"
+      ],
+      "_source_url": "https://katadata.co.id/berita/nasional/6b150f1704f05/prabowo-sebut-pemerintah-berhasil-ciptakan-5-juta-lapangan-kerja-dalam-2-tahun",
+      "_scraped_at": "2026-12-06T21:25:52.109Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
     }
   ],
   "_source_url": "/home/runner/work/DashboadPercobaan/DashboadPercobaan/data/news/2026-12-06.json",
-  "_scraped_at": "2026-12-06T09:13:16.581Z"
+  "_scraped_at": "2026-12-06T21:25:52.116Z"
 }
