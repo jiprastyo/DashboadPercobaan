@@ -1,0 +1,86 @@
+[
+  {
+    "scraper": "bps-html",
+    "status": "success",
+    "started_at": "2026-12-07T03:15:58.952Z",
+    "finished_at": "2026-12-07T03:16:37.131Z",
+    "latency_ms": 38178,
+    "items_fetched": 111,
+    "items_new": 0,
+    "errors": [],
+    "_source_url": "ops:bps-html",
+    "_scraped_at": "2026-12-07T03:16:37.131Z"
+  },
+  {
+    "scraper": "kemenaker",
+    "status": "success",
+    "started_at": "2026-12-07T03:16:37.131Z",
+    "finished_at": "2026-12-07T03:16:43.281Z",
+    "latency_ms": 6149,
+    "items_fetched": 58,
+    "items_new": 0,
+    "errors": [],
+    "_source_url": "ops:kemenaker",
+    "_scraped_at": "2026-12-07T03:16:43.281Z"
+  },
+  {
+    "scraper": "google-trends-node",
+    "status": "success",
+    "started_at": "2026-12-07T03:16:43.281Z",
+    "finished_at": "2026-12-07T03:17:27.494Z",
+    "latency_ms": 44213,
+    "items_fetched": 1169,
+    "items_new": 0,
+    "errors": [],
+    "_source_url": "ops:google-trends-node",
+    "_scraped_at": "2026-12-07T03:17:27.494Z"
+  },
+  {
+    "scraper": "google-trends-py",
+    "status": "success",
+    "started_at": "2026-12-07T03:17:27.495Z",
+    "finished_at": "2026-12-07T03:18:45.812Z",
+    "latency_ms": 78317,
+    "items_fetched": 1,
+    "items_new": 1,
+    "errors": [],
+    "_source_url": "ops:google-trends-py",
+    "_scraped_at": "2026-12-07T03:18:45.812Z"
+  },
+  {
+    "scraper": "bps-national",
+    "status": "success",
+    "started_at": "2026-12-07T03:18:45.813Z",
+    "finished_at": "2026-12-07T03:19:51.824Z",
+    "latency_ms": 66012,
+    "items_fetched": 103,
+    "items_new": 0,
+    "errors": [],
+    "_source_url": "ops:bps-national",
+    "_scraped_at": "2026-12-07T03:19:51.824Z"
+  },
+  {
+    "scraper": "bps-provinsi",
+    "status": "success",
+    "started_at": "2026-12-07T03:19:51.825Z",
+    "finished_at": "2026-12-07T03:19:52.113Z",
+    "latency_ms": 288,
+    "items_fetched": 39,
+    "items_new": 0,
+    "errors": [],
+    "_source_url": "ops:bps-provinsi",
+    "_scraped_at": "2026-12-07T03:19:52.113Z"
+  },
+  {
+    "scraper": "bps-sdg-sakernas",
+    "status": "success",
+    "started_at": "2026-12-07T03:19:52.113Z",
+    "finished_at": "2026-12-07T03:20:09.416Z",
+    "latency_ms": 17303,
+    "items_fetched": 0,
+    "items_new": 0,
+    "errors": [],
+    "_source_url": "ops:bps-sdg-sakernas",
+    "_scraped_at": "2026-12-07T03:20:09.416Z"
+  }
+]
