@@ -82,5 +82,19 @@
     "errors": [],
     "_source_url": "ops:bps-sdg-sakernas",
     "_scraped_at": "2026-12-07T03:20:09.416Z"
+  },
+  {
+    "scraper": "news-aggregator",
+    "status": "partial",
+    "started_at": "2026-12-07T09:58:55.627Z",
+    "finished_at": "2026-12-07T10:00:33.994Z",
+    "latency_ms": 98367,
+    "items_fetched": 338,
+    "items_new": 338,
+    "errors": [
+      "6 source request(s) failed (Serambi Indonesia (Aceh), Sriwijaya Post (Sumsel), Warta Kota (DKI Jakarta), Surya (Jatim), Banjarmasin Post (Kalsel), Kabar Makassar)"
+    ],
+    "_source_url": "ops:news-aggregator",
+    "_scraped_at": "2026-12-07T10:00:33.994Z"
   }
 ]
