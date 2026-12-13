@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-13",
+  "totalArticles": 6,
+  "totalBatches": 1,
+  "expectedBatches": 1,
+  "complete": true,
+  "failedBatches": 0,
+  "totalTokensUsed": 6387,
+  "providerChain": [
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "provider": "cohere",
+      "model": "command-a-03-2025"
+    },
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    }
+  ],
+  "batches": [
+    {
+      "batchIndex": 0,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash",
+      "articles": [
+        {
+          "title": "Alumni Unimal Ajak Wisudawan Jadi Inovator dan Pencipta Lapangan Kerja",
+          "link": "https://aceh.tribunnews.com/nanggroe/1059117/alumni-unimal-ajak-wisudawan-jadi-inovator-dan-pencipta-lapangan-kerja",
+          "outlet": "Serambi Indonesia (Aceh)",
+          "ringkasan": "Alumni Universitas Malikussaleh (Unimal) mengajak para wisudawan baru untuk tidak hanya menjadi pencari kerja, melainkan bertransformasi menjadi inovator dan pencipta lapangan kerja. Momentum wisuda dinilai sebagai titik awal perjalanan pengabdian nyata kepada masyarakat. Upaya ini diharapkan dapat membantu menekan tingkat pengangguran terdidik di daerah.",
+          "dampak_tenaga_kerja": "Mendorong penumbuhan kewirausahaan di kalangan lulusan perguruan tinggi untuk menekan angka pengangguran terdidik serta memperluas kesempatan kerja mandiri.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pendidikan",
+            "Ketenagakerjaan"
+          ],
+          "kata_kunci": [
+            "wisudawan",
+            "inovator",
+            "pencipta lapangan kerja",
+            "pengangguran terdidik",
+            "Unimal"
+          ],
+          "_source_url": "https://aceh.tribunnews.com/nanggroe/1059117/alumni-unimal-ajak-wisudawan-jadi-inovator-dan-pencipta-lapangan-kerja",
+          "_scraped_at": "2026-12-13T05:19:26.724Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Dokter Bertugas di Kepulauan Banyak Aceh Singkil Bakal Terima Tunjangan Khusus pada 2027",
+          "link": "https://aceh.tribunnews.com/nanggroe/1059116/dokter-bertugas-di-kepulauan-banyak-aceh-singkil-bakal-terima-tunjangan-khusus-pada-2027",
+          "outlet": "Serambi Indonesia (Aceh)",
+          "ringkasan": "Pemerintah merencanakan pemberian tunjangan khusus pada tahun 2027 bagi dua dokter yang bertugas di Puskesmas Pulau Banyak, Kepulauan Banyak, Aceh Singkil. Insentif ini diberikan sebagai bentuk apresiasi atas pengabdian mereka di wilayah terpencil dan kepulauan. Kebijakan ini diharapkan menjaga keberlanjutan layanan kesehatan bagi masyarakat setempat.",
+          "dampak_tenaga_kerja": "Meningkatkan retensi dan motivasi tenaga kerja kesehatan untuk bersedia ditempatkan di wilayah terpencil serta terisolasi.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "2 dokter",
+            "tahun 2027"
+          ],
+          "sektor_terdampak": [
+            "Kesehatan dan Kegiatan Sosial"
+          ],
+          "kata_kunci": [
+            "dokter",
+            "tunjangan khusus",
+            "tenaga kesehatan",
+            "Kepulauan Banyak",
+            "Aceh Singkil"
+          ],
+          "_source_url": "https://aceh.tribunnews.com/nanggroe/1059116/dokter-bertugas-di-kepulauan-banyak-aceh-singkil-bakal-terima-tunjangan-khusus-pada-2027",
+          "_scraped_at": "2026-12-13T05:19:26.727Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Pacu Produktivitas Pertanian, Brigade Pangan Aceh Tamiang Diperkuat 13 Traktor",
+          "link": "https://aceh.tribunnews.com/nanggroe/1059115/pacu-produktivitas-pertanian-brigade-pangan-aceh-tamiang-diperkuat-13-traktor",
+          "outlet": "Serambi Indonesia (Aceh)",
+          "ringkasan": "Pemerintah memperkuat Brigade Pangan di Aceh Tamiang dengan mengalokasikan 13 unit traktor guna memacu produktivitas pertanian. Langkah strategis ini dilakukan untuk mempercepat pemulihan sektor pertanian pasca-kendala yang dihadapi daerah. Modernisasi alat dan mesin pertanian diharapkan dapat mengoptimalkan efisiensi pengelolaan lahan.",
+          "dampak_tenaga_kerja": "Meningkatkan efisiensi kerja dan produktivitas tenaga kerja sektor pertanian melalui mekanisasi alat mesin pertanian.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "13 traktor"
+          ],
+          "sektor_terdampak": [
+            "Pertanian, Kehutanan, dan Perikanan"
+          ],
+          "kata_kunci": [
+            "produktivitas pertanian",
+            "Brigade Pangan",
+            "traktor",
+            "mekanisasi pertanian",
+            "Aceh Tamiang"
+          ],
+          "_source_url": "https://aceh.tribunnews.com/nanggroe/1059115/pacu-produktivitas-pertanian-brigade-pangan-aceh-tamiang-diperkuat-13-traktor",
+          "_scraped_at": "2026-12-13T05:19:26.729Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Jelang Jakarta 500 Tahun, Ima Mahdiah Dorong Peningkatan Layanan Publik dan Lapangan Kerja",
+          "link": "https://wartakota.tribunnews.com/jakarta/910039/jelang-jakarta-500-tahun-ima-mahdiah-dorong-peningkatan-layanan-publik-dan-lapangan-kerja",
+          "outlet": "Warta Kota (DKI Jakarta)",
+          "ringkasan": "Menjelang peringatan 500 tahun Jakarta pada tahun 2027, Ima Mahdiah mendorong agar fokus pembangunan kota diprioritaskan pada penyediaan lapangan kerja dan peningkatan layanan publik. Selain itu, perbaikan lingkungan yang layak juga dinilai krusial untuk menunjang kualitas hidup warga. Kebijakan ini penting untuk mengantisipasi tantangan ketenagakerjaan perkotaan.",
+          "dampak_tenaga_kerja": "Mendorong arah kebijakan daerah yang lebih berfokus pada penyerapan tenaga kerja perkotaan serta perbaikan kualitas pelayanan publik.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "500 tahun Jakarta",
+            "tahun 2027"
+          ],
+          "sektor_terdampak": [
+            "Konstruksi",
+            "Jasa Pemerintah dan Layanan Publik"
+          ],
+          "kata_kunci": [
+            "lapangan kerja",
+            "layanan publik",
+            "Jakarta 500 tahun",
+            "pembangunan kota",
+            "DKI Jakarta"
+          ],
+          "_source_url": "https://wartakota.tribunnews.com/jakarta/910039/jelang-jakarta-500-tahun-ima-mahdiah-dorong-peningkatan-layanan-publik-dan-lapangan-kerja",
+          "_scraped_at": "2026-12-13T05:19:26.730Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Gibran Puji Amran Sulaiman: Pekerja Keras dan Selalu Ada di Lapangan",
+          "link": "https://fajar.co.id/2026/12/12/gibran-puji-amran-sulaiman-pekerja-keras-dan-selalu-ada-di-lapangan/",
+          "outlet": "Fajar (Sulsel)",
+          "ringkasan": "Gibran Rakabuming Raka memuji Menteri Pertanian Andi Amran Sulaiman sebagai figur pekerja keras yang intensif berkoordinasi langsung di lapangan. Dedikasi tersebut dinilai memberikan dorongan positif bagi pelaksanaan program-program pertanian nasional. Kepemimpinan lapangan ini dianggap mampu mempercepat penyelesaian hambatan di sektor pangan.",
+          "dampak_tenaga_kerja": "Memberikan keteladanan etos kerja dan gaya kepemimpinan proaktif di sektor publik/pemerintahan.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pertanian, Kehutanan, dan Perikanan",
+            "Pemerintahan"
+          ],
+          "kata_kunci": [
+            "etos kerja",
+            "Menteri Pertanian",
+            "pekerja keras",
+            "kunjungan lapangan",
+            "kepemimpinan"
+          ],
+          "_source_url": "https://fajar.co.id/2026/12/12/gibran-puji-amran-sulaiman-pekerja-keras-dan-selalu-ada-di-lapangan/",
+          "_scraped_at": "2026-12-13T05:19:26.730Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Mewaspadai Menguatnya Gejala Prekarisasi",
+          "link": "https://katadata.co.id/indepth/opini/6b1c04b7e49ac/mewaspadai-menguatnya-gejala-prekarisasi",
+          "outlet": "Katadata",
+          "ringkasan": "Fenomena prekarisasi di pasar kerja Indonesia dinilai semakin menguat dan mengancam kesejahteraan para pekerja. Ketidakstabilan pekerjaan dan minimnya perlindungan sosial tercermin dari angka 12,84 juta pekerja yang tergolong setengah menganggur per Agustus 2026. Kondisi ini memerlukan kewaspadaan dan perumusan regulasi ketenagakerjaan yang lebih protektif.",
+          "dampak_tenaga_kerja": "Menurunkan kualitas dan jaminan kerja akibat meluasnya kerentanan hubungan kerja, kerja tidak tetap, dan ketidakpastian pendapatan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "12,84 juta pekerja setengah menganggur",
+            "Agustus 2026"
+          ],
+          "sektor_terdampak": [
+            "Ketenagakerjaan Umum",
+            "Ekonomi Informal"
+          ],
+          "kata_kunci": [
+            "prekarisasi",
+            "setengah menganggur",
+            "pekerjaan rentan",
+            "perlindungan kerja",
+            "pasar kerja"
+          ],
+          "_source_url": "https://katadata.co.id/indepth/opini/6b1c04b7e49ac/mewaspadai-menguatnya-gejala-prekarisasi",
+          "_scraped_at": "2026-12-13T05:19:26.731Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 1352,
+        "completionTokens": 1374,
+        "totalTokens": 6387
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "title": "Alumni Unimal Ajak Wisudawan Jadi Inovator dan Pencipta Lapangan Kerja",
+      "link": "https://aceh.tribunnews.com/nanggroe/1059117/alumni-unimal-ajak-wisudawan-jadi-inovator-dan-pencipta-lapangan-kerja",
+      "outlet": "Serambi Indonesia (Aceh)",
+      "ringkasan": "Alumni Universitas Malikussaleh (Unimal) mengajak para wisudawan baru untuk tidak hanya menjadi pencari kerja, melainkan bertransformasi menjadi inovator dan pencipta lapangan kerja. Momentum wisuda dinilai sebagai titik awal perjalanan pengabdian nyata kepada masyarakat. Upaya ini diharapkan dapat membantu menekan tingkat pengangguran terdidik di daerah.",
+      "dampak_tenaga_kerja": "Mendorong penumbuhan kewirausahaan di kalangan lulusan perguruan tinggi untuk menekan angka pengangguran terdidik serta memperluas kesempatan kerja mandiri.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pendidikan",
+        "Ketenagakerjaan"
+      ],
+      "kata_kunci": [
+        "wisudawan",
+        "inovator",
+        "pencipta lapangan kerja",
+        "pengangguran terdidik",
+        "Unimal"
+      ],
+      "_source_url": "https://aceh.tribunnews.com/nanggroe/1059117/alumni-unimal-ajak-wisudawan-jadi-inovator-dan-pencipta-lapangan-kerja",
+      "_scraped_at": "2026-12-13T05:19:26.724Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Dokter Bertugas di Kepulauan Banyak Aceh Singkil Bakal Terima Tunjangan Khusus pada 2027",
+      "link": "https://aceh.tribunnews.com/nanggroe/1059116/dokter-bertugas-di-kepulauan-banyak-aceh-singkil-bakal-terima-tunjangan-khusus-pada-2027",
+      "outlet": "Serambi Indonesia (Aceh)",
+      "ringkasan": "Pemerintah merencanakan pemberian tunjangan khusus pada tahun 2027 bagi dua dokter yang bertugas di Puskesmas Pulau Banyak, Kepulauan Banyak, Aceh Singkil. Insentif ini diberikan sebagai bentuk apresiasi atas pengabdian mereka di wilayah terpencil dan kepulauan. Kebijakan ini diharapkan menjaga keberlanjutan layanan kesehatan bagi masyarakat setempat.",
+      "dampak_tenaga_kerja": "Meningkatkan retensi dan motivasi tenaga kerja kesehatan untuk bersedia ditempatkan di wilayah terpencil serta terisolasi.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "2 dokter",
+        "tahun 2027"
+      ],
+      "sektor_terdampak": [
+        "Kesehatan dan Kegiatan Sosial"
+      ],
+      "kata_kunci": [
+        "dokter",
+        "tunjangan khusus",
+        "tenaga kesehatan",
+        "Kepulauan Banyak",
+        "Aceh Singkil"
+      ],
+      "_source_url": "https://aceh.tribunnews.com/nanggroe/1059116/dokter-bertugas-di-kepulauan-banyak-aceh-singkil-bakal-terima-tunjangan-khusus-pada-2027",
+      "_scraped_at": "2026-12-13T05:19:26.727Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Pacu Produktivitas Pertanian, Brigade Pangan Aceh Tamiang Diperkuat 13 Traktor",
+      "link": "https://aceh.tribunnews.com/nanggroe/1059115/pacu-produktivitas-pertanian-brigade-pangan-aceh-tamiang-diperkuat-13-traktor",
+      "outlet": "Serambi Indonesia (Aceh)",
+      "ringkasan": "Pemerintah memperkuat Brigade Pangan di Aceh Tamiang dengan mengalokasikan 13 unit traktor guna memacu produktivitas pertanian. Langkah strategis ini dilakukan untuk mempercepat pemulihan sektor pertanian pasca-kendala yang dihadapi daerah. Modernisasi alat dan mesin pertanian diharapkan dapat mengoptimalkan efisiensi pengelolaan lahan.",
+      "dampak_tenaga_kerja": "Meningkatkan efisiensi kerja dan produktivitas tenaga kerja sektor pertanian melalui mekanisasi alat mesin pertanian.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "13 traktor"
+      ],
+      "sektor_terdampak": [
+        "Pertanian, Kehutanan, dan Perikanan"
+      ],
+      "kata_kunci": [
+        "produktivitas pertanian",
+        "Brigade Pangan",
+        "traktor",
+        "mekanisasi pertanian",
+        "Aceh Tamiang"
+      ],
+      "_source_url": "https://aceh.tribunnews.com/nanggroe/1059115/pacu-produktivitas-pertanian-brigade-pangan-aceh-tamiang-diperkuat-13-traktor",
+      "_scraped_at": "2026-12-13T05:19:26.729Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Jelang Jakarta 500 Tahun, Ima Mahdiah Dorong Peningkatan Layanan Publik dan Lapangan Kerja",
+      "link": "https://wartakota.tribunnews.com/jakarta/910039/jelang-jakarta-500-tahun-ima-mahdiah-dorong-peningkatan-layanan-publik-dan-lapangan-kerja",
+      "outlet": "Warta Kota (DKI Jakarta)",
+      "ringkasan": "Menjelang peringatan 500 tahun Jakarta pada tahun 2027, Ima Mahdiah mendorong agar fokus pembangunan kota diprioritaskan pada penyediaan lapangan kerja dan peningkatan layanan publik. Selain itu, perbaikan lingkungan yang layak juga dinilai krusial untuk menunjang kualitas hidup warga. Kebijakan ini penting untuk mengantisipasi tantangan ketenagakerjaan perkotaan.",
+      "dampak_tenaga_kerja": "Mendorong arah kebijakan daerah yang lebih berfokus pada penyerapan tenaga kerja perkotaan serta perbaikan kualitas pelayanan publik.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "500 tahun Jakarta",
+        "tahun 2027"
+      ],
+      "sektor_terdampak": [
+        "Konstruksi",
+        "Jasa Pemerintah dan Layanan Publik"
+      ],
+      "kata_kunci": [
+        "lapangan kerja",
+        "layanan publik",
+        "Jakarta 500 tahun",
+        "pembangunan kota",
+        "DKI Jakarta"
+      ],
+      "_source_url": "https://wartakota.tribunnews.com/jakarta/910039/jelang-jakarta-500-tahun-ima-mahdiah-dorong-peningkatan-layanan-publik-dan-lapangan-kerja",
+      "_scraped_at": "2026-12-13T05:19:26.730Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Gibran Puji Amran Sulaiman: Pekerja Keras dan Selalu Ada di Lapangan",
+      "link": "https://fajar.co.id/2026/12/12/gibran-puji-amran-sulaiman-pekerja-keras-dan-selalu-ada-di-lapangan/",
+      "outlet": "Fajar (Sulsel)",
+      "ringkasan": "Gibran Rakabuming Raka memuji Menteri Pertanian Andi Amran Sulaiman sebagai figur pekerja keras yang intensif berkoordinasi langsung di lapangan. Dedikasi tersebut dinilai memberikan dorongan positif bagi pelaksanaan program-program pertanian nasional. Kepemimpinan lapangan ini dianggap mampu mempercepat penyelesaian hambatan di sektor pangan.",
+      "dampak_tenaga_kerja": "Memberikan keteladanan etos kerja dan gaya kepemimpinan proaktif di sektor publik/pemerintahan.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pertanian, Kehutanan, dan Perikanan",
+        "Pemerintahan"
+      ],
+      "kata_kunci": [
+        "etos kerja",
+        "Menteri Pertanian",
+        "pekerja keras",
+        "kunjungan lapangan",
+        "kepemimpinan"
+      ],
+      "_source_url": "https://fajar.co.id/2026/12/12/gibran-puji-amran-sulaiman-pekerja-keras-dan-selalu-ada-di-lapangan/",
+      "_scraped_at": "2026-12-13T05:19:26.730Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Mewaspadai Menguatnya Gejala Prekarisasi",
+      "link": "https://katadata.co.id/indepth/opini/6b1c04b7e49ac/mewaspadai-menguatnya-gejala-prekarisasi",
+      "outlet": "Katadata",
+      "ringkasan": "Fenomena prekarisasi di pasar kerja Indonesia dinilai semakin menguat dan mengancam kesejahteraan para pekerja. Ketidakstabilan pekerjaan dan minimnya perlindungan sosial tercermin dari angka 12,84 juta pekerja yang tergolong setengah menganggur per Agustus 2026. Kondisi ini memerlukan kewaspadaan dan perumusan regulasi ketenagakerjaan yang lebih protektif.",
+      "dampak_tenaga_kerja": "Menurunkan kualitas dan jaminan kerja akibat meluasnya kerentanan hubungan kerja, kerja tidak tetap, dan ketidakpastian pendapatan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "12,84 juta pekerja setengah menganggur",
+        "Agustus 2026"
+      ],
+      "sektor_terdampak": [
+        "Ketenagakerjaan Umum",
+        "Ekonomi Informal"
+      ],
+      "kata_kunci": [
+        "prekarisasi",
+        "setengah menganggur",
+        "pekerjaan rentan",
+        "perlindungan kerja",
+        "pasar kerja"
+      ],
+      "_source_url": "https://katadata.co.id/indepth/opini/6b1c04b7e49ac/mewaspadai-menguatnya-gejala-prekarisasi",
+      "_scraped_at": "2026-12-13T05:19:26.731Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    }
+  ],
+  "_source_url": "/home/runner/work/DashboadPercobaan/DashboadPercobaan/data/news/2026-12-13.json",
+  "_scraped_at": "2026-12-13T05:19:26.732Z"
+}
