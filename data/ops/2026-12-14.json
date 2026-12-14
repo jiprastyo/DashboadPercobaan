@@ -24,5 +24,89 @@
     "errors": [],
     "_source_url": "ops:gemini-summarize",
     "_scraped_at": "2026-12-14T04:31:37.572Z"
+  },
+  {
+    "scraper": "bps-html",
+    "status": "success",
+    "started_at": "2026-12-14T09:57:23.310Z",
+    "finished_at": "2026-12-14T09:58:02.315Z",
+    "latency_ms": 39005,
+    "items_fetched": 111,
+    "items_new": 0,
+    "errors": [],
+    "_source_url": "ops:bps-html",
+    "_scraped_at": "2026-12-14T09:58:02.315Z"
+  },
+  {
+    "scraper": "kemenaker",
+    "status": "success",
+    "started_at": "2026-12-14T09:58:02.316Z",
+    "finished_at": "2026-12-14T09:58:08.524Z",
+    "latency_ms": 6208,
+    "items_fetched": 58,
+    "items_new": 0,
+    "errors": [],
+    "_source_url": "ops:kemenaker",
+    "_scraped_at": "2026-12-14T09:58:08.524Z"
+  },
+  {
+    "scraper": "google-trends-node",
+    "status": "success",
+    "started_at": "2026-12-14T09:58:08.525Z",
+    "finished_at": "2026-12-14T09:58:53.959Z",
+    "latency_ms": 45434,
+    "items_fetched": 1336,
+    "items_new": 0,
+    "errors": [],
+    "_source_url": "ops:google-trends-node",
+    "_scraped_at": "2026-12-14T09:58:53.959Z"
+  },
+  {
+    "scraper": "google-trends-py",
+    "status": "success",
+    "started_at": "2026-12-14T09:58:53.959Z",
+    "finished_at": "2026-12-14T10:00:08.241Z",
+    "latency_ms": 74281,
+    "items_fetched": 1,
+    "items_new": 1,
+    "errors": [],
+    "_source_url": "ops:google-trends-py",
+    "_scraped_at": "2026-12-14T10:00:08.241Z"
+  },
+  {
+    "scraper": "bps-national",
+    "status": "success",
+    "started_at": "2026-12-14T10:00:08.241Z",
+    "finished_at": "2026-12-14T10:01:14.247Z",
+    "latency_ms": 66005,
+    "items_fetched": 103,
+    "items_new": 0,
+    "errors": [],
+    "_source_url": "ops:bps-national",
+    "_scraped_at": "2026-12-14T10:01:14.247Z"
+  },
+  {
+    "scraper": "bps-provinsi",
+    "status": "success",
+    "started_at": "2026-12-14T10:01:14.247Z",
+    "finished_at": "2026-12-14T10:01:14.521Z",
+    "latency_ms": 274,
+    "items_fetched": 39,
+    "items_new": 0,
+    "errors": [],
+    "_source_url": "ops:bps-provinsi",
+    "_scraped_at": "2026-12-14T10:01:14.521Z"
+  },
+  {
+    "scraper": "bps-sdg-sakernas",
+    "status": "success",
+    "started_at": "2026-12-14T10:01:14.522Z",
+    "finished_at": "2026-12-14T10:01:33.686Z",
+    "latency_ms": 19165,
+    "items_fetched": 0,
+    "items_new": 0,
+    "errors": [],
+    "_source_url": "ops:bps-sdg-sakernas",
+    "_scraped_at": "2026-12-14T10:01:33.686Z"
   }
 ]
