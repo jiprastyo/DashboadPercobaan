@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-14",
+  "totalArticles": 8,
+  "totalBatches": 1,
+  "expectedBatches": 1,
+  "complete": true,
+  "failedBatches": 0,
+  "totalTokensUsed": 6339,
+  "providerChain": [
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "provider": "cohere",
+      "model": "command-a-03-2025"
+    },
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    }
+  ],
+  "batches": [
+    {
+      "batchIndex": 0,
+      "provider": "gemini",
+      "model": "gemini-3.6-flash",
+      "articles": [
+        {
+          "title": "17 Pelaku Usaha di Aceh Barat Dapat Pendampingan Standar CPPOB dari BBPOM",
+          "link": "https://aceh.tribunnews.com/nanggroe/1059235/17-pelaku-usaha-di-aceh-barat-dapat-pendampingan-standar-cppob-dari-bbpom",
+          "outlet": "Serambi Indonesia (Aceh)",
+          "ringkasan": "BBPOM Aceh memberikan pendampingan penerapan standar Cara Produksi Pangan Olahan yang Baik (CPPOB) dan perizinan kepada 17 pelaku usaha di Aceh Barat. Langkah ini bertujuan untuk menjamin keamanan pangan sekaligus meningkatkan mutu produk usaha lokal.",
+          "dampak_tenaga_kerja": "Meningkatkan pemahaman dan keterampilan tenaga kerja di sektor UMKM pangan terkait standar keamanan produk, yang berpotensi memperluas daya saing dan kelangsungan usaha.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "17 pelaku usaha"
+          ],
+          "sektor_terdampak": [
+            "Industri Pengolahan (Makanan)",
+            "Usaha Mikro Kecil dan Menengah (UMKM)"
+          ],
+          "kata_kunci": [
+            "CPPOB",
+            "BBPOM",
+            "pendampingan UMKM",
+            "keamanan pangan",
+            "Aceh Barat"
+          ],
+          "_source_url": "https://aceh.tribunnews.com/nanggroe/1059235/17-pelaku-usaha-di-aceh-barat-dapat-pendampingan-standar-cppob-dari-bbpom",
+          "_scraped_at": "2026-12-14T04:31:37.564Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "2 Wanita Sekonjing Ogan Ilir Ini Bikin PPA Polda Sumsel Turun Tangan, Kirim PMI Ilegal ke Malaysia",
+          "link": "https://palembang.tribunnews.com/sumsel/1337996/2-wanita-sekonjing-ogan-ilir-ini-bikin-ppa-polda-sumsel-turun-tangan-kirim-pmi-ilegal-ke-malaysia",
+          "outlet": "Sriwijaya Post (Sumsel)",
+          "ringkasan": "Polda Sumsel menangkap dua wanita berinisial AR dan JN asal Ogan Ilir yang diduga terlibat dalam tindak pidana pengiriman Pekerja Migran Indonesia (PMI) secara ilegal ke Malaysia. Kasus tersebut saat ini ditangani oleh unit PPA Polda Sumsel.",
+          "dampak_tenaga_kerja": "Mengidentifikasi risiko perlindungan tenaga kerja luar negeri akibat maraknya saluran penempatan non-prosedural yang merugikan serta mengeksploitasi calon PMI.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "2 tersangka"
+          ],
+          "sektor_terdampak": [
+            "Penempatan Tenaga Kerja",
+            "Jasa Penyalur Tenaga Kerja"
+          ],
+          "kata_kunci": [
+            "PMI ilegal",
+            "TPPO",
+            "Polda Sumsel",
+            "Malaysia",
+            "penyaluran tenaga kerja"
+          ],
+          "_source_url": "https://palembang.tribunnews.com/sumsel/1337996/2-wanita-sekonjing-ogan-ilir-ini-bikin-ppa-polda-sumsel-turun-tangan-kirim-pmi-ilegal-ke-malaysia",
+          "_scraped_at": "2026-12-14T04:31:37.567Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Raffi Ahmad Akui Rugi Akibat Boikot, UMKM dan Pekerja Seni Terdampak",
+          "link": "https://wartakota.tribunnews.com/seleb/910091/raffi-ahmad-akui-rugi-akibat-boikot-umkm-dan-pekerja-seni-terdampak",
+          "outlet": "Warta Kota (DKI Jakarta)",
+          "ringkasan": "Aksi pemboikotan terhadap lini bisnis RANS Entertainment di Sleman, Yogyakarta, diakui Raffi Ahmad memicu kerugian finansial. Dampak dari penurunan unit usaha tersebut turut dirasakan oleh para pelaku UMKM dan pekerja seni yang menjadi mitranya.",
+          "dampak_tenaga_kerja": "Penurunan pendapatan bisnis akibat boikot berisiko menekan kesejahteraan pekerja seni serta mengancam keberlangsungan kerja para buruh/mitra UMKM yang menggantungkan mata pencaharian pada ekosistem usaha tersebut.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Perdagangan",
+            "Kesenian dan Hiburan",
+            "Usaha Mikro Kecil dan Menengah (UMKM)"
+          ],
+          "kata_kunci": [
+            "boikot",
+            "Raffi Ahmad",
+            "RANS Entertainment",
+            "UMKM",
+            "pekerja seni"
+          ],
+          "_source_url": "https://wartakota.tribunnews.com/seleb/910091/raffi-ahmad-akui-rugi-akibat-boikot-umkm-dan-pekerja-seni-terdampak",
+          "_scraped_at": "2026-12-14T04:31:37.567Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Lowongan Kerja Terbaru Trakindo, Terbuka Bagi Lulusan SMA hingga S1, Cek Lokasi Penempatan",
+          "link": "https://banjarmasin.tribunnews.com/news/1387579/lowongan-kerja-terbaru-trakindo-terbuka-bagi-lulusan-sma-hingga-s1-cek-lokasi-penempatan",
+          "outlet": "Banjarmasin Post (Kalsel)",
+          "ringkasan": "PT Trakindo Utama membuka lowongan kerja baru untuk posisi Machine Sales Representative di Denpasar, Bali. Peluang ini terbuka bagi pencari kerja lulusan D3 hingga S1 dengan kualifikasi IPK minimal 2,75.",
+          "dampak_tenaga_kerja": "Membuka peluang penyerapan tenaga kerja baru bagi tenaga berpendidikan tinggi di wilayah Bali untuk penempatan profesional di bidang penjualan alat berat.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "IPK minimal 2,75"
+          ],
+          "sektor_terdampak": [
+            "Perdagangan Besar",
+            "Penyediaan Alat Berat"
+          ],
+          "kata_kunci": [
+            "lowongan kerja",
+            "Trakindo",
+            "Machine Sales Representative",
+            "Denpasar",
+            "perekrutan"
+          ],
+          "_source_url": "https://banjarmasin.tribunnews.com/news/1387579/lowongan-kerja-terbaru-trakindo-terbuka-bagi-lulusan-sma-hingga-s1-cek-lokasi-penempatan",
+          "_scraped_at": "2026-12-14T04:31:37.567Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Lowongan Kerja Sales Force di PT Barito Berlian Motor Banjarmasin, Minimal Lulusan SMA Sederajat",
+          "link": "https://banjarmasin.tribunnews.com/kalsel/1387574/lowongan-kerja-sales-force-di-pt-barito-berlian-motor-banjarmasin-minimal-lulusan-sma-sederajat",
+          "outlet": "Banjarmasin Post (Kalsel)",
+          "ringkasan": "PT Barito Berlian Motor Banjarmasin membuka rekrutmen lowongan kerja posisi Sales Force penempatan Kota Banjarmasin. Lowongan ini diperuntukkan bagi pencari kerja dengan latar belakang pendidikan minimal SMA/sederajat.",
+          "dampak_tenaga_kerja": "Memberikan ruang penyerapan tenaga kerja tingkat menengah (SMA/SMK) di wilayah Kalimantan Selatan pada sektor pemasaran otomotif.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Perdagangan Otomotif",
+            "Jasa Pemasaran"
+          ],
+          "kata_kunci": [
+            "lowongan kerja",
+            "Sales Force",
+            "PT Barito Berlian Motor",
+            "Banjarmasin",
+            "lulusan SMA"
+          ],
+          "_source_url": "https://banjarmasin.tribunnews.com/kalsel/1387574/lowongan-kerja-sales-force-di-pt-barito-berlian-motor-banjarmasin-minimal-lulusan-sma-sederajat",
+          "_scraped_at": "2026-12-14T04:31:37.567Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Fahri Hamzah Sebut Amran Sosok Pekerja, Singgung Peluang Pasangan Prabowo Bertahan hingga 2029",
+          "link": "https://fajar.co.id/2026/12/14/fahri-hamzah-sebut-amran-sosok-pekerja-singgung-peluang-pasangan-prabowo-bertahan-hingga-2029/",
+          "outlet": "Fajar (Sulsel)",
+          "ringkasan": "Wakil Menteri Perumahan dan Kawasan Permukiman (PKP) Fahri Hamzah memberikan pujian atas etos kerja Menteri Pertanian Amran Sulaiman. Ia juga menyampaikan pandangan optimistis terkait soliditas kepemimpinan pemerintahan Presiden Prabowo hingga 2029.",
+          "dampak_tenaga_kerja": "Fokus berita lebih pada dinamika politik pemerintahan, namun stabilitas kepemimpinan berpotensi menjaga konsistensi arah kebijakan sektor pertanian dan perumahan rakyat.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tahun 2029"
+          ],
+          "sektor_terdampak": [
+            "Pemerintahan",
+            "Pertanian",
+            "Perumahan"
+          ],
+          "kata_kunci": [
+            "Fahri Hamzah",
+            "Amran Sulaiman",
+            "Prabowo",
+            "Wamen PKP",
+            "kebijakan pemerintah"
+          ],
+          "_source_url": "https://fajar.co.id/2026/12/14/fahri-hamzah-sebut-amran-sosok-pekerja-singgung-peluang-pasangan-prabowo-bertahan-hingga-2029/",
+          "_scraped_at": "2026-12-14T04:31:37.570Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Tulang Leher Terputus, Pekerja Batu Bata Ditemukan Tewas di Bantaeng",
+          "link": "https://fajar.co.id/2026/12/14/tulang-leher-terputus-pekerja-batu-bata-ditemukan-tewas-di-bantaeng/",
+          "outlet": "Fajar (Sulsel)",
+          "ringkasan": "Seorang pekerja pencetak batu bata ditemukan tewas dengan kondisi tragis di Dusun Bonto Sunggu, Kabupaten Bantaeng, Sulawesi Selatan. Pihak kepolisian saat ini masih melakukan investigasi mendalam terkait penyebab kematian korban.",
+          "dampak_tenaga_kerja": "Menyoroti pentingnya jaminan keselamatan dan perlindungan Kesehatan dan Keselamatan Kerja (K3) serta jaminan sosial bagi pekerja di sektor informal/industri bahan bangunan riskan.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "1 pekerja tewas"
+          ],
+          "sektor_terdampak": [
+            "Industri Bahan Bangunan",
+            "Ketenagakerjaan Sektor Informal"
+          ],
+          "kata_kunci": [
+            "pekerja tewas",
+            "Bantaeng",
+            "K3",
+            "batu bata",
+            "keselamatan kerja"
+          ],
+          "_source_url": "https://fajar.co.id/2026/12/14/tulang-leher-terputus-pekerja-batu-bata-ditemukan-tewas-di-bantaeng/",
+          "_scraped_at": "2026-12-14T04:31:37.570Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "BPS Klaim Ikuti Standar ILO Soal Pengangguran Turun saat PHK Marak, Akademisi UGM: Itu Standar 1982, Sudah Ketinggalan",
+          "link": "https://fajar.co.id/2026/12/13/bps-klaim-ikuti-standar-ilo-soal-pengangguran-turun-saat-phk-marak-akademisi-ugm-itu-standar-1982-sudah-ketinggalan/",
+          "outlet": "Fajar (Sulsel)",
+          "ringkasan": "Akademisi UGM memprotes klaim BPS yang menyatakan angka pengangguran turun di tengah tren maraknya PHK. Menurutnya, BPS menggunakan metode pengukuran standar ILO tahun 1982 yang dinilai usang dan tidak relevan lagi dengan kondisi pasar kerja saat ini.",
+          "dampak_tenaga_kerja": "Sangat signifikan terhadap keakuratan data pasar kerja nasional, yang berisiko menghasilkan kebijakan ketenagakerjaan dan penanganan PHK yang tidak tepat sasaran akibat bias pemetaan pengangguran.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "standar ILO 1982"
+          ],
+          "sektor_terdampak": [
+            "Pemerintahan / Statistik",
+            "Ketenagakerjaan Nasional"
+          ],
+          "kata_kunci": [
+            "BPS",
+            "ILO",
+            "pengangguran",
+            "PHK",
+            "metodologi ketenagakerjaan",
+            "UGM"
+          ],
+          "_source_url": "https://fajar.co.id/2026/12/13/bps-klaim-ikuti-standar-ilo-soal-pengangguran-turun-saat-phk-marak-akademisi-ugm-itu-standar-1982-sudah-ketinggalan/",
+          "_scraped_at": "2026-12-14T04:31:37.570Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 1844,
+        "completionTokens": 1964,
+        "totalTokens": 6339
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "title": "17 Pelaku Usaha di Aceh Barat Dapat Pendampingan Standar CPPOB dari BBPOM",
+      "link": "https://aceh.tribunnews.com/nanggroe/1059235/17-pelaku-usaha-di-aceh-barat-dapat-pendampingan-standar-cppob-dari-bbpom",
+      "outlet": "Serambi Indonesia (Aceh)",
+      "ringkasan": "BBPOM Aceh memberikan pendampingan penerapan standar Cara Produksi Pangan Olahan yang Baik (CPPOB) dan perizinan kepada 17 pelaku usaha di Aceh Barat. Langkah ini bertujuan untuk menjamin keamanan pangan sekaligus meningkatkan mutu produk usaha lokal.",
+      "dampak_tenaga_kerja": "Meningkatkan pemahaman dan keterampilan tenaga kerja di sektor UMKM pangan terkait standar keamanan produk, yang berpotensi memperluas daya saing dan kelangsungan usaha.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "17 pelaku usaha"
+      ],
+      "sektor_terdampak": [
+        "Industri Pengolahan (Makanan)",
+        "Usaha Mikro Kecil dan Menengah (UMKM)"
+      ],
+      "kata_kunci": [
+        "CPPOB",
+        "BBPOM",
+        "pendampingan UMKM",
+        "keamanan pangan",
+        "Aceh Barat"
+      ],
+      "_source_url": "https://aceh.tribunnews.com/nanggroe/1059235/17-pelaku-usaha-di-aceh-barat-dapat-pendampingan-standar-cppob-dari-bbpom",
+      "_scraped_at": "2026-12-14T04:31:37.564Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "2 Wanita Sekonjing Ogan Ilir Ini Bikin PPA Polda Sumsel Turun Tangan, Kirim PMI Ilegal ke Malaysia",
+      "link": "https://palembang.tribunnews.com/sumsel/1337996/2-wanita-sekonjing-ogan-ilir-ini-bikin-ppa-polda-sumsel-turun-tangan-kirim-pmi-ilegal-ke-malaysia",
+      "outlet": "Sriwijaya Post (Sumsel)",
+      "ringkasan": "Polda Sumsel menangkap dua wanita berinisial AR dan JN asal Ogan Ilir yang diduga terlibat dalam tindak pidana pengiriman Pekerja Migran Indonesia (PMI) secara ilegal ke Malaysia. Kasus tersebut saat ini ditangani oleh unit PPA Polda Sumsel.",
+      "dampak_tenaga_kerja": "Mengidentifikasi risiko perlindungan tenaga kerja luar negeri akibat maraknya saluran penempatan non-prosedural yang merugikan serta mengeksploitasi calon PMI.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "2 tersangka"
+      ],
+      "sektor_terdampak": [
+        "Penempatan Tenaga Kerja",
+        "Jasa Penyalur Tenaga Kerja"
+      ],
+      "kata_kunci": [
+        "PMI ilegal",
+        "TPPO",
+        "Polda Sumsel",
+        "Malaysia",
+        "penyaluran tenaga kerja"
+      ],
+      "_source_url": "https://palembang.tribunnews.com/sumsel/1337996/2-wanita-sekonjing-ogan-ilir-ini-bikin-ppa-polda-sumsel-turun-tangan-kirim-pmi-ilegal-ke-malaysia",
+      "_scraped_at": "2026-12-14T04:31:37.567Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Raffi Ahmad Akui Rugi Akibat Boikot, UMKM dan Pekerja Seni Terdampak",
+      "link": "https://wartakota.tribunnews.com/seleb/910091/raffi-ahmad-akui-rugi-akibat-boikot-umkm-dan-pekerja-seni-terdampak",
+      "outlet": "Warta Kota (DKI Jakarta)",
+      "ringkasan": "Aksi pemboikotan terhadap lini bisnis RANS Entertainment di Sleman, Yogyakarta, diakui Raffi Ahmad memicu kerugian finansial. Dampak dari penurunan unit usaha tersebut turut dirasakan oleh para pelaku UMKM dan pekerja seni yang menjadi mitranya.",
+      "dampak_tenaga_kerja": "Penurunan pendapatan bisnis akibat boikot berisiko menekan kesejahteraan pekerja seni serta mengancam keberlangsungan kerja para buruh/mitra UMKM yang menggantungkan mata pencaharian pada ekosistem usaha tersebut.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Perdagangan",
+        "Kesenian dan Hiburan",
+        "Usaha Mikro Kecil dan Menengah (UMKM)"
+      ],
+      "kata_kunci": [
+        "boikot",
+        "Raffi Ahmad",
+        "RANS Entertainment",
+        "UMKM",
+        "pekerja seni"
+      ],
+      "_source_url": "https://wartakota.tribunnews.com/seleb/910091/raffi-ahmad-akui-rugi-akibat-boikot-umkm-dan-pekerja-seni-terdampak",
+      "_scraped_at": "2026-12-14T04:31:37.567Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Lowongan Kerja Terbaru Trakindo, Terbuka Bagi Lulusan SMA hingga S1, Cek Lokasi Penempatan",
+      "link": "https://banjarmasin.tribunnews.com/news/1387579/lowongan-kerja-terbaru-trakindo-terbuka-bagi-lulusan-sma-hingga-s1-cek-lokasi-penempatan",
+      "outlet": "Banjarmasin Post (Kalsel)",
+      "ringkasan": "PT Trakindo Utama membuka lowongan kerja baru untuk posisi Machine Sales Representative di Denpasar, Bali. Peluang ini terbuka bagi pencari kerja lulusan D3 hingga S1 dengan kualifikasi IPK minimal 2,75.",
+      "dampak_tenaga_kerja": "Membuka peluang penyerapan tenaga kerja baru bagi tenaga berpendidikan tinggi di wilayah Bali untuk penempatan profesional di bidang penjualan alat berat.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "IPK minimal 2,75"
+      ],
+      "sektor_terdampak": [
+        "Perdagangan Besar",
+        "Penyediaan Alat Berat"
+      ],
+      "kata_kunci": [
+        "lowongan kerja",
+        "Trakindo",
+        "Machine Sales Representative",
+        "Denpasar",
+        "perekrutan"
+      ],
+      "_source_url": "https://banjarmasin.tribunnews.com/news/1387579/lowongan-kerja-terbaru-trakindo-terbuka-bagi-lulusan-sma-hingga-s1-cek-lokasi-penempatan",
+      "_scraped_at": "2026-12-14T04:31:37.567Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Lowongan Kerja Sales Force di PT Barito Berlian Motor Banjarmasin, Minimal Lulusan SMA Sederajat",
+      "link": "https://banjarmasin.tribunnews.com/kalsel/1387574/lowongan-kerja-sales-force-di-pt-barito-berlian-motor-banjarmasin-minimal-lulusan-sma-sederajat",
+      "outlet": "Banjarmasin Post (Kalsel)",
+      "ringkasan": "PT Barito Berlian Motor Banjarmasin membuka rekrutmen lowongan kerja posisi Sales Force penempatan Kota Banjarmasin. Lowongan ini diperuntukkan bagi pencari kerja dengan latar belakang pendidikan minimal SMA/sederajat.",
+      "dampak_tenaga_kerja": "Memberikan ruang penyerapan tenaga kerja tingkat menengah (SMA/SMK) di wilayah Kalimantan Selatan pada sektor pemasaran otomotif.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Perdagangan Otomotif",
+        "Jasa Pemasaran"
+      ],
+      "kata_kunci": [
+        "lowongan kerja",
+        "Sales Force",
+        "PT Barito Berlian Motor",
+        "Banjarmasin",
+        "lulusan SMA"
+      ],
+      "_source_url": "https://banjarmasin.tribunnews.com/kalsel/1387574/lowongan-kerja-sales-force-di-pt-barito-berlian-motor-banjarmasin-minimal-lulusan-sma-sederajat",
+      "_scraped_at": "2026-12-14T04:31:37.567Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Fahri Hamzah Sebut Amran Sosok Pekerja, Singgung Peluang Pasangan Prabowo Bertahan hingga 2029",
+      "link": "https://fajar.co.id/2026/12/14/fahri-hamzah-sebut-amran-sosok-pekerja-singgung-peluang-pasangan-prabowo-bertahan-hingga-2029/",
+      "outlet": "Fajar (Sulsel)",
+      "ringkasan": "Wakil Menteri Perumahan dan Kawasan Permukiman (PKP) Fahri Hamzah memberikan pujian atas etos kerja Menteri Pertanian Amran Sulaiman. Ia juga menyampaikan pandangan optimistis terkait soliditas kepemimpinan pemerintahan Presiden Prabowo hingga 2029.",
+      "dampak_tenaga_kerja": "Fokus berita lebih pada dinamika politik pemerintahan, namun stabilitas kepemimpinan berpotensi menjaga konsistensi arah kebijakan sektor pertanian dan perumahan rakyat.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tahun 2029"
+      ],
+      "sektor_terdampak": [
+        "Pemerintahan",
+        "Pertanian",
+        "Perumahan"
+      ],
+      "kata_kunci": [
+        "Fahri Hamzah",
+        "Amran Sulaiman",
+        "Prabowo",
+        "Wamen PKP",
+        "kebijakan pemerintah"
+      ],
+      "_source_url": "https://fajar.co.id/2026/12/14/fahri-hamzah-sebut-amran-sosok-pekerja-singgung-peluang-pasangan-prabowo-bertahan-hingga-2029/",
+      "_scraped_at": "2026-12-14T04:31:37.570Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Tulang Leher Terputus, Pekerja Batu Bata Ditemukan Tewas di Bantaeng",
+      "link": "https://fajar.co.id/2026/12/14/tulang-leher-terputus-pekerja-batu-bata-ditemukan-tewas-di-bantaeng/",
+      "outlet": "Fajar (Sulsel)",
+      "ringkasan": "Seorang pekerja pencetak batu bata ditemukan tewas dengan kondisi tragis di Dusun Bonto Sunggu, Kabupaten Bantaeng, Sulawesi Selatan. Pihak kepolisian saat ini masih melakukan investigasi mendalam terkait penyebab kematian korban.",
+      "dampak_tenaga_kerja": "Menyoroti pentingnya jaminan keselamatan dan perlindungan Kesehatan dan Keselamatan Kerja (K3) serta jaminan sosial bagi pekerja di sektor informal/industri bahan bangunan riskan.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "1 pekerja tewas"
+      ],
+      "sektor_terdampak": [
+        "Industri Bahan Bangunan",
+        "Ketenagakerjaan Sektor Informal"
+      ],
+      "kata_kunci": [
+        "pekerja tewas",
+        "Bantaeng",
+        "K3",
+        "batu bata",
+        "keselamatan kerja"
+      ],
+      "_source_url": "https://fajar.co.id/2026/12/14/tulang-leher-terputus-pekerja-batu-bata-ditemukan-tewas-di-bantaeng/",
+      "_scraped_at": "2026-12-14T04:31:37.570Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "BPS Klaim Ikuti Standar ILO Soal Pengangguran Turun saat PHK Marak, Akademisi UGM: Itu Standar 1982, Sudah Ketinggalan",
+      "link": "https://fajar.co.id/2026/12/13/bps-klaim-ikuti-standar-ilo-soal-pengangguran-turun-saat-phk-marak-akademisi-ugm-itu-standar-1982-sudah-ketinggalan/",
+      "outlet": "Fajar (Sulsel)",
+      "ringkasan": "Akademisi UGM memprotes klaim BPS yang menyatakan angka pengangguran turun di tengah tren maraknya PHK. Menurutnya, BPS menggunakan metode pengukuran standar ILO tahun 1982 yang dinilai usang dan tidak relevan lagi dengan kondisi pasar kerja saat ini.",
+      "dampak_tenaga_kerja": "Sangat signifikan terhadap keakuratan data pasar kerja nasional, yang berisiko menghasilkan kebijakan ketenagakerjaan dan penanganan PHK yang tidak tepat sasaran akibat bias pemetaan pengangguran.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "standar ILO 1982"
+      ],
+      "sektor_terdampak": [
+        "Pemerintahan / Statistik",
+        "Ketenagakerjaan Nasional"
+      ],
+      "kata_kunci": [
+        "BPS",
+        "ILO",
+        "pengangguran",
+        "PHK",
+        "metodologi ketenagakerjaan",
+        "UGM"
+      ],
+      "_source_url": "https://fajar.co.id/2026/12/13/bps-klaim-ikuti-standar-ilo-soal-pengangguran-turun-saat-phk-marak-akademisi-ugm-itu-standar-1982-sudah-ketinggalan/",
+      "_scraped_at": "2026-12-14T04:31:37.570Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    }
+  ],
+  "_source_url": "/home/runner/work/DashboadPercobaan/DashboadPercobaan/data/news/2026-12-14.json",
+  "_scraped_at": "2026-12-14T04:31:37.571Z"
+}
