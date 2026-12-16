@@ -1,11 +1,11 @@
 {
   "date": "2026-12-16",
-  "totalArticles": 170,
-  "totalBatches": 17,
-  "expectedBatches": 23,
+  "totalArticles": 230,
+  "totalBatches": 23,
+  "expectedBatches": 35,
   "complete": false,
   "failedBatches": 0,
-  "totalTokensUsed": 92629,
+  "totalTokensUsed": 115736,
   "providerChain": [
     {
       "provider": "gemini",
@@ -4204,6 +4204,1369 @@
         "completionTokens": 1360,
         "totalTokens": 4165
       }
+    },
+    {
+      "batchIndex": 17,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Investasi Temanggung November Tembus Rp2,07 Triliun, Serap 24.641 Tenaga Kerja - Krjogja - Kr Jogja",
+          "link": "https://www.krjogja.com/kedu/1247702398/investasi-temanggung-november-tembus-rp207-triliun-serap-24641-tenaga-kerja",
+          "outlet": "Kedaulatan Rakyat (DIY)",
+          "ringkasan": "Investasi di Temanggung pada November 2026 mencapai Rp2,07 triliun, menyerap 24.641 tenaga kerja. Ini menunjukkan peningkatan signifikan dalam investasi dan penyerapan tenaga kerja di wilayah tersebut.",
+          "dampak_tenaga_kerja": "Meningkatkan kesempatan kerja dan mengurangi pengangguran di Temanggung.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp2,07 triliun",
+            "24.641 tenaga kerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "investasi",
+            "penyerapan tenaga kerja",
+            "pengangguran"
+          ],
+          "_source_url": "https://www.krjogja.com/kedu/1247702398/investasi-temanggung-november-tembus-rp207-triliun-serap-24641-tenaga-kerja",
+          "_scraped_at": "2026-12-16T12:37:34.033Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tergiur Gaji Rp45 Juta, Dua WNI Hendak Gabung Militer Rusia - BALIPOST.com",
+          "link": "https://www.balipost.com/news/2026/12/02/601877/Tergiur-Gaji-Rp45-Juta,Dua...html",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "Dua WNI tertarik bergabung dengan militer Rusia karena gaji yang ditawarkan sebesar Rp45 juta. Hal ini mencerminkan tren migrasi tenaga kerja Indonesia ke luar negeri untuk mencari penghasilan yang lebih tinggi.",
+          "dampak_tenaga_kerja": "Mencerminkan tantangan dalam mempertahankan tenaga kerja terlatih di dalam negeri.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Rp45 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "migrasi tenaga kerja",
+            "gaji tinggi",
+            "militer Rusia"
+          ],
+          "_source_url": "https://www.balipost.com/news/2026/12/02/601877/Tergiur-Gaji-Rp45-Juta,Dua...html",
+          "_scraped_at": "2026-12-16T12:37:34.036Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Disnaker Cek Tenaga Kerja Asing di Proyek PSN Pelabuhan Pengambengan - Bali Post",
+          "link": "https://www.balipost.com/news/2026/12/14/605102/Disnaker-Cek-Tenaga-Kerja-Asing...html",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "Dinas Tenaga Kerja (Disnaker) memeriksa tenaga kerja asing di proyek PSN Pelabuhan Pengambengan. Ini bertujuan memastikan kepatuhan terhadap regulasi ketenagakerjaan.",
+          "dampak_tenaga_kerja": "Menjaga keseimbangan antara tenaga kerja lokal dan asing, serta memastikan kepatuhan hukum.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Transportasi & Penyimpanan"
+          ],
+          "kata_kunci": [
+            "tenaga kerja asing",
+            "kepatuhan regulasi",
+            "pelabuhan"
+          ],
+          "_source_url": "https://www.balipost.com/news/2026/12/14/605102/Disnaker-Cek-Tenaga-Kerja-Asing...html",
+          "_scraped_at": "2026-12-16T12:37:34.037Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Perluas Jangkauan Perlinsos Ketenagakerjaan, ASN Denpasar Diajak Aktif Lindungi Pekerja Rentan 2 - BALIPOST.com",
+          "link": "https://www.balipost.com/news/2026/12/03/603858/Perluas-Jangkauan-Perlinsos-Ketenagakerjaan,ASN...html/perluas-jangkauan-perlinsos-ketenagakerjaan,-asn-denpasar-diajak-aktif-lindungi-pekerja-rentan-2",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "ASN Denpasar diminta aktif melindungi pekerja rentan melalui perluasan jangkauan perlinsos ketenagakerjaan. Ini bertujuan meningkatkan perlindungan sosial bagi pekerja rentan.",
+          "dampak_tenaga_kerja": "Meningkatkan perlindungan sosial dan kesejahteraan pekerja rentan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Administrasi Pemerintahan"
+          ],
+          "kata_kunci": [
+            "perlindungan pekerja rentan",
+            "perlinsos ketenagakerjaan",
+            "ASN"
+          ],
+          "_source_url": "https://www.balipost.com/news/2026/12/03/603858/Perluas-Jangkauan-Perlinsos-Ketenagakerjaan,ASN...html/perluas-jangkauan-perlinsos-ketenagakerjaan,-asn-denpasar-diajak-aktif-lindungi-pekerja-rentan-2",
+          "_scraped_at": "2026-12-16T12:37:34.037Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Buruh Harian Tewas Tersambar Petir Di Dekat Sawah 1 - BALIPOST.com",
+          "link": "https://www.balipost.com/news/2026/12/10/604245/Buruh-Harian-Tewas-Tersambar-Petir...html/buruh-harian-tewas-tersambar-petir-di-dekat-sawah-1",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "Seorang buruh harian tewas tersambar petir di dekat sawah. Insiden ini menyoroti risiko keselamatan kerja di sektor informal.",
+          "dampak_tenaga_kerja": "Menyoroti kebutuhan akan peningkatan keselamatan kerja, terutama di sektor informal.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "keselamatan kerja",
+            "buruh harian",
+            "sektor informal"
+          ],
+          "_source_url": "https://www.balipost.com/news/2026/12/10/604245/Buruh-Harian-Tewas-Tersambar-Petir...html/buruh-harian-tewas-tersambar-petir-di-dekat-sawah-1",
+          "_scraped_at": "2026-12-16T12:37:34.037Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Antisipasi PHK, Wali Kota Denpasar Minta Pengusaha Dan Pekerja Bangun Kebersamaan Berlakukan UMK 1 - BALIPOST.com",
+          "link": "https://www.balipost.com/news/2026/12/09/603521/Antisipasi-PHK,Wali-Kota-Denpasar...html/antisipasi-phk,-wali-kota-denpasar-minta-pengusaha-dan-pekerja-bangun-kebersamaan-berlakukan-umk-1",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "Wali Kota Denpasar meminta pengusaha dan pekerja membangun kebersamaan dalam penerapan UMK untuk mengantisipasi PHK. Ini bertujuan menjaga stabilitas ketenagakerjaan.",
+          "dampak_tenaga_kerja": "Meningkatkan hubungan industrial dan mengurangi risiko PHK.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "antisipasi PHK",
+            "hubungan industrial"
+          ],
+          "_source_url": "https://www.balipost.com/news/2026/12/09/603521/Antisipasi-PHK,Wali-Kota-Denpasar...html/antisipasi-phk,-wali-kota-denpasar-minta-pengusaha-dan-pekerja-bangun-kebersamaan-berlakukan-umk-1",
+          "_scraped_at": "2026-12-16T12:37:34.038Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pemprov Bali Siapkan Penyesuaian Gaji 3.815 PPPK Paruh Waktu Sesuai UMP 2027 - BALIPOST.com",
+          "link": "https://www.balipost.com/news/2026/12/11/604297/Pemprov-Bali-Siapkan-Penyesuaian-Gaji...html",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "Pemprov Bali menyiapkan penyesuaian gaji 3.815 PPPK paruh waktu sesuai UMP 2027. Ini bertujuan meningkatkan kesejahteraan pekerja paruh waktu.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan dan motivasi pekerja paruh waktu.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "3.815 PPPK"
+          ],
+          "sektor_terdampak": [
+            "Administrasi Pemerintahan"
+          ],
+          "kata_kunci": [
+            "penyesuaian gaji",
+            "UMP 2027",
+            "PPPK paruh waktu"
+          ],
+          "_source_url": "https://www.balipost.com/news/2026/12/11/604297/Pemprov-Bali-Siapkan-Penyesuaian-Gaji...html",
+          "_scraped_at": "2026-12-16T12:37:34.039Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Polres Bangli Tes Urine Pekerja Kafe Di Cempaga 1 - Bali Post",
+          "link": "https://www.balipost.com/news/2026/12/13/604851/Polres-Bangli-Tes-Urine-Pekerja...html/polres-bangli-tes-urine-pekerja-kafe-di-cempaga-1",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "Polres Bangli melakukan tes urine pada pekerja kafe di Cempaga untuk memastikan bebas dari narkoba. Ini bertujuan menjaga produktivitas dan keamanan tempat kerja.",
+          "dampak_tenaga_kerja": "Meningkatkan produktivitas dan keamanan tempat kerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "tes urine",
+            "produktivitas",
+            "keamanan tempat kerja"
+          ],
+          "_source_url": "https://www.balipost.com/news/2026/12/13/604851/Polres-Bangli-Tes-Urine-Pekerja...html/polres-bangli-tes-urine-pekerja-kafe-di-cempaga-1",
+          "_scraped_at": "2026-12-16T12:37:34.039Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK Badung 2027 Berlaku Januari, Pemkab Siapkan Tambahan Anggaran Rp30 Miliar untuk TPP dan Gaji PPPK - BALIPOST.com",
+          "link": "https://www.balipost.com/news/2026/12/15/605418/UMK-Badung-2027-Berlaku-Januari,...html",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "Pemkab Badung menyiapkan tambahan anggaran Rp30 miliar untuk TPP dan gaji PPPK terkait penerapan UMK 2027. Ini bertujuan mendukung kesejahteraan pekerja.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja melalui penyesuaian gaji dan tunjangan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp30 miliar",
+            "UMK 2027"
+          ],
+          "sektor_terdampak": [
+            "Administrasi Pemerintahan"
+          ],
+          "kata_kunci": [
+            "tambahan anggaran",
+            "TPP",
+            "gaji PPPK"
+          ],
+          "_source_url": "https://www.balipost.com/news/2026/12/15/605418/UMK-Badung-2027-Berlaku-Januari,...html",
+          "_scraped_at": "2026-12-16T12:37:34.040Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Koster Minta Pelaku Usaha Vape Patuh Regulasi - BALIPOST.com",
+          "link": "https://www.balipost.com/news/2026/12/14/605024/Koster-Minta-Pelaku-Usaha-Vape...html",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "Gubernur Koster meminta pelaku usaha vape mematuhi regulasi. Ini bertujuan memastikan kepatuhan terhadap aturan dan melindungi konsumen.",
+          "dampak_tenaga_kerja": "Menciptakan lingkungan usaha yang tertib dan melindungi pekerja dari praktik tidak sehat.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "kepatuhan regulasi",
+            "usaha vape",
+            "perlindungan konsumen"
+          ],
+          "_source_url": "https://www.balipost.com/news/2026/12/14/605024/Koster-Minta-Pelaku-Usaha-Vape...html",
+          "_scraped_at": "2026-12-16T12:37:34.040Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2673,
+        "completionTokens": 1467,
+        "totalTokens": 4140
+      }
+    },
+    {
+      "batchIndex": 18,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "5 Berita Terpopuler: Dari Jadwal Super League hingga UMK Badung 2027 - BALIPOST.com",
+          "link": "https://www.balipost.com/news/2026/12/16/605640/5-Berita-Terpopuler-Dari-Jadwal...html",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "Artikel ini menyoroti lima berita terpopuler di Bali Post, termasuk jadwal Super League dan UMK Badung 2027.",
+          "dampak_tenaga_kerja": "UMK Badung 2027 dapat memengaruhi upah pekerja di sektor formal dan informal di Bali.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "UMK Badung 2027"
+          ],
+          "sektor_terdampak": [
+            "J. Penerbitan & Penyiaran",
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "Badung",
+            "Super League"
+          ],
+          "_source_url": "https://www.balipost.com/news/2026/12/16/605640/5-Berita-Terpopuler-Dari-Jadwal...html",
+          "_scraped_at": "2026-12-16T12:40:45.800Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pengrajin Tempe dan Tahu di Kota Serang Batal Mogok, Harga Kedelai Tembus Rp12.500 per Kilogram - Kabar Banten",
+          "link": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910605013/pengrajin-tempe-dan-tahu-di-kota-serang-batal-mogok-harga-kedelai-tembus-rp12500-per-kilogram",
+          "outlet": "Kabar Banten",
+          "ringkasan": "Pengrajin tempe dan tahu di Kota Serang membatalkan rencana mogok setelah harga kedelai mencapai Rp12.500 per kilogram.",
+          "dampak_tenaga_kerja": "Kenaikan harga kedelai dapat memengaruhi pendapatan pengrajin tempe dan tahu, serta ketersediaan bahan baku.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Rp12.500 per kilogram"
+          ],
+          "sektor_terdampak": [
+            "Pertanian",
+            "Industri Pengolahan"
+          ],
+          "kata_kunci": [
+            "harga kedelai",
+            "mogok",
+            "pengrajin tempe dan tahu"
+          ],
+          "_source_url": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910605013/pengrajin-tempe-dan-tahu-di-kota-serang-batal-mogok-harga-kedelai-tembus-rp12500-per-kilogram",
+          "_scraped_at": "2026-12-16T12:40:45.801Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "PMI Banten Kerahkan 160 Relawan, 14 Ambulans dan 4 Mobil Jenazah Siaga Nataru 2026/2027 - Kabar Banten",
+          "link": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910605304/pmi-banten-kerahkan-160-relawan-14-ambulans-dan-4-mobil-jenazah-siaga-nataru-20262027",
+          "outlet": "Kabar Banten",
+          "ringkasan": "PMI Banten mengerahkan 160 relawan, 14 ambulans, dan 4 mobil jenazah untuk siaga Natal dan Tahun Baru 2026/2027.",
+          "dampak_tenaga_kerja": "tidak tersedia",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [
+            "160 relawan",
+            "14 ambulans",
+            "4 mobil jenazah"
+          ],
+          "sektor_terdampak": [],
+          "kata_kunci": [
+            "relawan",
+            "siaga Nataru",
+            "PMI Banten"
+          ],
+          "_source_url": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910605304/pmi-banten-kerahkan-160-relawan-14-ambulans-dan-4-mobil-jenazah-siaga-nataru-20262027",
+          "_scraped_at": "2026-12-16T12:40:45.802Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "5.874 Warga Kota Serang Jadi Pencari Kerja Sepanjang 2026, Baru 738 Orang Terserap - Kabar Banten",
+          "link": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910594969/5874-warga-kota-serang-jadi-pencari-kerja-sepanjang-2026-baru-738-orang-terserap",
+          "outlet": "Kabar Banten",
+          "ringkasan": "5.874 warga Kota Serang mencari kerja sepanjang 2026, tetapi hanya 738 orang yang terserap.",
+          "dampak_tenaga_kerja": "Tingginya angka pengangguran di Kota Serang dapat memengaruhi stabilitas sosial dan ekonomi.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "5.874 pencari kerja",
+            "738 terserap"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pengangguran",
+            "pencari kerja",
+            "terserap"
+          ],
+          "_source_url": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910594969/5874-warga-kota-serang-jadi-pencari-kerja-sepanjang-2026-baru-738-orang-terserap",
+          "_scraped_at": "2026-12-16T12:40:45.802Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "PMI Asal Kota Serang Meningkat 40 Persen, 154 Orang Bekerja di Luar Negeri hingga September 2026 - Kabar Banten",
+          "link": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910594951/pmi-asal-kota-serang-meningkat-40-persen-154-orang-bekerja-di-luar-negeri-hingga-september-2026",
+          "outlet": "Kabar Banten",
+          "ringkasan": "PMI asal Kota Serang meningkat 40 persen, dengan 154 orang bekerja di luar negeri hingga September 2026.",
+          "dampak_tenaga_kerja": "Meningkatnya PMI dapat mengurangi tenaga kerja lokal tetapi meningkatkan devisa dari remitansi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "40 persen",
+            "154 orang"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "PMI",
+            "bekerja di luar negeri",
+            "remitansi"
+          ],
+          "_source_url": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910594951/pmi-asal-kota-serang-meningkat-40-persen-154-orang-bekerja-di-luar-negeri-hingga-september-2026",
+          "_scraped_at": "2026-12-16T12:40:45.802Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "PMI Banten Beri Penghargaan Sahabat dan Mitra, Donasi Tembus Rp1,7 Miliar - Kabar Banten",
+          "link": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910594649/pmi-banten-beri-penghargaan-sahabat-dan-mitra-donasi-tembus-rp17-miliar",
+          "outlet": "Kabar Banten",
+          "ringkasan": "PMI Banten memberikan penghargaan kepada sahabat dan mitra, dengan donasi mencapai Rp1,7 miliar.",
+          "dampak_tenaga_kerja": "tidak tersedia",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [
+            "Rp1,7 miliar"
+          ],
+          "sektor_terdampak": [],
+          "kata_kunci": [
+            "donasi",
+            "penghargaan",
+            "PMI Banten"
+          ],
+          "_source_url": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910594649/pmi-banten-beri-penghargaan-sahabat-dan-mitra-donasi-tembus-rp17-miliar",
+          "_scraped_at": "2026-12-16T12:40:45.803Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Raperda Ketenagakerjaan Kayong Utara Dibahas, Kemenkum Kalbar Dorong Pelindungan Tenaga Kerja Lokal - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/metropolis/2612150096/raperda-ketenagakerjaan-kayong-utara-dibahas-kemenkum-kalbar-dorong-pelindungan-tenaga-kerja-lokal",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Raperda Ketenagakerjaan Kayong Utara dibahas, dengan Kemenkum Kalbar mendorong perlindungan tenaga kerja lokal.",
+          "dampak_tenaga_kerja": "Raperda ini dapat meningkatkan perlindungan dan hak-hak tenaga kerja lokal di Kayong Utara.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "Raperda Ketenagakerjaan",
+            "perlindungan tenaga kerja",
+            "lokal"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/metropolis/2612150096/raperda-ketenagakerjaan-kayong-utara-dibahas-kemenkum-kalbar-dorong-pelindungan-tenaga-kerja-lokal",
+          "_scraped_at": "2026-12-16T12:40:45.803Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tag# PHK Volkswagen 2026 - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/tag/phk-volkswagen-2026",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Tagar PHK Volkswagen 2026 muncul di Pontianak Post.",
+          "dampak_tenaga_kerja": "PHK dapat meningkatkan angka pengangguran dan memengaruhi stabilitas ekonomi lokal.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Industri Manufaktur"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "Volkswagen",
+            "2026"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/tag/phk-volkswagen-2026",
+          "_scraped_at": "2026-12-16T12:40:45.803Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tag# Bantuan Subsidi Upah 2026 - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/tag/bantuan-subsidi-upah-2026",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Tagar Bantuan Subsidi Upah 2026 muncul di Pontianak Post.",
+          "dampak_tenaga_kerja": "Subsidi upah dapat membantu pekerja berpenghasilan rendah dan meningkatkan daya beli.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "subsidi upah",
+            "bantuan",
+            "2026"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/tag/bantuan-subsidi-upah-2026",
+          "_scraped_at": "2026-12-16T12:40:45.803Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pemkab Mempawah Luncurkan Pelita ASN, 6.000 Pekerja Rentan Dilindungi BPJS Ketenagakerjaan - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/metropolis/2612150073/pemkab-mempawah-luncurkan-pelita-asn-6000-pekerja-rentan-dilindungi-bpjs-ketenagakerjaan",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Pemkab Mempawah meluncurkan Pelita ASN, melindungi 6.000 pekerja rentan dengan BPJS Ketenagakerjaan.",
+          "dampak_tenaga_kerja": "Program ini dapat meningkatkan perlindungan sosial dan kesejahteraan pekerja rentan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "6.000 pekerja"
+          ],
+          "sektor_terdampak": [
+            "P. Administrasi Pemerintahan"
+          ],
+          "kata_kunci": [
+            "Pelita ASN",
+            "BPJS Ketenagakerjaan",
+            "pekerja rentan"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/metropolis/2612150073/pemkab-mempawah-luncurkan-pelita-asn-6000-pekerja-rentan-dilindungi-bpjs-ketenagakerjaan",
+          "_scraped_at": "2026-12-16T12:40:45.804Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2644,
+        "completionTokens": 1405,
+        "totalTokens": 4049
+      }
+    },
+    {
+      "batchIndex": 19,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "PHK di Kapuas Hulu Capai 167 Pekerja pada 2026, Satu Perusahaan Lepas 163 Orang Karyawannya - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/kapuas-hulu/2612140046/phk-di-kapuas-hulu-capai-167-pekerja-pada-2026-satu-perusahaan-lepas-163-orang-karyawannya",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Pada tahun 2026, terjadi PHK terhadap 167 pekerja di Kapuas Hulu, dengan satu perusahaan melepaskan 163 karyawannya.",
+          "dampak_tenaga_kerja": "PHK dalam jumlah besar ini dapat meningkatkan angka pengangguran di Kapuas Hulu dan berdampak pada ekonomi lokal.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "167 pekerja di-PHK",
+            "163 karyawan dari satu perusahaan"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "pengangguran",
+            "Kapuas Hulu"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/kapuas-hulu/2612140046/phk-di-kapuas-hulu-capai-167-pekerja-pada-2026-satu-perusahaan-lepas-163-orang-karyawannya",
+          "_scraped_at": "2026-12-16T12:43:05.198Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tak Lolos Job Fair Sintang 2026? Bala Ingatkan Anak Muda Bisa Memulai Usaha dari Hal Kecil - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/sintang/2612150047/tak-lolos-job-fair-sintang-2026-bala-ingatkan-anak-muda-bisa-memulai-usaha-dari-hal-kecil",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Bala mengingatkan anak muda yang tidak lolos Job Fair Sintang 2026 untuk memulai usaha dari hal kecil.",
+          "dampak_tenaga_kerja": "Mendorong kewirausahaan dapat mengurangi ketergantungan pada lapangan kerja formal dan menciptakan peluang baru.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "kewirausahaan",
+            "Job Fair",
+            "Sintang"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/sintang/2612150047/tak-lolos-job-fair-sintang-2026-bala-ingatkan-anak-muda-bisa-memulai-usaha-dari-hal-kecil",
+          "_scraped_at": "2026-12-16T12:43:05.198Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Lewat Program Poliran, Polres Kapuas Hulu Dorong Pelaku Usaha Serap Tenaga Kerja - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/kapuas-hulu/2612110078/lewat-program-poliran-polres-kapuas-hulu-dorong-pelaku-usaha-serap-tenaga-kerja",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Polres Kapuas Hulu melalui Program Poliran mendorong pelaku usaha untuk menyerap tenaga kerja.",
+          "dampak_tenaga_kerja": "Program ini dapat meningkatkan penyerapan tenaga kerja dan mengurangi pengangguran di Kapuas Hulu.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "penyerapan tenaga kerja",
+            "Program Poliran",
+            "Kapuas Hulu"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/kapuas-hulu/2612110078/lewat-program-poliran-polres-kapuas-hulu-dorong-pelaku-usaha-serap-tenaga-kerja",
+          "_scraped_at": "2026-12-16T12:43:05.198Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Polisi: Jangan Tergiur Gaji Besar, Periksa 7 Hal Ini Sebelum Menerima Tawaran Kerja - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/nasional/2612100163/polisi-jangan-tergiur-gaji-besar-periksa-7-hal-ini-sebelum-menerima-tawaran-kerja",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Polisi mengingatkan masyarakat untuk tidak tergoda gaji besar dan memeriksa 7 hal sebelum menerima tawaran kerja.",
+          "dampak_tenaga_kerja": "Meningkatkan kesadaran pekerja tentang risiko penipuan dan pentingnya verifikasi tawaran kerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "penipuan tenaga kerja",
+            "verifikasi tawaran kerja"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/nasional/2612100163/polisi-jangan-tergiur-gaji-besar-periksa-7-hal-ini-sebelum-menerima-tawaran-kerja",
+          "_scraped_at": "2026-12-16T12:43:05.199Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Cetak 150 Wirausaha Muda, Pemprov Kalbar Bekali Mahasiswa Kemampuan Kelola Bisnis - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/metropolis/2612140088/cetak-150-wirausaha-muda-pemprov-kalbar-bekali-mahasiswa-kemampuan-kelola-bisnis",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Pemprov Kalbar membekali 150 mahasiswa dengan kemampuan mengelola bisnis untuk menciptakan wirausaha muda.",
+          "dampak_tenaga_kerja": "Program ini dapat meningkatkan jumlah wirausaha muda dan menciptakan lapangan kerja baru.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "150 wirausaha muda"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "wirausaha muda",
+            "pembekalan bisnis",
+            "Kalbar"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/metropolis/2612140088/cetak-150-wirausaha-muda-pemprov-kalbar-bekali-mahasiswa-kemampuan-kelola-bisnis",
+          "_scraped_at": "2026-12-16T12:43:05.199Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "OIKN dan Kemenaker Latih Warga Muara Jawa Olah Hasil Perikanan untuk Kembangkan Usaha Lokal - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/nasional/2612090121/oikn-dan-kemenaker-latih-warga-muara-jawa-olah-hasil-perikanan-untuk-kembangkan-usaha-lokal",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "OIKN dan Kemenaker melatih warga Muara Jawa untuk mengolah hasil perikanan dan mengembangkan usaha lokal.",
+          "dampak_tenaga_kerja": "Pelatihan ini dapat meningkatkan keterampilan warga dan menciptakan peluang usaha di sektor perikanan.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pertanian",
+            "Perikanan"
+          ],
+          "kata_kunci": [
+            "pelatihan perikanan",
+            "usaha lokal",
+            "Muara Jawa"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/nasional/2612090121/oikn-dan-kemenaker-latih-warga-muara-jawa-olah-hasil-perikanan-untuk-kembangkan-usaha-lokal",
+          "_scraped_at": "2026-12-16T12:43:05.200Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Abang Johari Bidik Sarawak Jadi Kekuatan Ekonomi Baru Borneo - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/amp/sarawak/2612140064/abang-johari-bidik-sarawak-jadi-kekuatan-ekonomi-baru-borneo",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Abang Johari bertujuan menjadikan Sarawak sebagai kekuatan ekonomi baru di Borneo.",
+          "dampak_tenaga_kerja": "Rencana ini dapat meningkatkan investasi dan menciptakan lapangan kerja di Sarawak.",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "kekuatan ekonomi",
+            "Sarawak",
+            "Borneo"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/amp/sarawak/2612140064/abang-johari-bidik-sarawak-jadi-kekuatan-ekonomi-baru-borneo",
+          "_scraped_at": "2026-12-16T12:43:05.200Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Bupati Karolin Dorong Pelaku Usaha Landak Terapkan Industri Hijau, Ingatkan Soal Penglolahan Limbah - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/landak/2612090092/bupati-karolin-dorong-pelaku-usaha-landak-terapkan-industri-hijau-ingatkan-soal-penglolahan-limbah",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Bupati Karolin mendorong pelaku usaha di Landak untuk menerapkan industri hijau dan mengelola limbah dengan baik.",
+          "dampak_tenaga_kerja": "Industri hijau dapat menciptakan lapangan kerja baru di sektor lingkungan dan meningkatkan kesadaran akan keberlanjutan.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Industri",
+            "Treatment Air & Sampah"
+          ],
+          "kata_kunci": [
+            "industri hijau",
+            "pengelolaan limbah",
+            "Landak"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/landak/2612090092/bupati-karolin-dorong-pelaku-usaha-landak-terapkan-industri-hijau-ingatkan-soal-penglolahan-limbah",
+          "_scraped_at": "2026-12-16T12:43:05.200Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tag# Pekerja Ekonomi Gig - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/tag/pekerja-ekonomi-gig",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Artikel tentang pekerja ekonomi gig, tanpa detail spesifik.",
+          "dampak_tenaga_kerja": "tidak tersedia",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "ekonomi gig",
+            "pekerja gig"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/tag/pekerja-ekonomi-gig",
+          "_scraped_at": "2026-12-16T12:43:05.200Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tag# 5 juta lapangan kerja - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/tag/5-juta-lapangan-kerja",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Artikel tentang target 5 juta lapangan kerja, tanpa detail spesifik.",
+          "dampak_tenaga_kerja": "tidak tersedia",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [
+            "5 juta lapangan kerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "lapangan kerja",
+            "target pekerjaan"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/tag/5-juta-lapangan-kerja",
+          "_scraped_at": "2026-12-16T12:43:05.201Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2527,
+        "completionTokens": 1269,
+        "totalTokens": 3796
+      }
+    },
+    {
+      "batchIndex": 20,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Tag# lima pekerja tewas - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/tag/lima-pekerja-tewas",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Lima pekerja tewas dalam insiden yang belum teridentifikasi lokasinya dan penyebabnya.",
+          "dampak_tenaga_kerja": "Insiden ini dapat memengaruhi keselamatan kerja dan kepercayaan pekerja di sektor yang belum teridentifikasi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "5 pekerja tewas"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "kecelakaan kerja",
+            "keselamatan kerja"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/tag/lima-pekerja-tewas",
+          "_scraped_at": "2026-12-16T12:45:04.565Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Anggaran BSU 2026 Sudah Siap, Pencairan Rp900 Ribu Tinggal Menunggu Proses Kemnaker - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/ekonomi/2612040116/anggaran-bsu-2026-sudah-siap-pencairan-rp900-ribu-tinggal-menunggu-proses-kemnaker",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Anggaran BSU 2026 telah siap, dengan pencairan Rp900 ribu menunggu proses dari Kemnaker.",
+          "dampak_tenaga_kerja": "Pencairan anggaran ini dapat membantu pekerja yang membutuhkan bantuan sosial.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Rp900 ribu"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "bantuan sosial"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/ekonomi/2612040116/anggaran-bsu-2026-sudah-siap-pencairan-rp900-ribu-tinggal-menunggu-proses-kemnaker",
+          "_scraped_at": "2026-12-16T12:45:04.565Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tag# isu ketenagakerjaan di Kubar - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/tag/isu-ketenagakerjaan-di-kubar",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Isu ketenagakerjaan di Kubar menjadi sorotan, namun detailnya belum jelas.",
+          "dampak_tenaga_kerja": "Isu ketenagakerjaan dapat memengaruhi stabilitas pasar kerja di Kubar.",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "isu ketenagakerjaan"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/tag/isu-ketenagakerjaan-di-kubar",
+          "_scraped_at": "2026-12-16T12:45:04.565Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tag# pemetaan tenaga kerja - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/tag/pemetaan-tenaga-kerja",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Pemetaan tenaga kerja sedang dilakukan, namun detailnya belum tersedia.",
+          "dampak_tenaga_kerja": "Pemetaan tenaga kerja dapat membantu dalam perencanaan kebijakan ketenagakerjaan.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pemetaan tenaga kerja"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/tag/pemetaan-tenaga-kerja",
+          "_scraped_at": "2026-12-16T12:45:04.566Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Rasio PHK di Kaltim Capai 0,23 Persen, DPRD Desak Pemprov Perkuat Jaring Pengaman Sosial - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/utama/2612130104/rasio-phk-di-kaltim-capai-023-persen-dprd-desak-pemprov-perkuat-jaring-pengaman-sosial",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Rasio PHK di Kaltim mencapai 0,23 persen, DPRD mendesak Pemprov untuk memperkuat jaring pengaman sosial.",
+          "dampak_tenaga_kerja": "PHK dapat meningkatkan pengangguran dan memengaruhi kesejahteraan pekerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "0,23 persen"
+          ],
+          "sektor_terdampak": [
+            "Kesehatan & Sosial"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "jaring pengaman sosial"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/utama/2612130104/rasio-phk-di-kaltim-capai-023-persen-dprd-desak-pemprov-perkuat-jaring-pengaman-sosial",
+          "_scraped_at": "2026-12-16T12:45:04.566Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tag# Tenaga Kerja Kaltim - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/tag/tenaga-kerja-kaltim?page=2",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Tenaga kerja di Kaltim menjadi sorotan, namun detailnya belum jelas.",
+          "dampak_tenaga_kerja": "Sorotan terhadap tenaga kerja dapat memengaruhi kebijakan ketenagakerjaan di Kaltim.",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "tenaga kerja"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/tag/tenaga-kerja-kaltim?page=2",
+          "_scraped_at": "2026-12-16T12:45:04.566Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tag# Upah Minimum 2027 - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/tag/upah-minimum-2027?page=2",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Upah minimum 2027 menjadi topik pembahasan, namun detailnya belum tersedia.",
+          "dampak_tenaga_kerja": "Penetapan upah minimum dapat memengaruhi kesejahteraan pekerja dan biaya produksi perusahaan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "upah minimum"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/tag/upah-minimum-2027?page=2",
+          "_scraped_at": "2026-12-16T12:45:04.567Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pemprov Kaltim Optimalkan Sistem Etam Kerja untuk Serap Tenaga Kerja Disabilitas - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/amp/bisnis/2612130124/pemprov-kaltim-optimalkan-sistem-etam-kerja-untuk-serap-tenaga-kerja-disabilitas",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Pemprov Kaltim mengoptimalkan Sistem Etam Kerja untuk menyerap tenaga kerja disabilitas.",
+          "dampak_tenaga_kerja": "Inisiatif ini dapat meningkatkan inklusi dan kesempatan kerja bagi pekerja disabilitas.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "tenaga kerja disabilitas",
+            "inklusi"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/amp/bisnis/2612130124/pemprov-kaltim-optimalkan-sistem-etam-kerja-untuk-serap-tenaga-kerja-disabilitas",
+          "_scraped_at": "2026-12-16T12:45:04.567Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Perkuat Jaminan Sosial, Seluruh Puskesmas di Kutai Timur Ditargetkan Jadi PLKK - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/amp/kutai-timur/2612130039/perkuat-jaminan-sosial-seluruh-puskesmas-di-kutai-timur-ditargetkan-jadi-plkk",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Seluruh Puskesmas di Kutai Timur ditargetkan menjadi PLKK untuk memperkuat jaminan sosial.",
+          "dampak_tenaga_kerja": "Inisiatif ini dapat meningkatkan akses pekerja terhadap layanan kesehatan dan jaminan sosial.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Kesehatan & Sosial"
+          ],
+          "kata_kunci": [
+            "jaminan sosial",
+            "PLKK"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/amp/kutai-timur/2612130039/perkuat-jaminan-sosial-seluruh-puskesmas-di-kutai-timur-ditargetkan-jadi-plkk",
+          "_scraped_at": "2026-12-16T12:45:04.568Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kemnaker Imbau Perusahaan Swasta Terapkan WFA Libur Nataru 2026-2027, Catat Tanggalnya! - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/nasional/2612120043/kemnaker-imbau-perusahaan-swasta-terapkan-wfa-libur-nataru-2026-2027-catat-tanggalnya",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Kemnaker mengimbau perusahaan swasta untuk menerapkan WFA selama libur Nataru 2026-2027.",
+          "dampak_tenaga_kerja": "Imbauan ini dapat memengaruhi produktivitas dan keseimbangan kerja-hidup pekerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "WFA",
+            "libur Nataru"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/nasional/2612120043/kemnaker-imbau-perusahaan-swasta-terapkan-wfa-libur-nataru-2026-2027-catat-tanggalnya",
+          "_scraped_at": "2026-12-16T12:45:04.568Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2371,
+        "completionTokens": 1209,
+        "totalTokens": 3580
+      }
+    },
+    {
+      "batchIndex": 21,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Tag# serap tenaga kerja - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/tag/serap-tenaga-kerja",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Artikel ini membahas tentang tag yang terkait dengan penyerapan tenaga kerja, namun tidak memberikan detail spesifik.",
+          "dampak_tenaga_kerja": "Tidak tersedia",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [],
+          "kata_kunci": [
+            "serap tenaga kerja"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/tag/serap-tenaga-kerja",
+          "_scraped_at": "2026-12-16T12:48:21.775Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Lowongan Kerja Hijau Meningkat di 71 Negara, Keterampilan Ini Mulai Diburu - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/nasional/2612150138/lowongan-kerja-hijau-meningkat-di-71-negara-keterampilan-ini-mulai-diburu",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Lowongan kerja hijau meningkat di 71 negara, dengan permintaan keterampilan tertentu yang mulai diburu.",
+          "dampak_tenaga_kerja": "Meningkatkan peluang kerja di sektor hijau dan mendorong pengembangan keterampilan baru.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "71 negara"
+          ],
+          "sektor_terdampak": [
+            "Lingkungan",
+            "Energi Terbarukan"
+          ],
+          "kata_kunci": [
+            "lowongan kerja hijau",
+            "keterampilan"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/nasional/2612150138/lowongan-kerja-hijau-meningkat-di-71-negara-keterampilan-ini-mulai-diburu",
+          "_scraped_at": "2026-12-16T12:48:21.775Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Daftar Lengkap UMP 2027, Kesenjangan Upah Antarprovinsi Semakin Jelas - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/utama/2612100057/daftar-lengkap-ump-2027-kesenjangan-upah-antarprovinsi-semakin-jelas",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Daftar UMP 2027 menunjukkan kesenjangan upah antarprovinsi semakin jelas.",
+          "dampak_tenaga_kerja": "Mempengaruhi daya beli pekerja dan mobilitas tenaga kerja antarprovinsi.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "kesenjangan upah"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/utama/2612100057/daftar-lengkap-ump-2027-kesenjangan-upah-antarprovinsi-semakin-jelas",
+          "_scraped_at": "2026-12-16T12:48:21.776Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kebangkrutan Perusahaan di Jepang Melonjak: Tertinggi dalam 14 Tahun, Usaha Kecil Paling Terpukul - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/utama/2612100125/kebangkrutan-perusahaan-di-jepang-melonjak-tertinggi-dalam-14-tahun-usaha-kecil-paling-terpukul",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Kebangkrutan perusahaan di Jepang melonjak, dengan usaha kecil yang paling terpukul.",
+          "dampak_tenaga_kerja": "Berpotensi mempengaruhi tenaga kerja Indonesia yang bekerja di Jepang atau perusahaan dengan hubungan bisnis dengan Jepang.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Usaha Kecil"
+          ],
+          "kata_kunci": [
+            "kebangkrutan",
+            "usaha kecil"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/utama/2612100125/kebangkrutan-perusahaan-di-jepang-melonjak-tertinggi-dalam-14-tahun-usaha-kecil-paling-terpukul",
+          "_scraped_at": "2026-12-16T12:48:21.776Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "DPRD PPU Desak Perusahaan Rekrut 80 Persen Tenaga Kerja Lokal - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/penajam/2612120023/dprd-ppu-desak-perusahaan-rekrut-80-persen-tenaga-kerja-lokal",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "DPRD PPU mendesak perusahaan untuk merekrut 80 persen tenaga kerja lokal.",
+          "dampak_tenaga_kerja": "Meningkatkan kesempatan kerja bagi tenaga kerja lokal dan mengurangi pengangguran di daerah tersebut.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "80 persen"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor di PPU"
+          ],
+          "kata_kunci": [
+            "tenaga kerja lokal",
+            "rekrutmen"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/penajam/2612120023/dprd-ppu-desak-perusahaan-rekrut-80-persen-tenaga-kerja-lokal",
+          "_scraped_at": "2026-12-16T12:48:21.777Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Mandiri Tunas Finance Buka Lowongan Management Trainee untuk Lulusan Baru - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/nasional/2612150006/mandiri-tunas-finance-buka-lowongan-management-trainee-untuk-lulusan-baru",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Mandiri Tunas Finance membuka lowongan management trainee untuk lulusan baru.",
+          "dampak_tenaga_kerja": "Menyediakan peluang kerja bagi lulusan baru di sektor keuangan.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Keuangan & Asuransi"
+          ],
+          "kata_kunci": [
+            "lowongan kerja",
+            "lulusan baru"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/nasional/2612150006/mandiri-tunas-finance-buka-lowongan-management-trainee-untuk-lulusan-baru",
+          "_scraped_at": "2026-12-16T12:48:21.777Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Fraksi PKS Soroti Produktivitas Aset Pemprov Kaltim Rp 396 Miliar - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/amp/kaltim/2612120028/fraksi-pks-soroti-produktivitas-aset-pemprov-kaltim-rp-396-miliar",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Fraksi PKS menyoroti produktivitas aset Pemprov Kaltim senilai Rp 396 miliar.",
+          "dampak_tenaga_kerja": "Tidak langsung berdampak pada tenaga kerja, namun dapat mempengaruhi alokasi anggaran untuk program ketenagakerjaan.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Rp 396 miliar"
+          ],
+          "sektor_terdampak": [],
+          "kata_kunci": [
+            "produktivitas aset",
+            "Pemprov Kaltim"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/amp/kaltim/2612120028/fraksi-pks-soroti-produktivitas-aset-pemprov-kaltim-rp-396-miliar",
+          "_scraped_at": "2026-12-16T12:48:21.777Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Menkeu Suahasil Beberkan Tiga Sumber Baru Pendorong Produktivitas Ekonomi Indonesia - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/nasional/2612110032/menkeu-suahasil-beberkan-tiga-sumber-baru-pendorong-produktivitas-ekonomi-indonesia",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Menkeu Suahasil menjelaskan tiga sumber baru pendorong produktivitas ekonomi Indonesia.",
+          "dampak_tenaga_kerja": "Dapat meningkatkan kesempatan kerja dan kualitas tenaga kerja melalui peningkatan produktivitas ekonomi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "produktivitas ekonomi",
+            "sumber baru"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/nasional/2612110032/menkeu-suahasil-beberkan-tiga-sumber-baru-pendorong-produktivitas-ekonomi-indonesia",
+          "_scraped_at": "2026-12-16T12:48:21.777Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tag# Data PHK - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/tag/data-phk",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Artikel ini membahas tentang tag yang terkait dengan data PHK, namun tidak memberikan detail spesifik.",
+          "dampak_tenaga_kerja": "Tidak tersedia",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [],
+          "kata_kunci": [
+            "data PHK"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/tag/data-phk",
+          "_scraped_at": "2026-12-16T12:48:21.778Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Astra Agro Tingkatkan Efisiensi Perkebunan Lewat Transformasi Digital dan AI",
+          "link": "https://fajar.co.id/2026/12/16/astra-agro-tingkatkan-efisiensi-perkebunan-lewat-transformasi-digital-dan-ai/",
+          "outlet": "Fajar (Sulsel)",
+          "ringkasan": "Astra Agro meningkatkan efisiensi perkebunan melalui transformasi digital dan AI.",
+          "dampak_tenaga_kerja": "Dapat mengurangi kebutuhan tenaga kerja manual namun menciptakan peluang kerja baru di sektor teknologi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pertanian",
+            "Telekomunikasi & IT"
+          ],
+          "kata_kunci": [
+            "transformasi digital",
+            "AI"
+          ],
+          "_source_url": "https://fajar.co.id/2026/12/16/astra-agro-tingkatkan-efisiensi-perkebunan-lewat-transformasi-digital-dan-ai/",
+          "_scraped_at": "2026-12-16T12:48:21.781Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2420,
+        "completionTokens": 1177,
+        "totalTokens": 3597
+      }
+    },
+    {
+      "batchIndex": 22,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Cara Cek BSU 2026 Pakai NIK KTP Secara Online, Pahami Arti Status Cair atau Tidak Lolos",
+          "link": "https://fajar.co.id/2026/12/15/cara-cek-bsu-2026-pakai-nik-ktp-secara-online-pahami-arti-status-cair-atau-tidak-lolos/",
+          "outlet": "Fajar (Sulsel)",
+          "ringkasan": "Artikel ini menjelaskan cara mengecek status Bantuan Subsidi Upah (BSU) 2026 menggunakan NIK KTP secara online, serta arti dari status 'cair' atau 'tidak lolos'.",
+          "dampak_tenaga_kerja": "Membantu pekerja memahami dan mengakses bantuan pemerintah, potensial meningkatkan kesejahteraan pekerja yang memenuhi syarat.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "NIK KTP",
+            "bantuan subsidi upah"
+          ],
+          "_source_url": "https://fajar.co.id/2026/12/15/cara-cek-bsu-2026-pakai-nik-ktp-secara-online-pahami-arti-status-cair-atau-tidak-lolos/",
+          "_scraped_at": "2026-12-16T12:50:54.837Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kapolres Bitung Kawal Program Poliran, Calon Tenaga Kerja Resmi Teken Kontrak - Manado Post",
+          "link": "https://manadopost.jawapos.com/bitung/2612100024/kapolres-bitung-kawal-program-poliran-calon-tenaga-kerja-resmi-teken-kontrak",
+          "outlet": "Manado Post (Sulut)",
+          "ringkasan": "Kapolres Bitung mengawal Program Poliran, di mana calon tenaga kerja secara resmi menandatangani kontrak kerja.",
+          "dampak_tenaga_kerja": "Meningkatkan formalitas dan perlindungan hukum bagi tenaga kerja, serta mengurangi pengangguran.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "Program Poliran",
+            "kontrak kerja",
+            "tenaga kerja"
+          ],
+          "_source_url": "https://manadopost.jawapos.com/bitung/2612100024/kapolres-bitung-kawal-program-poliran-calon-tenaga-kerja-resmi-teken-kontrak",
+          "_scraped_at": "2026-12-16T12:50:54.837Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Menjaga Asa, Merawat Usaha, Kisah Inspiratif Suriana Membesarkan Lyvia Bersama Dukungan BRI - Manado Post",
+          "link": "https://manadopost.jawapos.com/amp/ekbis/2612140018/menjaga-asa-merawat-usaha-kisah-inspiratif-suriana-membesarkan-lyvia-bersama-dukungan-bri",
+          "outlet": "Manado Post (Sulut)",
+          "ringkasan": "Kisah inspiratif Suriana yang membesarkan usaha Lyvia dengan dukungan BRI, menunjukkan pentingnya dukungan finansial bagi UMKM.",
+          "dampak_tenaga_kerja": "Mendorong pertumbuhan UMKM yang dapat menciptakan lapangan kerja baru.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Perdagangan"
+          ],
+          "kata_kunci": [
+            "UMKM",
+            "dukungan BRI",
+            "kisah inspiratif"
+          ],
+          "_source_url": "https://manadopost.jawapos.com/amp/ekbis/2612140018/menjaga-asa-merawat-usaha-kisah-inspiratif-suriana-membesarkan-lyvia-bersama-dukungan-bri",
+          "_scraped_at": "2026-12-16T12:50:54.838Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pengangguran Usia Produktif di Manado Jadi Target, Polresta dan Pemkot Teken Kesepakatan - Manado Post",
+          "link": "https://manadopost.jawapos.com/kapol/2612020005/pengangguran-usia-produktif-di-manado-jadi-target-polresta-dan-pemkot-teken-kesepakatan",
+          "outlet": "Manado Post (Sulut)",
+          "ringkasan": "Polresta Manado dan Pemkot menandatangani kesepakatan untuk menargetkan pengangguran usia produktif di Manado.",
+          "dampak_tenaga_kerja": "Upaya mengurangi pengangguran usia produktif, potensial meningkatkan partisipasi tenaga kerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pengangguran usia produktif",
+            "kesepakatan",
+            "Manado"
+          ],
+          "_source_url": "https://manadopost.jawapos.com/kapol/2612020005/pengangguran-usia-produktif-di-manado-jadi-target-polresta-dan-pemkot-teken-kesepakatan",
+          "_scraped_at": "2026-12-16T12:50:54.838Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pelaku Usaha Minta Angkutan Bahan Baku Dikecualikan dari Pembatasan Truk Nataru - kontan.co.id",
+          "link": "https://industri.kontan.co.id/news/pelaku-usaha-minta-angkutan-bahan-baku-dikecualikan-dari-pembatasan-truk-nataru",
+          "outlet": "Kontan",
+          "ringkasan": "Pelaku usaha meminta pengecualian angkutan bahan baku dari pembatasan truk selama periode Nataru.",
+          "dampak_tenaga_kerja": "Memastikan kelancaran distribusi bahan baku, mencegah gangguan produksi dan PHK.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Industri Pengolahan"
+          ],
+          "kata_kunci": [
+            "angkutan bahan baku",
+            "pembatasan truk",
+            "Nataru"
+          ],
+          "_source_url": "https://industri.kontan.co.id/news/pelaku-usaha-minta-angkutan-bahan-baku-dikecualikan-dari-pembatasan-truk-nataru",
+          "_scraped_at": "2026-12-16T12:50:54.838Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pencairan Restitusi Pajak UMKM dan Padat Karya Naik 40,5%, Ini Data Kemenkeu - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/pencairan-restitusi-pajak-umkm-dan-padat-karya-naik-405-ini-data-kemenkeu",
+          "outlet": "Kontan",
+          "ringkasan": "Pencairan restitusi pajak UMKM dan padat karya naik 40,5% menurut data Kemenkeu.",
+          "dampak_tenaga_kerja": "Meningkatkan likuiditas UMKM dan padat karya, potensial memperluas lapangan kerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "40,5%"
+          ],
+          "sektor_terdampak": [
+            "Perdagangan"
+          ],
+          "kata_kunci": [
+            "restitusi pajak",
+            "UMKM",
+            "padat karya"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/pencairan-restitusi-pajak-umkm-dan-padat-karya-naik-405-ini-data-kemenkeu",
+          "_scraped_at": "2026-12-16T12:50:54.838Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "PT NNI Bekali Pekerja Indonesia-Tiongkok Pemahaman Budaya dan Kearifan Lokal Morowali Utara - Bisnis.com - Ekonomi",
+          "link": "https://ekonomi.bisnis.com/read/20261216/44/2030174/pt-nni-bekali-pekerja-indonesia-tiongkok-pemahaman-budaya-dan-kearifan-lokal-morowali-utara",
+          "outlet": "Bisnis.com",
+          "ringkasan": "PT NNI membekali pekerja Indonesia-Tiongkok dengan pemahaman budaya dan kearifan lokal Morowali Utara.",
+          "dampak_tenaga_kerja": "Meningkatkan harmonisasi dan produktivitas pekerja lintas budaya.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pemahaman budaya",
+            "pekerja Indonesia-Tiongkok",
+            "Morowali Utara"
+          ],
+          "_source_url": "https://ekonomi.bisnis.com/read/20261216/44/2030174/pt-nni-bekali-pekerja-indonesia-tiongkok-pemahaman-budaya-dan-kearifan-lokal-morowali-utara",
+          "_scraped_at": "2026-12-16T12:50:54.839Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pesangon Wajib Ditabung, Siapa yang Menjaganya? - Bisnis Indonesia e-Paper",
+          "link": "https://epaper.bisnis.com/articles/read/20261210/251/2028323/pesangon-wajib-ditabung-siapa-yang-menjaganya",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Artikel membahas kewajiban menabung pesangon dan siapa yang bertanggung jawab menjaganya.",
+          "dampak_tenaga_kerja": "Meningkatkan perlindungan finansial bagi pekerja yang di-PHK.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pesangon",
+            "menabung",
+            "perlindungan pekerja"
+          ],
+          "_source_url": "https://epaper.bisnis.com/articles/read/20261210/251/2028323/pesangon-wajib-ditabung-siapa-yang-menjaganya",
+          "_scraped_at": "2026-12-16T12:50:54.839Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Apindo Beberkan Sederet Hambatan Dunia Usaha pada 2027, Apa Saja? - Bisnis.com - Ekonomi",
+          "link": "https://ekonomi.bisnis.com/read/20261210/12/2028612/apindo-beberkan-sederet-hambatan-dunia-usaha-pada-2027-apa-saja",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Apindo mengungkapkan hambatan dunia usaha pada 2027, termasuk regulasi dan biaya operasional.",
+          "dampak_tenaga_kerja": "Potensial mempengaruhi pertumbuhan lapangan kerja jika hambatan tidak diatasi.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "hambatan usaha",
+            "Apindo",
+            "2027"
+          ],
+          "_source_url": "https://ekonomi.bisnis.com/read/20261210/12/2028612/apindo-beberkan-sederet-hambatan-dunia-usaha-pada-2027-apa-saja",
+          "_scraped_at": "2026-12-16T12:50:54.840Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pemerintah Bayar Gaji & Tukin PNS Rp252,3 Triliun, Melonjak 21,5% - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261214105725-4-793893/pemerintah-bayar-gaji-tukin-pns-rp2523-triliun-melonjak-215",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Pemerintah membayar gaji dan tunjangan kinerja PNS sebesar Rp252,3 triliun, melonjak 21,5%.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan PNS, tetapi beban anggaran pemerintah meningkat.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp252,3 triliun",
+            "21,5%"
+          ],
+          "sektor_terdampak": [
+            "Administrasi Pemerintahan"
+          ],
+          "kata_kunci": [
+            "gaji PNS",
+            "tunjangan kinerja",
+            "anggaran pemerintah"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261214105725-4-793893/pemerintah-bayar-gaji-tukin-pns-rp2523-triliun-melonjak-215",
+          "_scraped_at": "2026-12-16T12:50:54.840Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2609,
+        "completionTokens": 1336,
+        "totalTokens": 3945
+      }
     }
   ],
   "summaries": [
@@ -8158,8 +9521,1299 @@
       "_scraped_at": "2026-12-16T06:54:52.139Z",
       "_ai_provider": "cohere",
       "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Investasi Temanggung November Tembus Rp2,07 Triliun, Serap 24.641 Tenaga Kerja - Krjogja - Kr Jogja",
+      "link": "https://www.krjogja.com/kedu/1247702398/investasi-temanggung-november-tembus-rp207-triliun-serap-24641-tenaga-kerja",
+      "outlet": "Kedaulatan Rakyat (DIY)",
+      "ringkasan": "Investasi di Temanggung pada November 2026 mencapai Rp2,07 triliun, menyerap 24.641 tenaga kerja. Ini menunjukkan peningkatan signifikan dalam investasi dan penyerapan tenaga kerja di wilayah tersebut.",
+      "dampak_tenaga_kerja": "Meningkatkan kesempatan kerja dan mengurangi pengangguran di Temanggung.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp2,07 triliun",
+        "24.641 tenaga kerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "investasi",
+        "penyerapan tenaga kerja",
+        "pengangguran"
+      ],
+      "_source_url": "https://www.krjogja.com/kedu/1247702398/investasi-temanggung-november-tembus-rp207-triliun-serap-24641-tenaga-kerja",
+      "_scraped_at": "2026-12-16T12:37:34.033Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tergiur Gaji Rp45 Juta, Dua WNI Hendak Gabung Militer Rusia - BALIPOST.com",
+      "link": "https://www.balipost.com/news/2026/12/02/601877/Tergiur-Gaji-Rp45-Juta,Dua...html",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "Dua WNI tertarik bergabung dengan militer Rusia karena gaji yang ditawarkan sebesar Rp45 juta. Hal ini mencerminkan tren migrasi tenaga kerja Indonesia ke luar negeri untuk mencari penghasilan yang lebih tinggi.",
+      "dampak_tenaga_kerja": "Mencerminkan tantangan dalam mempertahankan tenaga kerja terlatih di dalam negeri.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Rp45 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "migrasi tenaga kerja",
+        "gaji tinggi",
+        "militer Rusia"
+      ],
+      "_source_url": "https://www.balipost.com/news/2026/12/02/601877/Tergiur-Gaji-Rp45-Juta,Dua...html",
+      "_scraped_at": "2026-12-16T12:37:34.036Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Disnaker Cek Tenaga Kerja Asing di Proyek PSN Pelabuhan Pengambengan - Bali Post",
+      "link": "https://www.balipost.com/news/2026/12/14/605102/Disnaker-Cek-Tenaga-Kerja-Asing...html",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "Dinas Tenaga Kerja (Disnaker) memeriksa tenaga kerja asing di proyek PSN Pelabuhan Pengambengan. Ini bertujuan memastikan kepatuhan terhadap regulasi ketenagakerjaan.",
+      "dampak_tenaga_kerja": "Menjaga keseimbangan antara tenaga kerja lokal dan asing, serta memastikan kepatuhan hukum.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Transportasi & Penyimpanan"
+      ],
+      "kata_kunci": [
+        "tenaga kerja asing",
+        "kepatuhan regulasi",
+        "pelabuhan"
+      ],
+      "_source_url": "https://www.balipost.com/news/2026/12/14/605102/Disnaker-Cek-Tenaga-Kerja-Asing...html",
+      "_scraped_at": "2026-12-16T12:37:34.037Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Perluas Jangkauan Perlinsos Ketenagakerjaan, ASN Denpasar Diajak Aktif Lindungi Pekerja Rentan 2 - BALIPOST.com",
+      "link": "https://www.balipost.com/news/2026/12/03/603858/Perluas-Jangkauan-Perlinsos-Ketenagakerjaan,ASN...html/perluas-jangkauan-perlinsos-ketenagakerjaan,-asn-denpasar-diajak-aktif-lindungi-pekerja-rentan-2",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "ASN Denpasar diminta aktif melindungi pekerja rentan melalui perluasan jangkauan perlinsos ketenagakerjaan. Ini bertujuan meningkatkan perlindungan sosial bagi pekerja rentan.",
+      "dampak_tenaga_kerja": "Meningkatkan perlindungan sosial dan kesejahteraan pekerja rentan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Administrasi Pemerintahan"
+      ],
+      "kata_kunci": [
+        "perlindungan pekerja rentan",
+        "perlinsos ketenagakerjaan",
+        "ASN"
+      ],
+      "_source_url": "https://www.balipost.com/news/2026/12/03/603858/Perluas-Jangkauan-Perlinsos-Ketenagakerjaan,ASN...html/perluas-jangkauan-perlinsos-ketenagakerjaan,-asn-denpasar-diajak-aktif-lindungi-pekerja-rentan-2",
+      "_scraped_at": "2026-12-16T12:37:34.037Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Buruh Harian Tewas Tersambar Petir Di Dekat Sawah 1 - BALIPOST.com",
+      "link": "https://www.balipost.com/news/2026/12/10/604245/Buruh-Harian-Tewas-Tersambar-Petir...html/buruh-harian-tewas-tersambar-petir-di-dekat-sawah-1",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "Seorang buruh harian tewas tersambar petir di dekat sawah. Insiden ini menyoroti risiko keselamatan kerja di sektor informal.",
+      "dampak_tenaga_kerja": "Menyoroti kebutuhan akan peningkatan keselamatan kerja, terutama di sektor informal.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "keselamatan kerja",
+        "buruh harian",
+        "sektor informal"
+      ],
+      "_source_url": "https://www.balipost.com/news/2026/12/10/604245/Buruh-Harian-Tewas-Tersambar-Petir...html/buruh-harian-tewas-tersambar-petir-di-dekat-sawah-1",
+      "_scraped_at": "2026-12-16T12:37:34.037Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Antisipasi PHK, Wali Kota Denpasar Minta Pengusaha Dan Pekerja Bangun Kebersamaan Berlakukan UMK 1 - BALIPOST.com",
+      "link": "https://www.balipost.com/news/2026/12/09/603521/Antisipasi-PHK,Wali-Kota-Denpasar...html/antisipasi-phk,-wali-kota-denpasar-minta-pengusaha-dan-pekerja-bangun-kebersamaan-berlakukan-umk-1",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "Wali Kota Denpasar meminta pengusaha dan pekerja membangun kebersamaan dalam penerapan UMK untuk mengantisipasi PHK. Ini bertujuan menjaga stabilitas ketenagakerjaan.",
+      "dampak_tenaga_kerja": "Meningkatkan hubungan industrial dan mengurangi risiko PHK.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "antisipasi PHK",
+        "hubungan industrial"
+      ],
+      "_source_url": "https://www.balipost.com/news/2026/12/09/603521/Antisipasi-PHK,Wali-Kota-Denpasar...html/antisipasi-phk,-wali-kota-denpasar-minta-pengusaha-dan-pekerja-bangun-kebersamaan-berlakukan-umk-1",
+      "_scraped_at": "2026-12-16T12:37:34.038Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pemprov Bali Siapkan Penyesuaian Gaji 3.815 PPPK Paruh Waktu Sesuai UMP 2027 - BALIPOST.com",
+      "link": "https://www.balipost.com/news/2026/12/11/604297/Pemprov-Bali-Siapkan-Penyesuaian-Gaji...html",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "Pemprov Bali menyiapkan penyesuaian gaji 3.815 PPPK paruh waktu sesuai UMP 2027. Ini bertujuan meningkatkan kesejahteraan pekerja paruh waktu.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan dan motivasi pekerja paruh waktu.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "3.815 PPPK"
+      ],
+      "sektor_terdampak": [
+        "Administrasi Pemerintahan"
+      ],
+      "kata_kunci": [
+        "penyesuaian gaji",
+        "UMP 2027",
+        "PPPK paruh waktu"
+      ],
+      "_source_url": "https://www.balipost.com/news/2026/12/11/604297/Pemprov-Bali-Siapkan-Penyesuaian-Gaji...html",
+      "_scraped_at": "2026-12-16T12:37:34.039Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Polres Bangli Tes Urine Pekerja Kafe Di Cempaga 1 - Bali Post",
+      "link": "https://www.balipost.com/news/2026/12/13/604851/Polres-Bangli-Tes-Urine-Pekerja...html/polres-bangli-tes-urine-pekerja-kafe-di-cempaga-1",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "Polres Bangli melakukan tes urine pada pekerja kafe di Cempaga untuk memastikan bebas dari narkoba. Ini bertujuan menjaga produktivitas dan keamanan tempat kerja.",
+      "dampak_tenaga_kerja": "Meningkatkan produktivitas dan keamanan tempat kerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "tes urine",
+        "produktivitas",
+        "keamanan tempat kerja"
+      ],
+      "_source_url": "https://www.balipost.com/news/2026/12/13/604851/Polres-Bangli-Tes-Urine-Pekerja...html/polres-bangli-tes-urine-pekerja-kafe-di-cempaga-1",
+      "_scraped_at": "2026-12-16T12:37:34.039Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Badung 2027 Berlaku Januari, Pemkab Siapkan Tambahan Anggaran Rp30 Miliar untuk TPP dan Gaji PPPK - BALIPOST.com",
+      "link": "https://www.balipost.com/news/2026/12/15/605418/UMK-Badung-2027-Berlaku-Januari,...html",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "Pemkab Badung menyiapkan tambahan anggaran Rp30 miliar untuk TPP dan gaji PPPK terkait penerapan UMK 2027. Ini bertujuan mendukung kesejahteraan pekerja.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja melalui penyesuaian gaji dan tunjangan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp30 miliar",
+        "UMK 2027"
+      ],
+      "sektor_terdampak": [
+        "Administrasi Pemerintahan"
+      ],
+      "kata_kunci": [
+        "tambahan anggaran",
+        "TPP",
+        "gaji PPPK"
+      ],
+      "_source_url": "https://www.balipost.com/news/2026/12/15/605418/UMK-Badung-2027-Berlaku-Januari,...html",
+      "_scraped_at": "2026-12-16T12:37:34.040Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Koster Minta Pelaku Usaha Vape Patuh Regulasi - BALIPOST.com",
+      "link": "https://www.balipost.com/news/2026/12/14/605024/Koster-Minta-Pelaku-Usaha-Vape...html",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "Gubernur Koster meminta pelaku usaha vape mematuhi regulasi. Ini bertujuan memastikan kepatuhan terhadap aturan dan melindungi konsumen.",
+      "dampak_tenaga_kerja": "Menciptakan lingkungan usaha yang tertib dan melindungi pekerja dari praktik tidak sehat.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "kepatuhan regulasi",
+        "usaha vape",
+        "perlindungan konsumen"
+      ],
+      "_source_url": "https://www.balipost.com/news/2026/12/14/605024/Koster-Minta-Pelaku-Usaha-Vape...html",
+      "_scraped_at": "2026-12-16T12:37:34.040Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "5 Berita Terpopuler: Dari Jadwal Super League hingga UMK Badung 2027 - BALIPOST.com",
+      "link": "https://www.balipost.com/news/2026/12/16/605640/5-Berita-Terpopuler-Dari-Jadwal...html",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "Artikel ini menyoroti lima berita terpopuler di Bali Post, termasuk jadwal Super League dan UMK Badung 2027.",
+      "dampak_tenaga_kerja": "UMK Badung 2027 dapat memengaruhi upah pekerja di sektor formal dan informal di Bali.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "UMK Badung 2027"
+      ],
+      "sektor_terdampak": [
+        "J. Penerbitan & Penyiaran",
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "Badung",
+        "Super League"
+      ],
+      "_source_url": "https://www.balipost.com/news/2026/12/16/605640/5-Berita-Terpopuler-Dari-Jadwal...html",
+      "_scraped_at": "2026-12-16T12:40:45.800Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pengrajin Tempe dan Tahu di Kota Serang Batal Mogok, Harga Kedelai Tembus Rp12.500 per Kilogram - Kabar Banten",
+      "link": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910605013/pengrajin-tempe-dan-tahu-di-kota-serang-batal-mogok-harga-kedelai-tembus-rp12500-per-kilogram",
+      "outlet": "Kabar Banten",
+      "ringkasan": "Pengrajin tempe dan tahu di Kota Serang membatalkan rencana mogok setelah harga kedelai mencapai Rp12.500 per kilogram.",
+      "dampak_tenaga_kerja": "Kenaikan harga kedelai dapat memengaruhi pendapatan pengrajin tempe dan tahu, serta ketersediaan bahan baku.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Rp12.500 per kilogram"
+      ],
+      "sektor_terdampak": [
+        "Pertanian",
+        "Industri Pengolahan"
+      ],
+      "kata_kunci": [
+        "harga kedelai",
+        "mogok",
+        "pengrajin tempe dan tahu"
+      ],
+      "_source_url": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910605013/pengrajin-tempe-dan-tahu-di-kota-serang-batal-mogok-harga-kedelai-tembus-rp12500-per-kilogram",
+      "_scraped_at": "2026-12-16T12:40:45.801Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "PMI Banten Kerahkan 160 Relawan, 14 Ambulans dan 4 Mobil Jenazah Siaga Nataru 2026/2027 - Kabar Banten",
+      "link": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910605304/pmi-banten-kerahkan-160-relawan-14-ambulans-dan-4-mobil-jenazah-siaga-nataru-20262027",
+      "outlet": "Kabar Banten",
+      "ringkasan": "PMI Banten mengerahkan 160 relawan, 14 ambulans, dan 4 mobil jenazah untuk siaga Natal dan Tahun Baru 2026/2027.",
+      "dampak_tenaga_kerja": "tidak tersedia",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [
+        "160 relawan",
+        "14 ambulans",
+        "4 mobil jenazah"
+      ],
+      "sektor_terdampak": [],
+      "kata_kunci": [
+        "relawan",
+        "siaga Nataru",
+        "PMI Banten"
+      ],
+      "_source_url": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910605304/pmi-banten-kerahkan-160-relawan-14-ambulans-dan-4-mobil-jenazah-siaga-nataru-20262027",
+      "_scraped_at": "2026-12-16T12:40:45.802Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "5.874 Warga Kota Serang Jadi Pencari Kerja Sepanjang 2026, Baru 738 Orang Terserap - Kabar Banten",
+      "link": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910594969/5874-warga-kota-serang-jadi-pencari-kerja-sepanjang-2026-baru-738-orang-terserap",
+      "outlet": "Kabar Banten",
+      "ringkasan": "5.874 warga Kota Serang mencari kerja sepanjang 2026, tetapi hanya 738 orang yang terserap.",
+      "dampak_tenaga_kerja": "Tingginya angka pengangguran di Kota Serang dapat memengaruhi stabilitas sosial dan ekonomi.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "5.874 pencari kerja",
+        "738 terserap"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pengangguran",
+        "pencari kerja",
+        "terserap"
+      ],
+      "_source_url": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910594969/5874-warga-kota-serang-jadi-pencari-kerja-sepanjang-2026-baru-738-orang-terserap",
+      "_scraped_at": "2026-12-16T12:40:45.802Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "PMI Asal Kota Serang Meningkat 40 Persen, 154 Orang Bekerja di Luar Negeri hingga September 2026 - Kabar Banten",
+      "link": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910594951/pmi-asal-kota-serang-meningkat-40-persen-154-orang-bekerja-di-luar-negeri-hingga-september-2026",
+      "outlet": "Kabar Banten",
+      "ringkasan": "PMI asal Kota Serang meningkat 40 persen, dengan 154 orang bekerja di luar negeri hingga September 2026.",
+      "dampak_tenaga_kerja": "Meningkatnya PMI dapat mengurangi tenaga kerja lokal tetapi meningkatkan devisa dari remitansi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "40 persen",
+        "154 orang"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "PMI",
+        "bekerja di luar negeri",
+        "remitansi"
+      ],
+      "_source_url": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910594951/pmi-asal-kota-serang-meningkat-40-persen-154-orang-bekerja-di-luar-negeri-hingga-september-2026",
+      "_scraped_at": "2026-12-16T12:40:45.802Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "PMI Banten Beri Penghargaan Sahabat dan Mitra, Donasi Tembus Rp1,7 Miliar - Kabar Banten",
+      "link": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910594649/pmi-banten-beri-penghargaan-sahabat-dan-mitra-donasi-tembus-rp17-miliar",
+      "outlet": "Kabar Banten",
+      "ringkasan": "PMI Banten memberikan penghargaan kepada sahabat dan mitra, dengan donasi mencapai Rp1,7 miliar.",
+      "dampak_tenaga_kerja": "tidak tersedia",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [
+        "Rp1,7 miliar"
+      ],
+      "sektor_terdampak": [],
+      "kata_kunci": [
+        "donasi",
+        "penghargaan",
+        "PMI Banten"
+      ],
+      "_source_url": "https://kabarbanten.pikiran-rakyat.com/seputar-banten/pr-5910594649/pmi-banten-beri-penghargaan-sahabat-dan-mitra-donasi-tembus-rp17-miliar",
+      "_scraped_at": "2026-12-16T12:40:45.803Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Raperda Ketenagakerjaan Kayong Utara Dibahas, Kemenkum Kalbar Dorong Pelindungan Tenaga Kerja Lokal - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/metropolis/2612150096/raperda-ketenagakerjaan-kayong-utara-dibahas-kemenkum-kalbar-dorong-pelindungan-tenaga-kerja-lokal",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Raperda Ketenagakerjaan Kayong Utara dibahas, dengan Kemenkum Kalbar mendorong perlindungan tenaga kerja lokal.",
+      "dampak_tenaga_kerja": "Raperda ini dapat meningkatkan perlindungan dan hak-hak tenaga kerja lokal di Kayong Utara.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "Raperda Ketenagakerjaan",
+        "perlindungan tenaga kerja",
+        "lokal"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/metropolis/2612150096/raperda-ketenagakerjaan-kayong-utara-dibahas-kemenkum-kalbar-dorong-pelindungan-tenaga-kerja-lokal",
+      "_scraped_at": "2026-12-16T12:40:45.803Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tag# PHK Volkswagen 2026 - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/tag/phk-volkswagen-2026",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Tagar PHK Volkswagen 2026 muncul di Pontianak Post.",
+      "dampak_tenaga_kerja": "PHK dapat meningkatkan angka pengangguran dan memengaruhi stabilitas ekonomi lokal.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Industri Manufaktur"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "Volkswagen",
+        "2026"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/tag/phk-volkswagen-2026",
+      "_scraped_at": "2026-12-16T12:40:45.803Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tag# Bantuan Subsidi Upah 2026 - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/tag/bantuan-subsidi-upah-2026",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Tagar Bantuan Subsidi Upah 2026 muncul di Pontianak Post.",
+      "dampak_tenaga_kerja": "Subsidi upah dapat membantu pekerja berpenghasilan rendah dan meningkatkan daya beli.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "subsidi upah",
+        "bantuan",
+        "2026"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/tag/bantuan-subsidi-upah-2026",
+      "_scraped_at": "2026-12-16T12:40:45.803Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pemkab Mempawah Luncurkan Pelita ASN, 6.000 Pekerja Rentan Dilindungi BPJS Ketenagakerjaan - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/metropolis/2612150073/pemkab-mempawah-luncurkan-pelita-asn-6000-pekerja-rentan-dilindungi-bpjs-ketenagakerjaan",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Pemkab Mempawah meluncurkan Pelita ASN, melindungi 6.000 pekerja rentan dengan BPJS Ketenagakerjaan.",
+      "dampak_tenaga_kerja": "Program ini dapat meningkatkan perlindungan sosial dan kesejahteraan pekerja rentan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "6.000 pekerja"
+      ],
+      "sektor_terdampak": [
+        "P. Administrasi Pemerintahan"
+      ],
+      "kata_kunci": [
+        "Pelita ASN",
+        "BPJS Ketenagakerjaan",
+        "pekerja rentan"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/metropolis/2612150073/pemkab-mempawah-luncurkan-pelita-asn-6000-pekerja-rentan-dilindungi-bpjs-ketenagakerjaan",
+      "_scraped_at": "2026-12-16T12:40:45.804Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "PHK di Kapuas Hulu Capai 167 Pekerja pada 2026, Satu Perusahaan Lepas 163 Orang Karyawannya - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/kapuas-hulu/2612140046/phk-di-kapuas-hulu-capai-167-pekerja-pada-2026-satu-perusahaan-lepas-163-orang-karyawannya",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Pada tahun 2026, terjadi PHK terhadap 167 pekerja di Kapuas Hulu, dengan satu perusahaan melepaskan 163 karyawannya.",
+      "dampak_tenaga_kerja": "PHK dalam jumlah besar ini dapat meningkatkan angka pengangguran di Kapuas Hulu dan berdampak pada ekonomi lokal.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "167 pekerja di-PHK",
+        "163 karyawan dari satu perusahaan"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "pengangguran",
+        "Kapuas Hulu"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/kapuas-hulu/2612140046/phk-di-kapuas-hulu-capai-167-pekerja-pada-2026-satu-perusahaan-lepas-163-orang-karyawannya",
+      "_scraped_at": "2026-12-16T12:43:05.198Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tak Lolos Job Fair Sintang 2026? Bala Ingatkan Anak Muda Bisa Memulai Usaha dari Hal Kecil - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/sintang/2612150047/tak-lolos-job-fair-sintang-2026-bala-ingatkan-anak-muda-bisa-memulai-usaha-dari-hal-kecil",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Bala mengingatkan anak muda yang tidak lolos Job Fair Sintang 2026 untuk memulai usaha dari hal kecil.",
+      "dampak_tenaga_kerja": "Mendorong kewirausahaan dapat mengurangi ketergantungan pada lapangan kerja formal dan menciptakan peluang baru.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "kewirausahaan",
+        "Job Fair",
+        "Sintang"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/sintang/2612150047/tak-lolos-job-fair-sintang-2026-bala-ingatkan-anak-muda-bisa-memulai-usaha-dari-hal-kecil",
+      "_scraped_at": "2026-12-16T12:43:05.198Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Lewat Program Poliran, Polres Kapuas Hulu Dorong Pelaku Usaha Serap Tenaga Kerja - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/kapuas-hulu/2612110078/lewat-program-poliran-polres-kapuas-hulu-dorong-pelaku-usaha-serap-tenaga-kerja",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Polres Kapuas Hulu melalui Program Poliran mendorong pelaku usaha untuk menyerap tenaga kerja.",
+      "dampak_tenaga_kerja": "Program ini dapat meningkatkan penyerapan tenaga kerja dan mengurangi pengangguran di Kapuas Hulu.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "penyerapan tenaga kerja",
+        "Program Poliran",
+        "Kapuas Hulu"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/kapuas-hulu/2612110078/lewat-program-poliran-polres-kapuas-hulu-dorong-pelaku-usaha-serap-tenaga-kerja",
+      "_scraped_at": "2026-12-16T12:43:05.198Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Polisi: Jangan Tergiur Gaji Besar, Periksa 7 Hal Ini Sebelum Menerima Tawaran Kerja - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/nasional/2612100163/polisi-jangan-tergiur-gaji-besar-periksa-7-hal-ini-sebelum-menerima-tawaran-kerja",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Polisi mengingatkan masyarakat untuk tidak tergoda gaji besar dan memeriksa 7 hal sebelum menerima tawaran kerja.",
+      "dampak_tenaga_kerja": "Meningkatkan kesadaran pekerja tentang risiko penipuan dan pentingnya verifikasi tawaran kerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "penipuan tenaga kerja",
+        "verifikasi tawaran kerja"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/nasional/2612100163/polisi-jangan-tergiur-gaji-besar-periksa-7-hal-ini-sebelum-menerima-tawaran-kerja",
+      "_scraped_at": "2026-12-16T12:43:05.199Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Cetak 150 Wirausaha Muda, Pemprov Kalbar Bekali Mahasiswa Kemampuan Kelola Bisnis - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/metropolis/2612140088/cetak-150-wirausaha-muda-pemprov-kalbar-bekali-mahasiswa-kemampuan-kelola-bisnis",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Pemprov Kalbar membekali 150 mahasiswa dengan kemampuan mengelola bisnis untuk menciptakan wirausaha muda.",
+      "dampak_tenaga_kerja": "Program ini dapat meningkatkan jumlah wirausaha muda dan menciptakan lapangan kerja baru.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "150 wirausaha muda"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "wirausaha muda",
+        "pembekalan bisnis",
+        "Kalbar"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/metropolis/2612140088/cetak-150-wirausaha-muda-pemprov-kalbar-bekali-mahasiswa-kemampuan-kelola-bisnis",
+      "_scraped_at": "2026-12-16T12:43:05.199Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "OIKN dan Kemenaker Latih Warga Muara Jawa Olah Hasil Perikanan untuk Kembangkan Usaha Lokal - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/nasional/2612090121/oikn-dan-kemenaker-latih-warga-muara-jawa-olah-hasil-perikanan-untuk-kembangkan-usaha-lokal",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "OIKN dan Kemenaker melatih warga Muara Jawa untuk mengolah hasil perikanan dan mengembangkan usaha lokal.",
+      "dampak_tenaga_kerja": "Pelatihan ini dapat meningkatkan keterampilan warga dan menciptakan peluang usaha di sektor perikanan.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pertanian",
+        "Perikanan"
+      ],
+      "kata_kunci": [
+        "pelatihan perikanan",
+        "usaha lokal",
+        "Muara Jawa"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/nasional/2612090121/oikn-dan-kemenaker-latih-warga-muara-jawa-olah-hasil-perikanan-untuk-kembangkan-usaha-lokal",
+      "_scraped_at": "2026-12-16T12:43:05.200Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Abang Johari Bidik Sarawak Jadi Kekuatan Ekonomi Baru Borneo - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/amp/sarawak/2612140064/abang-johari-bidik-sarawak-jadi-kekuatan-ekonomi-baru-borneo",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Abang Johari bertujuan menjadikan Sarawak sebagai kekuatan ekonomi baru di Borneo.",
+      "dampak_tenaga_kerja": "Rencana ini dapat meningkatkan investasi dan menciptakan lapangan kerja di Sarawak.",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "kekuatan ekonomi",
+        "Sarawak",
+        "Borneo"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/amp/sarawak/2612140064/abang-johari-bidik-sarawak-jadi-kekuatan-ekonomi-baru-borneo",
+      "_scraped_at": "2026-12-16T12:43:05.200Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Bupati Karolin Dorong Pelaku Usaha Landak Terapkan Industri Hijau, Ingatkan Soal Penglolahan Limbah - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/landak/2612090092/bupati-karolin-dorong-pelaku-usaha-landak-terapkan-industri-hijau-ingatkan-soal-penglolahan-limbah",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Bupati Karolin mendorong pelaku usaha di Landak untuk menerapkan industri hijau dan mengelola limbah dengan baik.",
+      "dampak_tenaga_kerja": "Industri hijau dapat menciptakan lapangan kerja baru di sektor lingkungan dan meningkatkan kesadaran akan keberlanjutan.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Industri",
+        "Treatment Air & Sampah"
+      ],
+      "kata_kunci": [
+        "industri hijau",
+        "pengelolaan limbah",
+        "Landak"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/landak/2612090092/bupati-karolin-dorong-pelaku-usaha-landak-terapkan-industri-hijau-ingatkan-soal-penglolahan-limbah",
+      "_scraped_at": "2026-12-16T12:43:05.200Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tag# Pekerja Ekonomi Gig - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/tag/pekerja-ekonomi-gig",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Artikel tentang pekerja ekonomi gig, tanpa detail spesifik.",
+      "dampak_tenaga_kerja": "tidak tersedia",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "ekonomi gig",
+        "pekerja gig"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/tag/pekerja-ekonomi-gig",
+      "_scraped_at": "2026-12-16T12:43:05.200Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tag# 5 juta lapangan kerja - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/tag/5-juta-lapangan-kerja",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Artikel tentang target 5 juta lapangan kerja, tanpa detail spesifik.",
+      "dampak_tenaga_kerja": "tidak tersedia",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [
+        "5 juta lapangan kerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "lapangan kerja",
+        "target pekerjaan"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/tag/5-juta-lapangan-kerja",
+      "_scraped_at": "2026-12-16T12:43:05.201Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tag# lima pekerja tewas - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/tag/lima-pekerja-tewas",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Lima pekerja tewas dalam insiden yang belum teridentifikasi lokasinya dan penyebabnya.",
+      "dampak_tenaga_kerja": "Insiden ini dapat memengaruhi keselamatan kerja dan kepercayaan pekerja di sektor yang belum teridentifikasi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "5 pekerja tewas"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "kecelakaan kerja",
+        "keselamatan kerja"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/tag/lima-pekerja-tewas",
+      "_scraped_at": "2026-12-16T12:45:04.565Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Anggaran BSU 2026 Sudah Siap, Pencairan Rp900 Ribu Tinggal Menunggu Proses Kemnaker - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/ekonomi/2612040116/anggaran-bsu-2026-sudah-siap-pencairan-rp900-ribu-tinggal-menunggu-proses-kemnaker",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Anggaran BSU 2026 telah siap, dengan pencairan Rp900 ribu menunggu proses dari Kemnaker.",
+      "dampak_tenaga_kerja": "Pencairan anggaran ini dapat membantu pekerja yang membutuhkan bantuan sosial.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Rp900 ribu"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "bantuan sosial"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/ekonomi/2612040116/anggaran-bsu-2026-sudah-siap-pencairan-rp900-ribu-tinggal-menunggu-proses-kemnaker",
+      "_scraped_at": "2026-12-16T12:45:04.565Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tag# isu ketenagakerjaan di Kubar - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/tag/isu-ketenagakerjaan-di-kubar",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Isu ketenagakerjaan di Kubar menjadi sorotan, namun detailnya belum jelas.",
+      "dampak_tenaga_kerja": "Isu ketenagakerjaan dapat memengaruhi stabilitas pasar kerja di Kubar.",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "isu ketenagakerjaan"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/tag/isu-ketenagakerjaan-di-kubar",
+      "_scraped_at": "2026-12-16T12:45:04.565Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tag# pemetaan tenaga kerja - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/tag/pemetaan-tenaga-kerja",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Pemetaan tenaga kerja sedang dilakukan, namun detailnya belum tersedia.",
+      "dampak_tenaga_kerja": "Pemetaan tenaga kerja dapat membantu dalam perencanaan kebijakan ketenagakerjaan.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pemetaan tenaga kerja"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/tag/pemetaan-tenaga-kerja",
+      "_scraped_at": "2026-12-16T12:45:04.566Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Rasio PHK di Kaltim Capai 0,23 Persen, DPRD Desak Pemprov Perkuat Jaring Pengaman Sosial - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/utama/2612130104/rasio-phk-di-kaltim-capai-023-persen-dprd-desak-pemprov-perkuat-jaring-pengaman-sosial",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Rasio PHK di Kaltim mencapai 0,23 persen, DPRD mendesak Pemprov untuk memperkuat jaring pengaman sosial.",
+      "dampak_tenaga_kerja": "PHK dapat meningkatkan pengangguran dan memengaruhi kesejahteraan pekerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "0,23 persen"
+      ],
+      "sektor_terdampak": [
+        "Kesehatan & Sosial"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "jaring pengaman sosial"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/utama/2612130104/rasio-phk-di-kaltim-capai-023-persen-dprd-desak-pemprov-perkuat-jaring-pengaman-sosial",
+      "_scraped_at": "2026-12-16T12:45:04.566Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tag# Tenaga Kerja Kaltim - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/tag/tenaga-kerja-kaltim?page=2",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Tenaga kerja di Kaltim menjadi sorotan, namun detailnya belum jelas.",
+      "dampak_tenaga_kerja": "Sorotan terhadap tenaga kerja dapat memengaruhi kebijakan ketenagakerjaan di Kaltim.",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "tenaga kerja"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/tag/tenaga-kerja-kaltim?page=2",
+      "_scraped_at": "2026-12-16T12:45:04.566Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tag# Upah Minimum 2027 - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/tag/upah-minimum-2027?page=2",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Upah minimum 2027 menjadi topik pembahasan, namun detailnya belum tersedia.",
+      "dampak_tenaga_kerja": "Penetapan upah minimum dapat memengaruhi kesejahteraan pekerja dan biaya produksi perusahaan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "upah minimum"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/tag/upah-minimum-2027?page=2",
+      "_scraped_at": "2026-12-16T12:45:04.567Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pemprov Kaltim Optimalkan Sistem Etam Kerja untuk Serap Tenaga Kerja Disabilitas - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/amp/bisnis/2612130124/pemprov-kaltim-optimalkan-sistem-etam-kerja-untuk-serap-tenaga-kerja-disabilitas",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Pemprov Kaltim mengoptimalkan Sistem Etam Kerja untuk menyerap tenaga kerja disabilitas.",
+      "dampak_tenaga_kerja": "Inisiatif ini dapat meningkatkan inklusi dan kesempatan kerja bagi pekerja disabilitas.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "tenaga kerja disabilitas",
+        "inklusi"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/amp/bisnis/2612130124/pemprov-kaltim-optimalkan-sistem-etam-kerja-untuk-serap-tenaga-kerja-disabilitas",
+      "_scraped_at": "2026-12-16T12:45:04.567Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Perkuat Jaminan Sosial, Seluruh Puskesmas di Kutai Timur Ditargetkan Jadi PLKK - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/amp/kutai-timur/2612130039/perkuat-jaminan-sosial-seluruh-puskesmas-di-kutai-timur-ditargetkan-jadi-plkk",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Seluruh Puskesmas di Kutai Timur ditargetkan menjadi PLKK untuk memperkuat jaminan sosial.",
+      "dampak_tenaga_kerja": "Inisiatif ini dapat meningkatkan akses pekerja terhadap layanan kesehatan dan jaminan sosial.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Kesehatan & Sosial"
+      ],
+      "kata_kunci": [
+        "jaminan sosial",
+        "PLKK"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/amp/kutai-timur/2612130039/perkuat-jaminan-sosial-seluruh-puskesmas-di-kutai-timur-ditargetkan-jadi-plkk",
+      "_scraped_at": "2026-12-16T12:45:04.568Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kemnaker Imbau Perusahaan Swasta Terapkan WFA Libur Nataru 2026-2027, Catat Tanggalnya! - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/nasional/2612120043/kemnaker-imbau-perusahaan-swasta-terapkan-wfa-libur-nataru-2026-2027-catat-tanggalnya",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Kemnaker mengimbau perusahaan swasta untuk menerapkan WFA selama libur Nataru 2026-2027.",
+      "dampak_tenaga_kerja": "Imbauan ini dapat memengaruhi produktivitas dan keseimbangan kerja-hidup pekerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "WFA",
+        "libur Nataru"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/nasional/2612120043/kemnaker-imbau-perusahaan-swasta-terapkan-wfa-libur-nataru-2026-2027-catat-tanggalnya",
+      "_scraped_at": "2026-12-16T12:45:04.568Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tag# serap tenaga kerja - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/tag/serap-tenaga-kerja",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Artikel ini membahas tentang tag yang terkait dengan penyerapan tenaga kerja, namun tidak memberikan detail spesifik.",
+      "dampak_tenaga_kerja": "Tidak tersedia",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [],
+      "kata_kunci": [
+        "serap tenaga kerja"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/tag/serap-tenaga-kerja",
+      "_scraped_at": "2026-12-16T12:48:21.775Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Lowongan Kerja Hijau Meningkat di 71 Negara, Keterampilan Ini Mulai Diburu - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/nasional/2612150138/lowongan-kerja-hijau-meningkat-di-71-negara-keterampilan-ini-mulai-diburu",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Lowongan kerja hijau meningkat di 71 negara, dengan permintaan keterampilan tertentu yang mulai diburu.",
+      "dampak_tenaga_kerja": "Meningkatkan peluang kerja di sektor hijau dan mendorong pengembangan keterampilan baru.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "71 negara"
+      ],
+      "sektor_terdampak": [
+        "Lingkungan",
+        "Energi Terbarukan"
+      ],
+      "kata_kunci": [
+        "lowongan kerja hijau",
+        "keterampilan"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/nasional/2612150138/lowongan-kerja-hijau-meningkat-di-71-negara-keterampilan-ini-mulai-diburu",
+      "_scraped_at": "2026-12-16T12:48:21.775Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Daftar Lengkap UMP 2027, Kesenjangan Upah Antarprovinsi Semakin Jelas - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/utama/2612100057/daftar-lengkap-ump-2027-kesenjangan-upah-antarprovinsi-semakin-jelas",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Daftar UMP 2027 menunjukkan kesenjangan upah antarprovinsi semakin jelas.",
+      "dampak_tenaga_kerja": "Mempengaruhi daya beli pekerja dan mobilitas tenaga kerja antarprovinsi.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "kesenjangan upah"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/utama/2612100057/daftar-lengkap-ump-2027-kesenjangan-upah-antarprovinsi-semakin-jelas",
+      "_scraped_at": "2026-12-16T12:48:21.776Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kebangkrutan Perusahaan di Jepang Melonjak: Tertinggi dalam 14 Tahun, Usaha Kecil Paling Terpukul - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/utama/2612100125/kebangkrutan-perusahaan-di-jepang-melonjak-tertinggi-dalam-14-tahun-usaha-kecil-paling-terpukul",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Kebangkrutan perusahaan di Jepang melonjak, dengan usaha kecil yang paling terpukul.",
+      "dampak_tenaga_kerja": "Berpotensi mempengaruhi tenaga kerja Indonesia yang bekerja di Jepang atau perusahaan dengan hubungan bisnis dengan Jepang.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Usaha Kecil"
+      ],
+      "kata_kunci": [
+        "kebangkrutan",
+        "usaha kecil"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/utama/2612100125/kebangkrutan-perusahaan-di-jepang-melonjak-tertinggi-dalam-14-tahun-usaha-kecil-paling-terpukul",
+      "_scraped_at": "2026-12-16T12:48:21.776Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "DPRD PPU Desak Perusahaan Rekrut 80 Persen Tenaga Kerja Lokal - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/penajam/2612120023/dprd-ppu-desak-perusahaan-rekrut-80-persen-tenaga-kerja-lokal",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "DPRD PPU mendesak perusahaan untuk merekrut 80 persen tenaga kerja lokal.",
+      "dampak_tenaga_kerja": "Meningkatkan kesempatan kerja bagi tenaga kerja lokal dan mengurangi pengangguran di daerah tersebut.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "80 persen"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor di PPU"
+      ],
+      "kata_kunci": [
+        "tenaga kerja lokal",
+        "rekrutmen"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/penajam/2612120023/dprd-ppu-desak-perusahaan-rekrut-80-persen-tenaga-kerja-lokal",
+      "_scraped_at": "2026-12-16T12:48:21.777Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Mandiri Tunas Finance Buka Lowongan Management Trainee untuk Lulusan Baru - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/nasional/2612150006/mandiri-tunas-finance-buka-lowongan-management-trainee-untuk-lulusan-baru",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Mandiri Tunas Finance membuka lowongan management trainee untuk lulusan baru.",
+      "dampak_tenaga_kerja": "Menyediakan peluang kerja bagi lulusan baru di sektor keuangan.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Keuangan & Asuransi"
+      ],
+      "kata_kunci": [
+        "lowongan kerja",
+        "lulusan baru"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/nasional/2612150006/mandiri-tunas-finance-buka-lowongan-management-trainee-untuk-lulusan-baru",
+      "_scraped_at": "2026-12-16T12:48:21.777Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Fraksi PKS Soroti Produktivitas Aset Pemprov Kaltim Rp 396 Miliar - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/amp/kaltim/2612120028/fraksi-pks-soroti-produktivitas-aset-pemprov-kaltim-rp-396-miliar",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Fraksi PKS menyoroti produktivitas aset Pemprov Kaltim senilai Rp 396 miliar.",
+      "dampak_tenaga_kerja": "Tidak langsung berdampak pada tenaga kerja, namun dapat mempengaruhi alokasi anggaran untuk program ketenagakerjaan.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Rp 396 miliar"
+      ],
+      "sektor_terdampak": [],
+      "kata_kunci": [
+        "produktivitas aset",
+        "Pemprov Kaltim"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/amp/kaltim/2612120028/fraksi-pks-soroti-produktivitas-aset-pemprov-kaltim-rp-396-miliar",
+      "_scraped_at": "2026-12-16T12:48:21.777Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Menkeu Suahasil Beberkan Tiga Sumber Baru Pendorong Produktivitas Ekonomi Indonesia - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/nasional/2612110032/menkeu-suahasil-beberkan-tiga-sumber-baru-pendorong-produktivitas-ekonomi-indonesia",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Menkeu Suahasil menjelaskan tiga sumber baru pendorong produktivitas ekonomi Indonesia.",
+      "dampak_tenaga_kerja": "Dapat meningkatkan kesempatan kerja dan kualitas tenaga kerja melalui peningkatan produktivitas ekonomi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "produktivitas ekonomi",
+        "sumber baru"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/nasional/2612110032/menkeu-suahasil-beberkan-tiga-sumber-baru-pendorong-produktivitas-ekonomi-indonesia",
+      "_scraped_at": "2026-12-16T12:48:21.777Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tag# Data PHK - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/tag/data-phk",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Artikel ini membahas tentang tag yang terkait dengan data PHK, namun tidak memberikan detail spesifik.",
+      "dampak_tenaga_kerja": "Tidak tersedia",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [],
+      "kata_kunci": [
+        "data PHK"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/tag/data-phk",
+      "_scraped_at": "2026-12-16T12:48:21.778Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Astra Agro Tingkatkan Efisiensi Perkebunan Lewat Transformasi Digital dan AI",
+      "link": "https://fajar.co.id/2026/12/16/astra-agro-tingkatkan-efisiensi-perkebunan-lewat-transformasi-digital-dan-ai/",
+      "outlet": "Fajar (Sulsel)",
+      "ringkasan": "Astra Agro meningkatkan efisiensi perkebunan melalui transformasi digital dan AI.",
+      "dampak_tenaga_kerja": "Dapat mengurangi kebutuhan tenaga kerja manual namun menciptakan peluang kerja baru di sektor teknologi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pertanian",
+        "Telekomunikasi & IT"
+      ],
+      "kata_kunci": [
+        "transformasi digital",
+        "AI"
+      ],
+      "_source_url": "https://fajar.co.id/2026/12/16/astra-agro-tingkatkan-efisiensi-perkebunan-lewat-transformasi-digital-dan-ai/",
+      "_scraped_at": "2026-12-16T12:48:21.781Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Cara Cek BSU 2026 Pakai NIK KTP Secara Online, Pahami Arti Status Cair atau Tidak Lolos",
+      "link": "https://fajar.co.id/2026/12/15/cara-cek-bsu-2026-pakai-nik-ktp-secara-online-pahami-arti-status-cair-atau-tidak-lolos/",
+      "outlet": "Fajar (Sulsel)",
+      "ringkasan": "Artikel ini menjelaskan cara mengecek status Bantuan Subsidi Upah (BSU) 2026 menggunakan NIK KTP secara online, serta arti dari status 'cair' atau 'tidak lolos'.",
+      "dampak_tenaga_kerja": "Membantu pekerja memahami dan mengakses bantuan pemerintah, potensial meningkatkan kesejahteraan pekerja yang memenuhi syarat.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "NIK KTP",
+        "bantuan subsidi upah"
+      ],
+      "_source_url": "https://fajar.co.id/2026/12/15/cara-cek-bsu-2026-pakai-nik-ktp-secara-online-pahami-arti-status-cair-atau-tidak-lolos/",
+      "_scraped_at": "2026-12-16T12:50:54.837Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kapolres Bitung Kawal Program Poliran, Calon Tenaga Kerja Resmi Teken Kontrak - Manado Post",
+      "link": "https://manadopost.jawapos.com/bitung/2612100024/kapolres-bitung-kawal-program-poliran-calon-tenaga-kerja-resmi-teken-kontrak",
+      "outlet": "Manado Post (Sulut)",
+      "ringkasan": "Kapolres Bitung mengawal Program Poliran, di mana calon tenaga kerja secara resmi menandatangani kontrak kerja.",
+      "dampak_tenaga_kerja": "Meningkatkan formalitas dan perlindungan hukum bagi tenaga kerja, serta mengurangi pengangguran.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "Program Poliran",
+        "kontrak kerja",
+        "tenaga kerja"
+      ],
+      "_source_url": "https://manadopost.jawapos.com/bitung/2612100024/kapolres-bitung-kawal-program-poliran-calon-tenaga-kerja-resmi-teken-kontrak",
+      "_scraped_at": "2026-12-16T12:50:54.837Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Menjaga Asa, Merawat Usaha, Kisah Inspiratif Suriana Membesarkan Lyvia Bersama Dukungan BRI - Manado Post",
+      "link": "https://manadopost.jawapos.com/amp/ekbis/2612140018/menjaga-asa-merawat-usaha-kisah-inspiratif-suriana-membesarkan-lyvia-bersama-dukungan-bri",
+      "outlet": "Manado Post (Sulut)",
+      "ringkasan": "Kisah inspiratif Suriana yang membesarkan usaha Lyvia dengan dukungan BRI, menunjukkan pentingnya dukungan finansial bagi UMKM.",
+      "dampak_tenaga_kerja": "Mendorong pertumbuhan UMKM yang dapat menciptakan lapangan kerja baru.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Perdagangan"
+      ],
+      "kata_kunci": [
+        "UMKM",
+        "dukungan BRI",
+        "kisah inspiratif"
+      ],
+      "_source_url": "https://manadopost.jawapos.com/amp/ekbis/2612140018/menjaga-asa-merawat-usaha-kisah-inspiratif-suriana-membesarkan-lyvia-bersama-dukungan-bri",
+      "_scraped_at": "2026-12-16T12:50:54.838Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pengangguran Usia Produktif di Manado Jadi Target, Polresta dan Pemkot Teken Kesepakatan - Manado Post",
+      "link": "https://manadopost.jawapos.com/kapol/2612020005/pengangguran-usia-produktif-di-manado-jadi-target-polresta-dan-pemkot-teken-kesepakatan",
+      "outlet": "Manado Post (Sulut)",
+      "ringkasan": "Polresta Manado dan Pemkot menandatangani kesepakatan untuk menargetkan pengangguran usia produktif di Manado.",
+      "dampak_tenaga_kerja": "Upaya mengurangi pengangguran usia produktif, potensial meningkatkan partisipasi tenaga kerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pengangguran usia produktif",
+        "kesepakatan",
+        "Manado"
+      ],
+      "_source_url": "https://manadopost.jawapos.com/kapol/2612020005/pengangguran-usia-produktif-di-manado-jadi-target-polresta-dan-pemkot-teken-kesepakatan",
+      "_scraped_at": "2026-12-16T12:50:54.838Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pelaku Usaha Minta Angkutan Bahan Baku Dikecualikan dari Pembatasan Truk Nataru - kontan.co.id",
+      "link": "https://industri.kontan.co.id/news/pelaku-usaha-minta-angkutan-bahan-baku-dikecualikan-dari-pembatasan-truk-nataru",
+      "outlet": "Kontan",
+      "ringkasan": "Pelaku usaha meminta pengecualian angkutan bahan baku dari pembatasan truk selama periode Nataru.",
+      "dampak_tenaga_kerja": "Memastikan kelancaran distribusi bahan baku, mencegah gangguan produksi dan PHK.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Industri Pengolahan"
+      ],
+      "kata_kunci": [
+        "angkutan bahan baku",
+        "pembatasan truk",
+        "Nataru"
+      ],
+      "_source_url": "https://industri.kontan.co.id/news/pelaku-usaha-minta-angkutan-bahan-baku-dikecualikan-dari-pembatasan-truk-nataru",
+      "_scraped_at": "2026-12-16T12:50:54.838Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pencairan Restitusi Pajak UMKM dan Padat Karya Naik 40,5%, Ini Data Kemenkeu - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/pencairan-restitusi-pajak-umkm-dan-padat-karya-naik-405-ini-data-kemenkeu",
+      "outlet": "Kontan",
+      "ringkasan": "Pencairan restitusi pajak UMKM dan padat karya naik 40,5% menurut data Kemenkeu.",
+      "dampak_tenaga_kerja": "Meningkatkan likuiditas UMKM dan padat karya, potensial memperluas lapangan kerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "40,5%"
+      ],
+      "sektor_terdampak": [
+        "Perdagangan"
+      ],
+      "kata_kunci": [
+        "restitusi pajak",
+        "UMKM",
+        "padat karya"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/pencairan-restitusi-pajak-umkm-dan-padat-karya-naik-405-ini-data-kemenkeu",
+      "_scraped_at": "2026-12-16T12:50:54.838Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "PT NNI Bekali Pekerja Indonesia-Tiongkok Pemahaman Budaya dan Kearifan Lokal Morowali Utara - Bisnis.com - Ekonomi",
+      "link": "https://ekonomi.bisnis.com/read/20261216/44/2030174/pt-nni-bekali-pekerja-indonesia-tiongkok-pemahaman-budaya-dan-kearifan-lokal-morowali-utara",
+      "outlet": "Bisnis.com",
+      "ringkasan": "PT NNI membekali pekerja Indonesia-Tiongkok dengan pemahaman budaya dan kearifan lokal Morowali Utara.",
+      "dampak_tenaga_kerja": "Meningkatkan harmonisasi dan produktivitas pekerja lintas budaya.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pemahaman budaya",
+        "pekerja Indonesia-Tiongkok",
+        "Morowali Utara"
+      ],
+      "_source_url": "https://ekonomi.bisnis.com/read/20261216/44/2030174/pt-nni-bekali-pekerja-indonesia-tiongkok-pemahaman-budaya-dan-kearifan-lokal-morowali-utara",
+      "_scraped_at": "2026-12-16T12:50:54.839Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pesangon Wajib Ditabung, Siapa yang Menjaganya? - Bisnis Indonesia e-Paper",
+      "link": "https://epaper.bisnis.com/articles/read/20261210/251/2028323/pesangon-wajib-ditabung-siapa-yang-menjaganya",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Artikel membahas kewajiban menabung pesangon dan siapa yang bertanggung jawab menjaganya.",
+      "dampak_tenaga_kerja": "Meningkatkan perlindungan finansial bagi pekerja yang di-PHK.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pesangon",
+        "menabung",
+        "perlindungan pekerja"
+      ],
+      "_source_url": "https://epaper.bisnis.com/articles/read/20261210/251/2028323/pesangon-wajib-ditabung-siapa-yang-menjaganya",
+      "_scraped_at": "2026-12-16T12:50:54.839Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Apindo Beberkan Sederet Hambatan Dunia Usaha pada 2027, Apa Saja? - Bisnis.com - Ekonomi",
+      "link": "https://ekonomi.bisnis.com/read/20261210/12/2028612/apindo-beberkan-sederet-hambatan-dunia-usaha-pada-2027-apa-saja",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Apindo mengungkapkan hambatan dunia usaha pada 2027, termasuk regulasi dan biaya operasional.",
+      "dampak_tenaga_kerja": "Potensial mempengaruhi pertumbuhan lapangan kerja jika hambatan tidak diatasi.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "hambatan usaha",
+        "Apindo",
+        "2027"
+      ],
+      "_source_url": "https://ekonomi.bisnis.com/read/20261210/12/2028612/apindo-beberkan-sederet-hambatan-dunia-usaha-pada-2027-apa-saja",
+      "_scraped_at": "2026-12-16T12:50:54.840Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pemerintah Bayar Gaji & Tukin PNS Rp252,3 Triliun, Melonjak 21,5% - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261214105725-4-793893/pemerintah-bayar-gaji-tukin-pns-rp2523-triliun-melonjak-215",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Pemerintah membayar gaji dan tunjangan kinerja PNS sebesar Rp252,3 triliun, melonjak 21,5%.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan PNS, tetapi beban anggaran pemerintah meningkat.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp252,3 triliun",
+        "21,5%"
+      ],
+      "sektor_terdampak": [
+        "Administrasi Pemerintahan"
+      ],
+      "kata_kunci": [
+        "gaji PNS",
+        "tunjangan kinerja",
+        "anggaran pemerintah"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261214105725-4-793893/pemerintah-bayar-gaji-tukin-pns-rp2523-triliun-melonjak-215",
+      "_scraped_at": "2026-12-16T12:50:54.840Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
     }
   ],
   "_source_url": "/home/runner/work/DashboadPercobaan/DashboadPercobaan/data/news/2026-12-16.json",
-  "_scraped_at": "2026-12-16T06:54:55.143Z"
+  "_scraped_at": "2026-12-16T12:50:57.844Z"
 }
