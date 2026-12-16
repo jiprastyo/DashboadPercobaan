@@ -1,11 +1,11 @@
 {
   "date": "2026-12-16",
-  "totalArticles": 230,
-  "totalBatches": 23,
-  "expectedBatches": 35,
+  "totalArticles": 280,
+  "totalBatches": 28,
+  "expectedBatches": 39,
   "complete": false,
   "failedBatches": 0,
-  "totalTokensUsed": 115736,
+  "totalTokensUsed": 140378,
   "providerChain": [
     {
       "provider": "gemini",
@@ -5567,6 +5567,1208 @@
         "completionTokens": 1336,
         "totalTokens": 3945
       }
+    },
+    {
+      "batchIndex": 23,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "VIDEO: Kemnaker Imbau Perusahaan Terapkan WFA 23 Des dan 4 Jan 2027 - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/tv/20261216122031-401-1439501/video-kemnaker-imbau-perusahaan-terapkan-wfa-23-des-dan-4-jan-2027",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "Kemnaker mengimbau perusahaan untuk menerapkan Work From Anywhere (WFA) pada 23 Desember 2026 dan 4 Januari 2027 untuk mengurangi kepadatan lalu lintas selama libur Natal dan Tahun Baru.",
+          "dampak_tenaga_kerja": "Mendorong fleksibilitas kerja dan mengurangi stres pekerja akibat kemacetan, tetapi mungkin tidak berdampak signifikan pada pasar kerja secara keseluruhan.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "WFA",
+            "fleksibilitas kerja",
+            "libur Natal dan Tahun Baru"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/tv/20261216122031-401-1439501/video-kemnaker-imbau-perusahaan-terapkan-wfa-23-des-dan-4-jan-2027",
+          "_scraped_at": "2026-12-16T21:55:54.372Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Gubernur Kalteng Buka Huma Betang Job Fair 2026, Ada 11.079 Lowongan - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/nasional/20261211153607-25-1437736/gubernur-kalteng-buka-huma-betang-job-fair-2026-ada-11079-lowongan",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "Gubernur Kalimantan Tengah membuka Huma Betang Job Fair 2026 dengan 11.079 lowongan pekerjaan yang tersedia untuk pencari kerja di wilayah tersebut.",
+          "dampak_tenaga_kerja": "Meningkatkan kesempatan kerja dan mengurangi pengangguran di Kalimantan Tengah.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "11.079 lowongan"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "job fair",
+            "lowongan kerja",
+            "pengangguran"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/nasional/20261211153607-25-1437736/gubernur-kalteng-buka-huma-betang-job-fair-2026-ada-11079-lowongan",
+          "_scraped_at": "2026-12-16T21:55:54.374Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Produktivitas CPO di Kebun Tanah Putih Lampaui 7 Ton per Hektare - Riau Pos",
+          "link": "https://riaupos.jawapos.com/ekonomi/2612160054/produktivitas-cpo-di-kebun-tanah-putih-lampaui-7-ton-per-hektare",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "Produktivitas minyak sawit mentah (CPO) di Kebun Tanah Putih mencapai lebih dari 7 ton per hektare, menunjukkan peningkatan kinerja sektor perkebunan.",
+          "dampak_tenaga_kerja": "Meningkatkan permintaan tenaga kerja di sektor perkebunan dan potensial meningkatkan pendapatan pekerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "7 ton per hektare"
+          ],
+          "sektor_terdampak": [
+            "Perkebunan"
+          ],
+          "kata_kunci": [
+            "CPO",
+            "produktivitas",
+            "perkebunan"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/ekonomi/2612160054/produktivitas-cpo-di-kebun-tanah-putih-lampaui-7-ton-per-hektare",
+          "_scraped_at": "2026-12-16T21:55:54.374Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BRI Region 9 Bandung Gelar Khitanan Massal untuk Anak dari Keluarga Pekerja dan Masyarakat - Jurnal Gaya",
+          "link": "https://jurnalgaya.pikiran-rakyat.com/bizz/pr-8010615722/bri-region-9-bandung-gelar-khitanan-massal-untuk-anak-dari-keluarga-pekerja-dan-masyarakat",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "BRI Region 9 Bandung mengadakan khitanan massal untuk anak-anak dari keluarga pekerja dan masyarakat sebagai bentuk tanggung jawab sosial perusahaan.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja dan masyarakat, tetapi dampak langsung pada pasar kerja terbatas.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Perbankan"
+          ],
+          "kata_kunci": [
+            "CSR",
+            "kesejahteraan pekerja",
+            "khitanan massal"
+          ],
+          "_source_url": "https://jurnalgaya.pikiran-rakyat.com/bizz/pr-8010615722/bri-region-9-bandung-gelar-khitanan-massal-untuk-anak-dari-keluarga-pekerja-dan-masyarakat",
+          "_scraped_at": "2026-12-16T21:55:54.374Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Cara Menghitung THR Natal 2026 Sesuai Masa Kerja dan Gaji, Begini Hitungannya! - Pikiran-Rakyat.com",
+          "link": "https://www.pikiran-rakyat.com/ekonomi/pr-0110614985/cara-menghitung-thr-natal-2026-sesuai-masa-kerja-dan-gaji-begini-hitungannya?page=2",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Artikel menjelaskan cara menghitung THR Natal 2026 sesuai dengan masa kerja dan gaji pekerja.",
+          "dampak_tenaga_kerja": "Meningkatkan pemahaman pekerja tentang hak mereka, tetapi tidak berdampak langsung pada pasar kerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "THR",
+            "hak pekerja",
+            "Natal"
+          ],
+          "_source_url": "https://www.pikiran-rakyat.com/ekonomi/pr-0110614985/cara-menghitung-thr-natal-2026-sesuai-masa-kerja-dan-gaji-begini-hitungannya?page=2",
+          "_scraped_at": "2026-12-16T21:55:54.374Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "21 Warga Bandung Barat Terlantar di Aceh, Dijanjikan Upah Rp1,4 Juta per Pekan - Pikiran-Rakyat.com",
+          "link": "https://www.pikiran-rakyat.com/news/pr-0110615723/21-warga-bandung-barat-terlantar-di-aceh-dijanjikan-upah-rp14-juta-per-pekan",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "21 warga Bandung Barat terlantar di Aceh setelah dijanjikan upah Rp1,4 juta per pekan namun tidak dibayar.",
+          "dampak_tenaga_kerja": "Mencerminkan masalah perlindungan tenaga kerja dan potensi eksploitasi, berdampak negatif pada kepercayaan pekerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "21 pekerja",
+            "Rp1,4 juta per pekan"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "tenaga kerja terlantar",
+            "upah",
+            "perlindungan pekerja"
+          ],
+          "_source_url": "https://www.pikiran-rakyat.com/news/pr-0110615723/21-warga-bandung-barat-terlantar-di-aceh-dijanjikan-upah-rp14-juta-per-pekan",
+          "_scraped_at": "2026-12-16T21:55:54.374Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Cara Menghitung Pesangon PHK Berdasarkan Masa Kerja, Lengkap dengan Rumus dan Simulasi Upah Rp6 Juta - Pikiran-Rakyat.com",
+          "link": "https://www.pikiran-rakyat.com/ekonomi/pr-0110615861/cara-menghitung-pesangon-phk-berdasarkan-masa-kerja-lengkap-dengan-rumus-dan-simulasi-upah-rp6-juta",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Artikel menjelaskan cara menghitung pesangon PHK berdasarkan masa kerja dengan simulasi upah Rp6 juta.",
+          "dampak_tenaga_kerja": "Meningkatkan pemahaman pekerja tentang hak pesangon, tetapi tidak berdampak langsung pada pasar kerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Rp6 juta"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "pesangon",
+            "PHK",
+            "hak pekerja"
+          ],
+          "_source_url": "https://www.pikiran-rakyat.com/ekonomi/pr-0110615861/cara-menghitung-pesangon-phk-berdasarkan-masa-kerja-lengkap-dengan-rumus-dan-simulasi-upah-rp6-juta",
+          "_scraped_at": "2026-12-16T21:55:54.375Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Jamsostek Award 2026 Sulut, Sekprov Tahlis Gallang Dorong Keberlanjutan Perlindungan Pekerja - Portal Sulut",
+          "link": "https://portalsulut.pikiran-rakyat.com/daerah/pr-8510614809/jamsostek-award-2026-sulut-sekprov-tahlis-gallang-dorong-keberlanjutan-perlindungan-pekerja",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Sekprov Tahlis Gallang mendorong keberlanjutan perlindungan pekerja melalui Jamsostek Award 2026 di Sulawesi Utara.",
+          "dampak_tenaga_kerja": "Meningkatkan kesadaran akan pentingnya perlindungan sosial pekerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "perlindungan pekerja",
+            "Jamsostek",
+            "keberlanjutan"
+          ],
+          "_source_url": "https://portalsulut.pikiran-rakyat.com/daerah/pr-8510614809/jamsostek-award-2026-sulut-sekprov-tahlis-gallang-dorong-keberlanjutan-perlindungan-pekerja",
+          "_scraped_at": "2026-12-16T21:55:54.375Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Hal-hal yang Perlu Dipahami PMI Sebelum Mengirim Uang ke Indonesia dari Korea Selatan - Pikiran-Rakyat.com",
+          "link": "https://www.pikiran-rakyat.com/news/pr-0110616329/hal-hal-yang-perlu-dipahami-pmi-sebelum-mengirim-uang-ke-indonesia-dari-korea-selatan",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Artikel memberikan panduan bagi Pekerja Migran Indonesia (PMI) yang akan mengirim uang dari Korea Selatan ke Indonesia.",
+          "dampak_tenaga_kerja": "Meningkatkan efisiensi pengiriman uang dan kesejahteraan PMI, tetapi dampak pada pasar kerja lokal terbatas.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Tenaga Kerja Migran"
+          ],
+          "kata_kunci": [
+            "PMI",
+            "pengiriman uang",
+            "Korea Selatan"
+          ],
+          "_source_url": "https://www.pikiran-rakyat.com/news/pr-0110616329/hal-hal-yang-perlu-dipahami-pmi-sebelum-mengirim-uang-ke-indonesia-dari-korea-selatan",
+          "_scraped_at": "2026-12-16T21:55:54.376Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Bantuan Subsidi Upah 2026 Sudah Mulai Disalurkan, Begini Cara Cek Status Lewat Kemnaker dan Pospay - Portal Kudus",
+          "link": "https://portalkudus.pikiran-rakyat.com/ekonomi/pr-7910614051/bantuan-subsidi-upah-2026-sudah-mulai-disalurkan-begini-cara-cek-status-lewat-kemnaker-dan-pospay",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Bantuan subsidi upah 2026 telah mulai disalurkan, dan artikel menjelaskan cara mengecek status melalui Kemnaker dan Pospay.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja yang menerima subsidi dan meringankan beban perusahaan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "subsidi upah",
+            "Kemnaker",
+            "Pospay"
+          ],
+          "_source_url": "https://portalkudus.pikiran-rakyat.com/ekonomi/pr-7910614051/bantuan-subsidi-upah-2026-sudah-mulai-disalurkan-begini-cara-cek-status-lewat-kemnaker-dan-pospay",
+          "_scraped_at": "2026-12-16T21:55:54.376Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2762,
+        "completionTokens": 1409,
+        "totalTokens": 4171
+      }
+    },
+    {
+      "batchIndex": 24,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "4 WNI Terlibat Jaringan Judol Hayam Wuruk, Salah Satunya Eks Pekerja Sindikat Kamboja - Suara Merdeka Pekalongan - Suara Merdeka Pekalongan",
+          "link": "https://pekalongan.suaramerdeka.com/nasional/18118045643/4-wni-terlibat-jaringan-judol-hayam-wuruk-salah-satunya-eks-pekerja-sindikat-kamboja",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Empat WNI terlibat dalam jaringan judol Hayam Wuruk, salah satunya adalah mantan pekerja sindikat di Kamboja. Kasus ini terungkap dan sedang ditangani oleh pihak berwenang.",
+          "dampak_tenaga_kerja": "Tidak ada dampak langsung terhadap tenaga kerja atau pasar kerja Indonesia, namun kasus ini mencoreng reputasi pekerja Indonesia di luar negeri.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [],
+          "kata_kunci": [
+            "jaringan judol",
+            "WNI",
+            "sindikat Kamboja"
+          ],
+          "_source_url": "https://pekalongan.suaramerdeka.com/nasional/18118045643/4-wni-terlibat-jaringan-judol-hayam-wuruk-salah-satunya-eks-pekerja-sindikat-kamboja",
+          "_scraped_at": "2026-12-16T21:58:49.232Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Poliran Job Fair 2026 Buka 592 Loker, Libatkan 25 Perusahaan di Kebumen - Suara Merdeka Kedu - Suara Merdeka Kedu",
+          "link": "https://kedu.suaramerdeka.com/kedu/2118047850/poliran-job-fair-2026-buka-592-loker-libatkan-25-perusahaan-di-kebumen",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Poliran Job Fair 2026 di Kebumen membuka 592 lowongan kerja dari 25 perusahaan. Acara ini bertujuan untuk membantu pencari kerja menemukan kesempatan kerja yang sesuai.",
+          "dampak_tenaga_kerja": "Menciptakan kesempatan kerja baru dan membantu mengurangi pengangguran di wilayah Kebumen.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "592 lowongan kerja",
+            "25 perusahaan"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "job fair",
+            "lowongan kerja",
+            "pengangguran"
+          ],
+          "_source_url": "https://kedu.suaramerdeka.com/kedu/2118047850/poliran-job-fair-2026-buka-592-loker-libatkan-25-perusahaan-di-kebumen",
+          "_scraped_at": "2026-12-16T21:58:49.232Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BPJS Ketenagakerjaan Plaza BPJamsostek Ajak Masyarakat Lindungi Pekerja Informal Lewat Gerakan SERTAKAN - Suara Merdeka Jakarta - Suara Merdeka Jakarta",
+          "link": "https://jakarta.suaramerdeka.com/nasional/13418048216/bpjs-ketenagakerjaan-plaza-bpjamsostek-ajak-masyarakat-lindungi-pekerja-informal-lewat-gerakan-sertakan",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "BPJS Ketenagakerjaan mengajak masyarakat untuk melindungi pekerja informal melalui Gerakan SERTAKAN. Program ini bertujuan untuk meningkatkan kesadaran akan pentingnya perlindungan sosial bagi pekerja informal.",
+          "dampak_tenaga_kerja": "Meningkatkan perlindungan sosial bagi pekerja informal, yang seringkali terabaikan dalam sistem jaminan sosial formal.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BPJS Ketenagakerjaan",
+            "pekerja informal",
+            "perlindungan sosial"
+          ],
+          "_source_url": "https://jakarta.suaramerdeka.com/nasional/13418048216/bpjs-ketenagakerjaan-plaza-bpjamsostek-ajak-masyarakat-lindungi-pekerja-informal-lewat-gerakan-sertakan",
+          "_scraped_at": "2026-12-16T21:58:49.232Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Penyaluran Bantuan Subsidi Upah (BSU) via Kantor Pos Mulai Bergulir, Capaian Sudah 25 Persen, Ini Cara Pencairannya! - Suara Merdeka Jakarta - Suara Merdeka Jakarta",
+          "link": "https://jakarta.suaramerdeka.com/nasional/13418043342/penyaluran-bantuan-subsidi-upah-bsu-via-kantor-pos-mulai-bergulir-capaian-sudah-25-persen-ini-cara-pencairannya?page=2",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Penyaluran Bantuan Subsidi Upah (BSU) melalui Kantor Pos telah mencapai 25 persen. Program ini bertujuan untuk membantu pekerja yang terdampak pandemi atau krisis ekonomi.",
+          "dampak_tenaga_kerja": "Memberikan bantuan keuangan langsung kepada pekerja yang membutuhkan, membantu meringankan beban ekonomi mereka.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "25 persen"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "subsidi upah",
+            "bantuan keuangan"
+          ],
+          "_source_url": "https://jakarta.suaramerdeka.com/nasional/13418043342/penyaluran-bantuan-subsidi-upah-bsu-via-kantor-pos-mulai-bergulir-capaian-sudah-25-persen-ini-cara-pencairannya?page=2",
+          "_scraped_at": "2026-12-16T21:58:49.232Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Masjid Yarsi Beri BPJS Ketenagakerjaan Gratis kepada 61 Jemaah dari Dana Zakat - Suara Merdeka Jakarta - Suara Merdeka Jakarta",
+          "link": "https://jakarta.suaramerdeka.com/nasional/13418047790/masjid-yarsi-beri-bpjs-ketenagakerjaan-gratis-kepada-61-jemaah-dari-dana-zakat",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Masjid Yarsi memberikan BPJS Ketenagakerjaan gratis kepada 61 jemaah dari dana zakat. Inisiatif ini bertujuan untuk membantu jemaah yang membutuhkan perlindungan sosial.",
+          "dampak_tenaga_kerja": "Meningkatkan akses perlindungan sosial bagi individu yang mungkin tidak mampu membayar premi BPJS Ketenagakerjaan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "61 jemaah"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BPJS Ketenagakerjaan",
+            "zakat",
+            "perlindungan sosial"
+          ],
+          "_source_url": "https://jakarta.suaramerdeka.com/nasional/13418047790/masjid-yarsi-beri-bpjs-ketenagakerjaan-gratis-kepada-61-jemaah-dari-dana-zakat",
+          "_scraped_at": "2026-12-16T21:58:49.232Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Jemaah Masjid Yarsi dapat Tiga Perlindungan BPJS Ketenagakerjaan, Ini Manfaatnya - Suara Merdeka Jakarta - Suara Merdeka Jakarta",
+          "link": "https://jakarta.suaramerdeka.com/nasional/13418047848/jemaah-masjid-yarsi-dapat-tiga-perlindungan-bpjs-ketenagakerjaan-ini-manfaatnya",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Jemaah Masjid Yarsi menerima tiga perlindungan BPJS Ketenagakerjaan, yaitu jaminan hari tua, jaminan kecelakaan kerja, dan jaminan kematian. Manfaat ini diberikan sebagai bagian dari program perlindungan sosial masjid.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan dan keamanan finansial jemaah melalui perlindungan sosial yang komprehensif.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BPJS Ketenagakerjaan",
+            "jaminan sosial",
+            "kesejahteraan"
+          ],
+          "_source_url": "https://jakarta.suaramerdeka.com/nasional/13418047848/jemaah-masjid-yarsi-dapat-tiga-perlindungan-bpjs-ketenagakerjaan-ini-manfaatnya",
+          "_scraped_at": "2026-12-16T21:58:49.233Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BPJS Ketenagakerjaan Rawamangun Sosialisasikan Program Perlindungan Pekerja dalam Peringatan Hari Keluarga Nasional 2026 - Suara Merdeka Jakarta - Suara Merdeka Jakarta",
+          "link": "https://jakarta.suaramerdeka.com/nasional/13418045980/bpjs-ketenagakerjaan-rawamangun-sosialisasikan-program-perlindungan-pekerja-dalam-peringatan-hari-keluarga-nasional-2026",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "BPJS Ketenagakerjaan Rawamangun mensosialisasikan program perlindungan pekerja dalam Peringatan Hari Keluarga Nasional 2026. Tujuannya adalah meningkatkan kesadaran akan pentingnya perlindungan sosial bagi keluarga pekerja.",
+          "dampak_tenaga_kerja": "Meningkatkan kesadaran dan partisipasi dalam program perlindungan sosial, terutama bagi keluarga pekerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BPJS Ketenagakerjaan",
+            "perlindungan pekerja",
+            "kesadaran sosial"
+          ],
+          "_source_url": "https://jakarta.suaramerdeka.com/nasional/13418045980/bpjs-ketenagakerjaan-rawamangun-sosialisasikan-program-perlindungan-pekerja-dalam-peringatan-hari-keluarga-nasional-2026",
+          "_scraped_at": "2026-12-16T21:58:49.233Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pabrik Sepatu Investasi di Kabupaten Pemalang Rp Rp1,62 Triliun, Siapkan 12.000 Lapangan Kerja - Suara Merdeka - Suara Merdeka",
+          "link": "https://www.suaramerdeka.com/jawa-tengah/0418015598/pabrik-sepatu-investasi-di-kabupaten-pemalang-rp-rp162-triliun-siapkan-12000-lapangan-kerja?page=1",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Pabrik sepatu baru di Kabupaten Pemalang dengan investasi Rp1,62 triliun akan menciptakan 12.000 lapangan kerja. Proyek ini diharapkan dapat meningkatkan ekonomi lokal dan mengurangi pengangguran.",
+          "dampak_tenaga_kerja": "Menciptakan lapangan kerja baru dalam skala besar, meningkatkan kesempatan kerja di wilayah Pemalang.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp1,62 triliun",
+            "12.000 lapangan kerja"
+          ],
+          "sektor_terdampak": [
+            "Industri"
+          ],
+          "kata_kunci": [
+            "investasi",
+            "lapangan kerja",
+            "pengangguran"
+          ],
+          "_source_url": "https://www.suaramerdeka.com/jawa-tengah/0418015598/pabrik-sepatu-investasi-di-kabupaten-pemalang-rp-rp162-triliun-siapkan-12000-lapangan-kerja?page=1",
+          "_scraped_at": "2026-12-16T21:58:49.234Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Bedah UU Ketenagakerjaan Baru, Abujapi-Apklindo DIY Ingatkan Perusahaan Outsourcing Jangan Asal Terima Kontrak - Krjogja - Kr Jogja",
+          "link": "https://www.krjogja.com/yogyakarta/1247715289/bedah-uu-ketenagakerjaan-baru-abujapi-apklindo-diy-ingatkan-perusahaan-outsourcing-jangan-asal-terima-kontrak",
+          "outlet": "Kedaulatan Rakyat (DIY)",
+          "ringkasan": "Abujapi-Apklindo DIY mengingatkan perusahaan outsourcing untuk tidak asal menerima kontrak dalam UU Ketenagakerjaan baru. Hal ini bertujuan untuk melindungi hak-hak pekerja dan memastikan kepatuhan terhadap regulasi.",
+          "dampak_tenaga_kerja": "Meningkatkan perlindungan hak pekerja dalam industri outsourcing dan memastikan kepatuhan perusahaan terhadap UU Ketenagakerjaan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Aktivitas Profesional & Perusahaan"
+          ],
+          "kata_kunci": [
+            "outsourcing",
+            "UU Ketenagakerjaan",
+            "hak pekerja"
+          ],
+          "_source_url": "https://www.krjogja.com/yogyakarta/1247715289/bedah-uu-ketenagakerjaan-baru-abujapi-apklindo-diy-ingatkan-perusahaan-outsourcing-jangan-asal-terima-kontrak",
+          "_scraped_at": "2026-12-16T21:58:49.234Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "PT Jasmira Sultan Tobacco Serap 180 Tenaga Kerja di Kudus, Target Produksi 120 Ribu Batang per Hari - Krjogja - Kr Jogja",
+          "link": "https://www.krjogja.com/pantura/1247713244/pt-jasmira-sultan-tobacco-serap-180-tenaga-kerja-di-kudus-target-produksi-120-ribu-batang-per-hari",
+          "outlet": "Kedaulatan Rakyat (DIY)",
+          "ringkasan": "PT Jasmira Sultan Tobacco di Kudus menyerap 180 tenaga kerja dengan target produksi 120 ribu batang rokok per hari. Perusahaan ini berkontribusi pada penciptaan lapangan kerja di wilayah Kudus.",
+          "dampak_tenaga_kerja": "Menciptakan lapangan kerja baru di sektor manufaktur, membantu mengurangi pengangguran di Kudus.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "180 tenaga kerja",
+            "120 ribu batang per hari"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "manufaktur",
+            "lapangan kerja",
+            "produksi rokok"
+          ],
+          "_source_url": "https://www.krjogja.com/pantura/1247713244/pt-jasmira-sultan-tobacco-serap-180-tenaga-kerja-di-kudus-target-produksi-120-ribu-batang-per-hari",
+          "_scraped_at": "2026-12-16T21:58:49.234Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2902,
+        "completionTokens": 1569,
+        "totalTokens": 4471
+      }
+    },
+    {
+      "batchIndex": 25,
+      "provider": "gemini",
+      "model": "gemini-3.6-flash",
+      "articles": [
+        {
+          "title": "Kopi Wamena Dibidik Raup Rp20 Triliun, Amran Siapkan Strategi Serap Tenaga Kerja di Papua - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/nasional/2612160111/kopi-wamena-dibidik-raup-rp20-triliun-amran-siapkan-strategi-serap-tenaga-kerja-di-papua",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Kementerian Pertanian menyiapkan strategi pengembangan komoditas kopi Wamena dengan target potensi pendapatan hingga Rp20 triliun. Langkah ini ditujukan untuk melakukan hilirisasi hasil pertanian sekaligus menyerap tenaga kerja lokal di wilayah Papua.",
+          "dampak_tenaga_kerja": "Berpotensi memperluas penciptaan lapangan kerja baru di sektor pertanian, perkebunan, dan pengolahan hasil tani bagi masyarakat lokal Papua.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp20 triliun target potensi pendapatan"
+          ],
+          "sektor_terdampak": [
+            "Pertanian",
+            "Perkebunan",
+            "Industri Pengolahan"
+          ],
+          "kata_kunci": [
+            "Kopi Wamena",
+            "penyerapan tenaga kerja",
+            "Papua",
+            "pertanian"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/nasional/2612160111/kopi-wamena-dibidik-raup-rp20-triliun-amran-siapkan-strategi-serap-tenaga-kerja-di-papua",
+          "_scraped_at": "2026-12-16T22:00:48.760Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Dijanjikan Upah Rp2 Juta, Kurir 100 Gram Sabu Ditangkap Saat Razia di Sungai Ambawang-Kubu Raya - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/kubu-raya/2612160124/dijanjikan-upah-rp2-juta-kurir-100-gram-sabu-ditangkap-saat-razia-di-sungai-ambawang-kubu-raya",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Kurir narkoba pembawa 100 gram sabu ditangkap polisi saat razia di Sungai Ambawang, Kubu Raya, setelah tergiur tawaran upah Rp2 juta. Kasus ini menyoroti maraknya penyerapan tenaga kerja informal ke dalam aktivitas ilegal akibat tekanan ekonomi.",
+          "dampak_tenaga_kerja": "Mencerminkan kerentanan sektor tenaga kerja informal terhadap kejahatan berbayar akibat keterbatasan kesempatan kerja formal yang layak.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Upah Rp2 juta",
+            "100 gram sabu"
+          ],
+          "sektor_terdampak": [
+            "Tidak teridentifikasi (Aktivitas Ilegal)"
+          ],
+          "kata_kunci": [
+            "kurir sabu",
+            "upah ilegal",
+            "kriminalitas",
+            "Kubu Raya"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/kubu-raya/2612160124/dijanjikan-upah-rp2-juta-kurir-100-gram-sabu-ditangkap-saat-razia-di-sungai-ambawang-kubu-raya",
+          "_scraped_at": "2026-12-16T22:00:48.761Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "PHK di Kapuas Hulu Capai 167 Pekerja pada 2026, Satu Perusahaan Lepas 163 Orang Karyawannya - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/amp/kapuas-hulu/2612140046/phk-di-kapuas-hulu-capai-167-pekerja-pada-2026-satu-perusahaan-lepas-163-orang-karyawannya",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Angka Pemutusan Hubungan Kerja (PHK) di Kabupaten Kapuas Hulu tercatat mencapai 167 pekerja pada tahun 2026. Lonjakan ini didominasi oleh pemangkasan tenaga kerja dari satu perusahaan yang melepas 163 orang karyawannya.",
+          "dampak_tenaga_kerja": "Meningkatkan angka pengangguran lokal secara mendadak dan menambah beban sosial akibat pengurangan tenaga kerja dalam skala cukup besar dari satu entitas usaha.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "167 pekerja ter-PHK pada 2026",
+            "163 karyawan di-PHK dari satu perusahaan"
+          ],
+          "sektor_terdampak": [
+            "Industri Pengolahan",
+            "Perkebunan"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "Kapuas Hulu",
+            "pengangguran",
+            "pemutusan hubungan kerja"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/amp/kapuas-hulu/2612140046/phk-di-kapuas-hulu-capai-167-pekerja-pada-2026-satu-perusahaan-lepas-163-orang-karyawannya",
+          "_scraped_at": "2026-12-16T22:00:48.761Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Yoggy Minta Pemkot Pontianak Percepat Perizinan Usaha, Investor Jangan Dipersulit Birokrasi - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/metropolis/2612160108/yoggy-minta-pemkot-pontianak-percepat-perizinan-usaha-investor-jangan-dipersulit-birokrasi",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Pemerintah Kota Pontianak didorong untuk mempercepat proses perizinan usaha dan menghilangkan hambatan birokrasi bagi para investor. Kemudahan perizinan diharapkan dapat memicu pertumbuhan investasi di daerah.",
+          "dampak_tenaga_kerja": "Percepatan perizinan dapat mendorong masuknya modal baru yang berdampak positif pada perluasan kesempatan kerja formal di Kota Pontianak.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Administrasi Pemerintahan",
+            "Perdagangan dan Jasa"
+          ],
+          "kata_kunci": [
+            "perizinan usaha",
+            "investasi",
+            "birokrasi",
+            "Pontianak"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/metropolis/2612160108/yoggy-minta-pemkot-pontianak-percepat-perizinan-usaha-investor-jangan-dipersulit-birokrasi",
+          "_scraped_at": "2026-12-16T22:00:48.762Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Jemput Bola ke Pasar, BRI BO Singkawang Edukasi Pedagang Gunakan QRIS dan Tawarkan Kredit Usaha - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/singkawang/2612160129/jemput-bola-ke-pasar-bri-bo-singkawang-edukasi-pedagang-gunakan-qris-dan-tawarkan-kredit-usaha",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "BRI Kantor Cabang Singkawang melakukan upaya jemput bola ke pasar tradisional untuk memberikan edukasi pembayaran digital QRIS dan penawaran kredit usaha bagi para pedagang. Kegiatan ini bertujuan memperkuat permodalan dan daya saing pedagang mikro.",
+          "dampak_tenaga_kerja": "Mendukung ketahanan dan keberlanjutan usaha mikro pedagang pasar, sehingga menjaga stabilitas lapangan kerja di sektor informal/mandiri.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Keuangan & Asuransi",
+            "Perdagangan Eceran"
+          ],
+          "kata_kunci": [
+            "BRI",
+            "QRIS",
+            "kredit usaha",
+            "UMKM",
+            "Singkawang"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/singkawang/2612160129/jemput-bola-ke-pasar-bri-bo-singkawang-edukasi-pedagang-gunakan-qris-dan-tawarkan-kredit-usaha",
+          "_scraped_at": "2026-12-16T22:00:48.762Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Rantai Ekonomi Baru: Sekayam Produksi, Balai Karangan Berdagang, Entikong Menembus Pasar Perbatasan - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/sanggau/2612080129/rantai-ekonomi-baru-sekayam-produksi-balai-karangan-berdagang-entikong-menembus-pasar-perbatasan",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Terbentuk integrasi rantai ekonomi baru di perbatasan Sanggau, dengan Sekayam berperan sebagai pusat produksi, Balai Karangan sebagai hub perdagangan, dan Entikong menembus pasar ekspor perbatasan. Kerjasama kawasan ini menggerakkan potensi ekonomi lokal.",
+          "dampak_tenaga_kerja": "Mendorong pembagian kerja regional yang memperkuat penyerapan tenaga kerja di bidang produksi pertanian, distribusi, dan perdagangan lintas batas.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Perdagangan",
+            "Pertanian",
+            "Logistik"
+          ],
+          "kata_kunci": [
+            "rantai ekonomi",
+            "pasar perbatasan",
+            "Entikong",
+            "perdagangan"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/sanggau/2612080129/rantai-ekonomi-baru-sekayam-produksi-balai-karangan-berdagang-entikong-menembus-pasar-perbatasan",
+          "_scraped_at": "2026-12-16T22:00:48.762Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Pemprov Kaltim Optimalkan Sistem Etam Kerja untuk Serap Tenaga Kerja Disabilitas - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/bisnis/2612130124/pemprov-kaltim-optimalkan-sistem-etam-kerja-untuk-serap-tenaga-kerja-disabilitas",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Pemerintah Provinsi Kalimantan Timur memaksimalkan platform digital 'Etam Kerja' untuk memfasilitasi penyaluran tenaga kerja penyandang disabilitas. Program ini mengusung misi pemenuhan kuota dan pemerataan kesempatan kerja inklusif.",
+          "dampak_tenaga_kerja": "Meningkatkan akses partisipasi dan penyerapan tenaga kerja dari kelompok disabilitas di pasar kerja formal Kalimantan Timur.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Administrasi Pemerintahan",
+            "Jasa Sosial"
+          ],
+          "kata_kunci": [
+            "Etam Kerja",
+            "disabilitas",
+            "penyerapan tenaga kerja",
+            "Kaltim"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/bisnis/2612130124/pemprov-kaltim-optimalkan-sistem-etam-kerja-untuk-serap-tenaga-kerja-disabilitas",
+          "_scraped_at": "2026-12-16T22:00:48.762Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Tag# Dinas Tenaga Kerja Mahulu - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/tag/dinas-tenaga-kerja-mahulu",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Artikel merupakan kumpulan halaman tag berita mengenai aktivitas dan kebijakan Dinas Tenaga Kerja Kabupaten Mahakam Ulu. Ringkasan rinci mengenai kebijakan spesifik tidak memuat rincian statistik pada judul artikel.",
+          "dampak_tenaga_kerja": "Mencerminkan peran tata kelola pemerintah daerah dalam pengawasan dan regulasi ketenagakerjaan di Mahakam Ulu.",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Administrasi Pemerintahan"
+          ],
+          "kata_kunci": [
+            "Dinas Tenaga Kerja",
+            "Mahakam Ulu",
+            "Kaltim"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/tag/dinas-tenaga-kerja-mahulu",
+          "_scraped_at": "2026-12-16T22:00:48.762Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Tag# Lapangan Kerja Layak - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/tag/lapangan-kerja-layak",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Artikel berisi agregasi topik mengenai pemenuhan standar lapangan kerja layak di Kalimantan Timur. Diskusi berfokus pada jaminan keselamatan kerja, pengupahan adil, dan perlindungan hak-hak buruh.",
+          "dampak_tenaga_kerja": "Berkomitmen meningkatkan kualitas iklim kerja, kondisi kerja yang aman, dan perlindungan kesejahteraan bagi tenaga kerja di Kaltim.",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Ketenagakerjaan Umum"
+          ],
+          "kata_kunci": [
+            "lapangan kerja layak",
+            "hak pekerja",
+            "Kaltim"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/tag/lapangan-kerja-layak",
+          "_scraped_at": "2026-12-16T22:00:48.763Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Daftar Provinsi dengan PHK Terbanyak 2026, Kaltim Masuk 6 Besar Nasional - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/utama/2612070037/daftar-provinsi-dengan-phk-terbanyak-2026-kaltim-masuk-6-besar-nasional",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Kalimantan Timur menempati urutan 6 besar secara nasional dalam daftar provinsi dengan jumlah kasus Pemutusan Hubungan Kerja (PHK) terbanyak pada tahun 2026. Hal ini menunjukkan eskalasi kerentanan ekonomi di daerah tersebut.",
+          "dampak_tenaga_kerja": "Signifikan menambah jumlah pengangguran di Kaltim serta mengindikasikan tekanan efisiensi usaha yang kuat pada sektor-sektor unggulan daerah.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "6 besar nasional PHK terbanyak 2026"
+          ],
+          "sektor_terdampak": [
+            "Pertambangan",
+            "Perkebunan",
+            "Industri Pengolahan"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "Kaltim",
+            "6 besar nasional",
+            "pengangguran"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/utama/2612070037/daftar-provinsi-dengan-phk-terbanyak-2026-kaltim-masuk-6-besar-nasional",
+          "_scraped_at": "2026-12-16T22:00:48.763Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2136,
+        "completionTokens": 2161,
+        "totalTokens": 8286
+      }
+    },
+    {
+      "batchIndex": 26,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Mengukur Efek Domino Industri FMCG: Rantai Pasok hingga Jutaan Pekerja ",
+          "link": "https://katadata.co.id/berita/industri/6b227f5d2b71d/mengukur-efek-domino-industri-fmcg-rantai-pasok-hingga-jutaan-pekerja",
+          "outlet": "Katadata",
+          "ringkasan": "Artikel ini membahas peran industri FMCG dalam menggerakkan rantai pasok dan menciptakan lapangan kerja di Indonesia, serta efek berganda bagi perekonomian nasional.",
+          "dampak_tenaga_kerja": "Industri FMCG memberikan kontribusi signifikan dalam penyerapan tenaga kerja dan penguatan rantai pasok, yang berdampak positif pada pasar kerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "jutaan pekerja"
+          ],
+          "sektor_terdampak": [
+            "Industri Pengolahan"
+          ],
+          "kata_kunci": [
+            "FMCG",
+            "rantai pasok",
+            "lapangan kerja"
+          ],
+          "_source_url": "https://katadata.co.id/berita/industri/6b227f5d2b71d/mengukur-efek-domino-industri-fmcg-rantai-pasok-hingga-jutaan-pekerja",
+          "_scraped_at": "2026-12-16T22:03:10.607Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "KEK Batang Kantongi Komitmen Investasi Rp114,5 Triliun, Serap 19 Ribu Pekerja",
+          "link": "https://katadata.co.id/berita/industri/6b225a74c89aa/kek-batang-kantongi-komitmen-investasi-rp114-5-triliun-serap-19-ribu-pekerja",
+          "outlet": "Katadata",
+          "ringkasan": "KEK Batang berhasil menarik komitmen investasi sebesar Rp114,5 triliun dan menyerap 19 ribu pekerja dalam enam tahun sejak didirikan.",
+          "dampak_tenaga_kerja": "Investasi besar di KEK Batang menciptakan lapangan kerja baru dan mendorong pertumbuhan ekonomi lokal.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp114,5 triliun",
+            "19 ribu pekerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "investasi",
+            "KEK Batang",
+            "lapangan kerja"
+          ],
+          "_source_url": "https://katadata.co.id/berita/industri/6b225a74c89aa/kek-batang-kantongi-komitmen-investasi-rp114-5-triliun-serap-19-ribu-pekerja",
+          "_scraped_at": "2026-12-16T22:03:10.607Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Airlangga Beber Insentif 2027: Subsidi Upah-KPR Bunga Rendah - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/130089/airlangga-beber-insentif-2027-subsidi-upah-kpr-bunga-rendah",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Pemerintah merencanakan insentif pada 2027, termasuk subsidi upah dan KPR bunga rendah, untuk mendukung tenaga kerja dan sektor properti.",
+          "dampak_tenaga_kerja": "Insentif ini diharapkan dapat meningkatkan daya beli pekerja dan merangsang pertumbuhan sektor real estat.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Real Estat"
+          ],
+          "kata_kunci": [
+            "subsidi upah",
+            "KPR bunga rendah",
+            "insentif"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/130089/airlangga-beber-insentif-2027-subsidi-upah-kpr-bunga-rendah",
+          "_scraped_at": "2026-12-16T22:03:10.607Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "90 Ribu Orang Kena PHK Sepanjang 2026, Versi Buruh - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/129913/90-ribu-orang-kena-phk-sepanjang-2026-versi-buruh",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Versi serikat buruh, 90 ribu orang terkena PHK sepanjang 2026, menunjukkan tantangan dalam pasar kerja Indonesia.",
+          "dampak_tenaga_kerja": "PHK dalam skala besar berdampak negatif pada tingkat pengangguran dan kesejahteraan pekerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "90 ribu PHK"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "pengangguran",
+            "serikat buruh"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/129913/90-ribu-orang-kena-phk-sepanjang-2026-versi-buruh",
+          "_scraped_at": "2026-12-16T22:03:10.608Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Bank Dunia: Lapangan Kerja Berkualitas di Indonesia Kian Terbatas - Market - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/130073/bank-dunia-lapangan-kerja-berkualitas-di-indonesia-kian-terbatas/2",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Bank Dunia melaporkan bahwa lapangan kerja berkualitas di Indonesia semakin terbatas, yang dapat memengaruhi pertumbuhan ekonomi.",
+          "dampak_tenaga_kerja": "Keterbatasan lapangan kerja berkualitas dapat menyebabkan kesenjangan keterampilan dan penurunan produktivitas tenaga kerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Keuangan & Asuransi"
+          ],
+          "kata_kunci": [
+            "lapangan kerja berkualitas",
+            "Bank Dunia",
+            "kesenjangan keterampilan"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/130073/bank-dunia-lapangan-kerja-berkualitas-di-indonesia-kian-terbatas/2",
+          "_scraped_at": "2026-12-16T22:03:10.608Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Bahas UMP, Airlangga Minta Pemda Cermati Upah Minimum Kab/Kota - Market - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/129777/bahas-ump-airlangga-minta-pemda-cermati-upah-minimum-kab-kota/2",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Airlangga meminta pemerintah daerah untuk mencermati upah minimum kabupaten/kota dalam pembahasan UMP.",
+          "dampak_tenaga_kerja": "Penyesuaian upah minimum dapat meningkatkan kesejahteraan pekerja tetapi juga berdampak pada biaya operasional perusahaan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Administrasi Pemerintahan"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "upah minimum",
+            "pemerintah daerah"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/129777/bahas-ump-airlangga-minta-pemda-cermati-upah-minimum-kab-kota/2",
+          "_scraped_at": "2026-12-16T22:03:10.608Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pengangguran di Daerah Tambang Disebut Naik Meski PDRB Tinggi - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/130832/pengangguran-di-daerah-tambang-disebut-naik-meski-pdrb-tinggi",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Pengangguran di daerah tambang meningkat meskipun PDRB tinggi, menunjukkan ketimpangan dalam distribusi manfaat ekonomi.",
+          "dampak_tenaga_kerja": "Peningkatan pengangguran di sektor tambang dapat menyebabkan ketegangan sosial dan penurunan kualitas hidup pekerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Pertambangan & Penggalian"
+          ],
+          "kata_kunci": [
+            "pengangguran",
+            "daerah tambang",
+            "PDRB"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/130832/pengangguran-di-daerah-tambang-disebut-naik-meski-pdrb-tinggi",
+          "_scraped_at": "2026-12-16T22:03:10.608Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kemenkeu Evaluasi Tax Holiday: Lapangan Kerja Belum Optimal - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/129644/kemenkeu-evaluasi-tax-holiday-lapangan-kerja-belum-optimal",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Kemenkeu mengevaluasi kebijakan tax holiday karena dianggap belum optimal dalam menciptakan lapangan kerja.",
+          "dampak_tenaga_kerja": "Evaluasi ini dapat mengarah pada perbaikan kebijakan untuk meningkatkan penyerapan tenaga kerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "tax holiday",
+            "lapangan kerja",
+            "evaluasi"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/129644/kemenkeu-evaluasi-tax-holiday-lapangan-kerja-belum-optimal",
+          "_scraped_at": "2026-12-16T22:03:10.608Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pengangguran di Daerah Tambang Disebut Naik Meski PDRB Tinggi - Energi - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/130832/pengangguran-di-daerah-tambang-disebut-naik-meski-pdrb-tinggi/2",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Pengangguran di daerah tambang meningkat meskipun PDRB tinggi, dengan fokus pada sektor energi.",
+          "dampak_tenaga_kerja": "Ketimpangan ini dapat memengaruhi stabilitas sosial dan ekonomi di daerah tambang.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Pertambangan & Penggalian",
+            "Pengadaan Listrik & Gas"
+          ],
+          "kata_kunci": [
+            "pengangguran",
+            "daerah tambang",
+            "sektor energi"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/130832/pengangguran-di-daerah-tambang-disebut-naik-meski-pdrb-tinggi/2",
+          "_scraped_at": "2026-12-16T22:03:10.608Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Prabowo: Investasi Rp3.923 T Ciptakan 5,4 Juta Lapangan Kerja - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/130496/prabowo-investasi-rp3-923-t-ciptakan-5-4-juta-lapangan-kerja",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Prabowo menyatakan bahwa investasi Rp3.923 triliun dapat menciptakan 5,4 juta lapangan kerja.",
+          "dampak_tenaga_kerja": "Investasi besar ini memiliki potensi signifikan dalam mengurangi pengangguran dan meningkatkan pertumbuhan ekonomi.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp3.923 triliun",
+            "5,4 juta lapangan kerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "investasi",
+            "lapangan kerja",
+            "pertumbuhan ekonomi"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/130496/prabowo-investasi-rp3-923-t-ciptakan-5-4-juta-lapangan-kerja",
+          "_scraped_at": "2026-12-16T22:03:10.609Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2489,
+        "completionTokens": 1411,
+        "totalTokens": 3900
+      }
+    },
+    {
+      "batchIndex": 27,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Industri Padat Karya Catatkan PHK Terbanyak di Tahun 2026 - Sektor Riil - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/129930/industri-padat-karya-catatkan-phk-terbanyak-di-tahun-2026/2",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Industri padat karya mencatat PHK terbanyak di tahun 2026, dengan sektor riil menjadi fokus utama.",
+          "dampak_tenaga_kerja": "PHK dalam industri padat karya berdampak signifikan pada tingkat pengangguran dan kesejahteraan pekerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Industri Pengolahan"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "industri padat karya",
+            "sektor riil"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/129930/industri-padat-karya-catatkan-phk-terbanyak-di-tahun-2026/2",
+          "_scraped_at": "2026-12-16T22:05:28.879Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "DKI Operasi Pasar Kedelai usai Perajin Tempe Batal Mogok - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/130564/dki-operasi-pasar-kedelai-usai-perajin-tempe-batal-mogok",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Pemerintah DKI Jakarta melakukan operasi pasar kedelai setelah perajin tempe membatalkan rencana mogok.",
+          "dampak_tenaga_kerja": "Operasi pasar kedelai membantu stabilisasi harga dan mencegah gangguan pada mata pencaharian perajin tempe.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Pertanian",
+            "Perdagangan"
+          ],
+          "kata_kunci": [
+            "operasi pasar",
+            "kedelai",
+            "perajin tempe"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/130564/dki-operasi-pasar-kedelai-usai-perajin-tempe-batal-mogok",
+          "_scraped_at": "2026-12-16T22:05:28.879Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Penambang Usul Relaksasi RKAB Batu Bara 2027, Singgung Risiko PHK - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/130124/penambang-usul-relaksasi-rkab-batu-bara-2027-singgung-risiko-phk",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Penambang batu bara mengusulkan relaksasi RKAB 2027, menyinggung risiko PHK jika tidak disetujui.",
+          "dampak_tenaga_kerja": "Relaksasi RKAB dapat mencegah PHK massal di sektor pertambangan batu bara.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Pertambangan & Penggalian"
+          ],
+          "kata_kunci": [
+            "RKAB",
+            "batu bara",
+            "PHK"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/130124/penambang-usul-relaksasi-rkab-batu-bara-2027-singgung-risiko-phk",
+          "_scraped_at": "2026-12-16T22:05:28.880Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "RKAB Batu Bara 2027 Dibatasi, Penambang Bisa Efisiensi hingga PHK - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/130452/rkab-batu-bara-2027-dibatasi-penambang-bisa-efisiensi-hingga-phk",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Pembatasan RKAB batu bara 2027 dapat memaksa penambang melakukan efisiensi, termasuk PHK.",
+          "dampak_tenaga_kerja": "Pembatasan RKAB berpotensi meningkatkan pengangguran di sektor pertambangan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Pertambangan & Penggalian"
+          ],
+          "kata_kunci": [
+            "RKAB",
+            "efisiensi",
+            "PHK"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/130452/rkab-batu-bara-2027-dibatasi-penambang-bisa-efisiensi-hingga-phk",
+          "_scraped_at": "2026-12-16T22:05:28.880Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Obligasi AS Pertahankan Kenaikan Usai Data Tenaga Kerja - Global - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/129958/obligasi-as-pertahankan-kenaikan-usai-data-tenaga-kerja/2",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Obligasi AS mempertahankan kenaikan setelah rilis data tenaga kerja.",
+          "dampak_tenaga_kerja": "Tidak ada dampak langsung terhadap tenaga kerja Indonesia.",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [],
+          "kata_kunci": [
+            "obligasi AS",
+            "data tenaga kerja"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/129958/obligasi-as-pertahankan-kenaikan-usai-data-tenaga-kerja/2",
+          "_scraped_at": "2026-12-16T22:05:28.880Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "4 Faktor Pemicu PHK 90 Ribu Orang di 2026 Versi Buruh - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/129914/4-faktor-pemicu-phk-90-ribu-orang-di-2026-versi-buruh/2",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Serikat buruh mengidentifikasi 4 faktor pemicu PHK 90 ribu orang di tahun 2026.",
+          "dampak_tenaga_kerja": "PHK massal berdampak pada peningkatan pengangguran dan penurunan kesejahteraan pekerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "90.000 pekerja di-PHK"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "serikat buruh",
+            "pengangguran"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/129914/4-faktor-pemicu-phk-90-ribu-orang-di-2026-versi-buruh/2",
+          "_scraped_at": "2026-12-16T22:05:28.881Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Prabowo: Investasi Rp3.923 T Ciptakan 5,4 Juta Lapangan Kerja - Sektor Riil - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/130496/prabowo-investasi-rp3-923-t-ciptakan-5-4-juta-lapangan-kerja/2",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Prabowo menyatakan investasi Rp3.923 triliun akan menciptakan 5,4 juta lapangan kerja.",
+          "dampak_tenaga_kerja": "Investasi besar ini berpotensi mengurangi pengangguran dan meningkatkan kesempatan kerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp3.923 triliun",
+            "5,4 juta lapangan kerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "investasi",
+            "lapangan kerja",
+            "pengangguran"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/130496/prabowo-investasi-rp3-923-t-ciptakan-5-4-juta-lapangan-kerja/2",
+          "_scraped_at": "2026-12-16T22:05:28.881Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kemenkeu Pastikan Bantuan Subsidi Upah Tak Kena Pajak - Market - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/130656/kemenkeu-pastikan-bantuan-subsidi-upah-tak-kena-pajak/2",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Kemenkeu memastikan bantuan subsidi upah tidak kena pajak.",
+          "dampak_tenaga_kerja": "Kebijakan ini membantu meningkatkan pendapatan bersih pekerja yang menerima subsidi upah.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "subsidi upah",
+            "pajak",
+            "pendapatan pekerja"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/130656/kemenkeu-pastikan-bantuan-subsidi-upah-tak-kena-pajak/2",
+          "_scraped_at": "2026-12-16T22:05:28.881Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Amran Targetkan 100 Ribu Lapangan Kerja dari Pengembangan Kopi-Sawit di Papua - kumparan.com - Kumparan.com",
+          "link": "https://kumparan.com/kumparannews/amran-targetkan-100-ribu-lapangan-kerja-dari-pengembangan-kopi-sawit-di-papua-28m8hNe2A2X",
+          "outlet": "Kumparan",
+          "ringkasan": "Amran menargetkan penciptaan 100 ribu lapangan kerja dari pengembangan kopi dan sawit di Papua.",
+          "dampak_tenaga_kerja": "Pengembangan sektor pertanian di Papua dapat mengurangi pengangguran dan meningkatkan ekonomi lokal.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "100.000 lapangan kerja"
+          ],
+          "sektor_terdampak": [
+            "Pertanian"
+          ],
+          "kata_kunci": [
+            "lapangan kerja",
+            "kopi",
+            "sawit",
+            "Papua"
+          ],
+          "_source_url": "https://kumparan.com/kumparannews/amran-targetkan-100-ribu-lapangan-kerja-dari-pengembangan-kopi-sawit-di-papua-28m8hNe2A2X",
+          "_scraped_at": "2026-12-16T22:05:28.881Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kemnaker Akui Regulasi Perlindungan Pekerja Informal dari Kekerasan Masih Terbatas - kumparan.com - Kumparan.com",
+          "link": "https://kumparan.com/kumparannews/kemnaker-akui-regulasi-perlindungan-pekerja-informal-dari-kekerasan-masih-terbatas-28lQJXvDQjc",
+          "outlet": "Kumparan",
+          "ringkasan": "Kemnaker mengakui regulasi perlindungan pekerja informal dari kekerasan masih terbatas.",
+          "dampak_tenaga_kerja": "Keterbatasan regulasi meningkatkan risiko kekerasan terhadap pekerja informal.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pekerja informal",
+            "perlindungan",
+            "kekerasan"
+          ],
+          "_source_url": "https://kumparan.com/kumparannews/kemnaker-akui-regulasi-perlindungan-pekerja-informal-dari-kekerasan-masih-terbatas-28lQJXvDQjc",
+          "_scraped_at": "2026-12-16T22:05:28.881Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2504,
+        "completionTokens": 1310,
+        "totalTokens": 3814
+      }
     }
   ],
   "summaries": [
@@ -10812,8 +12014,1150 @@
       "_scraped_at": "2026-12-16T12:50:54.840Z",
       "_ai_provider": "cohere",
       "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "VIDEO: Kemnaker Imbau Perusahaan Terapkan WFA 23 Des dan 4 Jan 2027 - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/tv/20261216122031-401-1439501/video-kemnaker-imbau-perusahaan-terapkan-wfa-23-des-dan-4-jan-2027",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "Kemnaker mengimbau perusahaan untuk menerapkan Work From Anywhere (WFA) pada 23 Desember 2026 dan 4 Januari 2027 untuk mengurangi kepadatan lalu lintas selama libur Natal dan Tahun Baru.",
+      "dampak_tenaga_kerja": "Mendorong fleksibilitas kerja dan mengurangi stres pekerja akibat kemacetan, tetapi mungkin tidak berdampak signifikan pada pasar kerja secara keseluruhan.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "WFA",
+        "fleksibilitas kerja",
+        "libur Natal dan Tahun Baru"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/tv/20261216122031-401-1439501/video-kemnaker-imbau-perusahaan-terapkan-wfa-23-des-dan-4-jan-2027",
+      "_scraped_at": "2026-12-16T21:55:54.372Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Gubernur Kalteng Buka Huma Betang Job Fair 2026, Ada 11.079 Lowongan - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/nasional/20261211153607-25-1437736/gubernur-kalteng-buka-huma-betang-job-fair-2026-ada-11079-lowongan",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "Gubernur Kalimantan Tengah membuka Huma Betang Job Fair 2026 dengan 11.079 lowongan pekerjaan yang tersedia untuk pencari kerja di wilayah tersebut.",
+      "dampak_tenaga_kerja": "Meningkatkan kesempatan kerja dan mengurangi pengangguran di Kalimantan Tengah.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "11.079 lowongan"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "job fair",
+        "lowongan kerja",
+        "pengangguran"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/nasional/20261211153607-25-1437736/gubernur-kalteng-buka-huma-betang-job-fair-2026-ada-11079-lowongan",
+      "_scraped_at": "2026-12-16T21:55:54.374Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Produktivitas CPO di Kebun Tanah Putih Lampaui 7 Ton per Hektare - Riau Pos",
+      "link": "https://riaupos.jawapos.com/ekonomi/2612160054/produktivitas-cpo-di-kebun-tanah-putih-lampaui-7-ton-per-hektare",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "Produktivitas minyak sawit mentah (CPO) di Kebun Tanah Putih mencapai lebih dari 7 ton per hektare, menunjukkan peningkatan kinerja sektor perkebunan.",
+      "dampak_tenaga_kerja": "Meningkatkan permintaan tenaga kerja di sektor perkebunan dan potensial meningkatkan pendapatan pekerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "7 ton per hektare"
+      ],
+      "sektor_terdampak": [
+        "Perkebunan"
+      ],
+      "kata_kunci": [
+        "CPO",
+        "produktivitas",
+        "perkebunan"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/ekonomi/2612160054/produktivitas-cpo-di-kebun-tanah-putih-lampaui-7-ton-per-hektare",
+      "_scraped_at": "2026-12-16T21:55:54.374Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BRI Region 9 Bandung Gelar Khitanan Massal untuk Anak dari Keluarga Pekerja dan Masyarakat - Jurnal Gaya",
+      "link": "https://jurnalgaya.pikiran-rakyat.com/bizz/pr-8010615722/bri-region-9-bandung-gelar-khitanan-massal-untuk-anak-dari-keluarga-pekerja-dan-masyarakat",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "BRI Region 9 Bandung mengadakan khitanan massal untuk anak-anak dari keluarga pekerja dan masyarakat sebagai bentuk tanggung jawab sosial perusahaan.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja dan masyarakat, tetapi dampak langsung pada pasar kerja terbatas.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Perbankan"
+      ],
+      "kata_kunci": [
+        "CSR",
+        "kesejahteraan pekerja",
+        "khitanan massal"
+      ],
+      "_source_url": "https://jurnalgaya.pikiran-rakyat.com/bizz/pr-8010615722/bri-region-9-bandung-gelar-khitanan-massal-untuk-anak-dari-keluarga-pekerja-dan-masyarakat",
+      "_scraped_at": "2026-12-16T21:55:54.374Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Cara Menghitung THR Natal 2026 Sesuai Masa Kerja dan Gaji, Begini Hitungannya! - Pikiran-Rakyat.com",
+      "link": "https://www.pikiran-rakyat.com/ekonomi/pr-0110614985/cara-menghitung-thr-natal-2026-sesuai-masa-kerja-dan-gaji-begini-hitungannya?page=2",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Artikel menjelaskan cara menghitung THR Natal 2026 sesuai dengan masa kerja dan gaji pekerja.",
+      "dampak_tenaga_kerja": "Meningkatkan pemahaman pekerja tentang hak mereka, tetapi tidak berdampak langsung pada pasar kerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "THR",
+        "hak pekerja",
+        "Natal"
+      ],
+      "_source_url": "https://www.pikiran-rakyat.com/ekonomi/pr-0110614985/cara-menghitung-thr-natal-2026-sesuai-masa-kerja-dan-gaji-begini-hitungannya?page=2",
+      "_scraped_at": "2026-12-16T21:55:54.374Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "21 Warga Bandung Barat Terlantar di Aceh, Dijanjikan Upah Rp1,4 Juta per Pekan - Pikiran-Rakyat.com",
+      "link": "https://www.pikiran-rakyat.com/news/pr-0110615723/21-warga-bandung-barat-terlantar-di-aceh-dijanjikan-upah-rp14-juta-per-pekan",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "21 warga Bandung Barat terlantar di Aceh setelah dijanjikan upah Rp1,4 juta per pekan namun tidak dibayar.",
+      "dampak_tenaga_kerja": "Mencerminkan masalah perlindungan tenaga kerja dan potensi eksploitasi, berdampak negatif pada kepercayaan pekerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "21 pekerja",
+        "Rp1,4 juta per pekan"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "tenaga kerja terlantar",
+        "upah",
+        "perlindungan pekerja"
+      ],
+      "_source_url": "https://www.pikiran-rakyat.com/news/pr-0110615723/21-warga-bandung-barat-terlantar-di-aceh-dijanjikan-upah-rp14-juta-per-pekan",
+      "_scraped_at": "2026-12-16T21:55:54.374Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Cara Menghitung Pesangon PHK Berdasarkan Masa Kerja, Lengkap dengan Rumus dan Simulasi Upah Rp6 Juta - Pikiran-Rakyat.com",
+      "link": "https://www.pikiran-rakyat.com/ekonomi/pr-0110615861/cara-menghitung-pesangon-phk-berdasarkan-masa-kerja-lengkap-dengan-rumus-dan-simulasi-upah-rp6-juta",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Artikel menjelaskan cara menghitung pesangon PHK berdasarkan masa kerja dengan simulasi upah Rp6 juta.",
+      "dampak_tenaga_kerja": "Meningkatkan pemahaman pekerja tentang hak pesangon, tetapi tidak berdampak langsung pada pasar kerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Rp6 juta"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "pesangon",
+        "PHK",
+        "hak pekerja"
+      ],
+      "_source_url": "https://www.pikiran-rakyat.com/ekonomi/pr-0110615861/cara-menghitung-pesangon-phk-berdasarkan-masa-kerja-lengkap-dengan-rumus-dan-simulasi-upah-rp6-juta",
+      "_scraped_at": "2026-12-16T21:55:54.375Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Jamsostek Award 2026 Sulut, Sekprov Tahlis Gallang Dorong Keberlanjutan Perlindungan Pekerja - Portal Sulut",
+      "link": "https://portalsulut.pikiran-rakyat.com/daerah/pr-8510614809/jamsostek-award-2026-sulut-sekprov-tahlis-gallang-dorong-keberlanjutan-perlindungan-pekerja",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Sekprov Tahlis Gallang mendorong keberlanjutan perlindungan pekerja melalui Jamsostek Award 2026 di Sulawesi Utara.",
+      "dampak_tenaga_kerja": "Meningkatkan kesadaran akan pentingnya perlindungan sosial pekerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "perlindungan pekerja",
+        "Jamsostek",
+        "keberlanjutan"
+      ],
+      "_source_url": "https://portalsulut.pikiran-rakyat.com/daerah/pr-8510614809/jamsostek-award-2026-sulut-sekprov-tahlis-gallang-dorong-keberlanjutan-perlindungan-pekerja",
+      "_scraped_at": "2026-12-16T21:55:54.375Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Hal-hal yang Perlu Dipahami PMI Sebelum Mengirim Uang ke Indonesia dari Korea Selatan - Pikiran-Rakyat.com",
+      "link": "https://www.pikiran-rakyat.com/news/pr-0110616329/hal-hal-yang-perlu-dipahami-pmi-sebelum-mengirim-uang-ke-indonesia-dari-korea-selatan",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Artikel memberikan panduan bagi Pekerja Migran Indonesia (PMI) yang akan mengirim uang dari Korea Selatan ke Indonesia.",
+      "dampak_tenaga_kerja": "Meningkatkan efisiensi pengiriman uang dan kesejahteraan PMI, tetapi dampak pada pasar kerja lokal terbatas.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Tenaga Kerja Migran"
+      ],
+      "kata_kunci": [
+        "PMI",
+        "pengiriman uang",
+        "Korea Selatan"
+      ],
+      "_source_url": "https://www.pikiran-rakyat.com/news/pr-0110616329/hal-hal-yang-perlu-dipahami-pmi-sebelum-mengirim-uang-ke-indonesia-dari-korea-selatan",
+      "_scraped_at": "2026-12-16T21:55:54.376Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Bantuan Subsidi Upah 2026 Sudah Mulai Disalurkan, Begini Cara Cek Status Lewat Kemnaker dan Pospay - Portal Kudus",
+      "link": "https://portalkudus.pikiran-rakyat.com/ekonomi/pr-7910614051/bantuan-subsidi-upah-2026-sudah-mulai-disalurkan-begini-cara-cek-status-lewat-kemnaker-dan-pospay",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Bantuan subsidi upah 2026 telah mulai disalurkan, dan artikel menjelaskan cara mengecek status melalui Kemnaker dan Pospay.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja yang menerima subsidi dan meringankan beban perusahaan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "subsidi upah",
+        "Kemnaker",
+        "Pospay"
+      ],
+      "_source_url": "https://portalkudus.pikiran-rakyat.com/ekonomi/pr-7910614051/bantuan-subsidi-upah-2026-sudah-mulai-disalurkan-begini-cara-cek-status-lewat-kemnaker-dan-pospay",
+      "_scraped_at": "2026-12-16T21:55:54.376Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "4 WNI Terlibat Jaringan Judol Hayam Wuruk, Salah Satunya Eks Pekerja Sindikat Kamboja - Suara Merdeka Pekalongan - Suara Merdeka Pekalongan",
+      "link": "https://pekalongan.suaramerdeka.com/nasional/18118045643/4-wni-terlibat-jaringan-judol-hayam-wuruk-salah-satunya-eks-pekerja-sindikat-kamboja",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Empat WNI terlibat dalam jaringan judol Hayam Wuruk, salah satunya adalah mantan pekerja sindikat di Kamboja. Kasus ini terungkap dan sedang ditangani oleh pihak berwenang.",
+      "dampak_tenaga_kerja": "Tidak ada dampak langsung terhadap tenaga kerja atau pasar kerja Indonesia, namun kasus ini mencoreng reputasi pekerja Indonesia di luar negeri.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [],
+      "kata_kunci": [
+        "jaringan judol",
+        "WNI",
+        "sindikat Kamboja"
+      ],
+      "_source_url": "https://pekalongan.suaramerdeka.com/nasional/18118045643/4-wni-terlibat-jaringan-judol-hayam-wuruk-salah-satunya-eks-pekerja-sindikat-kamboja",
+      "_scraped_at": "2026-12-16T21:58:49.232Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Poliran Job Fair 2026 Buka 592 Loker, Libatkan 25 Perusahaan di Kebumen - Suara Merdeka Kedu - Suara Merdeka Kedu",
+      "link": "https://kedu.suaramerdeka.com/kedu/2118047850/poliran-job-fair-2026-buka-592-loker-libatkan-25-perusahaan-di-kebumen",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Poliran Job Fair 2026 di Kebumen membuka 592 lowongan kerja dari 25 perusahaan. Acara ini bertujuan untuk membantu pencari kerja menemukan kesempatan kerja yang sesuai.",
+      "dampak_tenaga_kerja": "Menciptakan kesempatan kerja baru dan membantu mengurangi pengangguran di wilayah Kebumen.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "592 lowongan kerja",
+        "25 perusahaan"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "job fair",
+        "lowongan kerja",
+        "pengangguran"
+      ],
+      "_source_url": "https://kedu.suaramerdeka.com/kedu/2118047850/poliran-job-fair-2026-buka-592-loker-libatkan-25-perusahaan-di-kebumen",
+      "_scraped_at": "2026-12-16T21:58:49.232Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BPJS Ketenagakerjaan Plaza BPJamsostek Ajak Masyarakat Lindungi Pekerja Informal Lewat Gerakan SERTAKAN - Suara Merdeka Jakarta - Suara Merdeka Jakarta",
+      "link": "https://jakarta.suaramerdeka.com/nasional/13418048216/bpjs-ketenagakerjaan-plaza-bpjamsostek-ajak-masyarakat-lindungi-pekerja-informal-lewat-gerakan-sertakan",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "BPJS Ketenagakerjaan mengajak masyarakat untuk melindungi pekerja informal melalui Gerakan SERTAKAN. Program ini bertujuan untuk meningkatkan kesadaran akan pentingnya perlindungan sosial bagi pekerja informal.",
+      "dampak_tenaga_kerja": "Meningkatkan perlindungan sosial bagi pekerja informal, yang seringkali terabaikan dalam sistem jaminan sosial formal.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BPJS Ketenagakerjaan",
+        "pekerja informal",
+        "perlindungan sosial"
+      ],
+      "_source_url": "https://jakarta.suaramerdeka.com/nasional/13418048216/bpjs-ketenagakerjaan-plaza-bpjamsostek-ajak-masyarakat-lindungi-pekerja-informal-lewat-gerakan-sertakan",
+      "_scraped_at": "2026-12-16T21:58:49.232Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Penyaluran Bantuan Subsidi Upah (BSU) via Kantor Pos Mulai Bergulir, Capaian Sudah 25 Persen, Ini Cara Pencairannya! - Suara Merdeka Jakarta - Suara Merdeka Jakarta",
+      "link": "https://jakarta.suaramerdeka.com/nasional/13418043342/penyaluran-bantuan-subsidi-upah-bsu-via-kantor-pos-mulai-bergulir-capaian-sudah-25-persen-ini-cara-pencairannya?page=2",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Penyaluran Bantuan Subsidi Upah (BSU) melalui Kantor Pos telah mencapai 25 persen. Program ini bertujuan untuk membantu pekerja yang terdampak pandemi atau krisis ekonomi.",
+      "dampak_tenaga_kerja": "Memberikan bantuan keuangan langsung kepada pekerja yang membutuhkan, membantu meringankan beban ekonomi mereka.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "25 persen"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "subsidi upah",
+        "bantuan keuangan"
+      ],
+      "_source_url": "https://jakarta.suaramerdeka.com/nasional/13418043342/penyaluran-bantuan-subsidi-upah-bsu-via-kantor-pos-mulai-bergulir-capaian-sudah-25-persen-ini-cara-pencairannya?page=2",
+      "_scraped_at": "2026-12-16T21:58:49.232Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Masjid Yarsi Beri BPJS Ketenagakerjaan Gratis kepada 61 Jemaah dari Dana Zakat - Suara Merdeka Jakarta - Suara Merdeka Jakarta",
+      "link": "https://jakarta.suaramerdeka.com/nasional/13418047790/masjid-yarsi-beri-bpjs-ketenagakerjaan-gratis-kepada-61-jemaah-dari-dana-zakat",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Masjid Yarsi memberikan BPJS Ketenagakerjaan gratis kepada 61 jemaah dari dana zakat. Inisiatif ini bertujuan untuk membantu jemaah yang membutuhkan perlindungan sosial.",
+      "dampak_tenaga_kerja": "Meningkatkan akses perlindungan sosial bagi individu yang mungkin tidak mampu membayar premi BPJS Ketenagakerjaan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "61 jemaah"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BPJS Ketenagakerjaan",
+        "zakat",
+        "perlindungan sosial"
+      ],
+      "_source_url": "https://jakarta.suaramerdeka.com/nasional/13418047790/masjid-yarsi-beri-bpjs-ketenagakerjaan-gratis-kepada-61-jemaah-dari-dana-zakat",
+      "_scraped_at": "2026-12-16T21:58:49.232Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Jemaah Masjid Yarsi dapat Tiga Perlindungan BPJS Ketenagakerjaan, Ini Manfaatnya - Suara Merdeka Jakarta - Suara Merdeka Jakarta",
+      "link": "https://jakarta.suaramerdeka.com/nasional/13418047848/jemaah-masjid-yarsi-dapat-tiga-perlindungan-bpjs-ketenagakerjaan-ini-manfaatnya",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Jemaah Masjid Yarsi menerima tiga perlindungan BPJS Ketenagakerjaan, yaitu jaminan hari tua, jaminan kecelakaan kerja, dan jaminan kematian. Manfaat ini diberikan sebagai bagian dari program perlindungan sosial masjid.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan dan keamanan finansial jemaah melalui perlindungan sosial yang komprehensif.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BPJS Ketenagakerjaan",
+        "jaminan sosial",
+        "kesejahteraan"
+      ],
+      "_source_url": "https://jakarta.suaramerdeka.com/nasional/13418047848/jemaah-masjid-yarsi-dapat-tiga-perlindungan-bpjs-ketenagakerjaan-ini-manfaatnya",
+      "_scraped_at": "2026-12-16T21:58:49.233Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BPJS Ketenagakerjaan Rawamangun Sosialisasikan Program Perlindungan Pekerja dalam Peringatan Hari Keluarga Nasional 2026 - Suara Merdeka Jakarta - Suara Merdeka Jakarta",
+      "link": "https://jakarta.suaramerdeka.com/nasional/13418045980/bpjs-ketenagakerjaan-rawamangun-sosialisasikan-program-perlindungan-pekerja-dalam-peringatan-hari-keluarga-nasional-2026",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "BPJS Ketenagakerjaan Rawamangun mensosialisasikan program perlindungan pekerja dalam Peringatan Hari Keluarga Nasional 2026. Tujuannya adalah meningkatkan kesadaran akan pentingnya perlindungan sosial bagi keluarga pekerja.",
+      "dampak_tenaga_kerja": "Meningkatkan kesadaran dan partisipasi dalam program perlindungan sosial, terutama bagi keluarga pekerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BPJS Ketenagakerjaan",
+        "perlindungan pekerja",
+        "kesadaran sosial"
+      ],
+      "_source_url": "https://jakarta.suaramerdeka.com/nasional/13418045980/bpjs-ketenagakerjaan-rawamangun-sosialisasikan-program-perlindungan-pekerja-dalam-peringatan-hari-keluarga-nasional-2026",
+      "_scraped_at": "2026-12-16T21:58:49.233Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pabrik Sepatu Investasi di Kabupaten Pemalang Rp Rp1,62 Triliun, Siapkan 12.000 Lapangan Kerja - Suara Merdeka - Suara Merdeka",
+      "link": "https://www.suaramerdeka.com/jawa-tengah/0418015598/pabrik-sepatu-investasi-di-kabupaten-pemalang-rp-rp162-triliun-siapkan-12000-lapangan-kerja?page=1",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Pabrik sepatu baru di Kabupaten Pemalang dengan investasi Rp1,62 triliun akan menciptakan 12.000 lapangan kerja. Proyek ini diharapkan dapat meningkatkan ekonomi lokal dan mengurangi pengangguran.",
+      "dampak_tenaga_kerja": "Menciptakan lapangan kerja baru dalam skala besar, meningkatkan kesempatan kerja di wilayah Pemalang.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp1,62 triliun",
+        "12.000 lapangan kerja"
+      ],
+      "sektor_terdampak": [
+        "Industri"
+      ],
+      "kata_kunci": [
+        "investasi",
+        "lapangan kerja",
+        "pengangguran"
+      ],
+      "_source_url": "https://www.suaramerdeka.com/jawa-tengah/0418015598/pabrik-sepatu-investasi-di-kabupaten-pemalang-rp-rp162-triliun-siapkan-12000-lapangan-kerja?page=1",
+      "_scraped_at": "2026-12-16T21:58:49.234Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Bedah UU Ketenagakerjaan Baru, Abujapi-Apklindo DIY Ingatkan Perusahaan Outsourcing Jangan Asal Terima Kontrak - Krjogja - Kr Jogja",
+      "link": "https://www.krjogja.com/yogyakarta/1247715289/bedah-uu-ketenagakerjaan-baru-abujapi-apklindo-diy-ingatkan-perusahaan-outsourcing-jangan-asal-terima-kontrak",
+      "outlet": "Kedaulatan Rakyat (DIY)",
+      "ringkasan": "Abujapi-Apklindo DIY mengingatkan perusahaan outsourcing untuk tidak asal menerima kontrak dalam UU Ketenagakerjaan baru. Hal ini bertujuan untuk melindungi hak-hak pekerja dan memastikan kepatuhan terhadap regulasi.",
+      "dampak_tenaga_kerja": "Meningkatkan perlindungan hak pekerja dalam industri outsourcing dan memastikan kepatuhan perusahaan terhadap UU Ketenagakerjaan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Aktivitas Profesional & Perusahaan"
+      ],
+      "kata_kunci": [
+        "outsourcing",
+        "UU Ketenagakerjaan",
+        "hak pekerja"
+      ],
+      "_source_url": "https://www.krjogja.com/yogyakarta/1247715289/bedah-uu-ketenagakerjaan-baru-abujapi-apklindo-diy-ingatkan-perusahaan-outsourcing-jangan-asal-terima-kontrak",
+      "_scraped_at": "2026-12-16T21:58:49.234Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "PT Jasmira Sultan Tobacco Serap 180 Tenaga Kerja di Kudus, Target Produksi 120 Ribu Batang per Hari - Krjogja - Kr Jogja",
+      "link": "https://www.krjogja.com/pantura/1247713244/pt-jasmira-sultan-tobacco-serap-180-tenaga-kerja-di-kudus-target-produksi-120-ribu-batang-per-hari",
+      "outlet": "Kedaulatan Rakyat (DIY)",
+      "ringkasan": "PT Jasmira Sultan Tobacco di Kudus menyerap 180 tenaga kerja dengan target produksi 120 ribu batang rokok per hari. Perusahaan ini berkontribusi pada penciptaan lapangan kerja di wilayah Kudus.",
+      "dampak_tenaga_kerja": "Menciptakan lapangan kerja baru di sektor manufaktur, membantu mengurangi pengangguran di Kudus.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "180 tenaga kerja",
+        "120 ribu batang per hari"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "manufaktur",
+        "lapangan kerja",
+        "produksi rokok"
+      ],
+      "_source_url": "https://www.krjogja.com/pantura/1247713244/pt-jasmira-sultan-tobacco-serap-180-tenaga-kerja-di-kudus-target-produksi-120-ribu-batang-per-hari",
+      "_scraped_at": "2026-12-16T21:58:49.234Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kopi Wamena Dibidik Raup Rp20 Triliun, Amran Siapkan Strategi Serap Tenaga Kerja di Papua - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/nasional/2612160111/kopi-wamena-dibidik-raup-rp20-triliun-amran-siapkan-strategi-serap-tenaga-kerja-di-papua",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Kementerian Pertanian menyiapkan strategi pengembangan komoditas kopi Wamena dengan target potensi pendapatan hingga Rp20 triliun. Langkah ini ditujukan untuk melakukan hilirisasi hasil pertanian sekaligus menyerap tenaga kerja lokal di wilayah Papua.",
+      "dampak_tenaga_kerja": "Berpotensi memperluas penciptaan lapangan kerja baru di sektor pertanian, perkebunan, dan pengolahan hasil tani bagi masyarakat lokal Papua.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp20 triliun target potensi pendapatan"
+      ],
+      "sektor_terdampak": [
+        "Pertanian",
+        "Perkebunan",
+        "Industri Pengolahan"
+      ],
+      "kata_kunci": [
+        "Kopi Wamena",
+        "penyerapan tenaga kerja",
+        "Papua",
+        "pertanian"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/nasional/2612160111/kopi-wamena-dibidik-raup-rp20-triliun-amran-siapkan-strategi-serap-tenaga-kerja-di-papua",
+      "_scraped_at": "2026-12-16T22:00:48.760Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Dijanjikan Upah Rp2 Juta, Kurir 100 Gram Sabu Ditangkap Saat Razia di Sungai Ambawang-Kubu Raya - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/kubu-raya/2612160124/dijanjikan-upah-rp2-juta-kurir-100-gram-sabu-ditangkap-saat-razia-di-sungai-ambawang-kubu-raya",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Kurir narkoba pembawa 100 gram sabu ditangkap polisi saat razia di Sungai Ambawang, Kubu Raya, setelah tergiur tawaran upah Rp2 juta. Kasus ini menyoroti maraknya penyerapan tenaga kerja informal ke dalam aktivitas ilegal akibat tekanan ekonomi.",
+      "dampak_tenaga_kerja": "Mencerminkan kerentanan sektor tenaga kerja informal terhadap kejahatan berbayar akibat keterbatasan kesempatan kerja formal yang layak.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Upah Rp2 juta",
+        "100 gram sabu"
+      ],
+      "sektor_terdampak": [
+        "Tidak teridentifikasi (Aktivitas Ilegal)"
+      ],
+      "kata_kunci": [
+        "kurir sabu",
+        "upah ilegal",
+        "kriminalitas",
+        "Kubu Raya"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/kubu-raya/2612160124/dijanjikan-upah-rp2-juta-kurir-100-gram-sabu-ditangkap-saat-razia-di-sungai-ambawang-kubu-raya",
+      "_scraped_at": "2026-12-16T22:00:48.761Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "PHK di Kapuas Hulu Capai 167 Pekerja pada 2026, Satu Perusahaan Lepas 163 Orang Karyawannya - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/amp/kapuas-hulu/2612140046/phk-di-kapuas-hulu-capai-167-pekerja-pada-2026-satu-perusahaan-lepas-163-orang-karyawannya",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Angka Pemutusan Hubungan Kerja (PHK) di Kabupaten Kapuas Hulu tercatat mencapai 167 pekerja pada tahun 2026. Lonjakan ini didominasi oleh pemangkasan tenaga kerja dari satu perusahaan yang melepas 163 orang karyawannya.",
+      "dampak_tenaga_kerja": "Meningkatkan angka pengangguran lokal secara mendadak dan menambah beban sosial akibat pengurangan tenaga kerja dalam skala cukup besar dari satu entitas usaha.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "167 pekerja ter-PHK pada 2026",
+        "163 karyawan di-PHK dari satu perusahaan"
+      ],
+      "sektor_terdampak": [
+        "Industri Pengolahan",
+        "Perkebunan"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "Kapuas Hulu",
+        "pengangguran",
+        "pemutusan hubungan kerja"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/amp/kapuas-hulu/2612140046/phk-di-kapuas-hulu-capai-167-pekerja-pada-2026-satu-perusahaan-lepas-163-orang-karyawannya",
+      "_scraped_at": "2026-12-16T22:00:48.761Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Yoggy Minta Pemkot Pontianak Percepat Perizinan Usaha, Investor Jangan Dipersulit Birokrasi - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/metropolis/2612160108/yoggy-minta-pemkot-pontianak-percepat-perizinan-usaha-investor-jangan-dipersulit-birokrasi",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Pemerintah Kota Pontianak didorong untuk mempercepat proses perizinan usaha dan menghilangkan hambatan birokrasi bagi para investor. Kemudahan perizinan diharapkan dapat memicu pertumbuhan investasi di daerah.",
+      "dampak_tenaga_kerja": "Percepatan perizinan dapat mendorong masuknya modal baru yang berdampak positif pada perluasan kesempatan kerja formal di Kota Pontianak.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Administrasi Pemerintahan",
+        "Perdagangan dan Jasa"
+      ],
+      "kata_kunci": [
+        "perizinan usaha",
+        "investasi",
+        "birokrasi",
+        "Pontianak"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/metropolis/2612160108/yoggy-minta-pemkot-pontianak-percepat-perizinan-usaha-investor-jangan-dipersulit-birokrasi",
+      "_scraped_at": "2026-12-16T22:00:48.762Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Jemput Bola ke Pasar, BRI BO Singkawang Edukasi Pedagang Gunakan QRIS dan Tawarkan Kredit Usaha - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/singkawang/2612160129/jemput-bola-ke-pasar-bri-bo-singkawang-edukasi-pedagang-gunakan-qris-dan-tawarkan-kredit-usaha",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "BRI Kantor Cabang Singkawang melakukan upaya jemput bola ke pasar tradisional untuk memberikan edukasi pembayaran digital QRIS dan penawaran kredit usaha bagi para pedagang. Kegiatan ini bertujuan memperkuat permodalan dan daya saing pedagang mikro.",
+      "dampak_tenaga_kerja": "Mendukung ketahanan dan keberlanjutan usaha mikro pedagang pasar, sehingga menjaga stabilitas lapangan kerja di sektor informal/mandiri.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Keuangan & Asuransi",
+        "Perdagangan Eceran"
+      ],
+      "kata_kunci": [
+        "BRI",
+        "QRIS",
+        "kredit usaha",
+        "UMKM",
+        "Singkawang"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/singkawang/2612160129/jemput-bola-ke-pasar-bri-bo-singkawang-edukasi-pedagang-gunakan-qris-dan-tawarkan-kredit-usaha",
+      "_scraped_at": "2026-12-16T22:00:48.762Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Rantai Ekonomi Baru: Sekayam Produksi, Balai Karangan Berdagang, Entikong Menembus Pasar Perbatasan - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/sanggau/2612080129/rantai-ekonomi-baru-sekayam-produksi-balai-karangan-berdagang-entikong-menembus-pasar-perbatasan",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Terbentuk integrasi rantai ekonomi baru di perbatasan Sanggau, dengan Sekayam berperan sebagai pusat produksi, Balai Karangan sebagai hub perdagangan, dan Entikong menembus pasar ekspor perbatasan. Kerjasama kawasan ini menggerakkan potensi ekonomi lokal.",
+      "dampak_tenaga_kerja": "Mendorong pembagian kerja regional yang memperkuat penyerapan tenaga kerja di bidang produksi pertanian, distribusi, dan perdagangan lintas batas.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Perdagangan",
+        "Pertanian",
+        "Logistik"
+      ],
+      "kata_kunci": [
+        "rantai ekonomi",
+        "pasar perbatasan",
+        "Entikong",
+        "perdagangan"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/sanggau/2612080129/rantai-ekonomi-baru-sekayam-produksi-balai-karangan-berdagang-entikong-menembus-pasar-perbatasan",
+      "_scraped_at": "2026-12-16T22:00:48.762Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Pemprov Kaltim Optimalkan Sistem Etam Kerja untuk Serap Tenaga Kerja Disabilitas - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/bisnis/2612130124/pemprov-kaltim-optimalkan-sistem-etam-kerja-untuk-serap-tenaga-kerja-disabilitas",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Pemerintah Provinsi Kalimantan Timur memaksimalkan platform digital 'Etam Kerja' untuk memfasilitasi penyaluran tenaga kerja penyandang disabilitas. Program ini mengusung misi pemenuhan kuota dan pemerataan kesempatan kerja inklusif.",
+      "dampak_tenaga_kerja": "Meningkatkan akses partisipasi dan penyerapan tenaga kerja dari kelompok disabilitas di pasar kerja formal Kalimantan Timur.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Administrasi Pemerintahan",
+        "Jasa Sosial"
+      ],
+      "kata_kunci": [
+        "Etam Kerja",
+        "disabilitas",
+        "penyerapan tenaga kerja",
+        "Kaltim"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/bisnis/2612130124/pemprov-kaltim-optimalkan-sistem-etam-kerja-untuk-serap-tenaga-kerja-disabilitas",
+      "_scraped_at": "2026-12-16T22:00:48.762Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Tag# Dinas Tenaga Kerja Mahulu - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/tag/dinas-tenaga-kerja-mahulu",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Artikel merupakan kumpulan halaman tag berita mengenai aktivitas dan kebijakan Dinas Tenaga Kerja Kabupaten Mahakam Ulu. Ringkasan rinci mengenai kebijakan spesifik tidak memuat rincian statistik pada judul artikel.",
+      "dampak_tenaga_kerja": "Mencerminkan peran tata kelola pemerintah daerah dalam pengawasan dan regulasi ketenagakerjaan di Mahakam Ulu.",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Administrasi Pemerintahan"
+      ],
+      "kata_kunci": [
+        "Dinas Tenaga Kerja",
+        "Mahakam Ulu",
+        "Kaltim"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/tag/dinas-tenaga-kerja-mahulu",
+      "_scraped_at": "2026-12-16T22:00:48.762Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Tag# Lapangan Kerja Layak - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/tag/lapangan-kerja-layak",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Artikel berisi agregasi topik mengenai pemenuhan standar lapangan kerja layak di Kalimantan Timur. Diskusi berfokus pada jaminan keselamatan kerja, pengupahan adil, dan perlindungan hak-hak buruh.",
+      "dampak_tenaga_kerja": "Berkomitmen meningkatkan kualitas iklim kerja, kondisi kerja yang aman, dan perlindungan kesejahteraan bagi tenaga kerja di Kaltim.",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Ketenagakerjaan Umum"
+      ],
+      "kata_kunci": [
+        "lapangan kerja layak",
+        "hak pekerja",
+        "Kaltim"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/tag/lapangan-kerja-layak",
+      "_scraped_at": "2026-12-16T22:00:48.763Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Daftar Provinsi dengan PHK Terbanyak 2026, Kaltim Masuk 6 Besar Nasional - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/utama/2612070037/daftar-provinsi-dengan-phk-terbanyak-2026-kaltim-masuk-6-besar-nasional",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Kalimantan Timur menempati urutan 6 besar secara nasional dalam daftar provinsi dengan jumlah kasus Pemutusan Hubungan Kerja (PHK) terbanyak pada tahun 2026. Hal ini menunjukkan eskalasi kerentanan ekonomi di daerah tersebut.",
+      "dampak_tenaga_kerja": "Signifikan menambah jumlah pengangguran di Kaltim serta mengindikasikan tekanan efisiensi usaha yang kuat pada sektor-sektor unggulan daerah.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "6 besar nasional PHK terbanyak 2026"
+      ],
+      "sektor_terdampak": [
+        "Pertambangan",
+        "Perkebunan",
+        "Industri Pengolahan"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "Kaltim",
+        "6 besar nasional",
+        "pengangguran"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/utama/2612070037/daftar-provinsi-dengan-phk-terbanyak-2026-kaltim-masuk-6-besar-nasional",
+      "_scraped_at": "2026-12-16T22:00:48.763Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Mengukur Efek Domino Industri FMCG: Rantai Pasok hingga Jutaan Pekerja ",
+      "link": "https://katadata.co.id/berita/industri/6b227f5d2b71d/mengukur-efek-domino-industri-fmcg-rantai-pasok-hingga-jutaan-pekerja",
+      "outlet": "Katadata",
+      "ringkasan": "Artikel ini membahas peran industri FMCG dalam menggerakkan rantai pasok dan menciptakan lapangan kerja di Indonesia, serta efek berganda bagi perekonomian nasional.",
+      "dampak_tenaga_kerja": "Industri FMCG memberikan kontribusi signifikan dalam penyerapan tenaga kerja dan penguatan rantai pasok, yang berdampak positif pada pasar kerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "jutaan pekerja"
+      ],
+      "sektor_terdampak": [
+        "Industri Pengolahan"
+      ],
+      "kata_kunci": [
+        "FMCG",
+        "rantai pasok",
+        "lapangan kerja"
+      ],
+      "_source_url": "https://katadata.co.id/berita/industri/6b227f5d2b71d/mengukur-efek-domino-industri-fmcg-rantai-pasok-hingga-jutaan-pekerja",
+      "_scraped_at": "2026-12-16T22:03:10.607Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "KEK Batang Kantongi Komitmen Investasi Rp114,5 Triliun, Serap 19 Ribu Pekerja",
+      "link": "https://katadata.co.id/berita/industri/6b225a74c89aa/kek-batang-kantongi-komitmen-investasi-rp114-5-triliun-serap-19-ribu-pekerja",
+      "outlet": "Katadata",
+      "ringkasan": "KEK Batang berhasil menarik komitmen investasi sebesar Rp114,5 triliun dan menyerap 19 ribu pekerja dalam enam tahun sejak didirikan.",
+      "dampak_tenaga_kerja": "Investasi besar di KEK Batang menciptakan lapangan kerja baru dan mendorong pertumbuhan ekonomi lokal.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp114,5 triliun",
+        "19 ribu pekerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "investasi",
+        "KEK Batang",
+        "lapangan kerja"
+      ],
+      "_source_url": "https://katadata.co.id/berita/industri/6b225a74c89aa/kek-batang-kantongi-komitmen-investasi-rp114-5-triliun-serap-19-ribu-pekerja",
+      "_scraped_at": "2026-12-16T22:03:10.607Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Airlangga Beber Insentif 2027: Subsidi Upah-KPR Bunga Rendah - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/130089/airlangga-beber-insentif-2027-subsidi-upah-kpr-bunga-rendah",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Pemerintah merencanakan insentif pada 2027, termasuk subsidi upah dan KPR bunga rendah, untuk mendukung tenaga kerja dan sektor properti.",
+      "dampak_tenaga_kerja": "Insentif ini diharapkan dapat meningkatkan daya beli pekerja dan merangsang pertumbuhan sektor real estat.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Real Estat"
+      ],
+      "kata_kunci": [
+        "subsidi upah",
+        "KPR bunga rendah",
+        "insentif"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/130089/airlangga-beber-insentif-2027-subsidi-upah-kpr-bunga-rendah",
+      "_scraped_at": "2026-12-16T22:03:10.607Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "90 Ribu Orang Kena PHK Sepanjang 2026, Versi Buruh - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/129913/90-ribu-orang-kena-phk-sepanjang-2026-versi-buruh",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Versi serikat buruh, 90 ribu orang terkena PHK sepanjang 2026, menunjukkan tantangan dalam pasar kerja Indonesia.",
+      "dampak_tenaga_kerja": "PHK dalam skala besar berdampak negatif pada tingkat pengangguran dan kesejahteraan pekerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "90 ribu PHK"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "pengangguran",
+        "serikat buruh"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/129913/90-ribu-orang-kena-phk-sepanjang-2026-versi-buruh",
+      "_scraped_at": "2026-12-16T22:03:10.608Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Bank Dunia: Lapangan Kerja Berkualitas di Indonesia Kian Terbatas - Market - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/130073/bank-dunia-lapangan-kerja-berkualitas-di-indonesia-kian-terbatas/2",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Bank Dunia melaporkan bahwa lapangan kerja berkualitas di Indonesia semakin terbatas, yang dapat memengaruhi pertumbuhan ekonomi.",
+      "dampak_tenaga_kerja": "Keterbatasan lapangan kerja berkualitas dapat menyebabkan kesenjangan keterampilan dan penurunan produktivitas tenaga kerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Keuangan & Asuransi"
+      ],
+      "kata_kunci": [
+        "lapangan kerja berkualitas",
+        "Bank Dunia",
+        "kesenjangan keterampilan"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/130073/bank-dunia-lapangan-kerja-berkualitas-di-indonesia-kian-terbatas/2",
+      "_scraped_at": "2026-12-16T22:03:10.608Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Bahas UMP, Airlangga Minta Pemda Cermati Upah Minimum Kab/Kota - Market - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/129777/bahas-ump-airlangga-minta-pemda-cermati-upah-minimum-kab-kota/2",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Airlangga meminta pemerintah daerah untuk mencermati upah minimum kabupaten/kota dalam pembahasan UMP.",
+      "dampak_tenaga_kerja": "Penyesuaian upah minimum dapat meningkatkan kesejahteraan pekerja tetapi juga berdampak pada biaya operasional perusahaan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Administrasi Pemerintahan"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "upah minimum",
+        "pemerintah daerah"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/129777/bahas-ump-airlangga-minta-pemda-cermati-upah-minimum-kab-kota/2",
+      "_scraped_at": "2026-12-16T22:03:10.608Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pengangguran di Daerah Tambang Disebut Naik Meski PDRB Tinggi - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/130832/pengangguran-di-daerah-tambang-disebut-naik-meski-pdrb-tinggi",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Pengangguran di daerah tambang meningkat meskipun PDRB tinggi, menunjukkan ketimpangan dalam distribusi manfaat ekonomi.",
+      "dampak_tenaga_kerja": "Peningkatan pengangguran di sektor tambang dapat menyebabkan ketegangan sosial dan penurunan kualitas hidup pekerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Pertambangan & Penggalian"
+      ],
+      "kata_kunci": [
+        "pengangguran",
+        "daerah tambang",
+        "PDRB"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/130832/pengangguran-di-daerah-tambang-disebut-naik-meski-pdrb-tinggi",
+      "_scraped_at": "2026-12-16T22:03:10.608Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kemenkeu Evaluasi Tax Holiday: Lapangan Kerja Belum Optimal - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/129644/kemenkeu-evaluasi-tax-holiday-lapangan-kerja-belum-optimal",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Kemenkeu mengevaluasi kebijakan tax holiday karena dianggap belum optimal dalam menciptakan lapangan kerja.",
+      "dampak_tenaga_kerja": "Evaluasi ini dapat mengarah pada perbaikan kebijakan untuk meningkatkan penyerapan tenaga kerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "tax holiday",
+        "lapangan kerja",
+        "evaluasi"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/129644/kemenkeu-evaluasi-tax-holiday-lapangan-kerja-belum-optimal",
+      "_scraped_at": "2026-12-16T22:03:10.608Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pengangguran di Daerah Tambang Disebut Naik Meski PDRB Tinggi - Energi - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/130832/pengangguran-di-daerah-tambang-disebut-naik-meski-pdrb-tinggi/2",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Pengangguran di daerah tambang meningkat meskipun PDRB tinggi, dengan fokus pada sektor energi.",
+      "dampak_tenaga_kerja": "Ketimpangan ini dapat memengaruhi stabilitas sosial dan ekonomi di daerah tambang.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Pertambangan & Penggalian",
+        "Pengadaan Listrik & Gas"
+      ],
+      "kata_kunci": [
+        "pengangguran",
+        "daerah tambang",
+        "sektor energi"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/130832/pengangguran-di-daerah-tambang-disebut-naik-meski-pdrb-tinggi/2",
+      "_scraped_at": "2026-12-16T22:03:10.608Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Prabowo: Investasi Rp3.923 T Ciptakan 5,4 Juta Lapangan Kerja - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/130496/prabowo-investasi-rp3-923-t-ciptakan-5-4-juta-lapangan-kerja",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Prabowo menyatakan bahwa investasi Rp3.923 triliun dapat menciptakan 5,4 juta lapangan kerja.",
+      "dampak_tenaga_kerja": "Investasi besar ini memiliki potensi signifikan dalam mengurangi pengangguran dan meningkatkan pertumbuhan ekonomi.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp3.923 triliun",
+        "5,4 juta lapangan kerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "investasi",
+        "lapangan kerja",
+        "pertumbuhan ekonomi"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/130496/prabowo-investasi-rp3-923-t-ciptakan-5-4-juta-lapangan-kerja",
+      "_scraped_at": "2026-12-16T22:03:10.609Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Industri Padat Karya Catatkan PHK Terbanyak di Tahun 2026 - Sektor Riil - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/129930/industri-padat-karya-catatkan-phk-terbanyak-di-tahun-2026/2",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Industri padat karya mencatat PHK terbanyak di tahun 2026, dengan sektor riil menjadi fokus utama.",
+      "dampak_tenaga_kerja": "PHK dalam industri padat karya berdampak signifikan pada tingkat pengangguran dan kesejahteraan pekerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Industri Pengolahan"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "industri padat karya",
+        "sektor riil"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/129930/industri-padat-karya-catatkan-phk-terbanyak-di-tahun-2026/2",
+      "_scraped_at": "2026-12-16T22:05:28.879Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "DKI Operasi Pasar Kedelai usai Perajin Tempe Batal Mogok - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/130564/dki-operasi-pasar-kedelai-usai-perajin-tempe-batal-mogok",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Pemerintah DKI Jakarta melakukan operasi pasar kedelai setelah perajin tempe membatalkan rencana mogok.",
+      "dampak_tenaga_kerja": "Operasi pasar kedelai membantu stabilisasi harga dan mencegah gangguan pada mata pencaharian perajin tempe.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Pertanian",
+        "Perdagangan"
+      ],
+      "kata_kunci": [
+        "operasi pasar",
+        "kedelai",
+        "perajin tempe"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/130564/dki-operasi-pasar-kedelai-usai-perajin-tempe-batal-mogok",
+      "_scraped_at": "2026-12-16T22:05:28.879Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Penambang Usul Relaksasi RKAB Batu Bara 2027, Singgung Risiko PHK - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/130124/penambang-usul-relaksasi-rkab-batu-bara-2027-singgung-risiko-phk",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Penambang batu bara mengusulkan relaksasi RKAB 2027, menyinggung risiko PHK jika tidak disetujui.",
+      "dampak_tenaga_kerja": "Relaksasi RKAB dapat mencegah PHK massal di sektor pertambangan batu bara.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Pertambangan & Penggalian"
+      ],
+      "kata_kunci": [
+        "RKAB",
+        "batu bara",
+        "PHK"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/130124/penambang-usul-relaksasi-rkab-batu-bara-2027-singgung-risiko-phk",
+      "_scraped_at": "2026-12-16T22:05:28.880Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "RKAB Batu Bara 2027 Dibatasi, Penambang Bisa Efisiensi hingga PHK - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/130452/rkab-batu-bara-2027-dibatasi-penambang-bisa-efisiensi-hingga-phk",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Pembatasan RKAB batu bara 2027 dapat memaksa penambang melakukan efisiensi, termasuk PHK.",
+      "dampak_tenaga_kerja": "Pembatasan RKAB berpotensi meningkatkan pengangguran di sektor pertambangan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Pertambangan & Penggalian"
+      ],
+      "kata_kunci": [
+        "RKAB",
+        "efisiensi",
+        "PHK"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/130452/rkab-batu-bara-2027-dibatasi-penambang-bisa-efisiensi-hingga-phk",
+      "_scraped_at": "2026-12-16T22:05:28.880Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Obligasi AS Pertahankan Kenaikan Usai Data Tenaga Kerja - Global - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/129958/obligasi-as-pertahankan-kenaikan-usai-data-tenaga-kerja/2",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Obligasi AS mempertahankan kenaikan setelah rilis data tenaga kerja.",
+      "dampak_tenaga_kerja": "Tidak ada dampak langsung terhadap tenaga kerja Indonesia.",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [],
+      "kata_kunci": [
+        "obligasi AS",
+        "data tenaga kerja"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/129958/obligasi-as-pertahankan-kenaikan-usai-data-tenaga-kerja/2",
+      "_scraped_at": "2026-12-16T22:05:28.880Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "4 Faktor Pemicu PHK 90 Ribu Orang di 2026 Versi Buruh - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/129914/4-faktor-pemicu-phk-90-ribu-orang-di-2026-versi-buruh/2",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Serikat buruh mengidentifikasi 4 faktor pemicu PHK 90 ribu orang di tahun 2026.",
+      "dampak_tenaga_kerja": "PHK massal berdampak pada peningkatan pengangguran dan penurunan kesejahteraan pekerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "90.000 pekerja di-PHK"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "serikat buruh",
+        "pengangguran"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/129914/4-faktor-pemicu-phk-90-ribu-orang-di-2026-versi-buruh/2",
+      "_scraped_at": "2026-12-16T22:05:28.881Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Prabowo: Investasi Rp3.923 T Ciptakan 5,4 Juta Lapangan Kerja - Sektor Riil - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/130496/prabowo-investasi-rp3-923-t-ciptakan-5-4-juta-lapangan-kerja/2",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Prabowo menyatakan investasi Rp3.923 triliun akan menciptakan 5,4 juta lapangan kerja.",
+      "dampak_tenaga_kerja": "Investasi besar ini berpotensi mengurangi pengangguran dan meningkatkan kesempatan kerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp3.923 triliun",
+        "5,4 juta lapangan kerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "investasi",
+        "lapangan kerja",
+        "pengangguran"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/130496/prabowo-investasi-rp3-923-t-ciptakan-5-4-juta-lapangan-kerja/2",
+      "_scraped_at": "2026-12-16T22:05:28.881Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kemenkeu Pastikan Bantuan Subsidi Upah Tak Kena Pajak - Market - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/130656/kemenkeu-pastikan-bantuan-subsidi-upah-tak-kena-pajak/2",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Kemenkeu memastikan bantuan subsidi upah tidak kena pajak.",
+      "dampak_tenaga_kerja": "Kebijakan ini membantu meningkatkan pendapatan bersih pekerja yang menerima subsidi upah.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "subsidi upah",
+        "pajak",
+        "pendapatan pekerja"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/130656/kemenkeu-pastikan-bantuan-subsidi-upah-tak-kena-pajak/2",
+      "_scraped_at": "2026-12-16T22:05:28.881Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Amran Targetkan 100 Ribu Lapangan Kerja dari Pengembangan Kopi-Sawit di Papua - kumparan.com - Kumparan.com",
+      "link": "https://kumparan.com/kumparannews/amran-targetkan-100-ribu-lapangan-kerja-dari-pengembangan-kopi-sawit-di-papua-28m8hNe2A2X",
+      "outlet": "Kumparan",
+      "ringkasan": "Amran menargetkan penciptaan 100 ribu lapangan kerja dari pengembangan kopi dan sawit di Papua.",
+      "dampak_tenaga_kerja": "Pengembangan sektor pertanian di Papua dapat mengurangi pengangguran dan meningkatkan ekonomi lokal.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "100.000 lapangan kerja"
+      ],
+      "sektor_terdampak": [
+        "Pertanian"
+      ],
+      "kata_kunci": [
+        "lapangan kerja",
+        "kopi",
+        "sawit",
+        "Papua"
+      ],
+      "_source_url": "https://kumparan.com/kumparannews/amran-targetkan-100-ribu-lapangan-kerja-dari-pengembangan-kopi-sawit-di-papua-28m8hNe2A2X",
+      "_scraped_at": "2026-12-16T22:05:28.881Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kemnaker Akui Regulasi Perlindungan Pekerja Informal dari Kekerasan Masih Terbatas - kumparan.com - Kumparan.com",
+      "link": "https://kumparan.com/kumparannews/kemnaker-akui-regulasi-perlindungan-pekerja-informal-dari-kekerasan-masih-terbatas-28lQJXvDQjc",
+      "outlet": "Kumparan",
+      "ringkasan": "Kemnaker mengakui regulasi perlindungan pekerja informal dari kekerasan masih terbatas.",
+      "dampak_tenaga_kerja": "Keterbatasan regulasi meningkatkan risiko kekerasan terhadap pekerja informal.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pekerja informal",
+        "perlindungan",
+        "kekerasan"
+      ],
+      "_source_url": "https://kumparan.com/kumparannews/kemnaker-akui-regulasi-perlindungan-pekerja-informal-dari-kekerasan-masih-terbatas-28lQJXvDQjc",
+      "_scraped_at": "2026-12-16T22:05:28.881Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
     }
   ],
   "_source_url": "/home/runner/work/DashboadPercobaan/DashboadPercobaan/data/news/2026-12-16.json",
-  "_scraped_at": "2026-12-16T12:50:57.844Z"
+  "_scraped_at": "2026-12-16T22:05:31.884Z"
 }
