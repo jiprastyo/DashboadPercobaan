@@ -1,0 +1,2265 @@
+{
+  "date": "2026-12-19",
+  "totalArticles": 50,
+  "totalBatches": 5,
+  "expectedBatches": 31,
+  "complete": false,
+  "failedBatches": 0,
+  "totalTokensUsed": 19554,
+  "providerChain": [
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "provider": "cohere",
+      "model": "command-a-03-2025"
+    },
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    }
+  ],
+  "batches": [
+    {
+      "batchIndex": 0,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Gaji Pekerja RI Tergerus Inflasi, Wamenko Dradjad Ungkap Biang Keroknya - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/gaji-pekerja-ri-tergerus-inflasi-wamenko-dradjad-ungkap-biang-keroknya",
+          "outlet": "Kontan",
+          "ringkasan": "Gaji pekerja di Indonesia tergerus inflasi, menurut Wamenko Dradjad. Artikel ini membahas penyebab utama erosi daya beli pekerja.",
+          "dampak_tenaga_kerja": "Menurunnya daya beli pekerja dapat mengurangi kesejahteraan dan meningkatkan ketidakpuasan tenaga kerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "gaji",
+            "inflasi",
+            "daya beli"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/gaji-pekerja-ri-tergerus-inflasi-wamenko-dradjad-ungkap-biang-keroknya",
+          "_scraped_at": "2026-12-19T06:35:54.662Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BRI Salurkan BSU Rp 1,96 Triliun kepada 3,25 Juta Pekerja - kontan.co.id",
+          "link": "https://keuangan.kontan.co.id/news/bri-salurkan-bsu-rp-196-triliun-kepada-325-juta-pekerja",
+          "outlet": "Kontan",
+          "ringkasan": "Bank BRI menyalurkan Bantuan Subsidi Upah (BSU) sebesar Rp 1,96 triliun kepada 3,25 juta pekerja sebagai bentuk dukungan pemerintah.",
+          "dampak_tenaga_kerja": "BSU membantu meningkatkan daya beli pekerja dan meringankan beban ekonomi, terutama bagi pekerja berpenghasilan rendah.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp 1,96 triliun",
+            "3,25 juta pekerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "subsidi upah",
+            "BRI"
+          ],
+          "_source_url": "https://keuangan.kontan.co.id/news/bri-salurkan-bsu-rp-196-triliun-kepada-325-juta-pekerja",
+          "_scraped_at": "2026-12-19T06:35:54.665Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Dradjad Klaim BSU Bisa Mengganti Daya Beli Pekerja yang Tergerus Inflasi - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/dradjad-klaim-bsu-bisa-mengganti-daya-beli-pekerja-yang-tergerus-inflasi",
+          "outlet": "Kontan",
+          "ringkasan": "Dradjad mengklaim bahwa BSU dapat menggantikan daya beli pekerja yang tergerus inflasi, memberikan solusi sementara.",
+          "dampak_tenaga_kerja": "BSU diharapkan dapat menjaga stabilitas ekonomi pekerja dan mengurangi dampak negatif inflasi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "daya beli",
+            "inflasi"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/dradjad-klaim-bsu-bisa-mengganti-daya-beli-pekerja-yang-tergerus-inflasi",
+          "_scraped_at": "2026-12-19T06:35:54.666Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Lapangan Kerja Formal Baru 40%, Ekonom Minta Pemerintah Percepat Industrialisasi - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/lapangan-kerja-formal-baru-40-ekonom-minta-pemerintah-percepat-industrialisasi",
+          "outlet": "Kontan",
+          "ringkasan": "Hanya 40% lapangan kerja di Indonesia yang formal. Ekonom mendesak pemerintah untuk mempercepat industrialisasi guna meningkatkan jumlah pekerjaan formal.",
+          "dampak_tenaga_kerja": "Peningkatan industrialisasi dapat menciptakan lebih banyak lapangan kerja formal, meningkatkan perlindungan tenaga kerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "40%"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "lapangan kerja formal",
+            "industrialisasi"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/lapangan-kerja-formal-baru-40-ekonom-minta-pemerintah-percepat-industrialisasi",
+          "_scraped_at": "2026-12-19T06:35:54.666Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "LPEI Salurkan Pembiayaan Ekspor Rp 34,05 Triliun, Serap Potensi 369.000 Tenaga Kerja - kontan.co.id",
+          "link": "https://keuangan.kontan.co.id/news/lpei-salurkan-pembiayaan-ekspor-rp-3405-triliun-serap-potensi-369000-tenaga-kerja",
+          "outlet": "Kontan",
+          "ringkasan": "LPEI menyalurkan pembiayaan ekspor Rp 34,05 triliun, yang berpotensi menyerap 369.000 tenaga kerja.",
+          "dampak_tenaga_kerja": "Pembiayaan ekspor ini dapat meningkatkan kesempatan kerja dan mendorong pertumbuhan ekonomi melalui sektor perdagangan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp 34,05 triliun",
+            "369.000 tenaga kerja"
+          ],
+          "sektor_terdampak": [
+            "Perdagangan"
+          ],
+          "kata_kunci": [
+            "pembiayaan ekspor",
+            "tenaga kerja"
+          ],
+          "_source_url": "https://keuangan.kontan.co.id/news/lpei-salurkan-pembiayaan-ekspor-rp-3405-triliun-serap-potensi-369000-tenaga-kerja",
+          "_scraped_at": "2026-12-19T06:35:54.667Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Klaim Pengangguran AS Terendah dalam 57 Tahun, Sinyal Pasar Kerja Menguat - kontan.co.id",
+          "link": "https://internasional.kontan.co.id/news/klaim-pengangguran-as-terendah-dalam-57-tahun-sinyal-pasar-kerja-menguat",
+          "outlet": "Kontan",
+          "ringkasan": "Klaim pengangguran di AS mencapai level terendah dalam 57 tahun, menandakan penguatan pasar kerja AS.",
+          "dampak_tenaga_kerja": "Tidak langsung berdampak pada tenaga kerja Indonesia, tetapi dapat mempengaruhi investasi asing dan ekonomi global.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [],
+          "kata_kunci": [
+            "pengangguran",
+            "pasar kerja AS"
+          ],
+          "_source_url": "https://internasional.kontan.co.id/news/klaim-pengangguran-as-terendah-dalam-57-tahun-sinyal-pasar-kerja-menguat",
+          "_scraped_at": "2026-12-19T06:35:54.667Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Investasi Rp364 Triliun! Proyek Blok Masela Serap 12.000 Pekerja, Ini Potensinya - Kontan TV",
+          "link": "https://tv.kontan.co.id/video/iV4fY1gWMFc",
+          "outlet": "Kontan",
+          "ringkasan": "Proyek Blok Masela dengan investasi Rp 364 triliun diperkirakan akan menyerap 12.000 pekerja.",
+          "dampak_tenaga_kerja": "Proyek ini dapat meningkatkan kesempatan kerja di sektor energi dan mendorong pertumbuhan ekonomi daerah.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp 364 triliun",
+            "12.000 pekerja"
+          ],
+          "sektor_terdampak": [
+            "Pengadaan Listrik & Gas"
+          ],
+          "kata_kunci": [
+            "investasi",
+            "tenaga kerja",
+            "Blok Masela"
+          ],
+          "_source_url": "https://tv.kontan.co.id/video/iV4fY1gWMFc",
+          "_scraped_at": "2026-12-19T06:35:54.668Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "PT Pos Indonesia Mulai Menyalurkan Bantuan Subsidi Upah (BSU) - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/pt-pos-indonesia-mulai-menyalurkan-bantuan-subsidi-upah-bsu",
+          "outlet": "Kontan",
+          "ringkasan": "PT Pos Indonesia mulai menyalurkan Bantuan Subsidi Upah (BSU) kepada pekerja yang berhak.",
+          "dampak_tenaga_kerja": "Penyaluran BSU membantu meningkatkan kesejahteraan pekerja dan meringankan beban ekonomi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "PT Pos Indonesia"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/pt-pos-indonesia-mulai-menyalurkan-bantuan-subsidi-upah-bsu",
+          "_scraped_at": "2026-12-19T06:35:54.668Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "ADPI: Kenaikan UMP 2027 Tak Otomatis Dongkrak Iuran Dana Pensiun - kontan.co.id",
+          "link": "https://keuangan.kontan.co.id/news/adpi-kenaikan-ump-2027-tak-otomatis-dongkrak-iuran-dana-pensiun",
+          "outlet": "Kontan",
+          "ringkasan": "ADPI menyatakan bahwa kenaikan UMP 2027 tidak otomatis meningkatkan iuran dana pensiun.",
+          "dampak_tenaga_kerja": "Kenaikan UMP tanpa peningkatan iuran pensiun dapat mempengaruhi kesejahteraan jangka panjang pekerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "dana pensiun"
+          ],
+          "_source_url": "https://keuangan.kontan.co.id/news/adpi-kenaikan-ump-2027-tak-otomatis-dongkrak-iuran-dana-pensiun",
+          "_scraped_at": "2026-12-19T06:35:54.668Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Ditjen Pajak Pastikan Bantuan Subsidi Upah (BSU) Rp 600.000 Tidak Dipotong PPh - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/ditjen-pajak-pastikan-bantuan-subsidi-upah-bsu-rp-600000-tidak-dipotong-pph",
+          "outlet": "Kontan",
+          "ringkasan": "Ditjen Pajak memastikan bahwa BSU sebesar Rp 600.000 tidak akan dipotong PPh, memberikan manfaat penuh kepada pekerja.",
+          "dampak_tenaga_kerja": "Kebijakan ini meningkatkan nilai efektif BSU dan membantu pekerja dalam menghadapi tekanan ekonomi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp 600.000"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "PPh",
+            "Ditjen Pajak"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/ditjen-pajak-pastikan-bantuan-subsidi-upah-bsu-rp-600000-tidak-dipotong-pph",
+          "_scraped_at": "2026-12-19T06:35:54.669Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2505,
+        "completionTokens": 1387,
+        "totalTokens": 3892
+      }
+    },
+    {
+      "batchIndex": 1,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Investasi Transisi Energi US$ 190 Miliar, Peluang 1,7 Juta Lapangan Kerja Terbuka - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/investasi-transisi-energi-us-190-miliar-peluang-17-juta-lapangan-kerja-terbuka",
+          "outlet": "Kontan",
+          "ringkasan": "Investasi transisi energi sebesar US$ 190 miliar diprediksi membuka 1,7 juta lapangan kerja baru di Indonesia.",
+          "dampak_tenaga_kerja": "Membuka peluang kerja baru dalam sektor energi terbarukan, meningkatkan penyerapan tenaga kerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "US$ 190 miliar",
+            "1,7 juta lapangan kerja"
+          ],
+          "sektor_terdampak": [
+            "Pengadaan Listrik & Gas"
+          ],
+          "kata_kunci": [
+            "investasi",
+            "transisi energi",
+            "lapangan kerja"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/investasi-transisi-energi-us-190-miliar-peluang-17-juta-lapangan-kerja-terbuka",
+          "_scraped_at": "2026-12-19T06:38:45.518Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Berita Terkini Terkait kekurangan tenaga kerja - kontan.co.id",
+          "link": "https://momsmoney.kontan.co.id/tag/kekurangan-tenaga-kerja",
+          "outlet": "Kontan",
+          "ringkasan": "Berita terkini membahas kekurangan tenaga kerja di berbagai sektor di Indonesia.",
+          "dampak_tenaga_kerja": "Menunjukkan ketidakseimbangan antara permintaan dan ketersediaan tenaga kerja, berpotensi menghambat pertumbuhan ekonomi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Penerbitan & Penyiaran"
+          ],
+          "kata_kunci": [
+            "kekurangan tenaga kerja",
+            "permintaan tenaga kerja"
+          ],
+          "_source_url": "https://momsmoney.kontan.co.id/tag/kekurangan-tenaga-kerja",
+          "_scraped_at": "2026-12-19T06:38:45.518Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Bisa Diakses, Cek Penerima BSU 2026 Rp 600.000 Pakai NIK KTP Di Bsu.kemnaker.go.id - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/bisa-diakses-cek-penerima-bsu-2026-rp-600000-pakai-nik-ktp-di-bsukemnakergoid",
+          "outlet": "Kontan",
+          "ringkasan": "Pemerintah membuka akses pengecekan penerima BSU 2026 sebesar Rp 600.000 melalui website resmi menggunakan NIK KTP.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja informal, tetapi tidak langsung berdampak pada pasar kerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Rp 600.000"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "kesejahteraan pekerja",
+            "NIK KTP"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/bisa-diakses-cek-penerima-bsu-2026-rp-600000-pakai-nik-ktp-di-bsukemnakergoid",
+          "_scraped_at": "2026-12-19T06:38:45.519Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Mahasiswa Indonesia di AS Minta Prabowo Buka Lapangan Kerja bagi Lulusan Luar Negeri - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/mahasiswa-indonesia-di-as-minta-prabowo-buka-lapangan-kerja-bagi-lulusan-luar-negeri",
+          "outlet": "Kontan",
+          "ringkasan": "Mahasiswa Indonesia di AS meminta Prabowo membuka lapangan kerja bagi lulusan luar negeri.",
+          "dampak_tenaga_kerja": "Potensi peningkatan persaingan di pasar kerja domestik, tetapi juga dapat meningkatkan kualitas SDM.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "lulusan luar negeri",
+            "lapangan kerja",
+            "persaingan"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/mahasiswa-indonesia-di-as-minta-prabowo-buka-lapangan-kerja-bagi-lulusan-luar-negeri",
+          "_scraped_at": "2026-12-19T06:38:45.519Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pelaku Usaha Minta Angkutan Bahan Baku Dikecualikan dari Pembatasan Truk Nataru - kontan.co.id",
+          "link": "https://industri.kontan.co.id/news/pelaku-usaha-minta-angkutan-bahan-baku-dikecualikan-dari-pembatasan-truk-nataru",
+          "outlet": "Kontan",
+          "ringkasan": "Pelaku usaha meminta pengecualian angkutan bahan baku dari pembatasan truk selama periode Nataru.",
+          "dampak_tenaga_kerja": "Mencegah gangguan pasokan bahan baku, menjaga kelangsungan produksi dan tenaga kerja di sektor industri.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "angkutan bahan baku",
+            "pembatasan truk",
+            "Nataru"
+          ],
+          "_source_url": "https://industri.kontan.co.id/news/pelaku-usaha-minta-angkutan-bahan-baku-dikecualikan-dari-pembatasan-truk-nataru",
+          "_scraped_at": "2026-12-19T06:38:45.519Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "5 Saksi Makar Lingkar Istana Ternyata Pekerja di Kediaman Prabowo Hambalang - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261219/16/2030849/5-saksi-makar-lingkar-istana-ternyata-pekerja-di-kediaman-prabowo-hambalang",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Lima saksi makar lingkar istana ternyata pekerja di kediaman Prabowo Hambalang.",
+          "dampak_tenaga_kerja": "Tidak ada dampak langsung terhadap pasar kerja, lebih terkait isu politik.",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "saksi makar",
+            "politik"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261219/16/2030849/5-saksi-makar-lingkar-istana-ternyata-pekerja-di-kediaman-prabowo-hambalang",
+          "_scraped_at": "2026-12-19T06:38:45.519Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Cek Namamu di Daftar Penerima BSU 2026, Ini Link Resmi Buat Pekerja/Karyawan - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261218/243/2030758/cek-namamu-di-daftar-penerima-bsu-2026-ini-link-resmi-buat-pekerjakaryawan",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Pekerja/karyawan dapat mengecek nama mereka di daftar penerima BSU 2026 melalui link resmi.",
+          "dampak_tenaga_kerja": "Meningkatkan transparansi dan aksesibilitas bantuan sosial, tetapi tidak langsung berdampak pada pasar kerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "transparansi",
+            "bantuan sosial"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261218/243/2030758/cek-namamu-di-daftar-penerima-bsu-2026-ini-link-resmi-buat-pekerjakaryawan",
+          "_scraped_at": "2026-12-19T06:38:45.520Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Sopir dan Pekerja Logistik Keluhkan Pembatasan Truk 19 Hari saat Nataru - Bisnis.com - Ekonomi",
+          "link": "https://ekonomi.bisnis.com/read/20261218/98/2030684/sopir-dan-pekerja-logistik-keluhkan-pembatasan-truk-19-hari-saat-nataru",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Sopir dan pekerja logistik mengeluhkan pembatasan truk selama 19 hari pada periode Nataru.",
+          "dampak_tenaga_kerja": "Mengganggu operasional logistik, berpotensi mengurangi pendapatan pekerja dan menghambat distribusi barang.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "19 hari"
+          ],
+          "sektor_terdampak": [
+            "Transportasi & Penyimpanan"
+          ],
+          "kata_kunci": [
+            "pembatasan truk",
+            "logistik",
+            "Nataru"
+          ],
+          "_source_url": "https://ekonomi.bisnis.com/read/20261218/98/2030684/sopir-dan-pekerja-logistik-keluhkan-pembatasan-truk-19-hari-saat-nataru",
+          "_scraped_at": "2026-12-19T06:38:45.520Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BRI Perluas Akses Dana Pensiun Pekerja Informal melalui BRILink Mobile - Bisnis.com",
+          "link": "https://finansial.bisnis.com/read/20261218/90/2030693/bri-perluas-akses-dana-pensiun-pekerja-informal-melalui-brilink-mobile",
+          "outlet": "Bisnis.com",
+          "ringkasan": "BRI memperluas akses dana pensiun untuk pekerja informal melalui aplikasi BRILink Mobile.",
+          "dampak_tenaga_kerja": "Meningkatkan perlindungan sosial pekerja informal, tetapi tidak langsung berdampak pada pasar kerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "dana pensiun",
+            "pekerja informal",
+            "BRILink Mobile"
+          ],
+          "_source_url": "https://finansial.bisnis.com/read/20261218/90/2030693/bri-perluas-akses-dana-pensiun-pekerja-informal-melalui-brilink-mobile",
+          "_scraped_at": "2026-12-19T06:38:45.521Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "IBM PHK 230 Karyawan Lewat Rapat Online 10 Menit - Bisnis Tekno",
+          "link": "https://teknologi.bisnis.com/read/20261218/84/2030789/ibm-phk-230-karyawan-lewat-rapat-online-10-menit",
+          "outlet": "Bisnis.com",
+          "ringkasan": "IBM melakukan PHK terhadap 230 karyawan melalui rapat online yang hanya berlangsung 10 menit.",
+          "dampak_tenaga_kerja": "Meningkatkan angka pengangguran di sektor teknologi, berpotensi berdampak pada pasar kerja terkait.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "230 karyawan",
+            "10 menit"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "pengangguran",
+            "teknologi"
+          ],
+          "_source_url": "https://teknologi.bisnis.com/read/20261218/84/2030789/ibm-phk-230-karyawan-lewat-rapat-online-10-menit",
+          "_scraped_at": "2026-12-19T06:38:45.521Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2567,
+        "completionTokens": 1338,
+        "totalTokens": 3905
+      }
+    },
+    {
+      "batchIndex": 2,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Aturan WFA 23 Desember & 4 Januari 2027: Pekerja/Karyawan Swasta Dapat? - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261217/243/2030489/aturan-wfa-23-desember-4-januari-2027-pekerjakaryawan-swasta-dapat",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Artikel membahas aturan Work From Anywhere (WFA) pada 23 Desember 2026 dan 4 Januari 2027, dengan pertanyaan apakah pekerja swasta dapat memanfaatkan kebijakan ini.",
+          "dampak_tenaga_kerja": "Jika diterapkan, WFA dapat meningkatkan fleksibilitas kerja dan mengurangi biaya transportasi, tetapi juga berpotensi mengurangi interaksi sosial di tempat kerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "WFA",
+            "fleksibilitas kerja",
+            "pekerja swasta"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261217/243/2030489/aturan-wfa-23-desember-4-januari-2027-pekerjakaryawan-swasta-dapat",
+          "_scraped_at": "2026-12-19T06:42:06.357Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Industri Rokok Elektronik di Bali Serap Ribuan Tenaga Kerja dan Cukai Rp12 Miliar - Bisnis.com",
+          "link": "https://bali.bisnis.com/read/20261217/537/2030485/industri-rokok-elektronik-di-bali-serap-ribuan-tenaga-kerja-dan-cukai-rp12-miliar",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Industri rokok elektronik di Bali menyerap ribuan tenaga kerja dan menyumbang cukai sebesar Rp12 miliar.",
+          "dampak_tenaga_kerja": "Industri ini menciptakan lapangan kerja baru dan berkontribusi pada pendapatan negara melalui cukai.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "ribuan tenaga kerja",
+            "Rp12 miliar"
+          ],
+          "sektor_terdampak": [
+            "Industri Manufaktur"
+          ],
+          "kata_kunci": [
+            "rokok elektronik",
+            "tenaga kerja",
+            "cukai"
+          ],
+          "_source_url": "https://bali.bisnis.com/read/20261217/537/2030485/industri-rokok-elektronik-di-bali-serap-ribuan-tenaga-kerja-dan-cukai-rp12-miliar",
+          "_scraped_at": "2026-12-19T06:42:06.357Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Ekspansi Investor Vietnam di Jepara Siap Tampung 10.000 Tenaga Kerja - Bisnis.com - Semarang",
+          "link": "https://semarang.bisnis.com/read/20261217/536/2030462/ekspansi-investor-vietnam-di-jepara-siap-tampung-10000-tenaga-kerja",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Investor Vietnam di Jepara berencana memperluas investasi dan siap menampung 10.000 tenaga kerja.",
+          "dampak_tenaga_kerja": "Ekspansi ini akan mengurangi pengangguran dan meningkatkan pendapatan masyarakat lokal.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "10.000 tenaga kerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "investor Vietnam",
+            "ekspansi",
+            "tenaga kerja"
+          ],
+          "_source_url": "https://semarang.bisnis.com/read/20261217/536/2030462/ekspansi-investor-vietnam-di-jepara-siap-tampung-10000-tenaga-kerja",
+          "_scraped_at": "2026-12-19T06:42:06.358Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Dana Jaminan Sosial Pekerja Garut Belum Terserap - Bisnis Indonesia e-Paper",
+          "link": "https://epaper.bisnis.com/articles/read/20261217/436/2030254/dana-jaminan-sosial-pekerja-garut-belum-terserap",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Dana jaminan sosial untuk pekerja di Garut belum terserap dengan baik.",
+          "dampak_tenaga_kerja": "Kurangnya penyerapan dana dapat memengaruhi kesejahteraan pekerja dan keluarga mereka.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Kesehatan & Sosial"
+          ],
+          "kata_kunci": [
+            "jaminan sosial",
+            "penyerapan dana",
+            "kesejahteraan pekerja"
+          ],
+          "_source_url": "https://epaper.bisnis.com/articles/read/20261217/436/2030254/dana-jaminan-sosial-pekerja-garut-belum-terserap",
+          "_scraped_at": "2026-12-19T06:42:06.358Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BPJS Ketenagakerjaan & PT Sampoerna Karya Bangsa Bantu Ahli Waris Mandiri - Bisnis.com",
+          "link": "https://finansial.bisnis.com/read/20261217/215/2030329/bpjs-ketenagakerjaan-pt-sampoerna-karya-bangsa-bantu-ahli-waris-mandiri",
+          "outlet": "Bisnis.com",
+          "ringkasan": "BPJS Ketenagakerjaan dan PT Sampoerna Karya Bangsa memberikan bantuan kepada ahli waris pekerja mandiri.",
+          "dampak_tenaga_kerja": "Bantuan ini meningkatkan perlindungan sosial bagi pekerja mandiri dan keluarga mereka.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BPJS Ketenagakerjaan",
+            "bantuan",
+            "ahli waris"
+          ],
+          "_source_url": "https://finansial.bisnis.com/read/20261217/215/2030329/bpjs-ketenagakerjaan-pt-sampoerna-karya-bangsa-bantu-ahli-waris-mandiri",
+          "_scraped_at": "2026-12-19T06:42:06.358Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "PT NNI Bekali Pekerja Indonesia-Tiongkok Pemahaman Budaya dan Kearifan Lokal Morowali Utara - Bisnis.com - Ekonomi",
+          "link": "https://ekonomi.bisnis.com/read/20261216/44/2030174/pt-nni-bekali-pekerja-indonesia-tiongkok-pemahaman-budaya-dan-kearifan-lokal-morowali-utara",
+          "outlet": "Bisnis.com",
+          "ringkasan": "PT NNI memberikan pelatihan pemahaman budaya dan kearifan lokal kepada pekerja Indonesia dan Tiongkok di Morowali Utara.",
+          "dampak_tenaga_kerja": "Pelatihan ini meningkatkan harmonisasi dan produktivitas pekerja dari kedua negara.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pelatihan budaya",
+            "harmonisasi",
+            "pekerja Indonesia-Tiongkok"
+          ],
+          "_source_url": "https://ekonomi.bisnis.com/read/20261216/44/2030174/pt-nni-bekali-pekerja-indonesia-tiongkok-pemahaman-budaya-dan-kearifan-lokal-morowali-utara",
+          "_scraped_at": "2026-12-19T06:42:06.359Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Amran Beberkan Upaya Tekan Angka Pengangguran di Papua Lewat Kebun Kopi - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261216/15/2030012/amran-beberkan-upaya-tekan-angka-pengangguran-di-papua-lewat-kebun-kopi",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Amran menjelaskan upaya mengurangi pengangguran di Papua melalui pengembangan kebun kopi.",
+          "dampak_tenaga_kerja": "Program ini dapat menciptakan lapangan kerja baru dan meningkatkan ekonomi lokal di Papua.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pertanian"
+          ],
+          "kata_kunci": [
+            "pengangguran",
+            "kebun kopi",
+            "Papua"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261216/15/2030012/amran-beberkan-upaya-tekan-angka-pengangguran-di-papua-lewat-kebun-kopi",
+          "_scraped_at": "2026-12-19T06:42:06.359Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Simulasi Gaji Bersih UMK 2027 Jika Dipotong Iuran BPJS - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261217/243/2030435/simulasi-gaji-bersih-umk-2027-jika-dipotong-iuran-bpjs",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Artikel menyimulasikan gaji bersih UMK 2027 setelah dipotong iuran BPJS.",
+          "dampak_tenaga_kerja": "Simulasi ini membantu pekerja memahami pendapatan bersih mereka dan dampak potongan iuran BPJS.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK 2027",
+            "iuran BPJS",
+            "gaji bersih"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261217/243/2030435/simulasi-gaji-bersih-umk-2027-jika-dipotong-iuran-bpjs",
+          "_scraped_at": "2026-12-19T06:42:06.359Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BSU 2026 Kemnaker Cair via Himbara & Pos, Cek Link, Nominal & Namamu di Sini - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261215/243/2029631/bsu-2026-kemnaker-cair-via-himbara-pos-cek-link-nominal-namamu-di-sini",
+          "outlet": "Bisnis.com",
+          "ringkasan": "BSU (Bantuan Sosial UMKM) 2026 dari Kemnaker mulai cair melalui Himbara dan Pos Indonesia.",
+          "dampak_tenaga_kerja": "Bantuan ini mendukung UMKM dan pekerja informal yang terdampak pandemi atau krisis ekonomi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "UMKM"
+          ],
+          "kata_kunci": [
+            "BSU 2026",
+            "Kemnaker",
+            "bantuan sosial"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261215/243/2029631/bsu-2026-kemnaker-cair-via-himbara-pos-cek-link-nominal-namamu-di-sini",
+          "_scraped_at": "2026-12-19T06:42:06.359Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Cara Cek Status Penerima BSU Rp600 Ribu di Website Kemnaker dan Aplikasi JMO - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261215/243/2029586/cara-cek-status-penerima-bsu-rp600-ribu-di-website-kemnaker-dan-aplikasi-jmo",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Artikel menjelaskan cara mengecek status penerima BSU Rp600 ribu melalui website Kemnaker dan aplikasi JMO.",
+          "dampak_tenaga_kerja": "Informasi ini membantu pekerja memastikan penerimaan bantuan sosial yang berhak.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Rp600 ribu"
+          ],
+          "sektor_terdampak": [
+            "UMKM"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "Kemnaker",
+            "penerima bantuan"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261215/243/2029586/cara-cek-status-penerima-bsu-rp600-ribu-di-website-kemnaker-dan-aplikasi-jmo",
+          "_scraped_at": "2026-12-19T06:42:06.360Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2638,
+        "completionTokens": 1337,
+        "totalTokens": 3975
+      }
+    },
+    {
+      "batchIndex": 3,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Viral Larangan Pekerja Wanita Berhijab, Manajemen Fore Coffee Buka Suara - Bisnis.com",
+          "link": "https://www.bisnis.com/read/20261217/638/2030517/viral-larangan-pekerja-wanita-berhijab-manajemen-fore-coffee-buka-suara",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Manajemen Fore Coffee menanggapi viralnya larangan pekerja wanita berhijab. Mereka menjelaskan bahwa kebijakan tersebut bukan larangan, melainkan standar seragam untuk menjaga konsistensi citra merek.",
+          "dampak_tenaga_kerja": "Isu ini dapat memengaruhi persepsi pekerja dan calon pekerja terhadap kebijakan perusahaan, terutama terkait kebebasan berbusana dan inklusi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Makanan & Minuman"
+          ],
+          "kata_kunci": [
+            "larangan berhijab",
+            "kebijakan perusahaan",
+            "inklusi"
+          ],
+          "_source_url": "https://www.bisnis.com/read/20261217/638/2030517/viral-larangan-pekerja-wanita-berhijab-manajemen-fore-coffee-buka-suara",
+          "_scraped_at": "2026-12-19T06:45:02.298Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Terkena PHK? Ini Cara Mengurus Hak Pesangon dan JKP Karyawan/Pekerja - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261214/243/2029408/terkena-phk-ini-cara-mengurus-hak-pesangon-dan-jkp-karyawanpekerja",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Artikel ini memberikan panduan bagi pekerja yang terkena PHK tentang cara mengurus hak pesangon dan Jaminan Kehilangan Pekerjaan (JKP).",
+          "dampak_tenaga_kerja": "Membantu pekerja memahami hak mereka pasca-PHK, mengurangi ketidakpastian dan potensi konflik industrial.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "pesangon",
+            "JKP"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261214/243/2029408/terkena-phk-ini-cara-mengurus-hak-pesangon-dan-jkp-karyawanpekerja",
+          "_scraped_at": "2026-12-19T06:45:02.299Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BSU Kemnaker Cair Hari Ini 14 Desember 2026 via Himbara, Cek Namamu di Sini - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261214/243/2029372/bsu-kemnaker-cair-hari-ini-14-desember-2026-via-himbara-cek-namamu-di-sini",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Bantuan Sosial UMKM (BSU) Kemnaker sebesar Rp600 ribu cair pada 14 Desember 2026 melalui Himbara. Pekerja dapat mengecek nama mereka sebagai penerima.",
+          "dampak_tenaga_kerja": "Menyediakan dukungan finansial bagi pekerja UMKM, membantu meringankan beban ekonomi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp600 ribu"
+          ],
+          "sektor_terdampak": [
+            "UMKM"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "bantuan sosial",
+            "UMKM"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261214/243/2029372/bsu-kemnaker-cair-hari-ini-14-desember-2026-via-himbara-cek-namamu-di-sini",
+          "_scraped_at": "2026-12-19T06:45:02.299Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Cara Daftar BSU 2027 bagi Pekerja dan Buruh, Ini Syarat Resminya - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261214/243/2029293/cara-daftar-bsu-2027-bagi-pekerja-dan-buruh-ini-syarat-resminya",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Artikel ini menjelaskan cara dan syarat resmi untuk mendaftar BSU 2027 bagi pekerja dan buruh.",
+          "dampak_tenaga_kerja": "Memfasilitasi akses pekerja terhadap bantuan sosial, meningkatkan kesejahteraan pekerja berpenghasilan rendah.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "pendaftaran",
+            "syarat"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261214/243/2029293/cara-daftar-bsu-2027-bagi-pekerja-dan-buruh-ini-syarat-resminya",
+          "_scraped_at": "2026-12-19T06:45:02.299Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BSU Kemnaker Rp600 Ribu Cair Hari Ini, Cek Link Berikut Apakah Anda Masuk Sebagai Penerima - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261214/243/2029292/bsu-kemnaker-rp600-ribu-cair-hari-ini-cek-link-berikut-apakah-anda-masuk-sebagai-penerima",
+          "outlet": "Bisnis.com",
+          "ringkasan": "BSU Kemnaker sebesar Rp600 ribu cair hari ini. Pekerja dapat mengecek status penerimaan mereka melalui link yang disediakan.",
+          "dampak_tenaga_kerja": "Menyediakan dukungan finansial langsung bagi pekerja, membantu meringankan beban ekonomi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp600 ribu"
+          ],
+          "sektor_terdampak": [
+            "UMKM"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "pencairan",
+            "UMKM"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261214/243/2029292/bsu-kemnaker-rp600-ribu-cair-hari-ini-cek-link-berikut-apakah-anda-masuk-sebagai-penerima",
+          "_scraped_at": "2026-12-19T06:45:02.299Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BUMN-Swasta Wajib Rekrut Pekerja Difabel - Bisnis Indonesia e-Paper",
+          "link": "https://epaper.bisnis.com/articles/read/20261214/440/2029217/bumn-swasta-wajib-rekrut-pekerja-difabel",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Perusahaan BUMN dan swasta diwajibkan merekrut pekerja difabel sesuai regulasi yang berlaku.",
+          "dampak_tenaga_kerja": "Meningkatkan inklusi pekerja difabel dalam pasar kerja, mengurangi diskriminasi dan meningkatkan kesetaraan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "BUMN",
+            "Swasta"
+          ],
+          "kata_kunci": [
+            "pekerja difabel",
+            "rekrutmen",
+            "inklusi"
+          ],
+          "_source_url": "https://epaper.bisnis.com/articles/read/20261214/440/2029217/bumn-swasta-wajib-rekrut-pekerja-difabel",
+          "_scraped_at": "2026-12-19T06:45:02.300Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "OPINI: Pesangon Wajib Ditabung, Siapa yang Menjaganya? - Bisnis.com",
+          "link": "https://finansial.bisnis.com/read/20261210/215/2029641/opini-pesangon-wajib-ditabung-siapa-yang-menjaganya",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Opini ini membahas pentingnya menabung pesangon dan siapa yang bertanggung jawab menjaganya agar bermanfaat bagi pekerja.",
+          "dampak_tenaga_kerja": "Meningkatkan kesadaran pekerja tentang pengelolaan pesangon, mengurangi risiko keuangan pasca-PHK.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pesangon",
+            "tabungan",
+            "keuangan"
+          ],
+          "_source_url": "https://finansial.bisnis.com/read/20261210/215/2029641/opini-pesangon-wajib-ditabung-siapa-yang-menjaganya",
+          "_scraped_at": "2026-12-19T06:45:02.300Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Cara Mencairkan BSU Kemnaker di Bank Himbara dan Kantor Pos, Cair Besok 14 Desember - Kabar24",
+          "link": "https://kabar24.bisnis.com/read/20261213/243/2029032/cara-mencairkan-bsu-kemnaker-di-bank-himbara-dan-kantor-pos-cair-besok-14-desember",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Artikel ini menjelaskan cara mencairkan BSU Kemnaker di Bank Himbara dan Kantor Pos, dengan pencairan pada 14 Desember.",
+          "dampak_tenaga_kerja": "Memfasilitasi akses pekerja terhadap bantuan sosial, meningkatkan kesejahteraan pekerja berpenghasilan rendah.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Keuangan & Asuransi"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "pencairan",
+            "Himbara"
+          ],
+          "_source_url": "https://kabar24.bisnis.com/read/20261213/243/2029032/cara-mencairkan-bsu-kemnaker-di-bank-himbara-dan-kantor-pos-cair-besok-14-desember",
+          "_scraped_at": "2026-12-19T06:45:02.300Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Mensos Berharap BUMN-Swasta Serap Pekerja Difabel, Minimal 1% dari Total Pegawai - Bisnis.com - Ekonomi",
+          "link": "https://ekonomi.bisnis.com/read/20261212/12/2029090/mensos-berharap-bumn-swasta-serap-pekerja-difabel-minimal-1-dari-total-pegawai",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Menteri Sosial berharap BUMN dan swasta menyerap pekerja difabel minimal 1% dari total pegawai.",
+          "dampak_tenaga_kerja": "Mendorong inklusi pekerja difabel, mengurangi pengangguran di kalangan difabel, dan meningkatkan kesetaraan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "1%"
+          ],
+          "sektor_terdampak": [
+            "BUMN",
+            "Swasta"
+          ],
+          "kata_kunci": [
+            "pekerja difabel",
+            "kuota",
+            "inklusi"
+          ],
+          "_source_url": "https://ekonomi.bisnis.com/read/20261212/12/2029090/mensos-berharap-bumn-swasta-serap-pekerja-difabel-minimal-1-dari-total-pegawai",
+          "_scraped_at": "2026-12-19T06:45:02.301Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pengusaha Waswas Kenaikan UMP 2027 Picu Inflasi, Jabar dan Bali Disorot - Bisnis.com - Ekonomi",
+          "link": "https://ekonomi.bisnis.com/read/20261212/12/2029097/pengusaha-waswas-kenaikan-ump-2027-picu-inflasi-jabar-dan-bali-disorot",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Pengusaha khawatir kenaikan UMP 2027 akan memicu inflasi, terutama di Jawa Barat dan Bali.",
+          "dampak_tenaga_kerja": "Kenaikan UMP dapat meningkatkan daya beli pekerja tetapi juga berisiko memicu inflasi, memengaruhi stabilitas ekonomi.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Industri",
+            "Perdagangan"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "inflasi",
+            "pengusaha"
+          ],
+          "_source_url": "https://ekonomi.bisnis.com/read/20261212/12/2029097/pengusaha-waswas-kenaikan-ump-2027-picu-inflasi-jabar-dan-bali-disorot",
+          "_scraped_at": "2026-12-19T06:45:02.301Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2642,
+        "completionTokens": 1410,
+        "totalTokens": 4052
+      }
+    },
+    {
+      "batchIndex": 4,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "UMP 2027 Naik, Begini Nasib Margin Emiten Tekstil dan Garmen - Bisnis.com - Market",
+          "link": "https://market.bisnis.com/read/20261214/7/2029407/ump-2027-naik-begini-nasib-margin-emiten-tekstil-dan-garmen",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Artikel membahas kenaikan UMP 2027 dan dampaknya terhadap margin emiten tekstil dan garmen. Analisis menunjukkan bahwa kenaikan UMP dapat menekan margin keuntungan perusahaan di sektor ini.",
+          "dampak_tenaga_kerja": "Kenaikan UMP dapat meningkatkan pendapatan pekerja, tetapi juga berisiko mengurangi daya saing perusahaan, yang mungkin berdampak pada penyerapan tenaga kerja di sektor tekstil dan garmen.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "UMP 2027 naik"
+          ],
+          "sektor_terdampak": [
+            "Industri Tekstil dan Garmen"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "margin emiten",
+            "tekstil dan garmen"
+          ],
+          "_source_url": "https://market.bisnis.com/read/20261214/7/2029407/ump-2027-naik-begini-nasib-margin-emiten-tekstil-dan-garmen",
+          "_scraped_at": "2026-12-19T06:46:53.998Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Korban PHK 2027 Dapat Bantuan Upah hingga 6 Bulan, Ini Kriterianya - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261219115910-4-795612/korban-phk-2027-dapat-bantuan-upah-hingga-6-bulan-ini-kriterianya",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Korban PHK pada tahun 2027 akan menerima bantuan upah hingga 6 bulan. Artikel menjelaskan kriteria penerima bantuan tersebut.",
+          "dampak_tenaga_kerja": "Bantuan upah ini dapat meringankan beban finansial pekerja yang di-PHK, tetapi tidak secara langsung menciptakan lapangan kerja baru.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "6 bulan bantuan upah"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "bantuan upah",
+            "kriteria"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261219115910-4-795612/korban-phk-2027-dapat-bantuan-upah-hingga-6-bulan-ini-kriterianya",
+          "_scraped_at": "2026-12-19T06:46:53.998Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Berita Tentang Lapangan Kerja Otomotif Terkini Dan Terlengkap - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/tag/lapangan-kerja-otomotif",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Artikel ini merupakan kumpulan berita terkini tentang lapangan kerja di sektor otomotif, mencakup berbagai isu terkait ketenagakerjaan.",
+          "dampak_tenaga_kerja": "Isu-isu yang dibahas dapat memengaruhi dinamika ketenagakerjaan di sektor otomotif, tetapi tidak ada informasi spesifik tentang dampak langsung.",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Otomotif"
+          ],
+          "kata_kunci": [
+            "lapangan kerja otomotif"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/tag/lapangan-kerja-otomotif",
+          "_scraped_at": "2026-12-19T06:46:53.999Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Berita Tentang Pertumbuhan Tenaga Kerja Terkini Dan Terlengkap - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/tag/pertumbuhan-tenaga-kerja",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Kumpulan berita terkini tentang pertumbuhan tenaga kerja di berbagai sektor, tanpa detail spesifik.",
+          "dampak_tenaga_kerja": "Artikel ini memberikan gambaran umum tentang tren pertumbuhan tenaga kerja, tetapi tidak ada informasi konkret untuk analisis dampak.",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pertumbuhan tenaga kerja"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/tag/pertumbuhan-tenaga-kerja",
+          "_scraped_at": "2026-12-19T06:46:53.999Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Menteri P2MI Ungkap Negara Ini Jadi Tujuan Utama Pekerja Migran RI - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261218173722-4-795489/menteri-p2mi-ungkap-negara-ini-jadi-tujuan-utama-pekerja-migran-ri",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Menteri P2MI mengungkapkan negara tujuan utama pekerja migran Indonesia, tetapi detail negara tidak disebutkan.",
+          "dampak_tenaga_kerja": "Informasi ini penting untuk memahami pola migrasi tenaga kerja Indonesia, tetapi tanpa detail negara, dampak spesifik tidak dapat dianalisis.",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pekerja migran",
+            "negara tujuan"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261218173722-4-795489/menteri-p2mi-ungkap-negara-ini-jadi-tujuan-utama-pekerja-migran-ri",
+          "_scraped_at": "2026-12-19T06:46:54.000Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Berita Tentang Upah Sakit Terkini Dan Terlengkap - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/tag/upah-sakit",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Kumpulan berita terkini tentang upah sakit, mencakup berbagai isu terkait kompensasi untuk pekerja yang sakit.",
+          "dampak_tenaga_kerja": "Isu upah sakit dapat memengaruhi kesejahteraan pekerja, tetapi tidak ada informasi spesifik tentang dampak luasnya.",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "upah sakit"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/tag/upah-sakit",
+          "_scraped_at": "2026-12-19T06:46:54.000Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Begini Cara Menteri P2MI agar Anak Pekerja Migran RI Bisa Hidup Layak - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261218154722-4-795441/begini-cara-menteri-p2mi-agar-anak-pekerja-migran-ri-bisa-hidup-layak",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Menteri P2MI menjelaskan strategi untuk meningkatkan kesejahteraan anak pekerja migran Indonesia.",
+          "dampak_tenaga_kerja": "Strategi ini dapat meningkatkan kesejahteraan keluarga pekerja migran, tetapi dampaknya terhadap pasar kerja secara keseluruhan tidak jelas.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pekerja migran",
+            "kesejahteraan anak"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261218154722-4-795441/begini-cara-menteri-p2mi-agar-anak-pekerja-migran-ri-bisa-hidup-layak",
+          "_scraped_at": "2026-12-19T06:46:54.001Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pabrik Langsung Hengkang dari DKI Gegara Upah Buruh? Ini Kata Bos KBN - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261218155250-4-795443/pabrik-langsung-hengkang-dari-dki-gegara-upah-buruh-ini-kata-bos-kbn",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Artikel membahas kemungkinan pabrik pindah dari DKI Jakarta akibat kenaikan upah buruh, dengan tanggapan dari Bos KBN.",
+          "dampak_tenaga_kerja": "Jika pabrik pindah, dapat berdampak pada pengangguran di DKI Jakarta, tetapi juga mungkin menciptakan lapangan kerja di daerah tujuan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Industri Manufaktur"
+          ],
+          "kata_kunci": [
+            "upah buruh",
+            "pindah pabrik",
+            "DKI Jakarta"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261218155250-4-795443/pabrik-langsung-hengkang-dari-dki-gegara-upah-buruh-ini-kata-bos-kbn",
+          "_scraped_at": "2026-12-19T06:46:54.001Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Berita Tentang Kebahagiaan Pekerja Terkini Dan Terlengkap - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/tag/kebahagiaan-pekerja",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Kumpulan berita terkini tentang kebahagiaan pekerja, mencakup berbagai faktor yang memengaruhi kesejahteraan pekerja.",
+          "dampak_tenaga_kerja": "Kebahagiaan pekerja dapat meningkatkan produktivitas, tetapi tidak ada informasi spesifik tentang dampak kebijakan atau program.",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "kebahagiaan pekerja"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/tag/kebahagiaan-pekerja",
+          "_scraped_at": "2026-12-19T06:46:54.002Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Lewat BRILink Mobile, BRI Permudah Pekerja Informal Siapkan Hari Tua - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/mymoney/20261218113023-72-795346/lewat-brilink-mobile-bri-permudah-pekerja-informal-siapkan-hari-tua",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "BRI meluncurkan BRILink Mobile untuk memudahkan pekerja informal menyiapkan dana hari tua.",
+          "dampak_tenaga_kerja": "Program ini dapat meningkatkan kesejahteraan pekerja informal dalam jangka panjang, tetapi dampaknya terhadap pasar kerja secara keseluruhan terbatas.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Sektor Informal"
+          ],
+          "kata_kunci": [
+            "pekerja informal",
+            "dana hari tua",
+            "BRILink Mobile"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/mymoney/20261218113023-72-795346/lewat-brilink-mobile-bri-permudah-pekerja-informal-siapkan-hari-tua",
+          "_scraped_at": "2026-12-19T06:46:54.002Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2366,
+        "completionTokens": 1364,
+        "totalTokens": 3730
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "title": "Gaji Pekerja RI Tergerus Inflasi, Wamenko Dradjad Ungkap Biang Keroknya - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/gaji-pekerja-ri-tergerus-inflasi-wamenko-dradjad-ungkap-biang-keroknya",
+      "outlet": "Kontan",
+      "ringkasan": "Gaji pekerja di Indonesia tergerus inflasi, menurut Wamenko Dradjad. Artikel ini membahas penyebab utama erosi daya beli pekerja.",
+      "dampak_tenaga_kerja": "Menurunnya daya beli pekerja dapat mengurangi kesejahteraan dan meningkatkan ketidakpuasan tenaga kerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "gaji",
+        "inflasi",
+        "daya beli"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/gaji-pekerja-ri-tergerus-inflasi-wamenko-dradjad-ungkap-biang-keroknya",
+      "_scraped_at": "2026-12-19T06:35:54.662Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BRI Salurkan BSU Rp 1,96 Triliun kepada 3,25 Juta Pekerja - kontan.co.id",
+      "link": "https://keuangan.kontan.co.id/news/bri-salurkan-bsu-rp-196-triliun-kepada-325-juta-pekerja",
+      "outlet": "Kontan",
+      "ringkasan": "Bank BRI menyalurkan Bantuan Subsidi Upah (BSU) sebesar Rp 1,96 triliun kepada 3,25 juta pekerja sebagai bentuk dukungan pemerintah.",
+      "dampak_tenaga_kerja": "BSU membantu meningkatkan daya beli pekerja dan meringankan beban ekonomi, terutama bagi pekerja berpenghasilan rendah.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp 1,96 triliun",
+        "3,25 juta pekerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "subsidi upah",
+        "BRI"
+      ],
+      "_source_url": "https://keuangan.kontan.co.id/news/bri-salurkan-bsu-rp-196-triliun-kepada-325-juta-pekerja",
+      "_scraped_at": "2026-12-19T06:35:54.665Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Dradjad Klaim BSU Bisa Mengganti Daya Beli Pekerja yang Tergerus Inflasi - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/dradjad-klaim-bsu-bisa-mengganti-daya-beli-pekerja-yang-tergerus-inflasi",
+      "outlet": "Kontan",
+      "ringkasan": "Dradjad mengklaim bahwa BSU dapat menggantikan daya beli pekerja yang tergerus inflasi, memberikan solusi sementara.",
+      "dampak_tenaga_kerja": "BSU diharapkan dapat menjaga stabilitas ekonomi pekerja dan mengurangi dampak negatif inflasi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "daya beli",
+        "inflasi"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/dradjad-klaim-bsu-bisa-mengganti-daya-beli-pekerja-yang-tergerus-inflasi",
+      "_scraped_at": "2026-12-19T06:35:54.666Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Lapangan Kerja Formal Baru 40%, Ekonom Minta Pemerintah Percepat Industrialisasi - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/lapangan-kerja-formal-baru-40-ekonom-minta-pemerintah-percepat-industrialisasi",
+      "outlet": "Kontan",
+      "ringkasan": "Hanya 40% lapangan kerja di Indonesia yang formal. Ekonom mendesak pemerintah untuk mempercepat industrialisasi guna meningkatkan jumlah pekerjaan formal.",
+      "dampak_tenaga_kerja": "Peningkatan industrialisasi dapat menciptakan lebih banyak lapangan kerja formal, meningkatkan perlindungan tenaga kerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "40%"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "lapangan kerja formal",
+        "industrialisasi"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/lapangan-kerja-formal-baru-40-ekonom-minta-pemerintah-percepat-industrialisasi",
+      "_scraped_at": "2026-12-19T06:35:54.666Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "LPEI Salurkan Pembiayaan Ekspor Rp 34,05 Triliun, Serap Potensi 369.000 Tenaga Kerja - kontan.co.id",
+      "link": "https://keuangan.kontan.co.id/news/lpei-salurkan-pembiayaan-ekspor-rp-3405-triliun-serap-potensi-369000-tenaga-kerja",
+      "outlet": "Kontan",
+      "ringkasan": "LPEI menyalurkan pembiayaan ekspor Rp 34,05 triliun, yang berpotensi menyerap 369.000 tenaga kerja.",
+      "dampak_tenaga_kerja": "Pembiayaan ekspor ini dapat meningkatkan kesempatan kerja dan mendorong pertumbuhan ekonomi melalui sektor perdagangan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp 34,05 triliun",
+        "369.000 tenaga kerja"
+      ],
+      "sektor_terdampak": [
+        "Perdagangan"
+      ],
+      "kata_kunci": [
+        "pembiayaan ekspor",
+        "tenaga kerja"
+      ],
+      "_source_url": "https://keuangan.kontan.co.id/news/lpei-salurkan-pembiayaan-ekspor-rp-3405-triliun-serap-potensi-369000-tenaga-kerja",
+      "_scraped_at": "2026-12-19T06:35:54.667Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Klaim Pengangguran AS Terendah dalam 57 Tahun, Sinyal Pasar Kerja Menguat - kontan.co.id",
+      "link": "https://internasional.kontan.co.id/news/klaim-pengangguran-as-terendah-dalam-57-tahun-sinyal-pasar-kerja-menguat",
+      "outlet": "Kontan",
+      "ringkasan": "Klaim pengangguran di AS mencapai level terendah dalam 57 tahun, menandakan penguatan pasar kerja AS.",
+      "dampak_tenaga_kerja": "Tidak langsung berdampak pada tenaga kerja Indonesia, tetapi dapat mempengaruhi investasi asing dan ekonomi global.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [],
+      "kata_kunci": [
+        "pengangguran",
+        "pasar kerja AS"
+      ],
+      "_source_url": "https://internasional.kontan.co.id/news/klaim-pengangguran-as-terendah-dalam-57-tahun-sinyal-pasar-kerja-menguat",
+      "_scraped_at": "2026-12-19T06:35:54.667Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Investasi Rp364 Triliun! Proyek Blok Masela Serap 12.000 Pekerja, Ini Potensinya - Kontan TV",
+      "link": "https://tv.kontan.co.id/video/iV4fY1gWMFc",
+      "outlet": "Kontan",
+      "ringkasan": "Proyek Blok Masela dengan investasi Rp 364 triliun diperkirakan akan menyerap 12.000 pekerja.",
+      "dampak_tenaga_kerja": "Proyek ini dapat meningkatkan kesempatan kerja di sektor energi dan mendorong pertumbuhan ekonomi daerah.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp 364 triliun",
+        "12.000 pekerja"
+      ],
+      "sektor_terdampak": [
+        "Pengadaan Listrik & Gas"
+      ],
+      "kata_kunci": [
+        "investasi",
+        "tenaga kerja",
+        "Blok Masela"
+      ],
+      "_source_url": "https://tv.kontan.co.id/video/iV4fY1gWMFc",
+      "_scraped_at": "2026-12-19T06:35:54.668Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "PT Pos Indonesia Mulai Menyalurkan Bantuan Subsidi Upah (BSU) - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/pt-pos-indonesia-mulai-menyalurkan-bantuan-subsidi-upah-bsu",
+      "outlet": "Kontan",
+      "ringkasan": "PT Pos Indonesia mulai menyalurkan Bantuan Subsidi Upah (BSU) kepada pekerja yang berhak.",
+      "dampak_tenaga_kerja": "Penyaluran BSU membantu meningkatkan kesejahteraan pekerja dan meringankan beban ekonomi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "PT Pos Indonesia"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/pt-pos-indonesia-mulai-menyalurkan-bantuan-subsidi-upah-bsu",
+      "_scraped_at": "2026-12-19T06:35:54.668Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "ADPI: Kenaikan UMP 2027 Tak Otomatis Dongkrak Iuran Dana Pensiun - kontan.co.id",
+      "link": "https://keuangan.kontan.co.id/news/adpi-kenaikan-ump-2027-tak-otomatis-dongkrak-iuran-dana-pensiun",
+      "outlet": "Kontan",
+      "ringkasan": "ADPI menyatakan bahwa kenaikan UMP 2027 tidak otomatis meningkatkan iuran dana pensiun.",
+      "dampak_tenaga_kerja": "Kenaikan UMP tanpa peningkatan iuran pensiun dapat mempengaruhi kesejahteraan jangka panjang pekerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "dana pensiun"
+      ],
+      "_source_url": "https://keuangan.kontan.co.id/news/adpi-kenaikan-ump-2027-tak-otomatis-dongkrak-iuran-dana-pensiun",
+      "_scraped_at": "2026-12-19T06:35:54.668Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Ditjen Pajak Pastikan Bantuan Subsidi Upah (BSU) Rp 600.000 Tidak Dipotong PPh - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/ditjen-pajak-pastikan-bantuan-subsidi-upah-bsu-rp-600000-tidak-dipotong-pph",
+      "outlet": "Kontan",
+      "ringkasan": "Ditjen Pajak memastikan bahwa BSU sebesar Rp 600.000 tidak akan dipotong PPh, memberikan manfaat penuh kepada pekerja.",
+      "dampak_tenaga_kerja": "Kebijakan ini meningkatkan nilai efektif BSU dan membantu pekerja dalam menghadapi tekanan ekonomi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp 600.000"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "PPh",
+        "Ditjen Pajak"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/ditjen-pajak-pastikan-bantuan-subsidi-upah-bsu-rp-600000-tidak-dipotong-pph",
+      "_scraped_at": "2026-12-19T06:35:54.669Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Investasi Transisi Energi US$ 190 Miliar, Peluang 1,7 Juta Lapangan Kerja Terbuka - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/investasi-transisi-energi-us-190-miliar-peluang-17-juta-lapangan-kerja-terbuka",
+      "outlet": "Kontan",
+      "ringkasan": "Investasi transisi energi sebesar US$ 190 miliar diprediksi membuka 1,7 juta lapangan kerja baru di Indonesia.",
+      "dampak_tenaga_kerja": "Membuka peluang kerja baru dalam sektor energi terbarukan, meningkatkan penyerapan tenaga kerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "US$ 190 miliar",
+        "1,7 juta lapangan kerja"
+      ],
+      "sektor_terdampak": [
+        "Pengadaan Listrik & Gas"
+      ],
+      "kata_kunci": [
+        "investasi",
+        "transisi energi",
+        "lapangan kerja"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/investasi-transisi-energi-us-190-miliar-peluang-17-juta-lapangan-kerja-terbuka",
+      "_scraped_at": "2026-12-19T06:38:45.518Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Berita Terkini Terkait kekurangan tenaga kerja - kontan.co.id",
+      "link": "https://momsmoney.kontan.co.id/tag/kekurangan-tenaga-kerja",
+      "outlet": "Kontan",
+      "ringkasan": "Berita terkini membahas kekurangan tenaga kerja di berbagai sektor di Indonesia.",
+      "dampak_tenaga_kerja": "Menunjukkan ketidakseimbangan antara permintaan dan ketersediaan tenaga kerja, berpotensi menghambat pertumbuhan ekonomi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Penerbitan & Penyiaran"
+      ],
+      "kata_kunci": [
+        "kekurangan tenaga kerja",
+        "permintaan tenaga kerja"
+      ],
+      "_source_url": "https://momsmoney.kontan.co.id/tag/kekurangan-tenaga-kerja",
+      "_scraped_at": "2026-12-19T06:38:45.518Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Bisa Diakses, Cek Penerima BSU 2026 Rp 600.000 Pakai NIK KTP Di Bsu.kemnaker.go.id - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/bisa-diakses-cek-penerima-bsu-2026-rp-600000-pakai-nik-ktp-di-bsukemnakergoid",
+      "outlet": "Kontan",
+      "ringkasan": "Pemerintah membuka akses pengecekan penerima BSU 2026 sebesar Rp 600.000 melalui website resmi menggunakan NIK KTP.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja informal, tetapi tidak langsung berdampak pada pasar kerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Rp 600.000"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "kesejahteraan pekerja",
+        "NIK KTP"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/bisa-diakses-cek-penerima-bsu-2026-rp-600000-pakai-nik-ktp-di-bsukemnakergoid",
+      "_scraped_at": "2026-12-19T06:38:45.519Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Mahasiswa Indonesia di AS Minta Prabowo Buka Lapangan Kerja bagi Lulusan Luar Negeri - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/mahasiswa-indonesia-di-as-minta-prabowo-buka-lapangan-kerja-bagi-lulusan-luar-negeri",
+      "outlet": "Kontan",
+      "ringkasan": "Mahasiswa Indonesia di AS meminta Prabowo membuka lapangan kerja bagi lulusan luar negeri.",
+      "dampak_tenaga_kerja": "Potensi peningkatan persaingan di pasar kerja domestik, tetapi juga dapat meningkatkan kualitas SDM.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "lulusan luar negeri",
+        "lapangan kerja",
+        "persaingan"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/mahasiswa-indonesia-di-as-minta-prabowo-buka-lapangan-kerja-bagi-lulusan-luar-negeri",
+      "_scraped_at": "2026-12-19T06:38:45.519Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pelaku Usaha Minta Angkutan Bahan Baku Dikecualikan dari Pembatasan Truk Nataru - kontan.co.id",
+      "link": "https://industri.kontan.co.id/news/pelaku-usaha-minta-angkutan-bahan-baku-dikecualikan-dari-pembatasan-truk-nataru",
+      "outlet": "Kontan",
+      "ringkasan": "Pelaku usaha meminta pengecualian angkutan bahan baku dari pembatasan truk selama periode Nataru.",
+      "dampak_tenaga_kerja": "Mencegah gangguan pasokan bahan baku, menjaga kelangsungan produksi dan tenaga kerja di sektor industri.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "angkutan bahan baku",
+        "pembatasan truk",
+        "Nataru"
+      ],
+      "_source_url": "https://industri.kontan.co.id/news/pelaku-usaha-minta-angkutan-bahan-baku-dikecualikan-dari-pembatasan-truk-nataru",
+      "_scraped_at": "2026-12-19T06:38:45.519Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "5 Saksi Makar Lingkar Istana Ternyata Pekerja di Kediaman Prabowo Hambalang - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261219/16/2030849/5-saksi-makar-lingkar-istana-ternyata-pekerja-di-kediaman-prabowo-hambalang",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Lima saksi makar lingkar istana ternyata pekerja di kediaman Prabowo Hambalang.",
+      "dampak_tenaga_kerja": "Tidak ada dampak langsung terhadap pasar kerja, lebih terkait isu politik.",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "saksi makar",
+        "politik"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261219/16/2030849/5-saksi-makar-lingkar-istana-ternyata-pekerja-di-kediaman-prabowo-hambalang",
+      "_scraped_at": "2026-12-19T06:38:45.519Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Cek Namamu di Daftar Penerima BSU 2026, Ini Link Resmi Buat Pekerja/Karyawan - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261218/243/2030758/cek-namamu-di-daftar-penerima-bsu-2026-ini-link-resmi-buat-pekerjakaryawan",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Pekerja/karyawan dapat mengecek nama mereka di daftar penerima BSU 2026 melalui link resmi.",
+      "dampak_tenaga_kerja": "Meningkatkan transparansi dan aksesibilitas bantuan sosial, tetapi tidak langsung berdampak pada pasar kerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "transparansi",
+        "bantuan sosial"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261218/243/2030758/cek-namamu-di-daftar-penerima-bsu-2026-ini-link-resmi-buat-pekerjakaryawan",
+      "_scraped_at": "2026-12-19T06:38:45.520Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Sopir dan Pekerja Logistik Keluhkan Pembatasan Truk 19 Hari saat Nataru - Bisnis.com - Ekonomi",
+      "link": "https://ekonomi.bisnis.com/read/20261218/98/2030684/sopir-dan-pekerja-logistik-keluhkan-pembatasan-truk-19-hari-saat-nataru",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Sopir dan pekerja logistik mengeluhkan pembatasan truk selama 19 hari pada periode Nataru.",
+      "dampak_tenaga_kerja": "Mengganggu operasional logistik, berpotensi mengurangi pendapatan pekerja dan menghambat distribusi barang.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "19 hari"
+      ],
+      "sektor_terdampak": [
+        "Transportasi & Penyimpanan"
+      ],
+      "kata_kunci": [
+        "pembatasan truk",
+        "logistik",
+        "Nataru"
+      ],
+      "_source_url": "https://ekonomi.bisnis.com/read/20261218/98/2030684/sopir-dan-pekerja-logistik-keluhkan-pembatasan-truk-19-hari-saat-nataru",
+      "_scraped_at": "2026-12-19T06:38:45.520Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BRI Perluas Akses Dana Pensiun Pekerja Informal melalui BRILink Mobile - Bisnis.com",
+      "link": "https://finansial.bisnis.com/read/20261218/90/2030693/bri-perluas-akses-dana-pensiun-pekerja-informal-melalui-brilink-mobile",
+      "outlet": "Bisnis.com",
+      "ringkasan": "BRI memperluas akses dana pensiun untuk pekerja informal melalui aplikasi BRILink Mobile.",
+      "dampak_tenaga_kerja": "Meningkatkan perlindungan sosial pekerja informal, tetapi tidak langsung berdampak pada pasar kerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "dana pensiun",
+        "pekerja informal",
+        "BRILink Mobile"
+      ],
+      "_source_url": "https://finansial.bisnis.com/read/20261218/90/2030693/bri-perluas-akses-dana-pensiun-pekerja-informal-melalui-brilink-mobile",
+      "_scraped_at": "2026-12-19T06:38:45.521Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "IBM PHK 230 Karyawan Lewat Rapat Online 10 Menit - Bisnis Tekno",
+      "link": "https://teknologi.bisnis.com/read/20261218/84/2030789/ibm-phk-230-karyawan-lewat-rapat-online-10-menit",
+      "outlet": "Bisnis.com",
+      "ringkasan": "IBM melakukan PHK terhadap 230 karyawan melalui rapat online yang hanya berlangsung 10 menit.",
+      "dampak_tenaga_kerja": "Meningkatkan angka pengangguran di sektor teknologi, berpotensi berdampak pada pasar kerja terkait.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "230 karyawan",
+        "10 menit"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "pengangguran",
+        "teknologi"
+      ],
+      "_source_url": "https://teknologi.bisnis.com/read/20261218/84/2030789/ibm-phk-230-karyawan-lewat-rapat-online-10-menit",
+      "_scraped_at": "2026-12-19T06:38:45.521Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Aturan WFA 23 Desember & 4 Januari 2027: Pekerja/Karyawan Swasta Dapat? - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261217/243/2030489/aturan-wfa-23-desember-4-januari-2027-pekerjakaryawan-swasta-dapat",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Artikel membahas aturan Work From Anywhere (WFA) pada 23 Desember 2026 dan 4 Januari 2027, dengan pertanyaan apakah pekerja swasta dapat memanfaatkan kebijakan ini.",
+      "dampak_tenaga_kerja": "Jika diterapkan, WFA dapat meningkatkan fleksibilitas kerja dan mengurangi biaya transportasi, tetapi juga berpotensi mengurangi interaksi sosial di tempat kerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "WFA",
+        "fleksibilitas kerja",
+        "pekerja swasta"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261217/243/2030489/aturan-wfa-23-desember-4-januari-2027-pekerjakaryawan-swasta-dapat",
+      "_scraped_at": "2026-12-19T06:42:06.357Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Industri Rokok Elektronik di Bali Serap Ribuan Tenaga Kerja dan Cukai Rp12 Miliar - Bisnis.com",
+      "link": "https://bali.bisnis.com/read/20261217/537/2030485/industri-rokok-elektronik-di-bali-serap-ribuan-tenaga-kerja-dan-cukai-rp12-miliar",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Industri rokok elektronik di Bali menyerap ribuan tenaga kerja dan menyumbang cukai sebesar Rp12 miliar.",
+      "dampak_tenaga_kerja": "Industri ini menciptakan lapangan kerja baru dan berkontribusi pada pendapatan negara melalui cukai.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "ribuan tenaga kerja",
+        "Rp12 miliar"
+      ],
+      "sektor_terdampak": [
+        "Industri Manufaktur"
+      ],
+      "kata_kunci": [
+        "rokok elektronik",
+        "tenaga kerja",
+        "cukai"
+      ],
+      "_source_url": "https://bali.bisnis.com/read/20261217/537/2030485/industri-rokok-elektronik-di-bali-serap-ribuan-tenaga-kerja-dan-cukai-rp12-miliar",
+      "_scraped_at": "2026-12-19T06:42:06.357Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Ekspansi Investor Vietnam di Jepara Siap Tampung 10.000 Tenaga Kerja - Bisnis.com - Semarang",
+      "link": "https://semarang.bisnis.com/read/20261217/536/2030462/ekspansi-investor-vietnam-di-jepara-siap-tampung-10000-tenaga-kerja",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Investor Vietnam di Jepara berencana memperluas investasi dan siap menampung 10.000 tenaga kerja.",
+      "dampak_tenaga_kerja": "Ekspansi ini akan mengurangi pengangguran dan meningkatkan pendapatan masyarakat lokal.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "10.000 tenaga kerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "investor Vietnam",
+        "ekspansi",
+        "tenaga kerja"
+      ],
+      "_source_url": "https://semarang.bisnis.com/read/20261217/536/2030462/ekspansi-investor-vietnam-di-jepara-siap-tampung-10000-tenaga-kerja",
+      "_scraped_at": "2026-12-19T06:42:06.358Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Dana Jaminan Sosial Pekerja Garut Belum Terserap - Bisnis Indonesia e-Paper",
+      "link": "https://epaper.bisnis.com/articles/read/20261217/436/2030254/dana-jaminan-sosial-pekerja-garut-belum-terserap",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Dana jaminan sosial untuk pekerja di Garut belum terserap dengan baik.",
+      "dampak_tenaga_kerja": "Kurangnya penyerapan dana dapat memengaruhi kesejahteraan pekerja dan keluarga mereka.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Kesehatan & Sosial"
+      ],
+      "kata_kunci": [
+        "jaminan sosial",
+        "penyerapan dana",
+        "kesejahteraan pekerja"
+      ],
+      "_source_url": "https://epaper.bisnis.com/articles/read/20261217/436/2030254/dana-jaminan-sosial-pekerja-garut-belum-terserap",
+      "_scraped_at": "2026-12-19T06:42:06.358Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BPJS Ketenagakerjaan & PT Sampoerna Karya Bangsa Bantu Ahli Waris Mandiri - Bisnis.com",
+      "link": "https://finansial.bisnis.com/read/20261217/215/2030329/bpjs-ketenagakerjaan-pt-sampoerna-karya-bangsa-bantu-ahli-waris-mandiri",
+      "outlet": "Bisnis.com",
+      "ringkasan": "BPJS Ketenagakerjaan dan PT Sampoerna Karya Bangsa memberikan bantuan kepada ahli waris pekerja mandiri.",
+      "dampak_tenaga_kerja": "Bantuan ini meningkatkan perlindungan sosial bagi pekerja mandiri dan keluarga mereka.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BPJS Ketenagakerjaan",
+        "bantuan",
+        "ahli waris"
+      ],
+      "_source_url": "https://finansial.bisnis.com/read/20261217/215/2030329/bpjs-ketenagakerjaan-pt-sampoerna-karya-bangsa-bantu-ahli-waris-mandiri",
+      "_scraped_at": "2026-12-19T06:42:06.358Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "PT NNI Bekali Pekerja Indonesia-Tiongkok Pemahaman Budaya dan Kearifan Lokal Morowali Utara - Bisnis.com - Ekonomi",
+      "link": "https://ekonomi.bisnis.com/read/20261216/44/2030174/pt-nni-bekali-pekerja-indonesia-tiongkok-pemahaman-budaya-dan-kearifan-lokal-morowali-utara",
+      "outlet": "Bisnis.com",
+      "ringkasan": "PT NNI memberikan pelatihan pemahaman budaya dan kearifan lokal kepada pekerja Indonesia dan Tiongkok di Morowali Utara.",
+      "dampak_tenaga_kerja": "Pelatihan ini meningkatkan harmonisasi dan produktivitas pekerja dari kedua negara.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pelatihan budaya",
+        "harmonisasi",
+        "pekerja Indonesia-Tiongkok"
+      ],
+      "_source_url": "https://ekonomi.bisnis.com/read/20261216/44/2030174/pt-nni-bekali-pekerja-indonesia-tiongkok-pemahaman-budaya-dan-kearifan-lokal-morowali-utara",
+      "_scraped_at": "2026-12-19T06:42:06.359Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Amran Beberkan Upaya Tekan Angka Pengangguran di Papua Lewat Kebun Kopi - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261216/15/2030012/amran-beberkan-upaya-tekan-angka-pengangguran-di-papua-lewat-kebun-kopi",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Amran menjelaskan upaya mengurangi pengangguran di Papua melalui pengembangan kebun kopi.",
+      "dampak_tenaga_kerja": "Program ini dapat menciptakan lapangan kerja baru dan meningkatkan ekonomi lokal di Papua.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pertanian"
+      ],
+      "kata_kunci": [
+        "pengangguran",
+        "kebun kopi",
+        "Papua"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261216/15/2030012/amran-beberkan-upaya-tekan-angka-pengangguran-di-papua-lewat-kebun-kopi",
+      "_scraped_at": "2026-12-19T06:42:06.359Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Simulasi Gaji Bersih UMK 2027 Jika Dipotong Iuran BPJS - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261217/243/2030435/simulasi-gaji-bersih-umk-2027-jika-dipotong-iuran-bpjs",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Artikel menyimulasikan gaji bersih UMK 2027 setelah dipotong iuran BPJS.",
+      "dampak_tenaga_kerja": "Simulasi ini membantu pekerja memahami pendapatan bersih mereka dan dampak potongan iuran BPJS.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK 2027",
+        "iuran BPJS",
+        "gaji bersih"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261217/243/2030435/simulasi-gaji-bersih-umk-2027-jika-dipotong-iuran-bpjs",
+      "_scraped_at": "2026-12-19T06:42:06.359Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BSU 2026 Kemnaker Cair via Himbara & Pos, Cek Link, Nominal & Namamu di Sini - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261215/243/2029631/bsu-2026-kemnaker-cair-via-himbara-pos-cek-link-nominal-namamu-di-sini",
+      "outlet": "Bisnis.com",
+      "ringkasan": "BSU (Bantuan Sosial UMKM) 2026 dari Kemnaker mulai cair melalui Himbara dan Pos Indonesia.",
+      "dampak_tenaga_kerja": "Bantuan ini mendukung UMKM dan pekerja informal yang terdampak pandemi atau krisis ekonomi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "UMKM"
+      ],
+      "kata_kunci": [
+        "BSU 2026",
+        "Kemnaker",
+        "bantuan sosial"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261215/243/2029631/bsu-2026-kemnaker-cair-via-himbara-pos-cek-link-nominal-namamu-di-sini",
+      "_scraped_at": "2026-12-19T06:42:06.359Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Cara Cek Status Penerima BSU Rp600 Ribu di Website Kemnaker dan Aplikasi JMO - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261215/243/2029586/cara-cek-status-penerima-bsu-rp600-ribu-di-website-kemnaker-dan-aplikasi-jmo",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Artikel menjelaskan cara mengecek status penerima BSU Rp600 ribu melalui website Kemnaker dan aplikasi JMO.",
+      "dampak_tenaga_kerja": "Informasi ini membantu pekerja memastikan penerimaan bantuan sosial yang berhak.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Rp600 ribu"
+      ],
+      "sektor_terdampak": [
+        "UMKM"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "Kemnaker",
+        "penerima bantuan"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261215/243/2029586/cara-cek-status-penerima-bsu-rp600-ribu-di-website-kemnaker-dan-aplikasi-jmo",
+      "_scraped_at": "2026-12-19T06:42:06.360Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Viral Larangan Pekerja Wanita Berhijab, Manajemen Fore Coffee Buka Suara - Bisnis.com",
+      "link": "https://www.bisnis.com/read/20261217/638/2030517/viral-larangan-pekerja-wanita-berhijab-manajemen-fore-coffee-buka-suara",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Manajemen Fore Coffee menanggapi viralnya larangan pekerja wanita berhijab. Mereka menjelaskan bahwa kebijakan tersebut bukan larangan, melainkan standar seragam untuk menjaga konsistensi citra merek.",
+      "dampak_tenaga_kerja": "Isu ini dapat memengaruhi persepsi pekerja dan calon pekerja terhadap kebijakan perusahaan, terutama terkait kebebasan berbusana dan inklusi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Makanan & Minuman"
+      ],
+      "kata_kunci": [
+        "larangan berhijab",
+        "kebijakan perusahaan",
+        "inklusi"
+      ],
+      "_source_url": "https://www.bisnis.com/read/20261217/638/2030517/viral-larangan-pekerja-wanita-berhijab-manajemen-fore-coffee-buka-suara",
+      "_scraped_at": "2026-12-19T06:45:02.298Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Terkena PHK? Ini Cara Mengurus Hak Pesangon dan JKP Karyawan/Pekerja - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261214/243/2029408/terkena-phk-ini-cara-mengurus-hak-pesangon-dan-jkp-karyawanpekerja",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Artikel ini memberikan panduan bagi pekerja yang terkena PHK tentang cara mengurus hak pesangon dan Jaminan Kehilangan Pekerjaan (JKP).",
+      "dampak_tenaga_kerja": "Membantu pekerja memahami hak mereka pasca-PHK, mengurangi ketidakpastian dan potensi konflik industrial.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "pesangon",
+        "JKP"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261214/243/2029408/terkena-phk-ini-cara-mengurus-hak-pesangon-dan-jkp-karyawanpekerja",
+      "_scraped_at": "2026-12-19T06:45:02.299Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BSU Kemnaker Cair Hari Ini 14 Desember 2026 via Himbara, Cek Namamu di Sini - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261214/243/2029372/bsu-kemnaker-cair-hari-ini-14-desember-2026-via-himbara-cek-namamu-di-sini",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Bantuan Sosial UMKM (BSU) Kemnaker sebesar Rp600 ribu cair pada 14 Desember 2026 melalui Himbara. Pekerja dapat mengecek nama mereka sebagai penerima.",
+      "dampak_tenaga_kerja": "Menyediakan dukungan finansial bagi pekerja UMKM, membantu meringankan beban ekonomi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp600 ribu"
+      ],
+      "sektor_terdampak": [
+        "UMKM"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "bantuan sosial",
+        "UMKM"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261214/243/2029372/bsu-kemnaker-cair-hari-ini-14-desember-2026-via-himbara-cek-namamu-di-sini",
+      "_scraped_at": "2026-12-19T06:45:02.299Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Cara Daftar BSU 2027 bagi Pekerja dan Buruh, Ini Syarat Resminya - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261214/243/2029293/cara-daftar-bsu-2027-bagi-pekerja-dan-buruh-ini-syarat-resminya",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Artikel ini menjelaskan cara dan syarat resmi untuk mendaftar BSU 2027 bagi pekerja dan buruh.",
+      "dampak_tenaga_kerja": "Memfasilitasi akses pekerja terhadap bantuan sosial, meningkatkan kesejahteraan pekerja berpenghasilan rendah.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "pendaftaran",
+        "syarat"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261214/243/2029293/cara-daftar-bsu-2027-bagi-pekerja-dan-buruh-ini-syarat-resminya",
+      "_scraped_at": "2026-12-19T06:45:02.299Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BSU Kemnaker Rp600 Ribu Cair Hari Ini, Cek Link Berikut Apakah Anda Masuk Sebagai Penerima - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261214/243/2029292/bsu-kemnaker-rp600-ribu-cair-hari-ini-cek-link-berikut-apakah-anda-masuk-sebagai-penerima",
+      "outlet": "Bisnis.com",
+      "ringkasan": "BSU Kemnaker sebesar Rp600 ribu cair hari ini. Pekerja dapat mengecek status penerimaan mereka melalui link yang disediakan.",
+      "dampak_tenaga_kerja": "Menyediakan dukungan finansial langsung bagi pekerja, membantu meringankan beban ekonomi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp600 ribu"
+      ],
+      "sektor_terdampak": [
+        "UMKM"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "pencairan",
+        "UMKM"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261214/243/2029292/bsu-kemnaker-rp600-ribu-cair-hari-ini-cek-link-berikut-apakah-anda-masuk-sebagai-penerima",
+      "_scraped_at": "2026-12-19T06:45:02.299Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BUMN-Swasta Wajib Rekrut Pekerja Difabel - Bisnis Indonesia e-Paper",
+      "link": "https://epaper.bisnis.com/articles/read/20261214/440/2029217/bumn-swasta-wajib-rekrut-pekerja-difabel",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Perusahaan BUMN dan swasta diwajibkan merekrut pekerja difabel sesuai regulasi yang berlaku.",
+      "dampak_tenaga_kerja": "Meningkatkan inklusi pekerja difabel dalam pasar kerja, mengurangi diskriminasi dan meningkatkan kesetaraan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "BUMN",
+        "Swasta"
+      ],
+      "kata_kunci": [
+        "pekerja difabel",
+        "rekrutmen",
+        "inklusi"
+      ],
+      "_source_url": "https://epaper.bisnis.com/articles/read/20261214/440/2029217/bumn-swasta-wajib-rekrut-pekerja-difabel",
+      "_scraped_at": "2026-12-19T06:45:02.300Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "OPINI: Pesangon Wajib Ditabung, Siapa yang Menjaganya? - Bisnis.com",
+      "link": "https://finansial.bisnis.com/read/20261210/215/2029641/opini-pesangon-wajib-ditabung-siapa-yang-menjaganya",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Opini ini membahas pentingnya menabung pesangon dan siapa yang bertanggung jawab menjaganya agar bermanfaat bagi pekerja.",
+      "dampak_tenaga_kerja": "Meningkatkan kesadaran pekerja tentang pengelolaan pesangon, mengurangi risiko keuangan pasca-PHK.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pesangon",
+        "tabungan",
+        "keuangan"
+      ],
+      "_source_url": "https://finansial.bisnis.com/read/20261210/215/2029641/opini-pesangon-wajib-ditabung-siapa-yang-menjaganya",
+      "_scraped_at": "2026-12-19T06:45:02.300Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Cara Mencairkan BSU Kemnaker di Bank Himbara dan Kantor Pos, Cair Besok 14 Desember - Kabar24",
+      "link": "https://kabar24.bisnis.com/read/20261213/243/2029032/cara-mencairkan-bsu-kemnaker-di-bank-himbara-dan-kantor-pos-cair-besok-14-desember",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Artikel ini menjelaskan cara mencairkan BSU Kemnaker di Bank Himbara dan Kantor Pos, dengan pencairan pada 14 Desember.",
+      "dampak_tenaga_kerja": "Memfasilitasi akses pekerja terhadap bantuan sosial, meningkatkan kesejahteraan pekerja berpenghasilan rendah.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Keuangan & Asuransi"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "pencairan",
+        "Himbara"
+      ],
+      "_source_url": "https://kabar24.bisnis.com/read/20261213/243/2029032/cara-mencairkan-bsu-kemnaker-di-bank-himbara-dan-kantor-pos-cair-besok-14-desember",
+      "_scraped_at": "2026-12-19T06:45:02.300Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Mensos Berharap BUMN-Swasta Serap Pekerja Difabel, Minimal 1% dari Total Pegawai - Bisnis.com - Ekonomi",
+      "link": "https://ekonomi.bisnis.com/read/20261212/12/2029090/mensos-berharap-bumn-swasta-serap-pekerja-difabel-minimal-1-dari-total-pegawai",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Menteri Sosial berharap BUMN dan swasta menyerap pekerja difabel minimal 1% dari total pegawai.",
+      "dampak_tenaga_kerja": "Mendorong inklusi pekerja difabel, mengurangi pengangguran di kalangan difabel, dan meningkatkan kesetaraan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "1%"
+      ],
+      "sektor_terdampak": [
+        "BUMN",
+        "Swasta"
+      ],
+      "kata_kunci": [
+        "pekerja difabel",
+        "kuota",
+        "inklusi"
+      ],
+      "_source_url": "https://ekonomi.bisnis.com/read/20261212/12/2029090/mensos-berharap-bumn-swasta-serap-pekerja-difabel-minimal-1-dari-total-pegawai",
+      "_scraped_at": "2026-12-19T06:45:02.301Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pengusaha Waswas Kenaikan UMP 2027 Picu Inflasi, Jabar dan Bali Disorot - Bisnis.com - Ekonomi",
+      "link": "https://ekonomi.bisnis.com/read/20261212/12/2029097/pengusaha-waswas-kenaikan-ump-2027-picu-inflasi-jabar-dan-bali-disorot",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Pengusaha khawatir kenaikan UMP 2027 akan memicu inflasi, terutama di Jawa Barat dan Bali.",
+      "dampak_tenaga_kerja": "Kenaikan UMP dapat meningkatkan daya beli pekerja tetapi juga berisiko memicu inflasi, memengaruhi stabilitas ekonomi.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Industri",
+        "Perdagangan"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "inflasi",
+        "pengusaha"
+      ],
+      "_source_url": "https://ekonomi.bisnis.com/read/20261212/12/2029097/pengusaha-waswas-kenaikan-ump-2027-picu-inflasi-jabar-dan-bali-disorot",
+      "_scraped_at": "2026-12-19T06:45:02.301Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMP 2027 Naik, Begini Nasib Margin Emiten Tekstil dan Garmen - Bisnis.com - Market",
+      "link": "https://market.bisnis.com/read/20261214/7/2029407/ump-2027-naik-begini-nasib-margin-emiten-tekstil-dan-garmen",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Artikel membahas kenaikan UMP 2027 dan dampaknya terhadap margin emiten tekstil dan garmen. Analisis menunjukkan bahwa kenaikan UMP dapat menekan margin keuntungan perusahaan di sektor ini.",
+      "dampak_tenaga_kerja": "Kenaikan UMP dapat meningkatkan pendapatan pekerja, tetapi juga berisiko mengurangi daya saing perusahaan, yang mungkin berdampak pada penyerapan tenaga kerja di sektor tekstil dan garmen.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "UMP 2027 naik"
+      ],
+      "sektor_terdampak": [
+        "Industri Tekstil dan Garmen"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "margin emiten",
+        "tekstil dan garmen"
+      ],
+      "_source_url": "https://market.bisnis.com/read/20261214/7/2029407/ump-2027-naik-begini-nasib-margin-emiten-tekstil-dan-garmen",
+      "_scraped_at": "2026-12-19T06:46:53.998Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Korban PHK 2027 Dapat Bantuan Upah hingga 6 Bulan, Ini Kriterianya - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261219115910-4-795612/korban-phk-2027-dapat-bantuan-upah-hingga-6-bulan-ini-kriterianya",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Korban PHK pada tahun 2027 akan menerima bantuan upah hingga 6 bulan. Artikel menjelaskan kriteria penerima bantuan tersebut.",
+      "dampak_tenaga_kerja": "Bantuan upah ini dapat meringankan beban finansial pekerja yang di-PHK, tetapi tidak secara langsung menciptakan lapangan kerja baru.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "6 bulan bantuan upah"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "bantuan upah",
+        "kriteria"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261219115910-4-795612/korban-phk-2027-dapat-bantuan-upah-hingga-6-bulan-ini-kriterianya",
+      "_scraped_at": "2026-12-19T06:46:53.998Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Berita Tentang Lapangan Kerja Otomotif Terkini Dan Terlengkap - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/tag/lapangan-kerja-otomotif",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Artikel ini merupakan kumpulan berita terkini tentang lapangan kerja di sektor otomotif, mencakup berbagai isu terkait ketenagakerjaan.",
+      "dampak_tenaga_kerja": "Isu-isu yang dibahas dapat memengaruhi dinamika ketenagakerjaan di sektor otomotif, tetapi tidak ada informasi spesifik tentang dampak langsung.",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Otomotif"
+      ],
+      "kata_kunci": [
+        "lapangan kerja otomotif"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/tag/lapangan-kerja-otomotif",
+      "_scraped_at": "2026-12-19T06:46:53.999Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Berita Tentang Pertumbuhan Tenaga Kerja Terkini Dan Terlengkap - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/tag/pertumbuhan-tenaga-kerja",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Kumpulan berita terkini tentang pertumbuhan tenaga kerja di berbagai sektor, tanpa detail spesifik.",
+      "dampak_tenaga_kerja": "Artikel ini memberikan gambaran umum tentang tren pertumbuhan tenaga kerja, tetapi tidak ada informasi konkret untuk analisis dampak.",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pertumbuhan tenaga kerja"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/tag/pertumbuhan-tenaga-kerja",
+      "_scraped_at": "2026-12-19T06:46:53.999Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Menteri P2MI Ungkap Negara Ini Jadi Tujuan Utama Pekerja Migran RI - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261218173722-4-795489/menteri-p2mi-ungkap-negara-ini-jadi-tujuan-utama-pekerja-migran-ri",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Menteri P2MI mengungkapkan negara tujuan utama pekerja migran Indonesia, tetapi detail negara tidak disebutkan.",
+      "dampak_tenaga_kerja": "Informasi ini penting untuk memahami pola migrasi tenaga kerja Indonesia, tetapi tanpa detail negara, dampak spesifik tidak dapat dianalisis.",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pekerja migran",
+        "negara tujuan"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261218173722-4-795489/menteri-p2mi-ungkap-negara-ini-jadi-tujuan-utama-pekerja-migran-ri",
+      "_scraped_at": "2026-12-19T06:46:54.000Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Berita Tentang Upah Sakit Terkini Dan Terlengkap - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/tag/upah-sakit",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Kumpulan berita terkini tentang upah sakit, mencakup berbagai isu terkait kompensasi untuk pekerja yang sakit.",
+      "dampak_tenaga_kerja": "Isu upah sakit dapat memengaruhi kesejahteraan pekerja, tetapi tidak ada informasi spesifik tentang dampak luasnya.",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "upah sakit"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/tag/upah-sakit",
+      "_scraped_at": "2026-12-19T06:46:54.000Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Begini Cara Menteri P2MI agar Anak Pekerja Migran RI Bisa Hidup Layak - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261218154722-4-795441/begini-cara-menteri-p2mi-agar-anak-pekerja-migran-ri-bisa-hidup-layak",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Menteri P2MI menjelaskan strategi untuk meningkatkan kesejahteraan anak pekerja migran Indonesia.",
+      "dampak_tenaga_kerja": "Strategi ini dapat meningkatkan kesejahteraan keluarga pekerja migran, tetapi dampaknya terhadap pasar kerja secara keseluruhan tidak jelas.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pekerja migran",
+        "kesejahteraan anak"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261218154722-4-795441/begini-cara-menteri-p2mi-agar-anak-pekerja-migran-ri-bisa-hidup-layak",
+      "_scraped_at": "2026-12-19T06:46:54.001Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pabrik Langsung Hengkang dari DKI Gegara Upah Buruh? Ini Kata Bos KBN - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261218155250-4-795443/pabrik-langsung-hengkang-dari-dki-gegara-upah-buruh-ini-kata-bos-kbn",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Artikel membahas kemungkinan pabrik pindah dari DKI Jakarta akibat kenaikan upah buruh, dengan tanggapan dari Bos KBN.",
+      "dampak_tenaga_kerja": "Jika pabrik pindah, dapat berdampak pada pengangguran di DKI Jakarta, tetapi juga mungkin menciptakan lapangan kerja di daerah tujuan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Industri Manufaktur"
+      ],
+      "kata_kunci": [
+        "upah buruh",
+        "pindah pabrik",
+        "DKI Jakarta"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261218155250-4-795443/pabrik-langsung-hengkang-dari-dki-gegara-upah-buruh-ini-kata-bos-kbn",
+      "_scraped_at": "2026-12-19T06:46:54.001Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Berita Tentang Kebahagiaan Pekerja Terkini Dan Terlengkap - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/tag/kebahagiaan-pekerja",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Kumpulan berita terkini tentang kebahagiaan pekerja, mencakup berbagai faktor yang memengaruhi kesejahteraan pekerja.",
+      "dampak_tenaga_kerja": "Kebahagiaan pekerja dapat meningkatkan produktivitas, tetapi tidak ada informasi spesifik tentang dampak kebijakan atau program.",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "kebahagiaan pekerja"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/tag/kebahagiaan-pekerja",
+      "_scraped_at": "2026-12-19T06:46:54.002Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Lewat BRILink Mobile, BRI Permudah Pekerja Informal Siapkan Hari Tua - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/mymoney/20261218113023-72-795346/lewat-brilink-mobile-bri-permudah-pekerja-informal-siapkan-hari-tua",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "BRI meluncurkan BRILink Mobile untuk memudahkan pekerja informal menyiapkan dana hari tua.",
+      "dampak_tenaga_kerja": "Program ini dapat meningkatkan kesejahteraan pekerja informal dalam jangka panjang, tetapi dampaknya terhadap pasar kerja secara keseluruhan terbatas.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Sektor Informal"
+      ],
+      "kata_kunci": [
+        "pekerja informal",
+        "dana hari tua",
+        "BRILink Mobile"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/mymoney/20261218113023-72-795346/lewat-brilink-mobile-bri-permudah-pekerja-informal-siapkan-hari-tua",
+      "_scraped_at": "2026-12-19T06:46:54.002Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    }
+  ],
+  "_source_url": "/home/runner/work/DashboadPercobaan/DashboadPercobaan/data/news/2026-12-19.json",
+  "_scraped_at": "2026-12-19T06:46:57.004Z"
+}
