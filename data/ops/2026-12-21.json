@@ -136,5 +136,19 @@
     ],
     "_source_url": "ops:news-aggregator",
     "_scraped_at": "2026-12-21T21:45:48.554Z"
+  },
+  {
+    "scraper": "gemini-summarize",
+    "status": "partial",
+    "started_at": "2026-12-21T21:46:18.719Z",
+    "finished_at": "2026-12-21T21:58:26.341Z",
+    "latency_ms": 727622,
+    "items_fetched": 190,
+    "items_new": 19,
+    "errors": [
+      "partial: 19/37 batch(es) done; re-run to resume"
+    ],
+    "_source_url": "ops:gemini-summarize",
+    "_scraped_at": "2026-12-21T21:58:26.341Z"
   }
 ]
