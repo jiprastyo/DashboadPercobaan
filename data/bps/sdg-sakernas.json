@@ -1,7 +1,7 @@
 {
   "source": "official_bps_webapi_only",
   "_source_url": "https://webapi.bps.go.id/documentation/",
-  "_generated_at": "2026-12-14T10:01:33.686Z",
+  "_generated_at": "2026-12-21T01:07:58.411Z",
   "requested_codes": [
     "431",
     "552",
@@ -22,9 +22,9 @@
       "shortTitle": "431",
       "unit": "Persen",
       "subject": "Masyarakat Informasi",
-      "sourceNote": "<p><br /></p><p><br /></p><p><br /></p><p>Sumber Data: Susenas Modul MSBP</p><p><br /></p><p>Catatan: Modul MSBP dikumpulkan setiap 3 tahun</p><p><br /></p><p>Sesuai metadata SDGs Edisi II<br /><br /></p><p><br /></p>",
+      "sourceNote": "<p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p><br /></p><p>Sumber Data: Sakernas Agustus</p><p><br /></p><p><br /></p><p><br /></p><p>Sesuai metadata SDGs Edisi II<br /><br /></p><p><br /></p><p><br /></p><p><br /></p>",
       "metadataNote": "Kode 431 dipetakan ke tabel BPS Web API 4.3.1 yang tersedia menurut jenis kelamin. Nilai nasionalnya memakai kategori agregat \"Laki-laki + Perempuan\".",
-      "lastUpdate": "2023-03-06 14:28:54",
+      "lastUpdate": "2026-12-18 16:18:47",
       "years": [
         {
           "year": "2018",
@@ -32,28 +32,44 @@
         },
         {
           "year": "2021",
-          "value": 47.21
+          "value": 52.45
+        },
+        {
+          "year": "2022",
+          "value": 51.67
+        },
+        {
+          "year": "2023",
+          "value": 50.02
+        },
+        {
+          "year": "2024",
+          "value": 52.12
+        },
+        {
+          "year": "2025",
+          "value": 52.12
         }
       ],
-      "latestYear": "2021",
-      "latestValue": 47.21,
+      "latestYear": "2025",
+      "latestValue": 52.12,
       "breakdownType": "sex",
       "breakdownLabel": "Jenis Kelamin + Jumlah",
       "latestBreakdown": [
         {
           "code": "2",
           "label": "Perempuan",
-          "value": 48.49
+          "value": 55.42
         },
         {
           "code": "3",
           "label": "Laki-laki + Perempuan",
-          "value": 47.21
+          "value": 52.12
         },
         {
           "code": "1",
           "label": "Laki-laki",
-          "value": 45.97
+          "value": 49.01
         }
       ]
     },
