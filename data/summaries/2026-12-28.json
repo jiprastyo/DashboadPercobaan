@@ -1,0 +1,2355 @@
+{
+  "date": "2026-12-28",
+  "totalArticles": 50,
+  "totalBatches": 5,
+  "expectedBatches": 17,
+  "complete": false,
+  "failedBatches": 0,
+  "totalTokensUsed": 22716,
+  "providerChain": [
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "provider": "cohere",
+      "model": "command-a-03-2025"
+    },
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    }
+  ],
+  "batches": [
+    {
+      "batchIndex": 0,
+      "provider": "gemini",
+      "model": "gemini-3.6-flash",
+      "articles": [
+        {
+          "title": "SBY Ingatkan Prabowo Lapangan Kerja Jadi Kunci Ekonomi Indonesia 2027 - Kontan TV",
+          "link": "https://tv.kontan.co.id/video/aGkUvzC7Bys",
+          "outlet": "Kontan",
+          "ringkasan": "Presiden ke-6 RI Susilo Bambang Yudhoyono (SBY) mengingatkan Presiden Prabowo Subianto bahwa penyediaan lapangan kerja merupakan kunci utama pertumbuhan ekonomi Indonesia pada tahun 2027. Kebijakan pro-lapangan kerja dinilai sangat krusial untuk memperkuat fondasi perekonomian nasional.",
+          "dampak_tenaga_kerja": "Mendorong pemerintah untuk merumuskan kebijakan makroekonomi yang berfokus pada perluasan kesempatan kerja dan penyerapan tenaga kerja demi menekan angka pengangguran.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "2027"
+          ],
+          "sektor_terdampak": [
+            "Pemerintahan",
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "lapangan kerja",
+            "ekonomi",
+            "Prabowo",
+            "SBY",
+            "kebijakan ketenagakerjaan"
+          ],
+          "_source_url": "https://tv.kontan.co.id/video/aGkUvzC7Bys",
+          "_scraped_at": "2026-12-28T08:26:46.510Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Belum Menjadi Penerima BSU? Ini Cara Laporkan Diri ke Kemnaker - kontan.co.id",
+          "link": "https://finansial.kontan.co.id/news/belum-menjadi-penerima-bsu-ini-cara-laporkan-diri-ke-kemnaker",
+          "outlet": "Kontan",
+          "ringkasan": "Kementerian Ketenagakerjaan (Kemnaker) memberikan panduan prosedur pelaporan bagi pekerja yang memenuhi kriteria tetapi belum menerima Bantuan Subsidi Upah (BSU). Langkah ini bertujuan untuk memastikan bantuan tepat sasaran dan menjangkau seluruh penerima hak.",
+          "dampak_tenaga_kerja": "Membantu pekerja formal menjaga daya beli dan menopang kesejahteraan finansial melalui penerimaan hak insentif subsidi upah.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Ketenagakerjaan",
+            "Jasa Keuangan"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "Kemnaker",
+            "subsidi upah",
+            "bantuan pekerja",
+            "perlindungan sosial"
+          ],
+          "_source_url": "https://finansial.kontan.co.id/news/belum-menjadi-penerima-bsu-ini-cara-laporkan-diri-ke-kemnaker",
+          "_scraped_at": "2026-12-28T08:26:46.513Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Pekerja Informal Berpotensi Jadi Peserta Dana Pensiun, Sederet Tantangan Mengganjal - kontan.co.id",
+          "link": "https://keuangan.kontan.co.id/news/pekerja-informal-berpotensi-jadi-peserta-dana-pensiun-sederet-tantangan-mengganjal",
+          "outlet": "Kontan",
+          "ringkasan": "Pekerja sektor informal berpotensi diintegrasikan ke dalam program dana pensiun guna menjamin kesejahteraan masa tua mereka. Namun, pelaksanaan program ini masih menghadapi tantangan besar terkait fluktuasi pendapatan dan rendahnya inklusi keuangan pekerja informal.",
+          "dampak_tenaga_kerja": "Meningkatkan jaminan sosial dan perlindungan finansial jangka panjang bagi mayoritas tenaga kerja Indonesia di sektor informal.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Jasa Keuangan",
+            "Sektor Informal"
+          ],
+          "kata_kunci": [
+            "pekerja informal",
+            "dana pensiun",
+            "jaminan hari tua",
+            "perlindungan sosial"
+          ],
+          "_source_url": "https://keuangan.kontan.co.id/news/pekerja-informal-berpotensi-jadi-peserta-dana-pensiun-sederet-tantangan-mengganjal",
+          "_scraped_at": "2026-12-28T08:26:46.513Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Peserta DPLK Ditargetkan Tumbuh Hingga 5% pada 2027, Sasar Pekerja Informal - kontan.co.id",
+          "link": "https://keuangan.kontan.co.id/news/peserta-dplk-ditargetkan-tumbuh-hingga-5-pada-2027-sasar-pekerja-informal",
+          "outlet": "Kontan",
+          "ringkasan": "Jumlah peserta Dana Pensiun Lembaga Keuangan (DPLK) ditargetkan tumbuh hingga 5% pada tahun 2027 dengan fokus utama menyasar pekerja informal. Target ini dirancang untuk memperluas jangkauan penjaminan pensiun bagi pekerja di luar sektor formal.",
+          "dampak_tenaga_kerja": "Memperluas jangkauan perlindungan kesejahteraan pensiun dan mendorong inklusi keuangan pekerja informal secara sistematis.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "5%",
+            "2027"
+          ],
+          "sektor_terdampak": [
+            "Jasa Keuangan",
+            "Sektor Informal"
+          ],
+          "kata_kunci": [
+            "DPLK",
+            "dana pensiun",
+            "pekerja informal",
+            "target pertumbuhan"
+          ],
+          "_source_url": "https://keuangan.kontan.co.id/news/peserta-dplk-ditargetkan-tumbuh-hingga-5-pada-2027-sasar-pekerja-informal",
+          "_scraped_at": "2026-12-28T08:26:46.514Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Realisasi Rumah Subsidi Tembus 241.000 Unit, Serap 576.000 Tenaga Kerja - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/realisasi-rumah-subsidi-tembus-241000-unit-serap-576000-tenaga-kerja",
+          "outlet": "Kontan",
+          "ringkasan": "Realisasi pembangunan rumah subsidi telah mencapai 241.000 unit dan berhasil menyerap sekitar 576.000 tenaga kerja. Program ini berhasil memberikan dampak ganda dalam menyediakan hunian terjangkau sekaligus menciptakan lapangan kerja skala besar.",
+          "dampak_tenaga_kerja": "Menciptakan penyerapan tenaga kerja secara signifikan di sektor konstruksi dan industri pendukungnya.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "241.000 unit rumah subsidi",
+            "576.000 tenaga kerja"
+          ],
+          "sektor_terdampak": [
+            "Konstruksi",
+            "Real Estat"
+          ],
+          "kata_kunci": [
+            "rumah subsidi",
+            "penyerapan tenaga kerja",
+            "konstruksi",
+            "lapangan kerja"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/realisasi-rumah-subsidi-tembus-241000-unit-serap-576000-tenaga-kerja",
+          "_scraped_at": "2026-12-28T08:26:46.514Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "67% Perusahaan Tak Mau Rekrut Karyawan, Ada Apa dengan Iklim Usaha RI - Kontan TV",
+          "link": "https://tv.kontan.co.id/video/6Si-fzeaQvg",
+          "outlet": "Kontan",
+          "ringkasan": "Sebanyak 67% perusahaan dilaporkan enggan melakukan rekruitmen karyawan baru akibat ketidakpastian iklim usaha di Indonesia. Fenomena ini menunjukkan penahanan ekspansi bisnis yang berpotensi memicu perlambatan penyerapan tenaga kerja baru.",
+          "dampak_tenaga_kerja": "Menurunkan peluang kerja bagi lulusan baru (fresh graduate) dan meningkatkan angka pengangguran akibat lesunya rekrutmen di dunia usaha.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "67% perusahaan"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor",
+            "Dunia Usaha"
+          ],
+          "kata_kunci": [
+            "rekrutmen",
+            "iklim usaha",
+            "perekrutan karyawan",
+            "pasar kerja",
+            "pengangguran"
+          ],
+          "_source_url": "https://tv.kontan.co.id/video/6Si-fzeaQvg",
+          "_scraped_at": "2026-12-28T08:26:46.514Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Freeport Buka Suara Ihwal Persoalan Eks Pekerja, Sebut Sudah Selesai Sesuai Aturan - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/freeport-buka-suara-ihwal-persoalan-eks-pekerja-sebut-sudah-selesai-sesuai-aturan",
+          "outlet": "Kontan",
+          "ringkasan": "PT Freeport Indonesia menegaskan bahwa permasalahan dengan mantan pekerjanya telah diselesaikan secara tuntas sesuai aturan ketenagakerjaan yang berlaku. Klarifikasi ini disampaikan untuk merespons dinamika tuntutan perselisihan kerja yang berkembang.",
+          "dampak_tenaga_kerja": "Memberikan ketegasan regulasi atas penyelesaian perselisihan hubungan industrial antara korporasi besar dan mantan pekerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pertambangan dan Penggalian"
+          ],
+          "kata_kunci": [
+            "Freeport",
+            "eks pekerja",
+            "perselisihan ketenagakerjaan",
+            "regulasi"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/freeport-buka-suara-ihwal-persoalan-eks-pekerja-sebut-sudah-selesai-sesuai-aturan",
+          "_scraped_at": "2026-12-28T08:26:46.514Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "PHK 2026 Mendekati 100.000 Orang, Pemerintah Siapkan Insentif Industri Padat Karya - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/phk-2026-mendekati-100000-orang-pemerintah-siapkan-insentif-industri-padat-karya",
+          "outlet": "Kontan",
+          "ringkasan": "Angka PHK pada tahun 2026 diperkirakan mendekati 100.000 orang, memicu pemerintah menyiapkan insentif khusus bagi industri padat karya. Langkah penanganan ini diharapkan dapat menahan gelombang PHK lanjutan dan menjaga keberlangsungan usaha.",
+          "dampak_tenaga_kerja": "Meningkatkan risiko pengangguran secara masif, tetapi diimbangi dengan upaya intervensi pemerintah untuk memproteksi pekerja padat karya.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "100.000 orang PHK"
+          ],
+          "sektor_terdampak": [
+            "Industri Pengolahan",
+            "Padat Karya"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "insentif industri",
+            "padat karya",
+            "pengangguran",
+            "pemerintah"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/phk-2026-mendekati-100000-orang-pemerintah-siapkan-insentif-industri-padat-karya",
+          "_scraped_at": "2026-12-28T08:26:46.515Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Freeport Diminta Selesaikan Hak 2.661 Eks Pekerja PHK, Nilai Tuntutan Rp 2,7 Triliun - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/freeport-diminta-selesaikan-hak-2661-eks-pekerja-phk-nilai-tuntutan-rp-27-triliun",
+          "outlet": "Kontan",
+          "ringkasan": "PT Freeport Indonesia didesak untuk menyelesaikan pembayaran hak 2.661 mantan pekerja yang terkena PHK dengan nilai tuntutan mencapai Rp 2,7 triliun. Tuntutan ini mencakup pesangon dan hak finansial lainnya yang menjadi hak pekerja.",
+          "dampak_tenaga_kerja": "Menjadi kasus krusial dalam pemenuhan hak-hak keuangan dan perlindungan pesangon bagi pekerja skala besar yang terdampak PHK.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "2.661 eks pekerja",
+            "Rp 2,7 triliun"
+          ],
+          "sektor_terdampak": [
+            "Pertambangan dan Penggalian"
+          ],
+          "kata_kunci": [
+            "Freeport",
+            "PHK",
+            "hak pekerja",
+            "tuntutan pesangon",
+            "Rp 2,7 triliun"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/freeport-diminta-selesaikan-hak-2661-eks-pekerja-phk-nilai-tuntutan-rp-27-triliun",
+          "_scraped_at": "2026-12-28T08:26:46.515Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Wapres Amran Prioritaskan Penyerapan Tenaga Kerja Orang Asli Papua - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/wapres-amran-prioritaskan-penyerapan-tenaga-kerja-orang-asli-papua",
+          "outlet": "Kontan",
+          "ringkasan": "Wakil Presiden memprioritaskan peningkatan penyerapan tenaga kerja Orang Asli Papua (OAP) dalam berbagai aktivitas pembangunan ekonomi daerah. Kebijakan ini berfokus pada mendorong pemerataan kesempatan kerja dan penguatan ekonomi lokal Papua.",
+          "dampak_tenaga_kerja": "Meningkatkan partisipasi dan kesempatan kerja inklusif bagi tenaga kerja lokal (Orang Asli Papua) di daerahnya sendiri.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pemerintahan",
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "Orang Asli Papua",
+            "penyerapan tenaga kerja",
+            "kesempatan kerja",
+            "Wapres"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/wapres-amran-prioritaskan-penyerapan-tenaga-kerja-orang-asli-papua",
+          "_scraped_at": "2026-12-28T08:26:46.516Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 1973,
+        "completionTokens": 2260,
+        "totalTokens": 6998
+      }
+    },
+    {
+      "batchIndex": 1,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Soal Tuntutan Gaji Dosen Minimal Setara UMR, Ini Kata Menkeu Suahasil - kontan.co.id",
+          "link": "https://nasional.kontan.co.id/news/soal-tuntutan-gaji-dosen-minimal-setara-umr-ini-kata-menkeu-suahasil",
+          "outlet": "Kontan",
+          "ringkasan": "Menkeu Suahasil menanggapi tuntutan gaji dosen minimal setara UMR. Ia menjelaskan bahwa pemerintah sedang mengevaluasi struktur gaji dosen untuk memastikan kesejahteraan mereka.",
+          "dampak_tenaga_kerja": "Jika disetujui, kebijakan ini dapat meningkatkan kesejahteraan dosen dan menarik lebih banyak tenaga kerja berkualitas di sektor pendidikan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pendidikan"
+          ],
+          "kata_kunci": [
+            "gaji dosen",
+            "UMR",
+            "kesejahteraan"
+          ],
+          "_source_url": "https://nasional.kontan.co.id/news/soal-tuntutan-gaji-dosen-minimal-setara-umr-ini-kata-menkeu-suahasil",
+          "_scraped_at": "2026-12-28T08:29:40.089Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "perlindungan ojol - Soroti Aturan Kemitraan di UU Pelindungan Ketenagakerjaan, Asosiasi Ojol Tekankan Ini - KONTAN",
+          "link": "https://www.kontan.co.id/tag/perlindungan-ojol",
+          "outlet": "Kontan",
+          "ringkasan": "Asosiasi ojol menyoroti aturan kemitraan dalam UU Pelindungan Ketenagakerjaan, menekankan pentingnya perlindungan bagi pekerja ojol.",
+          "dampak_tenaga_kerja": "Perubahan aturan dapat meningkatkan perlindungan hukum dan kesejahteraan pekerja ojol, mengurangi ketidakpastian dalam pekerjaan mereka.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Transportasi"
+          ],
+          "kata_kunci": [
+            "ojol",
+            "perlindungan",
+            "UU Ketenagakerjaan"
+          ],
+          "_source_url": "https://www.kontan.co.id/tag/perlindungan-ojol",
+          "_scraped_at": "2026-12-28T08:29:40.089Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Dari Pengangguran Jadi Dukun Gadungan, Film Gak Masuk Akal Tayang 7 Januari 2027 - kontan.co.id",
+          "link": "https://momsmoney.kontan.co.id/news/dari-pengangguran-jadi-dukun-gadungan-film-gak-masuk-akal-tayang-7-januari-2027",
+          "outlet": "Kontan",
+          "ringkasan": "Film 'Gak Masuk Akal' yang menceritakan kisah pengangguran menjadi dukun gadungan akan tayang pada 7 Januari 2027.",
+          "dampak_tenaga_kerja": "tidak tersedia",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [],
+          "kata_kunci": [
+            "film",
+            "pengangguran"
+          ],
+          "_source_url": "https://momsmoney.kontan.co.id/news/dari-pengangguran-jadi-dukun-gadungan-film-gak-masuk-akal-tayang-7-januari-2027",
+          "_scraped_at": "2026-12-28T08:29:40.089Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Sebulan Pascapencabutan Izin RAPP, Nasib 5.213 Pekerja Kontraktor Belum Jelas - Bisnis.com",
+          "link": "https://sumatra.bisnis.com/read/20261228/534/2032425/sebulan-pascapencabutan-izin-rapp-nasib-5213-pekerja-kontraktor-belum-jelas",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Sebulan setelah pencabutan izin RAPP, nasib 5.213 pekerja kontraktor masih belum jelas, menimbulkan ketidakpastian bagi mereka.",
+          "dampak_tenaga_kerja": "Pencabutan izin dapat menyebabkan PHK massal dan meningkatkan angka pengangguran di sektor terkait.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "5.213 pekerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "pekerja kontraktor",
+            "ketidakpastian"
+          ],
+          "_source_url": "https://sumatra.bisnis.com/read/20261228/534/2032425/sebulan-pascapencabutan-izin-rapp-nasib-5213-pekerja-kontraktor-belum-jelas",
+          "_scraped_at": "2026-12-28T08:29:40.089Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Menteri PKP Sebut Pembangunan 240.000 Rumah Subsidi Serap 576.000 Pekerja - Bisnis.com - Ekonomi",
+          "link": "https://ekonomi.bisnis.com/read/20261223/47/2031806/menteri-pkp-sebut-pembangunan-240000-rumah-subsidi-serap-576000-pekerja",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Pembangunan 240.000 rumah subsidi disampaikan Menteri PKP dapat menyerap 576.000 pekerja, memberikan dampak positif bagi ketenagakerjaan.",
+          "dampak_tenaga_kerja": "Program ini dapat mengurangi pengangguran dan meningkatkan kesempatan kerja di sektor konstruksi.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "240.000 rumah",
+            "576.000 pekerja"
+          ],
+          "sektor_terdampak": [
+            "Konstruksi"
+          ],
+          "kata_kunci": [
+            "rumah subsidi",
+            "penyerapan tenaga kerja"
+          ],
+          "_source_url": "https://ekonomi.bisnis.com/read/20261223/47/2031806/menteri-pkp-sebut-pembangunan-240000-rumah-subsidi-serap-576000-pekerja",
+          "_scraped_at": "2026-12-28T08:29:40.090Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Bocoran Skema Rumah Subsidi Pekerja Bergaji Rp20 Juta, Bunga 6% - Bisnis.com - Ekonomi",
+          "link": "https://ekonomi.bisnis.com/read/20261223/47/2031784/bocoran-skema-rumah-subsidi-pekerja-bergaji-rp20-juta-bunga-6",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Skema rumah subsidi untuk pekerja bergaji Rp20 juta dengan bunga 6% dibocorkan, memberikan kemudahan akses perumahan bagi pekerja.",
+          "dampak_tenaga_kerja": "Skema ini dapat meningkatkan kesejahteraan pekerja dan menarik lebih banyak tenaga kerja ke sektor formal.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp20 juta",
+            "bunga 6%"
+          ],
+          "sektor_terdampak": [
+            "Perumahan"
+          ],
+          "kata_kunci": [
+            "rumah subsidi",
+            "bunga rendah"
+          ],
+          "_source_url": "https://ekonomi.bisnis.com/read/20261223/47/2031784/bocoran-skema-rumah-subsidi-pekerja-bergaji-rp20-juta-bunga-6",
+          "_scraped_at": "2026-12-28T08:29:40.090Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kaleidoskop 2026: Pengesahan UU Ketenagakerjaan Baru hingga Polemik Kenaikan UMP - Bisnis.com - Ekonomi",
+          "link": "https://ekonomi.bisnis.com/read/20261223/12/2031570/kaleidoskop-2026-pengesahan-uu-ketenagakerjaan-baru-hingga-polemik-kenaikan-ump",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Artikel ini merangkum peristiwa penting tahun 2026, termasuk pengesahan UU Ketenagakerjaan baru dan polemik kenaikan UMP.",
+          "dampak_tenaga_kerja": "UU baru dan kenaikan UMP dapat meningkatkan perlindungan dan kesejahteraan pekerja, namun juga menimbulkan tantangan bagi pengusaha.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "UU Ketenagakerjaan",
+            "UMP"
+          ],
+          "_source_url": "https://ekonomi.bisnis.com/read/20261223/12/2031570/kaleidoskop-2026-pengesahan-uu-ketenagakerjaan-baru-hingga-polemik-kenaikan-ump",
+          "_scraped_at": "2026-12-28T08:29:40.090Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Daftar Lengkap UMP 2027 di Seluruh Indonesia, Berlaku Mulai 1 Januari - Bisnis.com - Ekonomi",
+          "link": "https://ekonomi.bisnis.com/read/20261227/12/2032286/daftar-lengkap-ump-2027-di-seluruh-indonesia-berlaku-mulai-1-januari",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Daftar UMP 2027 untuk seluruh Indonesia diumumkan, berlaku mulai 1 Januari, dengan variasi nilai di setiap daerah.",
+          "dampak_tenaga_kerja": "Kenaikan UMP dapat meningkatkan daya beli pekerja namun juga dapat meningkatkan biaya operasional perusahaan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "kenaikan upah"
+          ],
+          "_source_url": "https://ekonomi.bisnis.com/read/20261227/12/2032286/daftar-lengkap-ump-2027-di-seluruh-indonesia-berlaku-mulai-1-januari",
+          "_scraped_at": "2026-12-28T08:29:40.090Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Gaji Dosen Setara UMP Diuji ke MK, Menkeu Suahasil Buka Suara - Bisnis.com - Ekonomi",
+          "link": "https://ekonomi.bisnis.com/read/20261223/9/2031788/gaji-dosen-setara-ump-diuji-ke-mk-menkeu-suahasil-buka-suara",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Gaji dosen setara UMP diuji ke MK, Menkeu Suahasil buka suara mengenai evaluasi struktur gaji dosen.",
+          "dampak_tenaga_kerja": "Jika disetujui, kebijakan ini dapat meningkatkan kesejahteraan dosen dan kualitas pendidikan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pendidikan"
+          ],
+          "kata_kunci": [
+            "gaji dosen",
+            "UMP",
+            "MK"
+          ],
+          "_source_url": "https://ekonomi.bisnis.com/read/20261223/9/2031788/gaji-dosen-setara-ump-diuji-ke-mk-menkeu-suahasil-buka-suara",
+          "_scraped_at": "2026-12-28T08:29:40.090Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Caffino Perkuat Penetrasi, Ekspansi di Segmen Young Workers - Bisnis.com",
+          "link": "https://entrepreneur.bisnis.com/read/20261221/52/2031327/caffino-perkuat-penetrasi-ekspansi-di-segmen-young-workers",
+          "outlet": "Bisnis.com",
+          "ringkasan": "Caffino memperkuat penetrasi pasar dengan ekspansi di segmen young workers, menargetkan pekerja muda.",
+          "dampak_tenaga_kerja": "Ekspansi ini dapat menciptakan lapangan kerja baru dan meningkatkan persaingan di sektor makanan dan minuman.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Makanan dan Minuman"
+          ],
+          "kata_kunci": [
+            "ekspansi",
+            "young workers"
+          ],
+          "_source_url": "https://entrepreneur.bisnis.com/read/20261221/52/2031327/caffino-perkuat-penetrasi-ekspansi-di-segmen-young-workers",
+          "_scraped_at": "2026-12-28T08:29:40.091Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2588,
+        "completionTokens": 1366,
+        "totalTokens": 3954
+      }
+    },
+    {
+      "batchIndex": 2,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Berita GoTo PHK Massal Terkini dan Terbaru Hari Ini - Bisnis.com",
+          "link": "https://www.bisnis.com/topic/58077/GoTo-PHK-Massal?page=3",
+          "outlet": "Bisnis.com",
+          "ringkasan": "GoTo melakukan PHK massal, dengan dampak signifikan terhadap karyawan dan industri teknologi.",
+          "dampak_tenaga_kerja": "PHK massal ini menyebabkan peningkatan pengangguran di sektor teknologi dan terkait.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Penerbitan & Penyiaran",
+            "Teknologi"
+          ],
+          "kata_kunci": [
+            "PHK massal",
+            "GoTo",
+            "industri teknologi"
+          ],
+          "_source_url": "https://www.bisnis.com/topic/58077/GoTo-PHK-Massal?page=3",
+          "_scraped_at": "2026-12-28T08:32:41.892Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Sawit Malaysia Dibayangi Badai! Pasokan Rekor, 32.000 Pekerja Raib - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/research/20261228105056-128-797688/sawit-malaysia-dibayangi-badai-pasokan-rekor-32000-pekerja-raib",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Industri sawit Malaysia mengalami kelebihan pasokan, menyebabkan pemutusan hubungan kerja (PHK) terhadap 32.000 pekerja.",
+          "dampak_tenaga_kerja": "PHK besar-besaran ini berdampak pada pekerja di sektor pertanian, terutama di Malaysia, tetapi juga dapat memengaruhi pekerja Indonesia yang terkait dengan industri sawit.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "32.000 pekerja di-PHK"
+          ],
+          "sektor_terdampak": [
+            "Pertanian"
+          ],
+          "kata_kunci": [
+            "sawit",
+            "PHK",
+            "pasokan rekor"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/research/20261228105056-128-797688/sawit-malaysia-dibayangi-badai-pasokan-rekor-32000-pekerja-raib",
+          "_scraped_at": "2026-12-28T08:32:41.892Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Ekonomi Gerobak & Tingkat Pengangguran - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/opini/20261224172918-14-797062/ekonomi-gerobak-tingkat-pengangguran",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Artikel membahas hubungan antara ekonomi gerobak dan tingkat pengangguran di Indonesia.",
+          "dampak_tenaga_kerja": "Ekonomi gerobak dapat menjadi solusi alternatif untuk mengurangi pengangguran, tetapi juga dapat menunjukkan kurangnya kesempatan kerja formal.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "ekonomi gerobak",
+            "pengangguran"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/opini/20261224172918-14-797062/ekonomi-gerobak-tingkat-pengangguran",
+          "_scraped_at": "2026-12-28T08:32:41.892Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Karyawan CNGR Mogok Kerja di Pabrik Nikel Morowali, Ini Kronologinya - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261223103904-4-796669/karyawan-cngr-mogok-kerja-di-pabrik-nikel-morowali-ini-kronologinya",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Karyawan CNGR mogok kerja di pabrik nikel Morowali akibat perselisihan upah dan kondisi kerja.",
+          "dampak_tenaga_kerja": "Mogok kerja ini mengganggu produksi dan dapat memengaruhi pendapatan pekerja serta stabilitas industri nikel.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Pertambangan & Penggalian",
+            "Industri"
+          ],
+          "kata_kunci": [
+            "mogok kerja",
+            "nikel",
+            "CNGR"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261223103904-4-796669/karyawan-cngr-mogok-kerja-di-pabrik-nikel-morowali-ini-kronologinya",
+          "_scraped_at": "2026-12-28T08:32:41.892Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Karyawan CNGR Morowali Mogok Kerja, Sempat Ada Ketegangan - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/market/20261223093322-17-796623/karyawan-cngr-morowali-mogok-kerja-sempat-ada-ketegangan",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Mogok kerja karyawan CNGR di Morowali disertai ketegangan, menunjukkan konflik tenaga kerja yang serius.",
+          "dampak_tenaga_kerja": "Ketegangan ini dapat memperburuk hubungan industrial dan memengaruhi produktivitas serta kesejahteraan pekerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "mogok kerja",
+            "ketegangan",
+            "CNGR"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/market/20261223093322-17-796623/karyawan-cngr-morowali-mogok-kerja-sempat-ada-ketegangan",
+          "_scraped_at": "2026-12-28T08:32:41.893Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Hari Ibu ke-98, Ini Kontribusi Perempuan bagi Pekerja Migran RI - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/research/20261222123456-128-796335/hari-ibu-ke-98-ini-kontribusi-perempuan-bagi-pekerja-migran-ri",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Peran perempuan dalam mendukung pekerja migran Indonesia diwarnai kontribusi signifikan pada Hari Ibu ke-98.",
+          "dampak_tenaga_kerja": "Kontribusi perempuan membantu meningkatkan kesejahteraan pekerja migran dan keluarga mereka.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pekerja migran",
+            "perempuan",
+            "Hari Ibu"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/research/20261222123456-128-796335/hari-ibu-ke-98-ini-kontribusi-perempuan-bagi-pekerja-migran-ri",
+          "_scraped_at": "2026-12-28T08:32:41.893Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Berita Tentang Tenaga Kerja Oap Terkini Dan Terlengkap - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/tag/tenaga-kerja-oap",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Berita tentang tenaga kerja OAP (Orang Asli Papua) dan isu-isu terkait.",
+          "dampak_tenaga_kerja": "Isu tenaga kerja OAP terkait dengan prioritas dan inklusi dalam pasar kerja, terutama di Papua.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Penerbitan & Penyiaran"
+          ],
+          "kata_kunci": [
+            "tenaga kerja OAP",
+            "Papua"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/tag/tenaga-kerja-oap",
+          "_scraped_at": "2026-12-28T08:32:41.893Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Mendagri Hadiri Rakor Papua, Pastikan Tenaga Kerja OAP Diprioritaskan - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261222105540-4-796263/mendagri-hadiri-rakor-papua-pastikan-tenaga-kerja-oap-diprioritaskan",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Mendagri memastikan prioritas tenaga kerja OAP dalam rakor Papua.",
+          "dampak_tenaga_kerja": "Prioritas ini dapat meningkatkan kesempatan kerja bagi OAP dan mengurangi kesenjangan tenaga kerja di Papua.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "tenaga kerja OAP",
+            "Mendagri",
+            "Papua"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261222105540-4-796263/mendagri-hadiri-rakor-papua-pastikan-tenaga-kerja-oap-diprioritaskan",
+          "_scraped_at": "2026-12-28T08:32:41.894Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BTN Siapkan KPR untuk Pekerja Migran, Bunga Subsidi Cuma 5% - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/market/20261221204825-17-796156/btn-siapkan-kpr-untuk-pekerja-migran-bunga-subsidi-cuma-5",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "BTN menyediakan KPR dengan bunga subsidi 5% untuk pekerja migran.",
+          "dampak_tenaga_kerja": "Program ini membantu pekerja migran memiliki rumah, meningkatkan kesejahteraan dan stabilitas finansial mereka.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "bunga subsidi 5%"
+          ],
+          "sektor_terdampak": [
+            "Real Estat"
+          ],
+          "kata_kunci": [
+            "KPR",
+            "pekerja migran",
+            "BTN"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/market/20261221204825-17-796156/btn-siapkan-kpr-untuk-pekerja-migran-bunga-subsidi-cuma-5",
+          "_scraped_at": "2026-12-28T08:32:41.894Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Heboh Pekerja Pabrik Nikel di Morowali Mogok Kerja, Ada Apa? - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261221202407-4-796154/heboh-pekerja-pabrik-nikel-di-morowali-mogok-kerja-ada-apa",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Pekerja pabrik nikel di Morowali mogok kerja akibat isu upah dan kondisi kerja.",
+          "dampak_tenaga_kerja": "Mogok kerja ini mengganggu produksi dan dapat memengaruhi pendapatan pekerja serta stabilitas industri nikel.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Pertambangan & Penggalian",
+            "Industri"
+          ],
+          "kata_kunci": [
+            "mogok kerja",
+            "nikel",
+            "Morowali"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261221202407-4-796154/heboh-pekerja-pabrik-nikel-di-morowali-mogok-kerja-ada-apa",
+          "_scraped_at": "2026-12-28T08:32:41.894Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2436,
+        "completionTokens": 1342,
+        "totalTokens": 3778
+      }
+    },
+    {
+      "batchIndex": 3,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Cari Kerja Susah, Profesi Bergaji Tinggi Kini Ladang Pengangguran - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/tech/20261221145112-37-796017/cari-kerja-susah-profesi-bergaji-tinggi-kini-ladang-pengangguran",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Artikel ini membahas kesulitan mencari pekerjaan, terutama di profesi bergaji tinggi yang kini menjadi ladang pengangguran.",
+          "dampak_tenaga_kerja": "Meningkatnya pengangguran di sektor profesi bergaji tinggi, menunjukkan ketidakseimbangan antara permintaan dan penawaran tenaga kerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pengangguran",
+            "profesi bergaji tinggi",
+            "cari kerja susah"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/tech/20261221145112-37-796017/cari-kerja-susah-profesi-bergaji-tinggi-kini-ladang-pengangguran",
+          "_scraped_at": "2026-12-28T08:36:03.887Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Investasi KEK RI Tembus Rp382 T di Q3, Serap 333 Ribu Pekerja - CNBC Indonesia",
+          "link": "https://www.cnbcindonesia.com/news/20261221140628-4-795998/investasi-kek-ri-tembus-rp382-t-di-q3-serap-333-ribu-pekerja",
+          "outlet": "CNBC Indonesia",
+          "ringkasan": "Investasi di Kawasan Ekonomi Khusus (KEK) RI mencapai Rp382 triliun pada kuartal 3, menyerap 333 ribu pekerja.",
+          "dampak_tenaga_kerja": "Menciptakan lapangan kerja baru dan mengurangi pengangguran, terutama di wilayah KEK.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp382 triliun",
+            "333 ribu pekerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "investasi",
+            "KEK",
+            "penyerapan tenaga kerja"
+          ],
+          "_source_url": "https://www.cnbcindonesia.com/news/20261221140628-4-795998/investasi-kek-ri-tembus-rp382-t-di-q3-serap-333-ribu-pekerja",
+          "_scraped_at": "2026-12-28T08:36:03.888Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "VIDEO: Kardinal Suharyo Soroti Data Kemiskinan Dan Pengangguran - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/tv/20261225200207-400-1442995/video-kardinal-suharyo-soroti-data-kemiskinan-dan-pengangguran",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "Kardinal Suharyo menyoroti data kemiskinan dan pengangguran dalam sebuah video.",
+          "dampak_tenaga_kerja": "Mendorong perhatian publik dan pemerintah terhadap isu kemiskinan dan pengangguran.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "kemiskinan",
+            "pengangguran",
+            "Kardinal Suharyo"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/tv/20261225200207-400-1442995/video-kardinal-suharyo-soroti-data-kemiskinan-dan-pengangguran",
+          "_scraped_at": "2026-12-28T08:36:03.888Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kabar Duka dari Sirkuit Baru MotoGP Australia: Satu Pekerja Tewas - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/olahraga/20261223193249-156-1442477/kabar-duka-dari-sirkuit-baru-motogp-australia-satu-pekerja-tewas",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "Satu pekerja tewas dalam kecelakaan di sirkuit baru MotoGP Australia.",
+          "dampak_tenaga_kerja": "Meningkatkan kesadaran akan keselamatan kerja, terutama di proyek konstruksi.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "1 pekerja tewas"
+          ],
+          "sektor_terdampak": [
+            "Konstruksi"
+          ],
+          "kata_kunci": [
+            "keselamatan kerja",
+            "kecelakaan",
+            "pekerja tewas"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/olahraga/20261223193249-156-1442477/kabar-duka-dari-sirkuit-baru-motogp-australia-satu-pekerja-tewas",
+          "_scraped_at": "2026-12-28T08:36:03.888Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Prabowo Mau Bangun Industri Sagu di Papua untuk Pangkas Pengangguran - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/ekonomi/20261223131822-532-1442245/prabowo-mau-bangun-industri-sagu-di-papua-untuk-pangkas-pengangguran",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "Prabowo berencana membangun industri sagu di Papua untuk mengurangi pengangguran.",
+          "dampak_tenaga_kerja": "Potensi penciptaan lapangan kerja baru di Papua, terutama di sektor industri.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Industri"
+          ],
+          "kata_kunci": [
+            "industri sagu",
+            "pengangguran",
+            "Papua"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/ekonomi/20261223131822-532-1442245/prabowo-mau-bangun-industri-sagu-di-papua-untuk-pangkas-pengangguran",
+          "_scraped_at": "2026-12-28T08:36:03.888Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "VIDEO: Dua Pekerja Tewas Tertimpa Tembok Proyek Renovasi Rumah - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/tv/20261223113646-400-1442196/video-dua-pekerja-tewas-tertimpa-tembok-proyek-renovasi-rumah",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "Dua pekerja tewas tertimpa tembok dalam proyek renovasi rumah.",
+          "dampak_tenaga_kerja": "Meningkatkan kesadaran akan keselamatan kerja di proyek konstruksi.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "2 pekerja tewas"
+          ],
+          "sektor_terdampak": [
+            "Konstruksi"
+          ],
+          "kata_kunci": [
+            "keselamatan kerja",
+            "kecelakaan",
+            "pekerja tewas"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/tv/20261223113646-400-1442196/video-dua-pekerja-tewas-tertimpa-tembok-proyek-renovasi-rumah",
+          "_scraped_at": "2026-12-28T08:36:03.889Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "HUT ke-131, BRI Tumbuh Bersama Petani, UMKM, hingga Pekerja Migran - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/ekonomi/20261221170901-625-1441506/hut-ke-131-bri-tumbuh-bersama-petani-umkm-hingga-pekerja-migran",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "BRI merayakan HUT ke-131 dengan menekankan pertumbuhan bersama petani, UMKM, dan pekerja migran.",
+          "dampak_tenaga_kerja": "Mendukung pengembangan UMKM dan pekerja migran, meningkatkan akses keuangan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Perdagangan",
+            "Keuangan & Asuransi"
+          ],
+          "kata_kunci": [
+            "BRI",
+            "UMKM",
+            "pekerja migran"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/ekonomi/20261221170901-625-1441506/hut-ke-131-bri-tumbuh-bersama-petani-umkm-hingga-pekerja-migran",
+          "_scraped_at": "2026-12-28T08:36:03.889Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tito Hadiri Rakor Percepatan Pembangunan Papua, Dorong Serap Naker OAP - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/nasional/20261222091502-20-1441680/tito-hadiri-rakor-percepatan-pembangunan-papua-dorong-serap-naker-oap",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "Tito menghadiri rakor percepatan pembangunan Papua, mendorong penyerapan tenaga kerja asli Papua (OAP).",
+          "dampak_tenaga_kerja": "Meningkatkan kesempatan kerja bagi masyarakat asli Papua, mengurangi kesenjangan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Konstruksi"
+          ],
+          "kata_kunci": [
+            "Papua",
+            "tenaga kerja OAP",
+            "pembangunan"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/nasional/20261222091502-20-1441680/tito-hadiri-rakor-percepatan-pembangunan-papua-dorong-serap-naker-oap",
+          "_scraped_at": "2026-12-28T08:36:03.889Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Menkeu Buka Suara soal Polemik Gaji Dosen Harus Lihat Kemampuan APBN - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/ekonomi/20261223152630-532-1442348/menkeu-buka-suara-soal-polemik-gaji-dosen-harus-lihat-kemampuan-apbn",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "Menkeu membahas polemik gaji dosen, menekankan perlunya melihat kemampuan APBN.",
+          "dampak_tenaga_kerja": "Mempengaruhi kesejahteraan dosen dan kualitas pendidikan, tergantung pada kebijakan gaji.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pendidikan"
+          ],
+          "kata_kunci": [
+            "gaji dosen",
+            "APBN",
+            "pendidikan"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/ekonomi/20261223152630-532-1442348/menkeu-buka-suara-soal-polemik-gaji-dosen-harus-lihat-kemampuan-apbn",
+          "_scraped_at": "2026-12-28T08:36:03.889Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kapolri Bidik Kejahatan Keuangan hingga Pengabaian Hak Pekerja - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/nasional/20261218072105-12-1440275/kapolri-bidik-kejahatan-keuangan-hingga-pengabaian-hak-pekerja",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "Kapolri menargetkan kejahatan keuangan dan pengabaian hak pekerja.",
+          "dampak_tenaga_kerja": "Meningkatkan perlindungan hak pekerja dan mengurangi eksploitasi tenaga kerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Keuangan & Asuransi"
+          ],
+          "kata_kunci": [
+            "kejahatan keuangan",
+            "hak pekerja",
+            "Kapolri"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/nasional/20261218072105-12-1440275/kapolri-bidik-kejahatan-keuangan-hingga-pengabaian-hak-pekerja",
+          "_scraped_at": "2026-12-28T08:36:03.889Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2541,
+        "completionTokens": 1274,
+        "totalTokens": 3815
+      }
+    },
+    {
+      "batchIndex": 4,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Berita Harian Daya Beli Pekerja - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/tag/daya-beli-pekerja",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "Artikel membahas daya beli pekerja di Indonesia, dengan fokus pada sektor penerbitan dan penyiaran. Berita harian ini menyoroti tantangan yang dihadapi pekerja dalam menghadapi inflasi dan kenaikan harga.",
+          "dampak_tenaga_kerja": "Daya beli pekerja yang menurun dapat mempengaruhi motivasi dan produktivitas, serta meningkatkan tekanan untuk kenaikan upah.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Penerbitan & Penyiaran"
+          ],
+          "kata_kunci": [
+            "daya beli",
+            "pekerja",
+            "inflasi"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/tag/daya-beli-pekerja",
+          "_scraped_at": "2026-12-28T08:39:35.296Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Sampoerna & BPJS Ketenagakerjaan Dorong Kemandirian Ekonomi Ahli Waris - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/ekonomi/20261221135440-625-1441383/sampoerna-bpjs-ketenagakerjaan-dorong-kemandirian-ekonomi-ahli-waris",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "Sampoerna dan BPJS Ketenagakerjaan berkolaborasi untuk memberdayakan ahli waris pekerja dengan program kemandirian ekonomi. Program ini bertujuan untuk meningkatkan kesejahteraan keluarga pekerja setelah meninggal.",
+          "dampak_tenaga_kerja": "Program ini dapat meningkatkan kesejahteraan keluarga pekerja dan mengurangi beban ekonomi, tetapi dampaknya terhadap pasar kerja secara keseluruhan terbatas.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "kemandirian ekonomi",
+            "ahli waris",
+            "BPJS Ketenagakerjaan"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/ekonomi/20261221135440-625-1441383/sampoerna-bpjs-ketenagakerjaan-dorong-kemandirian-ekonomi-ahli-waris",
+          "_scraped_at": "2026-12-28T08:39:35.297Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Dukung Polda Sumut Tertibkan Tambang Galian C Ilegal, Yayasan Mapel: Tegakkan Hukum Berkeadilan dan Solusi bagi Pekerja - Waspada Online",
+          "link": "https://waspada.co.id/dukung-polda-sumut-tertibkan-tambang-galian-c-ilegal-yayasan-mapel-tegakkan-hukum-berkeadilan-dan-solusi-bagi-pekerja/",
+          "outlet": "Waspada (Sumut)",
+          "ringkasan": "Yayasan Mapel mendukung Polda Sumut dalam menertibkan tambang galian C ilegal, sambil menekankan pentingnya solusi bagi pekerja yang terdampak. Tujuan utama adalah menegakkan hukum yang adil.",
+          "dampak_tenaga_kerja": "Penertiban tambang ilegal dapat menyebabkan PHK, tetapi juga menciptakan peluang untuk pekerjaan yang lebih aman dan legal.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pertambangan & Penggalian"
+          ],
+          "kata_kunci": [
+            "tambang ilegal",
+            "solusi pekerja",
+            "tegakkan hukum"
+          ],
+          "_source_url": "https://waspada.co.id/dukung-polda-sumut-tertibkan-tambang-galian-c-ilegal-yayasan-mapel-tegakkan-hukum-berkeadilan-dan-solusi-bagi-pekerja/",
+          "_scraped_at": "2026-12-28T08:39:35.297Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Sembunyi di Pohon Pisang, Pelarian Terduga Pembunuh Pekerja Bangunan di Dumai Berakhir - Haluan Riau - Haluan Riau",
+          "link": "https://riau.harianhaluan.com/hukrim/1118093341/sembunyi-di-pohon-pisang-pelarian-terduga-pembunuh-pekerja-bangunan-di-dumai-berakhir",
+          "outlet": "Haluan (Sumbar)",
+          "ringkasan": "Pelarian terduga pembunuh pekerja bangunan di Dumai berakhir setelah bersembunyi di pohon pisang. Kejadian ini menarik perhatian publik terhadap keamanan di tempat kerja.",
+          "dampak_tenaga_kerja": "Insiden ini dapat meningkatkan kesadaran akan keamanan di tempat kerja, tetapi dampaknya terhadap pasar kerja secara keseluruhan terbatas.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "keamanan kerja",
+            "pembunuhan",
+            "pekerja bangunan"
+          ],
+          "_source_url": "https://riau.harianhaluan.com/hukrim/1118093341/sembunyi-di-pohon-pisang-pelarian-terduga-pembunuh-pekerja-bangunan-di-dumai-berakhir",
+          "_scraped_at": "2026-12-28T08:39:35.298Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Menkeu Suahasil soal Polemik Gaji Dosen: Penetapan Harus Perhatikan Kemampuan APBN - Haluan Riau - Haluan Riau",
+          "link": "https://riau.harianhaluan.com/nasional/1118080054/menkeu-suahasil-soal-polemik-gaji-dosen-penetapan-harus-perhatikan-kemampuan-apbn",
+          "outlet": "Haluan (Sumbar)",
+          "ringkasan": "Menkeu Suahasil membahas polemik gaji dosen, menekankan bahwa penetapan gaji harus mempertimbangkan kemampuan APBN. Hal ini menjadi perhatian utama dalam sektor pendidikan.",
+          "dampak_tenaga_kerja": "Penetapan gaji yang tepat dapat meningkatkan kualitas pendidikan dan motivasi dosen, tetapi keterbatasan APBN dapat membatasi kenaikan gaji.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pendidikan"
+          ],
+          "kata_kunci": [
+            "gaji dosen",
+            "APBN",
+            "pendidikan"
+          ],
+          "_source_url": "https://riau.harianhaluan.com/nasional/1118080054/menkeu-suahasil-soal-polemik-gaji-dosen-penetapan-harus-perhatikan-kemampuan-apbn",
+          "_scraped_at": "2026-12-28T08:39:35.298Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "DPRD Riau Terima PKN Pelalawan Bahas Penghentian Tenaga Kerja - Riau Pos",
+          "link": "https://riaupos.jawapos.com/riau/2612230054/dprd-riau-terima-pkn-pelalawan-bahas-penghentian-tenaga-kerja",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "DPRD Riau menerima PKN Pelalawan untuk membahas penghentian tenaga kerja. Pertemuan ini bertujuan untuk mencari solusi atas masalah ketenagakerjaan di daerah.",
+          "dampak_tenaga_kerja": "Penghentian tenaga kerja dapat meningkatkan pengangguran, tetapi diskusi ini dapat menghasilkan kebijakan yang lebih baik untuk melindungi pekerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "penghentian tenaga kerja",
+            "DPRD Riau",
+            "PKN Pelalawan"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/riau/2612230054/dprd-riau-terima-pkn-pelalawan-bahas-penghentian-tenaga-kerja",
+          "_scraped_at": "2026-12-28T08:39:35.298Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Ekonomi Indonesia 2027 Diuji Daya Beli, Pengangguran, dan Beban Utang - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/ekonomi/pr-30310635785/ekonomi-indonesia-2027-diuji-daya-beli-pengangguran-dan-beban-utang",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Ekonomi Indonesia 2027 diuji oleh daya beli yang lemah, pengangguran, dan beban utang. Artikel ini menyoroti tantangan ekonomi yang dihadapi negara.",
+          "dampak_tenaga_kerja": "Daya beli yang lemah dan pengangguran tinggi dapat memperburuk kondisi pasar kerja, meningkatkan tekanan pada pemerintah untuk menciptakan lapangan kerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "daya beli",
+            "pengangguran",
+            "beban utang"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/ekonomi/pr-30310635785/ekonomi-indonesia-2027-diuji-daya-beli-pengangguran-dan-beban-utang",
+          "_scraped_at": "2026-12-28T08:39:35.298Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tangan Terjepit Mesin Bertekanan Tinggi, Pekerja di Mustika Jaya Dievakuasi - Pikiran Rakyat Bekasi",
+          "link": "https://bekasi.pikiran-rakyat.com/news/pr-1210634891/tangan-terjepit-mesin-bertekanan-tinggi-pekerja-di-mustika-jaya-dievakuasi",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Seorang pekerja di Mustika Jaya mengalami kecelakaan kerja dengan tangan terjepit mesin bertekanan tinggi dan harus dievakuasi. Insiden ini menyoroti pentingnya keselamatan kerja.",
+          "dampak_tenaga_kerja": "Kecelakaan kerja dapat meningkatkan kesadaran akan keselamatan, tetapi dampaknya terhadap pasar kerja secara keseluruhan terbatas.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "kecelakaan kerja",
+            "keselamatan kerja",
+            "evakuasi"
+          ],
+          "_source_url": "https://bekasi.pikiran-rakyat.com/news/pr-1210634891/tangan-terjepit-mesin-bertekanan-tinggi-pekerja-di-mustika-jaya-dievakuasi",
+          "_scraped_at": "2026-12-28T08:39:35.299Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK Sumedang 2027 Naik Jadi Rp 4,26 Juta, Ini Dasar Perhitungannya - Kabar Sumedang",
+          "link": "https://kabarsumedang.pikiran-rakyat.com/kabar-sumedang/pr-32410635192/umk-sumedang-2027-naik-jadi-rp-426-juta-ini-dasar-perhitungannya",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "UMK Sumedang 2027 naik menjadi Rp 4,26 juta, dengan artikel menjelaskan dasar perhitungannya. Kenaikan ini bertujuan untuk meningkatkan kesejahteraan pekerja.",
+          "dampak_tenaga_kerja": "Kenaikan UMK dapat meningkatkan daya beli pekerja, tetapi juga dapat meningkatkan biaya operasional perusahaan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp 4,26 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "kesejahteraan pekerja",
+            "dasar perhitungan"
+          ],
+          "_source_url": "https://kabarsumedang.pikiran-rakyat.com/kabar-sumedang/pr-32410635192/umk-sumedang-2027-naik-jadi-rp-426-juta-ini-dasar-perhitungannya",
+          "_scraped_at": "2026-12-28T08:39:35.299Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Siapkan Natal Oikumene Sendiri, Pekerja RSUD Kondosapata Kecewa Hasil Kerjanya Diklaim Pemda Mamasa - Pikiran Rakyat Sulbar",
+          "link": "https://sulbar.pikiran-rakyat.com/lainnya/pr-31110636089/siapkan-natal-oikumene-sendiri-pekerja-rsud-kondosapata-kecewa-hasil-kerjanya-diklaim-pemda-mamasa",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Pekerja RSUD Kondosapata kecewa karena hasil kerja mereka dalam menyiapkan Natal Oikumene diklaim oleh Pemda Mamasa. Hal ini menimbulkan kekecewaan di kalangan pekerja.",
+          "dampak_tenaga_kerja": "Kekecewaan pekerja dapat mempengaruhi motivasi dan produktivitas, tetapi dampaknya terhadap pasar kerja secara keseluruhan terbatas.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Administrasi Pemerintahan"
+          ],
+          "kata_kunci": [
+            "kekecewaan pekerja",
+            "klaim hasil kerja",
+            "Pemda Mamasa"
+          ],
+          "_source_url": "https://sulbar.pikiran-rakyat.com/lainnya/pr-31110636089/siapkan-natal-oikumene-sendiri-pekerja-rsud-kondosapata-kecewa-hasil-kerjanya-diklaim-pemda-mamasa",
+          "_scraped_at": "2026-12-28T08:39:35.299Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2634,
+        "completionTokens": 1537,
+        "totalTokens": 4171
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "title": "SBY Ingatkan Prabowo Lapangan Kerja Jadi Kunci Ekonomi Indonesia 2027 - Kontan TV",
+      "link": "https://tv.kontan.co.id/video/aGkUvzC7Bys",
+      "outlet": "Kontan",
+      "ringkasan": "Presiden ke-6 RI Susilo Bambang Yudhoyono (SBY) mengingatkan Presiden Prabowo Subianto bahwa penyediaan lapangan kerja merupakan kunci utama pertumbuhan ekonomi Indonesia pada tahun 2027. Kebijakan pro-lapangan kerja dinilai sangat krusial untuk memperkuat fondasi perekonomian nasional.",
+      "dampak_tenaga_kerja": "Mendorong pemerintah untuk merumuskan kebijakan makroekonomi yang berfokus pada perluasan kesempatan kerja dan penyerapan tenaga kerja demi menekan angka pengangguran.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "2027"
+      ],
+      "sektor_terdampak": [
+        "Pemerintahan",
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "lapangan kerja",
+        "ekonomi",
+        "Prabowo",
+        "SBY",
+        "kebijakan ketenagakerjaan"
+      ],
+      "_source_url": "https://tv.kontan.co.id/video/aGkUvzC7Bys",
+      "_scraped_at": "2026-12-28T08:26:46.510Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Belum Menjadi Penerima BSU? Ini Cara Laporkan Diri ke Kemnaker - kontan.co.id",
+      "link": "https://finansial.kontan.co.id/news/belum-menjadi-penerima-bsu-ini-cara-laporkan-diri-ke-kemnaker",
+      "outlet": "Kontan",
+      "ringkasan": "Kementerian Ketenagakerjaan (Kemnaker) memberikan panduan prosedur pelaporan bagi pekerja yang memenuhi kriteria tetapi belum menerima Bantuan Subsidi Upah (BSU). Langkah ini bertujuan untuk memastikan bantuan tepat sasaran dan menjangkau seluruh penerima hak.",
+      "dampak_tenaga_kerja": "Membantu pekerja formal menjaga daya beli dan menopang kesejahteraan finansial melalui penerimaan hak insentif subsidi upah.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Ketenagakerjaan",
+        "Jasa Keuangan"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "Kemnaker",
+        "subsidi upah",
+        "bantuan pekerja",
+        "perlindungan sosial"
+      ],
+      "_source_url": "https://finansial.kontan.co.id/news/belum-menjadi-penerima-bsu-ini-cara-laporkan-diri-ke-kemnaker",
+      "_scraped_at": "2026-12-28T08:26:46.513Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Pekerja Informal Berpotensi Jadi Peserta Dana Pensiun, Sederet Tantangan Mengganjal - kontan.co.id",
+      "link": "https://keuangan.kontan.co.id/news/pekerja-informal-berpotensi-jadi-peserta-dana-pensiun-sederet-tantangan-mengganjal",
+      "outlet": "Kontan",
+      "ringkasan": "Pekerja sektor informal berpotensi diintegrasikan ke dalam program dana pensiun guna menjamin kesejahteraan masa tua mereka. Namun, pelaksanaan program ini masih menghadapi tantangan besar terkait fluktuasi pendapatan dan rendahnya inklusi keuangan pekerja informal.",
+      "dampak_tenaga_kerja": "Meningkatkan jaminan sosial dan perlindungan finansial jangka panjang bagi mayoritas tenaga kerja Indonesia di sektor informal.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Jasa Keuangan",
+        "Sektor Informal"
+      ],
+      "kata_kunci": [
+        "pekerja informal",
+        "dana pensiun",
+        "jaminan hari tua",
+        "perlindungan sosial"
+      ],
+      "_source_url": "https://keuangan.kontan.co.id/news/pekerja-informal-berpotensi-jadi-peserta-dana-pensiun-sederet-tantangan-mengganjal",
+      "_scraped_at": "2026-12-28T08:26:46.513Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Peserta DPLK Ditargetkan Tumbuh Hingga 5% pada 2027, Sasar Pekerja Informal - kontan.co.id",
+      "link": "https://keuangan.kontan.co.id/news/peserta-dplk-ditargetkan-tumbuh-hingga-5-pada-2027-sasar-pekerja-informal",
+      "outlet": "Kontan",
+      "ringkasan": "Jumlah peserta Dana Pensiun Lembaga Keuangan (DPLK) ditargetkan tumbuh hingga 5% pada tahun 2027 dengan fokus utama menyasar pekerja informal. Target ini dirancang untuk memperluas jangkauan penjaminan pensiun bagi pekerja di luar sektor formal.",
+      "dampak_tenaga_kerja": "Memperluas jangkauan perlindungan kesejahteraan pensiun dan mendorong inklusi keuangan pekerja informal secara sistematis.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "5%",
+        "2027"
+      ],
+      "sektor_terdampak": [
+        "Jasa Keuangan",
+        "Sektor Informal"
+      ],
+      "kata_kunci": [
+        "DPLK",
+        "dana pensiun",
+        "pekerja informal",
+        "target pertumbuhan"
+      ],
+      "_source_url": "https://keuangan.kontan.co.id/news/peserta-dplk-ditargetkan-tumbuh-hingga-5-pada-2027-sasar-pekerja-informal",
+      "_scraped_at": "2026-12-28T08:26:46.514Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Realisasi Rumah Subsidi Tembus 241.000 Unit, Serap 576.000 Tenaga Kerja - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/realisasi-rumah-subsidi-tembus-241000-unit-serap-576000-tenaga-kerja",
+      "outlet": "Kontan",
+      "ringkasan": "Realisasi pembangunan rumah subsidi telah mencapai 241.000 unit dan berhasil menyerap sekitar 576.000 tenaga kerja. Program ini berhasil memberikan dampak ganda dalam menyediakan hunian terjangkau sekaligus menciptakan lapangan kerja skala besar.",
+      "dampak_tenaga_kerja": "Menciptakan penyerapan tenaga kerja secara signifikan di sektor konstruksi dan industri pendukungnya.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "241.000 unit rumah subsidi",
+        "576.000 tenaga kerja"
+      ],
+      "sektor_terdampak": [
+        "Konstruksi",
+        "Real Estat"
+      ],
+      "kata_kunci": [
+        "rumah subsidi",
+        "penyerapan tenaga kerja",
+        "konstruksi",
+        "lapangan kerja"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/realisasi-rumah-subsidi-tembus-241000-unit-serap-576000-tenaga-kerja",
+      "_scraped_at": "2026-12-28T08:26:46.514Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "67% Perusahaan Tak Mau Rekrut Karyawan, Ada Apa dengan Iklim Usaha RI - Kontan TV",
+      "link": "https://tv.kontan.co.id/video/6Si-fzeaQvg",
+      "outlet": "Kontan",
+      "ringkasan": "Sebanyak 67% perusahaan dilaporkan enggan melakukan rekruitmen karyawan baru akibat ketidakpastian iklim usaha di Indonesia. Fenomena ini menunjukkan penahanan ekspansi bisnis yang berpotensi memicu perlambatan penyerapan tenaga kerja baru.",
+      "dampak_tenaga_kerja": "Menurunkan peluang kerja bagi lulusan baru (fresh graduate) dan meningkatkan angka pengangguran akibat lesunya rekrutmen di dunia usaha.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "67% perusahaan"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor",
+        "Dunia Usaha"
+      ],
+      "kata_kunci": [
+        "rekrutmen",
+        "iklim usaha",
+        "perekrutan karyawan",
+        "pasar kerja",
+        "pengangguran"
+      ],
+      "_source_url": "https://tv.kontan.co.id/video/6Si-fzeaQvg",
+      "_scraped_at": "2026-12-28T08:26:46.514Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Freeport Buka Suara Ihwal Persoalan Eks Pekerja, Sebut Sudah Selesai Sesuai Aturan - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/freeport-buka-suara-ihwal-persoalan-eks-pekerja-sebut-sudah-selesai-sesuai-aturan",
+      "outlet": "Kontan",
+      "ringkasan": "PT Freeport Indonesia menegaskan bahwa permasalahan dengan mantan pekerjanya telah diselesaikan secara tuntas sesuai aturan ketenagakerjaan yang berlaku. Klarifikasi ini disampaikan untuk merespons dinamika tuntutan perselisihan kerja yang berkembang.",
+      "dampak_tenaga_kerja": "Memberikan ketegasan regulasi atas penyelesaian perselisihan hubungan industrial antara korporasi besar dan mantan pekerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pertambangan dan Penggalian"
+      ],
+      "kata_kunci": [
+        "Freeport",
+        "eks pekerja",
+        "perselisihan ketenagakerjaan",
+        "regulasi"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/freeport-buka-suara-ihwal-persoalan-eks-pekerja-sebut-sudah-selesai-sesuai-aturan",
+      "_scraped_at": "2026-12-28T08:26:46.514Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "PHK 2026 Mendekati 100.000 Orang, Pemerintah Siapkan Insentif Industri Padat Karya - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/phk-2026-mendekati-100000-orang-pemerintah-siapkan-insentif-industri-padat-karya",
+      "outlet": "Kontan",
+      "ringkasan": "Angka PHK pada tahun 2026 diperkirakan mendekati 100.000 orang, memicu pemerintah menyiapkan insentif khusus bagi industri padat karya. Langkah penanganan ini diharapkan dapat menahan gelombang PHK lanjutan dan menjaga keberlangsungan usaha.",
+      "dampak_tenaga_kerja": "Meningkatkan risiko pengangguran secara masif, tetapi diimbangi dengan upaya intervensi pemerintah untuk memproteksi pekerja padat karya.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "100.000 orang PHK"
+      ],
+      "sektor_terdampak": [
+        "Industri Pengolahan",
+        "Padat Karya"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "insentif industri",
+        "padat karya",
+        "pengangguran",
+        "pemerintah"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/phk-2026-mendekati-100000-orang-pemerintah-siapkan-insentif-industri-padat-karya",
+      "_scraped_at": "2026-12-28T08:26:46.515Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Freeport Diminta Selesaikan Hak 2.661 Eks Pekerja PHK, Nilai Tuntutan Rp 2,7 Triliun - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/freeport-diminta-selesaikan-hak-2661-eks-pekerja-phk-nilai-tuntutan-rp-27-triliun",
+      "outlet": "Kontan",
+      "ringkasan": "PT Freeport Indonesia didesak untuk menyelesaikan pembayaran hak 2.661 mantan pekerja yang terkena PHK dengan nilai tuntutan mencapai Rp 2,7 triliun. Tuntutan ini mencakup pesangon dan hak finansial lainnya yang menjadi hak pekerja.",
+      "dampak_tenaga_kerja": "Menjadi kasus krusial dalam pemenuhan hak-hak keuangan dan perlindungan pesangon bagi pekerja skala besar yang terdampak PHK.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "2.661 eks pekerja",
+        "Rp 2,7 triliun"
+      ],
+      "sektor_terdampak": [
+        "Pertambangan dan Penggalian"
+      ],
+      "kata_kunci": [
+        "Freeport",
+        "PHK",
+        "hak pekerja",
+        "tuntutan pesangon",
+        "Rp 2,7 triliun"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/freeport-diminta-selesaikan-hak-2661-eks-pekerja-phk-nilai-tuntutan-rp-27-triliun",
+      "_scraped_at": "2026-12-28T08:26:46.515Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Wapres Amran Prioritaskan Penyerapan Tenaga Kerja Orang Asli Papua - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/wapres-amran-prioritaskan-penyerapan-tenaga-kerja-orang-asli-papua",
+      "outlet": "Kontan",
+      "ringkasan": "Wakil Presiden memprioritaskan peningkatan penyerapan tenaga kerja Orang Asli Papua (OAP) dalam berbagai aktivitas pembangunan ekonomi daerah. Kebijakan ini berfokus pada mendorong pemerataan kesempatan kerja dan penguatan ekonomi lokal Papua.",
+      "dampak_tenaga_kerja": "Meningkatkan partisipasi dan kesempatan kerja inklusif bagi tenaga kerja lokal (Orang Asli Papua) di daerahnya sendiri.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pemerintahan",
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "Orang Asli Papua",
+        "penyerapan tenaga kerja",
+        "kesempatan kerja",
+        "Wapres"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/wapres-amran-prioritaskan-penyerapan-tenaga-kerja-orang-asli-papua",
+      "_scraped_at": "2026-12-28T08:26:46.516Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Soal Tuntutan Gaji Dosen Minimal Setara UMR, Ini Kata Menkeu Suahasil - kontan.co.id",
+      "link": "https://nasional.kontan.co.id/news/soal-tuntutan-gaji-dosen-minimal-setara-umr-ini-kata-menkeu-suahasil",
+      "outlet": "Kontan",
+      "ringkasan": "Menkeu Suahasil menanggapi tuntutan gaji dosen minimal setara UMR. Ia menjelaskan bahwa pemerintah sedang mengevaluasi struktur gaji dosen untuk memastikan kesejahteraan mereka.",
+      "dampak_tenaga_kerja": "Jika disetujui, kebijakan ini dapat meningkatkan kesejahteraan dosen dan menarik lebih banyak tenaga kerja berkualitas di sektor pendidikan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pendidikan"
+      ],
+      "kata_kunci": [
+        "gaji dosen",
+        "UMR",
+        "kesejahteraan"
+      ],
+      "_source_url": "https://nasional.kontan.co.id/news/soal-tuntutan-gaji-dosen-minimal-setara-umr-ini-kata-menkeu-suahasil",
+      "_scraped_at": "2026-12-28T08:29:40.089Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "perlindungan ojol - Soroti Aturan Kemitraan di UU Pelindungan Ketenagakerjaan, Asosiasi Ojol Tekankan Ini - KONTAN",
+      "link": "https://www.kontan.co.id/tag/perlindungan-ojol",
+      "outlet": "Kontan",
+      "ringkasan": "Asosiasi ojol menyoroti aturan kemitraan dalam UU Pelindungan Ketenagakerjaan, menekankan pentingnya perlindungan bagi pekerja ojol.",
+      "dampak_tenaga_kerja": "Perubahan aturan dapat meningkatkan perlindungan hukum dan kesejahteraan pekerja ojol, mengurangi ketidakpastian dalam pekerjaan mereka.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Transportasi"
+      ],
+      "kata_kunci": [
+        "ojol",
+        "perlindungan",
+        "UU Ketenagakerjaan"
+      ],
+      "_source_url": "https://www.kontan.co.id/tag/perlindungan-ojol",
+      "_scraped_at": "2026-12-28T08:29:40.089Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Dari Pengangguran Jadi Dukun Gadungan, Film Gak Masuk Akal Tayang 7 Januari 2027 - kontan.co.id",
+      "link": "https://momsmoney.kontan.co.id/news/dari-pengangguran-jadi-dukun-gadungan-film-gak-masuk-akal-tayang-7-januari-2027",
+      "outlet": "Kontan",
+      "ringkasan": "Film 'Gak Masuk Akal' yang menceritakan kisah pengangguran menjadi dukun gadungan akan tayang pada 7 Januari 2027.",
+      "dampak_tenaga_kerja": "tidak tersedia",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [],
+      "kata_kunci": [
+        "film",
+        "pengangguran"
+      ],
+      "_source_url": "https://momsmoney.kontan.co.id/news/dari-pengangguran-jadi-dukun-gadungan-film-gak-masuk-akal-tayang-7-januari-2027",
+      "_scraped_at": "2026-12-28T08:29:40.089Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Sebulan Pascapencabutan Izin RAPP, Nasib 5.213 Pekerja Kontraktor Belum Jelas - Bisnis.com",
+      "link": "https://sumatra.bisnis.com/read/20261228/534/2032425/sebulan-pascapencabutan-izin-rapp-nasib-5213-pekerja-kontraktor-belum-jelas",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Sebulan setelah pencabutan izin RAPP, nasib 5.213 pekerja kontraktor masih belum jelas, menimbulkan ketidakpastian bagi mereka.",
+      "dampak_tenaga_kerja": "Pencabutan izin dapat menyebabkan PHK massal dan meningkatkan angka pengangguran di sektor terkait.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "5.213 pekerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "pekerja kontraktor",
+        "ketidakpastian"
+      ],
+      "_source_url": "https://sumatra.bisnis.com/read/20261228/534/2032425/sebulan-pascapencabutan-izin-rapp-nasib-5213-pekerja-kontraktor-belum-jelas",
+      "_scraped_at": "2026-12-28T08:29:40.089Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Menteri PKP Sebut Pembangunan 240.000 Rumah Subsidi Serap 576.000 Pekerja - Bisnis.com - Ekonomi",
+      "link": "https://ekonomi.bisnis.com/read/20261223/47/2031806/menteri-pkp-sebut-pembangunan-240000-rumah-subsidi-serap-576000-pekerja",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Pembangunan 240.000 rumah subsidi disampaikan Menteri PKP dapat menyerap 576.000 pekerja, memberikan dampak positif bagi ketenagakerjaan.",
+      "dampak_tenaga_kerja": "Program ini dapat mengurangi pengangguran dan meningkatkan kesempatan kerja di sektor konstruksi.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "240.000 rumah",
+        "576.000 pekerja"
+      ],
+      "sektor_terdampak": [
+        "Konstruksi"
+      ],
+      "kata_kunci": [
+        "rumah subsidi",
+        "penyerapan tenaga kerja"
+      ],
+      "_source_url": "https://ekonomi.bisnis.com/read/20261223/47/2031806/menteri-pkp-sebut-pembangunan-240000-rumah-subsidi-serap-576000-pekerja",
+      "_scraped_at": "2026-12-28T08:29:40.090Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Bocoran Skema Rumah Subsidi Pekerja Bergaji Rp20 Juta, Bunga 6% - Bisnis.com - Ekonomi",
+      "link": "https://ekonomi.bisnis.com/read/20261223/47/2031784/bocoran-skema-rumah-subsidi-pekerja-bergaji-rp20-juta-bunga-6",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Skema rumah subsidi untuk pekerja bergaji Rp20 juta dengan bunga 6% dibocorkan, memberikan kemudahan akses perumahan bagi pekerja.",
+      "dampak_tenaga_kerja": "Skema ini dapat meningkatkan kesejahteraan pekerja dan menarik lebih banyak tenaga kerja ke sektor formal.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp20 juta",
+        "bunga 6%"
+      ],
+      "sektor_terdampak": [
+        "Perumahan"
+      ],
+      "kata_kunci": [
+        "rumah subsidi",
+        "bunga rendah"
+      ],
+      "_source_url": "https://ekonomi.bisnis.com/read/20261223/47/2031784/bocoran-skema-rumah-subsidi-pekerja-bergaji-rp20-juta-bunga-6",
+      "_scraped_at": "2026-12-28T08:29:40.090Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kaleidoskop 2026: Pengesahan UU Ketenagakerjaan Baru hingga Polemik Kenaikan UMP - Bisnis.com - Ekonomi",
+      "link": "https://ekonomi.bisnis.com/read/20261223/12/2031570/kaleidoskop-2026-pengesahan-uu-ketenagakerjaan-baru-hingga-polemik-kenaikan-ump",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Artikel ini merangkum peristiwa penting tahun 2026, termasuk pengesahan UU Ketenagakerjaan baru dan polemik kenaikan UMP.",
+      "dampak_tenaga_kerja": "UU baru dan kenaikan UMP dapat meningkatkan perlindungan dan kesejahteraan pekerja, namun juga menimbulkan tantangan bagi pengusaha.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "UU Ketenagakerjaan",
+        "UMP"
+      ],
+      "_source_url": "https://ekonomi.bisnis.com/read/20261223/12/2031570/kaleidoskop-2026-pengesahan-uu-ketenagakerjaan-baru-hingga-polemik-kenaikan-ump",
+      "_scraped_at": "2026-12-28T08:29:40.090Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Daftar Lengkap UMP 2027 di Seluruh Indonesia, Berlaku Mulai 1 Januari - Bisnis.com - Ekonomi",
+      "link": "https://ekonomi.bisnis.com/read/20261227/12/2032286/daftar-lengkap-ump-2027-di-seluruh-indonesia-berlaku-mulai-1-januari",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Daftar UMP 2027 untuk seluruh Indonesia diumumkan, berlaku mulai 1 Januari, dengan variasi nilai di setiap daerah.",
+      "dampak_tenaga_kerja": "Kenaikan UMP dapat meningkatkan daya beli pekerja namun juga dapat meningkatkan biaya operasional perusahaan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "kenaikan upah"
+      ],
+      "_source_url": "https://ekonomi.bisnis.com/read/20261227/12/2032286/daftar-lengkap-ump-2027-di-seluruh-indonesia-berlaku-mulai-1-januari",
+      "_scraped_at": "2026-12-28T08:29:40.090Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Gaji Dosen Setara UMP Diuji ke MK, Menkeu Suahasil Buka Suara - Bisnis.com - Ekonomi",
+      "link": "https://ekonomi.bisnis.com/read/20261223/9/2031788/gaji-dosen-setara-ump-diuji-ke-mk-menkeu-suahasil-buka-suara",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Gaji dosen setara UMP diuji ke MK, Menkeu Suahasil buka suara mengenai evaluasi struktur gaji dosen.",
+      "dampak_tenaga_kerja": "Jika disetujui, kebijakan ini dapat meningkatkan kesejahteraan dosen dan kualitas pendidikan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pendidikan"
+      ],
+      "kata_kunci": [
+        "gaji dosen",
+        "UMP",
+        "MK"
+      ],
+      "_source_url": "https://ekonomi.bisnis.com/read/20261223/9/2031788/gaji-dosen-setara-ump-diuji-ke-mk-menkeu-suahasil-buka-suara",
+      "_scraped_at": "2026-12-28T08:29:40.090Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Caffino Perkuat Penetrasi, Ekspansi di Segmen Young Workers - Bisnis.com",
+      "link": "https://entrepreneur.bisnis.com/read/20261221/52/2031327/caffino-perkuat-penetrasi-ekspansi-di-segmen-young-workers",
+      "outlet": "Bisnis.com",
+      "ringkasan": "Caffino memperkuat penetrasi pasar dengan ekspansi di segmen young workers, menargetkan pekerja muda.",
+      "dampak_tenaga_kerja": "Ekspansi ini dapat menciptakan lapangan kerja baru dan meningkatkan persaingan di sektor makanan dan minuman.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Makanan dan Minuman"
+      ],
+      "kata_kunci": [
+        "ekspansi",
+        "young workers"
+      ],
+      "_source_url": "https://entrepreneur.bisnis.com/read/20261221/52/2031327/caffino-perkuat-penetrasi-ekspansi-di-segmen-young-workers",
+      "_scraped_at": "2026-12-28T08:29:40.091Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Berita GoTo PHK Massal Terkini dan Terbaru Hari Ini - Bisnis.com",
+      "link": "https://www.bisnis.com/topic/58077/GoTo-PHK-Massal?page=3",
+      "outlet": "Bisnis.com",
+      "ringkasan": "GoTo melakukan PHK massal, dengan dampak signifikan terhadap karyawan dan industri teknologi.",
+      "dampak_tenaga_kerja": "PHK massal ini menyebabkan peningkatan pengangguran di sektor teknologi dan terkait.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Penerbitan & Penyiaran",
+        "Teknologi"
+      ],
+      "kata_kunci": [
+        "PHK massal",
+        "GoTo",
+        "industri teknologi"
+      ],
+      "_source_url": "https://www.bisnis.com/topic/58077/GoTo-PHK-Massal?page=3",
+      "_scraped_at": "2026-12-28T08:32:41.892Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Sawit Malaysia Dibayangi Badai! Pasokan Rekor, 32.000 Pekerja Raib - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/research/20261228105056-128-797688/sawit-malaysia-dibayangi-badai-pasokan-rekor-32000-pekerja-raib",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Industri sawit Malaysia mengalami kelebihan pasokan, menyebabkan pemutusan hubungan kerja (PHK) terhadap 32.000 pekerja.",
+      "dampak_tenaga_kerja": "PHK besar-besaran ini berdampak pada pekerja di sektor pertanian, terutama di Malaysia, tetapi juga dapat memengaruhi pekerja Indonesia yang terkait dengan industri sawit.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "32.000 pekerja di-PHK"
+      ],
+      "sektor_terdampak": [
+        "Pertanian"
+      ],
+      "kata_kunci": [
+        "sawit",
+        "PHK",
+        "pasokan rekor"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/research/20261228105056-128-797688/sawit-malaysia-dibayangi-badai-pasokan-rekor-32000-pekerja-raib",
+      "_scraped_at": "2026-12-28T08:32:41.892Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Ekonomi Gerobak & Tingkat Pengangguran - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/opini/20261224172918-14-797062/ekonomi-gerobak-tingkat-pengangguran",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Artikel membahas hubungan antara ekonomi gerobak dan tingkat pengangguran di Indonesia.",
+      "dampak_tenaga_kerja": "Ekonomi gerobak dapat menjadi solusi alternatif untuk mengurangi pengangguran, tetapi juga dapat menunjukkan kurangnya kesempatan kerja formal.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "ekonomi gerobak",
+        "pengangguran"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/opini/20261224172918-14-797062/ekonomi-gerobak-tingkat-pengangguran",
+      "_scraped_at": "2026-12-28T08:32:41.892Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Karyawan CNGR Mogok Kerja di Pabrik Nikel Morowali, Ini Kronologinya - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261223103904-4-796669/karyawan-cngr-mogok-kerja-di-pabrik-nikel-morowali-ini-kronologinya",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Karyawan CNGR mogok kerja di pabrik nikel Morowali akibat perselisihan upah dan kondisi kerja.",
+      "dampak_tenaga_kerja": "Mogok kerja ini mengganggu produksi dan dapat memengaruhi pendapatan pekerja serta stabilitas industri nikel.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Pertambangan & Penggalian",
+        "Industri"
+      ],
+      "kata_kunci": [
+        "mogok kerja",
+        "nikel",
+        "CNGR"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261223103904-4-796669/karyawan-cngr-mogok-kerja-di-pabrik-nikel-morowali-ini-kronologinya",
+      "_scraped_at": "2026-12-28T08:32:41.892Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Karyawan CNGR Morowali Mogok Kerja, Sempat Ada Ketegangan - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/market/20261223093322-17-796623/karyawan-cngr-morowali-mogok-kerja-sempat-ada-ketegangan",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Mogok kerja karyawan CNGR di Morowali disertai ketegangan, menunjukkan konflik tenaga kerja yang serius.",
+      "dampak_tenaga_kerja": "Ketegangan ini dapat memperburuk hubungan industrial dan memengaruhi produktivitas serta kesejahteraan pekerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "mogok kerja",
+        "ketegangan",
+        "CNGR"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/market/20261223093322-17-796623/karyawan-cngr-morowali-mogok-kerja-sempat-ada-ketegangan",
+      "_scraped_at": "2026-12-28T08:32:41.893Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Hari Ibu ke-98, Ini Kontribusi Perempuan bagi Pekerja Migran RI - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/research/20261222123456-128-796335/hari-ibu-ke-98-ini-kontribusi-perempuan-bagi-pekerja-migran-ri",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Peran perempuan dalam mendukung pekerja migran Indonesia diwarnai kontribusi signifikan pada Hari Ibu ke-98.",
+      "dampak_tenaga_kerja": "Kontribusi perempuan membantu meningkatkan kesejahteraan pekerja migran dan keluarga mereka.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pekerja migran",
+        "perempuan",
+        "Hari Ibu"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/research/20261222123456-128-796335/hari-ibu-ke-98-ini-kontribusi-perempuan-bagi-pekerja-migran-ri",
+      "_scraped_at": "2026-12-28T08:32:41.893Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Berita Tentang Tenaga Kerja Oap Terkini Dan Terlengkap - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/tag/tenaga-kerja-oap",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Berita tentang tenaga kerja OAP (Orang Asli Papua) dan isu-isu terkait.",
+      "dampak_tenaga_kerja": "Isu tenaga kerja OAP terkait dengan prioritas dan inklusi dalam pasar kerja, terutama di Papua.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Penerbitan & Penyiaran"
+      ],
+      "kata_kunci": [
+        "tenaga kerja OAP",
+        "Papua"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/tag/tenaga-kerja-oap",
+      "_scraped_at": "2026-12-28T08:32:41.893Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Mendagri Hadiri Rakor Papua, Pastikan Tenaga Kerja OAP Diprioritaskan - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261222105540-4-796263/mendagri-hadiri-rakor-papua-pastikan-tenaga-kerja-oap-diprioritaskan",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Mendagri memastikan prioritas tenaga kerja OAP dalam rakor Papua.",
+      "dampak_tenaga_kerja": "Prioritas ini dapat meningkatkan kesempatan kerja bagi OAP dan mengurangi kesenjangan tenaga kerja di Papua.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "tenaga kerja OAP",
+        "Mendagri",
+        "Papua"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261222105540-4-796263/mendagri-hadiri-rakor-papua-pastikan-tenaga-kerja-oap-diprioritaskan",
+      "_scraped_at": "2026-12-28T08:32:41.894Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BTN Siapkan KPR untuk Pekerja Migran, Bunga Subsidi Cuma 5% - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/market/20261221204825-17-796156/btn-siapkan-kpr-untuk-pekerja-migran-bunga-subsidi-cuma-5",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "BTN menyediakan KPR dengan bunga subsidi 5% untuk pekerja migran.",
+      "dampak_tenaga_kerja": "Program ini membantu pekerja migran memiliki rumah, meningkatkan kesejahteraan dan stabilitas finansial mereka.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "bunga subsidi 5%"
+      ],
+      "sektor_terdampak": [
+        "Real Estat"
+      ],
+      "kata_kunci": [
+        "KPR",
+        "pekerja migran",
+        "BTN"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/market/20261221204825-17-796156/btn-siapkan-kpr-untuk-pekerja-migran-bunga-subsidi-cuma-5",
+      "_scraped_at": "2026-12-28T08:32:41.894Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Heboh Pekerja Pabrik Nikel di Morowali Mogok Kerja, Ada Apa? - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261221202407-4-796154/heboh-pekerja-pabrik-nikel-di-morowali-mogok-kerja-ada-apa",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Pekerja pabrik nikel di Morowali mogok kerja akibat isu upah dan kondisi kerja.",
+      "dampak_tenaga_kerja": "Mogok kerja ini mengganggu produksi dan dapat memengaruhi pendapatan pekerja serta stabilitas industri nikel.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Pertambangan & Penggalian",
+        "Industri"
+      ],
+      "kata_kunci": [
+        "mogok kerja",
+        "nikel",
+        "Morowali"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261221202407-4-796154/heboh-pekerja-pabrik-nikel-di-morowali-mogok-kerja-ada-apa",
+      "_scraped_at": "2026-12-28T08:32:41.894Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Cari Kerja Susah, Profesi Bergaji Tinggi Kini Ladang Pengangguran - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/tech/20261221145112-37-796017/cari-kerja-susah-profesi-bergaji-tinggi-kini-ladang-pengangguran",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Artikel ini membahas kesulitan mencari pekerjaan, terutama di profesi bergaji tinggi yang kini menjadi ladang pengangguran.",
+      "dampak_tenaga_kerja": "Meningkatnya pengangguran di sektor profesi bergaji tinggi, menunjukkan ketidakseimbangan antara permintaan dan penawaran tenaga kerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pengangguran",
+        "profesi bergaji tinggi",
+        "cari kerja susah"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/tech/20261221145112-37-796017/cari-kerja-susah-profesi-bergaji-tinggi-kini-ladang-pengangguran",
+      "_scraped_at": "2026-12-28T08:36:03.887Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Investasi KEK RI Tembus Rp382 T di Q3, Serap 333 Ribu Pekerja - CNBC Indonesia",
+      "link": "https://www.cnbcindonesia.com/news/20261221140628-4-795998/investasi-kek-ri-tembus-rp382-t-di-q3-serap-333-ribu-pekerja",
+      "outlet": "CNBC Indonesia",
+      "ringkasan": "Investasi di Kawasan Ekonomi Khusus (KEK) RI mencapai Rp382 triliun pada kuartal 3, menyerap 333 ribu pekerja.",
+      "dampak_tenaga_kerja": "Menciptakan lapangan kerja baru dan mengurangi pengangguran, terutama di wilayah KEK.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp382 triliun",
+        "333 ribu pekerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "investasi",
+        "KEK",
+        "penyerapan tenaga kerja"
+      ],
+      "_source_url": "https://www.cnbcindonesia.com/news/20261221140628-4-795998/investasi-kek-ri-tembus-rp382-t-di-q3-serap-333-ribu-pekerja",
+      "_scraped_at": "2026-12-28T08:36:03.888Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "VIDEO: Kardinal Suharyo Soroti Data Kemiskinan Dan Pengangguran - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/tv/20261225200207-400-1442995/video-kardinal-suharyo-soroti-data-kemiskinan-dan-pengangguran",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "Kardinal Suharyo menyoroti data kemiskinan dan pengangguran dalam sebuah video.",
+      "dampak_tenaga_kerja": "Mendorong perhatian publik dan pemerintah terhadap isu kemiskinan dan pengangguran.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "kemiskinan",
+        "pengangguran",
+        "Kardinal Suharyo"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/tv/20261225200207-400-1442995/video-kardinal-suharyo-soroti-data-kemiskinan-dan-pengangguran",
+      "_scraped_at": "2026-12-28T08:36:03.888Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kabar Duka dari Sirkuit Baru MotoGP Australia: Satu Pekerja Tewas - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/olahraga/20261223193249-156-1442477/kabar-duka-dari-sirkuit-baru-motogp-australia-satu-pekerja-tewas",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "Satu pekerja tewas dalam kecelakaan di sirkuit baru MotoGP Australia.",
+      "dampak_tenaga_kerja": "Meningkatkan kesadaran akan keselamatan kerja, terutama di proyek konstruksi.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "1 pekerja tewas"
+      ],
+      "sektor_terdampak": [
+        "Konstruksi"
+      ],
+      "kata_kunci": [
+        "keselamatan kerja",
+        "kecelakaan",
+        "pekerja tewas"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/olahraga/20261223193249-156-1442477/kabar-duka-dari-sirkuit-baru-motogp-australia-satu-pekerja-tewas",
+      "_scraped_at": "2026-12-28T08:36:03.888Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Prabowo Mau Bangun Industri Sagu di Papua untuk Pangkas Pengangguran - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261223131822-532-1442245/prabowo-mau-bangun-industri-sagu-di-papua-untuk-pangkas-pengangguran",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "Prabowo berencana membangun industri sagu di Papua untuk mengurangi pengangguran.",
+      "dampak_tenaga_kerja": "Potensi penciptaan lapangan kerja baru di Papua, terutama di sektor industri.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Industri"
+      ],
+      "kata_kunci": [
+        "industri sagu",
+        "pengangguran",
+        "Papua"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/ekonomi/20261223131822-532-1442245/prabowo-mau-bangun-industri-sagu-di-papua-untuk-pangkas-pengangguran",
+      "_scraped_at": "2026-12-28T08:36:03.888Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "VIDEO: Dua Pekerja Tewas Tertimpa Tembok Proyek Renovasi Rumah - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/tv/20261223113646-400-1442196/video-dua-pekerja-tewas-tertimpa-tembok-proyek-renovasi-rumah",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "Dua pekerja tewas tertimpa tembok dalam proyek renovasi rumah.",
+      "dampak_tenaga_kerja": "Meningkatkan kesadaran akan keselamatan kerja di proyek konstruksi.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "2 pekerja tewas"
+      ],
+      "sektor_terdampak": [
+        "Konstruksi"
+      ],
+      "kata_kunci": [
+        "keselamatan kerja",
+        "kecelakaan",
+        "pekerja tewas"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/tv/20261223113646-400-1442196/video-dua-pekerja-tewas-tertimpa-tembok-proyek-renovasi-rumah",
+      "_scraped_at": "2026-12-28T08:36:03.889Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "HUT ke-131, BRI Tumbuh Bersama Petani, UMKM, hingga Pekerja Migran - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261221170901-625-1441506/hut-ke-131-bri-tumbuh-bersama-petani-umkm-hingga-pekerja-migran",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "BRI merayakan HUT ke-131 dengan menekankan pertumbuhan bersama petani, UMKM, dan pekerja migran.",
+      "dampak_tenaga_kerja": "Mendukung pengembangan UMKM dan pekerja migran, meningkatkan akses keuangan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Perdagangan",
+        "Keuangan & Asuransi"
+      ],
+      "kata_kunci": [
+        "BRI",
+        "UMKM",
+        "pekerja migran"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/ekonomi/20261221170901-625-1441506/hut-ke-131-bri-tumbuh-bersama-petani-umkm-hingga-pekerja-migran",
+      "_scraped_at": "2026-12-28T08:36:03.889Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tito Hadiri Rakor Percepatan Pembangunan Papua, Dorong Serap Naker OAP - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/nasional/20261222091502-20-1441680/tito-hadiri-rakor-percepatan-pembangunan-papua-dorong-serap-naker-oap",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "Tito menghadiri rakor percepatan pembangunan Papua, mendorong penyerapan tenaga kerja asli Papua (OAP).",
+      "dampak_tenaga_kerja": "Meningkatkan kesempatan kerja bagi masyarakat asli Papua, mengurangi kesenjangan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Konstruksi"
+      ],
+      "kata_kunci": [
+        "Papua",
+        "tenaga kerja OAP",
+        "pembangunan"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/nasional/20261222091502-20-1441680/tito-hadiri-rakor-percepatan-pembangunan-papua-dorong-serap-naker-oap",
+      "_scraped_at": "2026-12-28T08:36:03.889Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Menkeu Buka Suara soal Polemik Gaji Dosen Harus Lihat Kemampuan APBN - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261223152630-532-1442348/menkeu-buka-suara-soal-polemik-gaji-dosen-harus-lihat-kemampuan-apbn",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "Menkeu membahas polemik gaji dosen, menekankan perlunya melihat kemampuan APBN.",
+      "dampak_tenaga_kerja": "Mempengaruhi kesejahteraan dosen dan kualitas pendidikan, tergantung pada kebijakan gaji.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pendidikan"
+      ],
+      "kata_kunci": [
+        "gaji dosen",
+        "APBN",
+        "pendidikan"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/ekonomi/20261223152630-532-1442348/menkeu-buka-suara-soal-polemik-gaji-dosen-harus-lihat-kemampuan-apbn",
+      "_scraped_at": "2026-12-28T08:36:03.889Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kapolri Bidik Kejahatan Keuangan hingga Pengabaian Hak Pekerja - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/nasional/20261218072105-12-1440275/kapolri-bidik-kejahatan-keuangan-hingga-pengabaian-hak-pekerja",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "Kapolri menargetkan kejahatan keuangan dan pengabaian hak pekerja.",
+      "dampak_tenaga_kerja": "Meningkatkan perlindungan hak pekerja dan mengurangi eksploitasi tenaga kerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Keuangan & Asuransi"
+      ],
+      "kata_kunci": [
+        "kejahatan keuangan",
+        "hak pekerja",
+        "Kapolri"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/nasional/20261218072105-12-1440275/kapolri-bidik-kejahatan-keuangan-hingga-pengabaian-hak-pekerja",
+      "_scraped_at": "2026-12-28T08:36:03.889Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Berita Harian Daya Beli Pekerja - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/tag/daya-beli-pekerja",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "Artikel membahas daya beli pekerja di Indonesia, dengan fokus pada sektor penerbitan dan penyiaran. Berita harian ini menyoroti tantangan yang dihadapi pekerja dalam menghadapi inflasi dan kenaikan harga.",
+      "dampak_tenaga_kerja": "Daya beli pekerja yang menurun dapat mempengaruhi motivasi dan produktivitas, serta meningkatkan tekanan untuk kenaikan upah.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Penerbitan & Penyiaran"
+      ],
+      "kata_kunci": [
+        "daya beli",
+        "pekerja",
+        "inflasi"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/tag/daya-beli-pekerja",
+      "_scraped_at": "2026-12-28T08:39:35.296Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Sampoerna & BPJS Ketenagakerjaan Dorong Kemandirian Ekonomi Ahli Waris - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261221135440-625-1441383/sampoerna-bpjs-ketenagakerjaan-dorong-kemandirian-ekonomi-ahli-waris",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "Sampoerna dan BPJS Ketenagakerjaan berkolaborasi untuk memberdayakan ahli waris pekerja dengan program kemandirian ekonomi. Program ini bertujuan untuk meningkatkan kesejahteraan keluarga pekerja setelah meninggal.",
+      "dampak_tenaga_kerja": "Program ini dapat meningkatkan kesejahteraan keluarga pekerja dan mengurangi beban ekonomi, tetapi dampaknya terhadap pasar kerja secara keseluruhan terbatas.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "kemandirian ekonomi",
+        "ahli waris",
+        "BPJS Ketenagakerjaan"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/ekonomi/20261221135440-625-1441383/sampoerna-bpjs-ketenagakerjaan-dorong-kemandirian-ekonomi-ahli-waris",
+      "_scraped_at": "2026-12-28T08:39:35.297Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Dukung Polda Sumut Tertibkan Tambang Galian C Ilegal, Yayasan Mapel: Tegakkan Hukum Berkeadilan dan Solusi bagi Pekerja - Waspada Online",
+      "link": "https://waspada.co.id/dukung-polda-sumut-tertibkan-tambang-galian-c-ilegal-yayasan-mapel-tegakkan-hukum-berkeadilan-dan-solusi-bagi-pekerja/",
+      "outlet": "Waspada (Sumut)",
+      "ringkasan": "Yayasan Mapel mendukung Polda Sumut dalam menertibkan tambang galian C ilegal, sambil menekankan pentingnya solusi bagi pekerja yang terdampak. Tujuan utama adalah menegakkan hukum yang adil.",
+      "dampak_tenaga_kerja": "Penertiban tambang ilegal dapat menyebabkan PHK, tetapi juga menciptakan peluang untuk pekerjaan yang lebih aman dan legal.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pertambangan & Penggalian"
+      ],
+      "kata_kunci": [
+        "tambang ilegal",
+        "solusi pekerja",
+        "tegakkan hukum"
+      ],
+      "_source_url": "https://waspada.co.id/dukung-polda-sumut-tertibkan-tambang-galian-c-ilegal-yayasan-mapel-tegakkan-hukum-berkeadilan-dan-solusi-bagi-pekerja/",
+      "_scraped_at": "2026-12-28T08:39:35.297Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Sembunyi di Pohon Pisang, Pelarian Terduga Pembunuh Pekerja Bangunan di Dumai Berakhir - Haluan Riau - Haluan Riau",
+      "link": "https://riau.harianhaluan.com/hukrim/1118093341/sembunyi-di-pohon-pisang-pelarian-terduga-pembunuh-pekerja-bangunan-di-dumai-berakhir",
+      "outlet": "Haluan (Sumbar)",
+      "ringkasan": "Pelarian terduga pembunuh pekerja bangunan di Dumai berakhir setelah bersembunyi di pohon pisang. Kejadian ini menarik perhatian publik terhadap keamanan di tempat kerja.",
+      "dampak_tenaga_kerja": "Insiden ini dapat meningkatkan kesadaran akan keamanan di tempat kerja, tetapi dampaknya terhadap pasar kerja secara keseluruhan terbatas.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "keamanan kerja",
+        "pembunuhan",
+        "pekerja bangunan"
+      ],
+      "_source_url": "https://riau.harianhaluan.com/hukrim/1118093341/sembunyi-di-pohon-pisang-pelarian-terduga-pembunuh-pekerja-bangunan-di-dumai-berakhir",
+      "_scraped_at": "2026-12-28T08:39:35.298Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Menkeu Suahasil soal Polemik Gaji Dosen: Penetapan Harus Perhatikan Kemampuan APBN - Haluan Riau - Haluan Riau",
+      "link": "https://riau.harianhaluan.com/nasional/1118080054/menkeu-suahasil-soal-polemik-gaji-dosen-penetapan-harus-perhatikan-kemampuan-apbn",
+      "outlet": "Haluan (Sumbar)",
+      "ringkasan": "Menkeu Suahasil membahas polemik gaji dosen, menekankan bahwa penetapan gaji harus mempertimbangkan kemampuan APBN. Hal ini menjadi perhatian utama dalam sektor pendidikan.",
+      "dampak_tenaga_kerja": "Penetapan gaji yang tepat dapat meningkatkan kualitas pendidikan dan motivasi dosen, tetapi keterbatasan APBN dapat membatasi kenaikan gaji.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pendidikan"
+      ],
+      "kata_kunci": [
+        "gaji dosen",
+        "APBN",
+        "pendidikan"
+      ],
+      "_source_url": "https://riau.harianhaluan.com/nasional/1118080054/menkeu-suahasil-soal-polemik-gaji-dosen-penetapan-harus-perhatikan-kemampuan-apbn",
+      "_scraped_at": "2026-12-28T08:39:35.298Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "DPRD Riau Terima PKN Pelalawan Bahas Penghentian Tenaga Kerja - Riau Pos",
+      "link": "https://riaupos.jawapos.com/riau/2612230054/dprd-riau-terima-pkn-pelalawan-bahas-penghentian-tenaga-kerja",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "DPRD Riau menerima PKN Pelalawan untuk membahas penghentian tenaga kerja. Pertemuan ini bertujuan untuk mencari solusi atas masalah ketenagakerjaan di daerah.",
+      "dampak_tenaga_kerja": "Penghentian tenaga kerja dapat meningkatkan pengangguran, tetapi diskusi ini dapat menghasilkan kebijakan yang lebih baik untuk melindungi pekerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "penghentian tenaga kerja",
+        "DPRD Riau",
+        "PKN Pelalawan"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/riau/2612230054/dprd-riau-terima-pkn-pelalawan-bahas-penghentian-tenaga-kerja",
+      "_scraped_at": "2026-12-28T08:39:35.298Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Ekonomi Indonesia 2027 Diuji Daya Beli, Pengangguran, dan Beban Utang - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/ekonomi/pr-30310635785/ekonomi-indonesia-2027-diuji-daya-beli-pengangguran-dan-beban-utang",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Ekonomi Indonesia 2027 diuji oleh daya beli yang lemah, pengangguran, dan beban utang. Artikel ini menyoroti tantangan ekonomi yang dihadapi negara.",
+      "dampak_tenaga_kerja": "Daya beli yang lemah dan pengangguran tinggi dapat memperburuk kondisi pasar kerja, meningkatkan tekanan pada pemerintah untuk menciptakan lapangan kerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "daya beli",
+        "pengangguran",
+        "beban utang"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/ekonomi/pr-30310635785/ekonomi-indonesia-2027-diuji-daya-beli-pengangguran-dan-beban-utang",
+      "_scraped_at": "2026-12-28T08:39:35.298Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tangan Terjepit Mesin Bertekanan Tinggi, Pekerja di Mustika Jaya Dievakuasi - Pikiran Rakyat Bekasi",
+      "link": "https://bekasi.pikiran-rakyat.com/news/pr-1210634891/tangan-terjepit-mesin-bertekanan-tinggi-pekerja-di-mustika-jaya-dievakuasi",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Seorang pekerja di Mustika Jaya mengalami kecelakaan kerja dengan tangan terjepit mesin bertekanan tinggi dan harus dievakuasi. Insiden ini menyoroti pentingnya keselamatan kerja.",
+      "dampak_tenaga_kerja": "Kecelakaan kerja dapat meningkatkan kesadaran akan keselamatan, tetapi dampaknya terhadap pasar kerja secara keseluruhan terbatas.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "kecelakaan kerja",
+        "keselamatan kerja",
+        "evakuasi"
+      ],
+      "_source_url": "https://bekasi.pikiran-rakyat.com/news/pr-1210634891/tangan-terjepit-mesin-bertekanan-tinggi-pekerja-di-mustika-jaya-dievakuasi",
+      "_scraped_at": "2026-12-28T08:39:35.299Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Sumedang 2027 Naik Jadi Rp 4,26 Juta, Ini Dasar Perhitungannya - Kabar Sumedang",
+      "link": "https://kabarsumedang.pikiran-rakyat.com/kabar-sumedang/pr-32410635192/umk-sumedang-2027-naik-jadi-rp-426-juta-ini-dasar-perhitungannya",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "UMK Sumedang 2027 naik menjadi Rp 4,26 juta, dengan artikel menjelaskan dasar perhitungannya. Kenaikan ini bertujuan untuk meningkatkan kesejahteraan pekerja.",
+      "dampak_tenaga_kerja": "Kenaikan UMK dapat meningkatkan daya beli pekerja, tetapi juga dapat meningkatkan biaya operasional perusahaan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp 4,26 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "kesejahteraan pekerja",
+        "dasar perhitungan"
+      ],
+      "_source_url": "https://kabarsumedang.pikiran-rakyat.com/kabar-sumedang/pr-32410635192/umk-sumedang-2027-naik-jadi-rp-426-juta-ini-dasar-perhitungannya",
+      "_scraped_at": "2026-12-28T08:39:35.299Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Siapkan Natal Oikumene Sendiri, Pekerja RSUD Kondosapata Kecewa Hasil Kerjanya Diklaim Pemda Mamasa - Pikiran Rakyat Sulbar",
+      "link": "https://sulbar.pikiran-rakyat.com/lainnya/pr-31110636089/siapkan-natal-oikumene-sendiri-pekerja-rsud-kondosapata-kecewa-hasil-kerjanya-diklaim-pemda-mamasa",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Pekerja RSUD Kondosapata kecewa karena hasil kerja mereka dalam menyiapkan Natal Oikumene diklaim oleh Pemda Mamasa. Hal ini menimbulkan kekecewaan di kalangan pekerja.",
+      "dampak_tenaga_kerja": "Kekecewaan pekerja dapat mempengaruhi motivasi dan produktivitas, tetapi dampaknya terhadap pasar kerja secara keseluruhan terbatas.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Administrasi Pemerintahan"
+      ],
+      "kata_kunci": [
+        "kekecewaan pekerja",
+        "klaim hasil kerja",
+        "Pemda Mamasa"
+      ],
+      "_source_url": "https://sulbar.pikiran-rakyat.com/lainnya/pr-31110636089/siapkan-natal-oikumene-sendiri-pekerja-rsud-kondosapata-kecewa-hasil-kerjanya-diklaim-pemda-mamasa",
+      "_scraped_at": "2026-12-28T08:39:35.299Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    }
+  ],
+  "_source_url": "/home/runner/work/DashboadPercobaan/DashboadPercobaan/data/news/2026-12-28.json",
+  "_scraped_at": "2026-12-28T08:39:38.302Z"
+}
