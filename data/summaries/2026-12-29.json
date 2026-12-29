@@ -1,11 +1,11 @@
 {
   "date": "2026-12-29",
-  "totalArticles": 60,
-  "totalBatches": 6,
-  "expectedBatches": 19,
+  "totalArticles": 120,
+  "totalBatches": 12,
+  "expectedBatches": 21,
   "complete": false,
   "failedBatches": 0,
-  "totalTokensUsed": 25089,
+  "totalTokensUsed": 56882,
   "providerChain": [
     {
       "provider": "gemini",
@@ -1467,6 +1467,1475 @@
         "completionTokens": 1386,
         "totalTokens": 4105
       }
+    },
+    {
+      "batchIndex": 6,
+      "provider": "gemini",
+      "model": "gemini-3.6-flash",
+      "articles": [
+        {
+          "title": "Kemnaker Raih 30 Penghargaan Sepanjang Tahun 2026 - Kabar DKI",
+          "link": "https://dki.pikiran-rakyat.com/news/pr-30910638078/kemnaker-raih-30-penghargaan-sepanjang-tahun-2026",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kementerian Ketenagakerjaan (Kemnaker) meraih 30 penghargaan sepanjang tahun 2026 atas berbagai pencapaian dan inovasi tata kelola instansi. Penghargaan ini mencerminkan komitmen Kemnaker dalam perbaikan kinerja birokrasi dan pelayanan publik. Penilaian positif ini memperkuat reputasi kementerian di mata masyarakat.",
+          "dampak_tenaga_kerja": "Peningkatan efisiensi dan kelembagaan Kemnaker berpotensi memperbaiki kualitas pelayanan publik serta tata kelola regulasi ketenagakerjaan bagi pekerja dan pengusaha.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "30 penghargaan"
+          ],
+          "sektor_terdampak": [
+            "Administrasi Pemerintahan"
+          ],
+          "kata_kunci": [
+            "Kemnaker",
+            "penghargaan",
+            "tata kelola",
+            "layanan publik"
+          ],
+          "_source_url": "https://dki.pikiran-rakyat.com/news/pr-30910638078/kemnaker-raih-30-penghargaan-sepanjang-tahun-2026",
+          "_scraped_at": "2026-12-29T20:57:05.288Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Kemnaker Jelaskan Kelengkapan Pengajuan SKP PJK3 Pembinaan dan Konsultasi K3 - Kilas Cimahi",
+          "link": "https://cimahi.pikiran-rakyat.com/news/pr-5110635098/kemnaker-jelaskan-kelengkapan-pengajuan-skp-pjk3-pembinaan-dan-konsultasi-k3",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kemnaker memberikan sosialisasi mengenai persyaratan kelengkapan berkas untuk pengajuan Surat Keterangan Penunjukan (SKP) PJK3 bidang pembinaan dan konsultasi K3. Langkah ini dilakukan untuk memastikan kepatuhan standar keselamatan kerja serta legalitas penyedia jasa K3. Informasi ini bertujuan mempermudah mekanisme perizinan bagi perusahaan jasa K3.",
+          "dampak_tenaga_kerja": "Memastikan standar Keselamatan dan Kesehatan Kerja (K3) terpenuhi melalui standarisasi PJK3, yang berdampak pada peningkatan keamaman lingkungan kerja buruh.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Jasa Profesional, Ilmiah Dan Teknis",
+            "Kesehatan Manusia Dan Aktivitas Sosial"
+          ],
+          "kata_kunci": [
+            "K3",
+            "SKP PJK3",
+            "Kemnaker",
+            "keselamatan kerja",
+            "perizinan"
+          ],
+          "_source_url": "https://cimahi.pikiran-rakyat.com/news/pr-5110635098/kemnaker-jelaskan-kelengkapan-pengajuan-skp-pjk3-pembinaan-dan-konsultasi-k3",
+          "_scraped_at": "2026-12-29T20:57:05.292Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "KP2MI Catat 363.711 PMI Ditempatkan Sepanjang 2026, Remitansi Capai Rp243,28 Triliun - Pikiran-Rakyat.com",
+          "link": "https://www.pikiran-rakyat.com/news/pr-0110636852/kp2mi-catat-363711-pmi-ditempatkan-sepanjang-2026-remitansi-capai-rp24328-triliun",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "KP2MI mencatat sebanyak 363.711 Pekerja Migran Indonesia (PMI) telah ditempatkan di luar negeri sepanjang tahun 2026. Penempatan ini memberikan dampak ekonomi signifikan dengan capaian nilai remitansi sebesar Rp243,28 triliun. Hal ini menegaskan kontribusi PMI terhadap perekonomian nasional.",
+          "dampak_tenaga_kerja": "Membuka perluasan kesempatan kerja di luar negeri untuk menyerap pengangguran serta meningkatkan kesejahteraan keluarga pekerja melalui masifnya remitansi.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "363.711 PMI ditempatkan",
+            "Remitansi Rp243,28 triliun"
+          ],
+          "sektor_terdampak": [
+            "Jasa Ketenagakerjaan",
+            "Aktivitas Jasa Lainnya"
+          ],
+          "kata_kunci": [
+            "PMI",
+            "KP2MI",
+            "remitansi",
+            "penempatan tenaga kerja",
+            "pekerja migran"
+          ],
+          "_source_url": "https://www.pikiran-rakyat.com/news/pr-0110636852/kp2mi-catat-363711-pmi-ditempatkan-sepanjang-2026-remitansi-capai-rp24328-triliun",
+          "_scraped_at": "2026-12-29T20:57:05.292Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Kemnaker Targetkan 1.000 Ahli Produktivitas pada 2027 untuk Perluas Pendampingan Perusahaan - Kilas Cimahi",
+          "link": "https://cimahi.pikiran-rakyat.com/news/pr-5110635140/kemnaker-targetkan-1000-ahli-produktivitas-pada-2027-untuk-perluas-pendampingan-perusahaan",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kemnaker mematok target pembentukan 1.000 Ahli Produktivitas pada tahun 2027 untuk memperluas pendampingan bagi dunia usaha dan industri. Program ini bertujuan mendorong efisiensi dan peningkatan kinerja operasional perusahaan secara nasional. Langkah ini diharapkan mampu memperkuat efektivitas ketenagakerjaan di berbagai sektor industri.",
+          "dampak_tenaga_kerja": "Meningkatkan daya saing dan kapasitas produktivitas tenaga kerja nasional melalui pelatihan dan bimbingan teknis oleh para ahli.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "1.000 Ahli Produktivitas",
+            "Target tahun 2027"
+          ],
+          "sektor_terdampak": [
+            "Jasa Perusahaan",
+            "Industri Pengolahan"
+          ],
+          "kata_kunci": [
+            "ahli produktivitas",
+            "Kemnaker",
+            "pendampingan perusahaan",
+            "produktivitas kerja"
+          ],
+          "_source_url": "https://cimahi.pikiran-rakyat.com/news/pr-5110635140/kemnaker-targetkan-1000-ahli-produktivitas-pada-2027-untuk-perluas-pendampingan-perusahaan",
+          "_scraped_at": "2026-12-29T20:57:05.292Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Wapres Amran Kebut Regulasi Investasi Akhir Pekan, Perluasan KEK Galang Batang Rp166,93 Triliun Serap pekerja - Potensi Bisnis",
+          "link": "https://potensibisnis.pikiran-rakyat.com/ekbis/pr-6910636785/wapres-amran-kebut-regulasi-investasi-akhir-pekan-perluasan-kek-galang-batang-rp16693-triliun-serap-pekerja",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Wakil Presiden Amran mempercepat regulasi kemudahan investasi untuk mendorong perluasan Kawasan Ekonomi Khusus (KEK) Galang Batang dengan dana Rp166,93 triliun. Proyek ekspansi besar ini dirancang untuk menyerap ribuan tenaga kerja baru di kawasan tersebut. Langkah efisiensi regulasi ini diambil demi menjaga tren pertumbuhan investasi nasional.",
+          "dampak_tenaga_kerja": "Menciptakan lapangan kerja baru secara signifikan melalui realisasi investasi dan ekspansi wilayah industri KEK Galang Batang.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Investasi Rp166,93 triliun"
+          ],
+          "sektor_terdampak": [
+            "Industri Pengolahan",
+            "Konstruksi",
+            "Kawasan Ekonomi Khusus"
+          ],
+          "kata_kunci": [
+            "KEK Galang Batang",
+            "investasi",
+            "penyerapan tenaga kerja",
+            "regulasi"
+          ],
+          "_source_url": "https://potensibisnis.pikiran-rakyat.com/ekbis/pr-6910636785/wapres-amran-kebut-regulasi-investasi-akhir-pekan-perluasan-kek-galang-batang-rp16693-triliun-serap-pekerja",
+          "_scraped_at": "2026-12-29T20:57:05.293Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Kemnaker Panen Puluhan Penghargaan Sepanjang Tahun 2026, Salah Satunya Dari PRMN - Kilas Cimahi",
+          "link": "https://cimahi.pikiran-rakyat.com/news/pr-5110638240/kemnaker-panen-puluhan-penghargaan-sepanjang-tahun-2026-salah-satunya-dari-prmn",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kemnaker menerima puluhan apresiasi dan penghargaan sepanjang tahun 2026, termasuk dari media massa nasional Pikiran Rakyat Media Network (PRMN). Penghargaan tersebut didapatkan atas komitmen kementerian dalam tata kelola komunikasi publik dan pelayanan publik. Capaian ini menutup rangkaian evaluasi kinerja kementerian di akhir tahun.",
+          "dampak_tenaga_kerja": "Meningkatkan kepercayan publik dan pemangku kepentingan terhadap transparansi serta efektivitas regulasi ketenagakerjaan Kemnaker.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Puluhan penghargaan"
+          ],
+          "sektor_terdampak": [
+            "Administrasi Pemerintahan",
+            "Informasi Dan Komunikasi"
+          ],
+          "kata_kunci": [
+            "Kemnaker",
+            "penghargaan",
+            "PRMN",
+            "komunikasi publik"
+          ],
+          "_source_url": "https://cimahi.pikiran-rakyat.com/news/pr-5110638240/kemnaker-panen-puluhan-penghargaan-sepanjang-tahun-2026-salah-satunya-dari-prmn",
+          "_scraped_at": "2026-12-29T20:57:05.293Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "UMP 2027 Resmi Berlaku 1 Januari: UMP DKI Jakarta Tembus Rp6,13 Juta, Pengusaha Pelanggar Terancam Penjara - Potensi Bisnis",
+          "link": "https://potensibisnis.pikiran-rakyat.com/ekbis/pr-6910638130/ump-2027-resmi-berlaku-1-januari-ump-dki-jakarta-tembus-rp613-juta-pengusaha-pelanggar-terancam-penjara",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "UMP 2027 dipastikan mulai berlaku per 1 Januari, dengan UMP DKI Jakarta naik dan menembus angka Rp6,13 juta per bulan. Pemerintah menegaskan bahwa pengusaha yang melanggar aturan pengupahan minimum ini terancam sanksi pidana penjara. Penetapan ini bertujuan menjaga daya beli buruh di tengah dinamika inflasi.",
+          "dampak_tenaga_kerja": "Meningkatkan pendapatan minimum pekerja di DKI Jakarta dan menuntut kepatuhan pengusaha dalam penyesuaian upah berlandaskan hukum.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "UMP DKI Jakarta Rp6,13 juta",
+            "Berlaku 1 Januari 2027"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor",
+            "Perdagangan Besar Dan Eceran",
+            "Jasa Perusahaan"
+          ],
+          "kata_kunci": [
+            "UMP 2027",
+            "UMP DKI Jakarta",
+            "upah minimum",
+            "sanksi pengusaha"
+          ],
+          "_source_url": "https://potensibisnis.pikiran-rakyat.com/ekbis/pr-6910638130/ump-2027-resmi-berlaku-1-januari-ump-dki-jakarta-tembus-rp613-juta-pengusaha-pelanggar-terancam-penjara",
+          "_scraped_at": "2026-12-29T20:57:05.293Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Perkuat Budaya Antikorupsi, BRI Kukuhkan Penyuluh Antikorupsi dan Tingkatkan Kapabilitas Pekerja - Pikiran-Rakyat.com",
+          "link": "https://www.pikiran-rakyat.com/ekonomi/pr-0110634889/perkuat-budaya-antikorupsi-bri-kukuhkan-penyuluh-antikorupsi-dan-tingkatkan-kapabilitas-pekerja",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Bank Rakyat Indonesia (BRI) mengukuhkan Penyuluh Antikorupsi sebagai bentuk komitmen memperkuat integritas di lingkungan kerja. Program ini juga dibarengi dengan peningkatan kapabilitas dan kualitas SDM pekerja secara berkelanjutan. Langkah ini dilakukan guna meminimalisir risiko kecurangan dan pelanggaran etik di sektor perbankan.",
+          "dampak_tenaga_kerja": "Meningkatkan profesionalisme, kapabilitas kerja, dan budaya integritas bagi pekerja perbankan di lingkungan BRI.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Jasa Keuangan Dan Asuransi"
+          ],
+          "kata_kunci": [
+            "BRI",
+            "penyuluh antikorupsi",
+            "integritas",
+            "kapabilitas pekerja"
+          ],
+          "_source_url": "https://www.pikiran-rakyat.com/ekonomi/pr-0110634889/perkuat-budaya-antikorupsi-bri-kukuhkan-penyuluh-antikorupsi-dan-tingkatkan-kapabilitas-pekerja",
+          "_scraped_at": "2026-12-29T20:57:05.294Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Status Ojol Jadi Pekerja Ditolak Driver, Ini Alasannya - Pikiran Rakyat Purwakarta",
+          "link": "https://purwakarta.pikiran-rakyat.com/news/pr-5510631867/status-ojol-jadi-pekerja-ditolak-driver-ini-alasannya",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Para pengemudi ojek online (ojol) menolak wacana pengubahan status hukum mereka dari mitra menjadi pekerja formal. Alasan utama penolakan tersebut adalah kekhawatiran akan kehilangan fleksibilitas jam kerja yang menjadi daya tarik utama pekerjaan ojol. Mereka lebih mendorong evaluasi dan perbaikan skema kemitraan ketimbang menjadi buruh terikat.",
+          "dampak_tenaga_kerja": "Mempengaruhi dinamika perumusan regulasi hubungan kerja pada ekonomi gig (gig economy) dan sistem kemitraan pekerja platform digital.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pengangkutan Dan Pergudangan",
+            "Informasi Dan Komunikasi"
+          ],
+          "kata_kunci": [
+            "ojol",
+            "driver ojek online",
+            "status pekerja",
+            "kemitraan",
+            "gig economy"
+          ],
+          "_source_url": "https://purwakarta.pikiran-rakyat.com/news/pr-5510631867/status-ojol-jadi-pekerja-ditolak-driver-ini-alasannya",
+          "_scraped_at": "2026-12-29T20:57:05.294Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "HUT ke-131 BRI, 168 Pekerja di Bali -Nusra Terima Penghargaan Masa Kerja - Denpasar Update",
+          "link": "https://denpasarupdate.pikiran-rakyat.com/ekonomi-bisnis/pr-7110616758/hut-ke-131-bri-168-pekerja-di-bali-nusra-terima-penghargaan-masa-kerja",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Dalam rangka HUT ke-131 BRI, sebanyak 168 pekerja di wilayah Bali dan Nusa Tenggara (Bali-Nusra) menerima penghargaan masa kerja atas dedikasi mereka. Penghargaan ini menjadi wujud apresiasi manajemen terhadap loyalitas karyawan yang telah mengabdi lama di perusahaan. Acara peringatan tersebut diselenggarakan sebagai bentuk motivasi kepegawaian.",
+          "dampak_tenaga_kerja": "Meningkatkan retensi dan keharmonisan hubungan industrial serta memberikan dorongan motivasi kerja bagi karyawan internal.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "168 pekerja",
+            "HUT ke-131 BRI"
+          ],
+          "sektor_terdampak": [
+            "Jasa Keuangan Dan Asuransi"
+          ],
+          "kata_kunci": [
+            "BRI",
+            "penghargaan masa kerja",
+            "loyalitas pekerja",
+            "Bali-Nusra"
+          ],
+          "_source_url": "https://denpasarupdate.pikiran-rakyat.com/ekonomi-bisnis/pr-7110616758/hut-ke-131-bri-168-pekerja-di-bali-nusra-terima-penghargaan-masa-kerja",
+          "_scraped_at": "2026-12-29T20:57:05.294Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2313,
+        "completionTokens": 2533,
+        "totalTokens": 8546
+      }
+    },
+    {
+      "batchIndex": 7,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Berawal dari Modal Rp2 Juta, Fitriani Kini Kelola Empat Outlet BRILink Agen dan Buka Lapangan Kerja - Pikiran-Rakyat.com",
+          "link": "https://www.pikiran-rakyat.com/ekonomi/pr-0110634229/berawal-dari-modal-rp2-juta-fitriani-kini-kelola-empat-outlet-brilink-agen-dan-buka-lapangan-kerja",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Fitriani berhasil mengembangkan bisnis BRILink Agen dari modal awal Rp2 juta menjadi empat outlet, menciptakan lapangan kerja baru.",
+          "dampak_tenaga_kerja": "Menciptakan lapangan kerja baru dan memberdayakan masyarakat lokal melalui usaha mikro.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Rp2 juta",
+            "4 outlet"
+          ],
+          "sektor_terdampak": [
+            "Jasa Keuangan"
+          ],
+          "kata_kunci": [
+            "BRILink",
+            "lapangan kerja",
+            "usaha mikro"
+          ],
+          "_source_url": "https://www.pikiran-rakyat.com/ekonomi/pr-0110634229/berawal-dari-modal-rp2-juta-fitriani-kini-kelola-empat-outlet-brilink-agen-dan-buka-lapangan-kerja",
+          "_scraped_at": "2026-12-29T20:59:26.320Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pastikan Keselamatan Selama Libur Nataru, Kemnaker Periksa Kesiapan Awak Bus AKAP di Pulo Gebang - Kilas Cimahi",
+          "link": "https://cimahi.pikiran-rakyat.com/news/pr-5110635129/pastikan-keselamatan-selama-libur-nataru-kemnaker-periksa-kesiapan-awak-bus-akap-di-pulo-gebang",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kemnaker memeriksa kesiapan awak bus AKAP di Pulo Gebang untuk memastikan keselamatan selama libur Nataru.",
+          "dampak_tenaga_kerja": "Meningkatkan keselamatan pekerja transportasi dan mengurangi risiko kecelakaan kerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Transportasi"
+          ],
+          "kata_kunci": [
+            "keselamatan kerja",
+            "transportasi",
+            "Nataru"
+          ],
+          "_source_url": "https://cimahi.pikiran-rakyat.com/news/pr-5110635129/pastikan-keselamatan-selama-libur-nataru-kemnaker-periksa-kesiapan-awak-bus-akap-di-pulo-gebang",
+          "_scraped_at": "2026-12-29T20:59:26.320Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "PT Mondelēz Indonesia Buka Lowongan Kerja Magang Terbaru, Simak Posisi yang Dibutuhkan dan Cara Daftarnya - Portal Magetan",
+          "link": "https://magetan.pikiran-rakyat.com/ekonomi/pr-22410635162/pt-mondel%C4%93z-indonesia-buka-lowongan-kerja-magang-terbaru-simak-posisi-yang-dibutuhkan-dan-cara-daftarnya",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "PT Mondelēz Indonesia membuka lowongan magang terbaru dengan berbagai posisi yang dibutuhkan.",
+          "dampak_tenaga_kerja": "Menyediakan kesempatan magang bagi tenaga kerja muda untuk meningkatkan keterampilan.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Manufaktur"
+          ],
+          "kata_kunci": [
+            "lowongan magang",
+            "keterampilan",
+            "tenaga kerja muda"
+          ],
+          "_source_url": "https://magetan.pikiran-rakyat.com/ekonomi/pr-22410635162/pt-mondel%C4%93z-indonesia-buka-lowongan-kerja-magang-terbaru-simak-posisi-yang-dibutuhkan-dan-cara-daftarnya",
+          "_scraped_at": "2026-12-29T20:59:26.324Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kemnaker Sabet 30 Penghargaan Sepanjang 2026, dari Reformasi Birokrasi hingga Layanan Publik - Berita KBB",
+          "link": "https://beritakbb.pikiran-rakyat.com/ekonomi/pr-9610637498/kemnaker-sabet-30-penghargaan-sepanjang-2026-dari-reformasi-birokrasi-hingga-layanan-publik",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kemnaker meraih 30 penghargaan sepanjang 2026 atas reformasi birokrasi dan layanan publik.",
+          "dampak_tenaga_kerja": "Meningkatkan efisiensi layanan ketenagakerjaan dan kepercayaan publik terhadap institusi pemerintah.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "30 penghargaan"
+          ],
+          "sektor_terdampak": [
+            "Administrasi Pemerintahan"
+          ],
+          "kata_kunci": [
+            "penghargaan",
+            "reformasi birokrasi",
+            "layanan publik"
+          ],
+          "_source_url": "https://beritakbb.pikiran-rakyat.com/ekonomi/pr-9610637498/kemnaker-sabet-30-penghargaan-sepanjang-2026-dari-reformasi-birokrasi-hingga-layanan-publik",
+          "_scraped_at": "2026-12-29T20:59:26.324Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Daftar Lengkap UMP 2027 di 38 Provinsi dari Aceh hingga Papua, Jakarta Tembus Rp6,1 Juta! - Jurnal Aceh",
+          "link": "https://jurnalaceh.pikiran-rakyat.com/ekonomi/pr-17910635310/daftar-lengkap-ump-2027-di-38-provinsi-dari-aceh-hingga-papua-jakarta-tembus-rp61-juta",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "UMP 2027 di 38 provinsi diumumkan, dengan Jakarta mencapai Rp6,1 juta.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja dengan upah minimum yang lebih tinggi.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp6,1 juta"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "upah minimum",
+            "kesejahteraan pekerja"
+          ],
+          "_source_url": "https://jurnalaceh.pikiran-rakyat.com/ekonomi/pr-17910635310/daftar-lengkap-ump-2027-di-38-provinsi-dari-aceh-hingga-papua-jakarta-tembus-rp61-juta",
+          "_scraped_at": "2026-12-29T20:59:26.324Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Hari Ibu 2026, Erwan Soroti Ketimpangan Upah dan Perlindungan Perempuan - Sumedang Bagus",
+          "link": "https://sumedang.pikiran-rakyat.com/news/pr-5610627622/hari-ibu-2026-erwan-soroti-ketimpangan-upah-dan-perlindungan-perempuan",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Erwan menyoroti ketimpangan upah dan perlindungan perempuan pada Hari Ibu 2026.",
+          "dampak_tenaga_kerja": "Mendorong perbaikan kebijakan upah dan perlindungan tenaga kerja perempuan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "ketimpangan upah",
+            "perlindungan perempuan",
+            "Hari Ibu"
+          ],
+          "_source_url": "https://sumedang.pikiran-rakyat.com/news/pr-5610627622/hari-ibu-2026-erwan-soroti-ketimpangan-upah-dan-perlindungan-perempuan",
+          "_scraped_at": "2026-12-29T20:59:26.325Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Gandeng Perusahaan Swasta, Polres Tasikmalaya Sasar Sektor Pertanian untuk Atasi Pengangguran - Kabar Singaparna",
+          "link": "https://kabarsingaparna.pikiran-rakyat.com/kabar-singaparna/pr-32310630912/gandeng-perusahaan-swasta-polres-tasikmalaya-sasar-sektor-pertanian-untuk-atasi-pengangguran",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Polres Tasikmalaya bekerja sama dengan perusahaan swasta untuk mengurangi pengangguran melalui sektor pertanian.",
+          "dampak_tenaga_kerja": "Menciptakan lapangan kerja baru di sektor pertanian dan mengurangi pengangguran.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Pertanian"
+          ],
+          "kata_kunci": [
+            "pengangguran",
+            "pertanian",
+            "lapangan kerja"
+          ],
+          "_source_url": "https://kabarsingaparna.pikiran-rakyat.com/kabar-singaparna/pr-32310630912/gandeng-perusahaan-swasta-polres-tasikmalaya-sasar-sektor-pertanian-untuk-atasi-pengangguran",
+          "_scraped_at": "2026-12-29T20:59:26.325Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kawal Investasi Lewat Perda 1/2023, DPRD Subang Tekankan Kemitraan UMKM dan Pekerja Lokal - Pikiran Rakyat Subang",
+          "link": "https://subang.pikiran-rakyat.com/subang-raya/pr-6510632515/kawal-investasi-lewat-perda-12023-dprd-subang-tekankan-kemitraan-umkm-dan-pekerja-lokal",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "DPRD Subang menekankan kemitraan UMKM dan pekerja lokal dalam kawal investasi melalui Perda 1/2023.",
+          "dampak_tenaga_kerja": "Meningkatkan peran UMKM dan pekerja lokal dalam investasi, menciptakan lapangan kerja lokal.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Perdagangan"
+          ],
+          "kata_kunci": [
+            "UMKM",
+            "pekerja lokal",
+            "investasi"
+          ],
+          "_source_url": "https://subang.pikiran-rakyat.com/subang-raya/pr-6510632515/kawal-investasi-lewat-perda-12023-dprd-subang-tekankan-kemitraan-umkm-dan-pekerja-lokal",
+          "_scraped_at": "2026-12-29T20:59:26.325Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Terjerat Lowongan Kerja Facebook hingga Ditipu Perusahaan di Kamboja, PMI Asal Bandung Akhirnya Pulang - Mudanesia",
+          "link": "https://mudanesia.pikiran-rakyat.com/berita/pr-13410632619/terjerat-lowongan-kerja-facebook-hingga-ditipu-perusahaan-di-kamboja-pmi-asal-bandung-akhirnya-pulang",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "PMI asal Bandung tertipu lowongan kerja di Facebook dan akhirnya pulang dari Kamboja.",
+          "dampak_tenaga_kerja": "Meningkatkan kesadaran akan risiko penipuan lowongan kerja luar negeri.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "penipuan lowongan kerja",
+            "PMI",
+            "Facebook"
+          ],
+          "_source_url": "https://mudanesia.pikiran-rakyat.com/berita/pr-13410632619/terjerat-lowongan-kerja-facebook-hingga-ditipu-perusahaan-di-kamboja-pmi-asal-bandung-akhirnya-pulang",
+          "_scraped_at": "2026-12-29T20:59:26.325Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BPJS Ketenagakerjaan Masuk Tiga Besar Badan Publik Terbaik 2026, Raih Predikat Informatif - Kabar Priangan",
+          "link": "https://kabarpriangan.pikiran-rakyat.com/nasional/pr-14810636131/bpjs-ketenagakerjaan-masuk-tiga-besar-badan-publik-terbaik-2026-raih-predikat-informatif",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "BPJS Ketenagakerjaan masuk tiga besar badan publik terbaik 2026 dengan predikat informatif.",
+          "dampak_tenaga_kerja": "Meningkatkan kepercayaan publik terhadap layanan BPJS Ketenagakerjaan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Jasa Sosial"
+          ],
+          "kata_kunci": [
+            "BPJS Ketenagakerjaan",
+            "badan publik terbaik",
+            "informatif"
+          ],
+          "_source_url": "https://kabarpriangan.pikiran-rakyat.com/nasional/pr-14810636131/bpjs-ketenagakerjaan-masuk-tiga-besar-badan-publik-terbaik-2026-raih-predikat-informatif",
+          "_scraped_at": "2026-12-29T20:59:26.326Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2809,
+        "completionTokens": 1303,
+        "totalTokens": 4112
+      }
+    },
+    {
+      "batchIndex": 8,
+      "provider": "gemini",
+      "model": "gemini-3.6-flash",
+      "articles": [
+        {
+          "title": "Soal Klaim Kerugian Rp250 Juta Siti Muhajiroh, Mantan Pekerja NWS Kebumen Buka Fakta di Lokasi - Pikiran Rakyat Jateng",
+          "link": "https://jateng.pikiran-rakyat.com/jawa-tengah/pr-37310636232/soal-klaim-kerugian-rp250-juta-siti-muhajiroh-mantan-pekerja-nws-kebumen-buka-fakta-di-lokasi",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Artikel ini membahas perselisihan terkait klaim kerugian sebesar Rp250 juta yang melibatkan Siti Muhajiroh dan mantan pekerja NWS Kebumen. Mantan pekerja memberikan penjelasan dan fakta di lokasi untuk mengklarifikasi masalah tersebut.",
+          "dampak_tenaga_kerja": "Berdampak pada penyelesaian sengketa individu di tingkat lokal serta perlindungan hak keuangaan mantan pekerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Rp250 juta"
+          ],
+          "sektor_terdampak": [
+            "Jasa Lainnya"
+          ],
+          "kata_kunci": [
+            "sengketa pekerja",
+            "klaim kerugian",
+            "hubungan industrial",
+            "Kebumen"
+          ],
+          "_source_url": "https://jateng.pikiran-rakyat.com/jawa-tengah/pr-37310636232/soal-klaim-kerugian-rp250-juta-siti-muhajiroh-mantan-pekerja-nws-kebumen-buka-fakta-di-lokasi",
+          "_scraped_at": "2026-12-29T21:01:02.191Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Peringati Hakordia 2026, BPJS Ketenagakerjaan Tasikmalaya Teguhkan Komitmen Berantas Korupsi - Kabar Priangan",
+          "link": "https://kabarpriangan.pikiran-rakyat.com/kabar-priangan/pr-14810636155/peringati-hakordia-2026-bpjs-ketenagakerjaan-tasikmalaya-teguhkan-komitmen-berantas-korupsi",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "BPJS Ketenagakerjaan Tasikmalaya memperingati Hari Antikorupsi Sedunia (Hakordia) 2026 dengan menegaskan komitmen memberantas korupsi. Langkah ini dilakukan untuk memperkuat integritas dalam tata kelola jaminan sosial ketenagakerjaan.",
+          "dampak_tenaga_kerja": "Meningkatkan kepercayaan pekerja terhadap tata kelola dana jaminan sosial ketenagakerjaan dan transparansi pelayanan publik.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Hakordia 2026"
+          ],
+          "sektor_terdampak": [
+            "Jasa Keuangan & Asuransi"
+          ],
+          "kata_kunci": [
+            "BPJS Ketenagakerjaan",
+            "Hakordia 2026",
+            "anti korupsi",
+            "Tasikmalaya"
+          ],
+          "_source_url": "https://kabarpriangan.pikiran-rakyat.com/kabar-priangan/pr-14810636155/peringati-hakordia-2026-bpjs-ketenagakerjaan-tasikmalaya-teguhkan-komitmen-berantas-korupsi",
+          "_scraped_at": "2026-12-29T21:01:02.191Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Mual dan Pusing Karna Keracunan Gas, 96 Pekerja Pabrik di Cikarang Dirawat di Enam Rumah Sakit - Suara Merdeka Pekalongan - Suara Merdeka Pekalongan",
+          "link": "https://pekalongan.suaramerdeka.com/megapolitan/18118101538/mual-dan-pusing-karna-keracunan-gas-96-pekerja-pabrik-di-cikarang-dirawat-di-enam-rumah-sakit",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Sebanyak 96 pekerja pabrik di Cikarang mengalami mual dan pusing akibat keracunan gas di lingkungan kerja. Para korban dilarikan dan mendapat perawatan medis intensif di enam rumah sakit.",
+          "dampak_tenaga_kerja": "Sorotan tajam terhadap penerapan protokol Kesehatan dan Keselamatan Kerja (K3) di sektor industri pabrik untuk mencegah kecelakaan kerja massal.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "96 pekerja",
+            "6 rumah sakit"
+          ],
+          "sektor_terdampak": [
+            "Industri Pengolahan",
+            "Kesehatan & Sosial"
+          ],
+          "kata_kunci": [
+            "keracunan gas",
+            "pekerja pabrik",
+            "Cikarang",
+            "K3",
+            "kecelakaan kerja"
+          ],
+          "_source_url": "https://pekalongan.suaramerdeka.com/megapolitan/18118101538/mual-dan-pusing-karna-keracunan-gas-96-pekerja-pabrik-di-cikarang-dirawat-di-enam-rumah-sakit",
+          "_scraped_at": "2026-12-29T21:01:02.191Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Empat Pekerja Tersengat Listrik Saat Pasang Tiang Jaringan Internet di Pekalongan - Suara Merdeka Pekalongan - Suara Merdeka Pekalongan",
+          "link": "https://pekalongan.suaramerdeka.com/pekalongan-raya/18118096225/empat-pekerja-tersengat-listrik-saat-pasang-tiang-jaringan-internet-di-pekalongan",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Empat pekerja tersengat aliran listrik saat memasang tiang jaringan internet di kawasan Pekalongan. Kejadian kecelakaan kerja ini membutuhkan evaluasi prosedur keselamatan teknisi di lapangan.",
+          "dampak_tenaga_kerja": "Menegaskan perlunya pengawasan ketat perlindungan K3 dan penggunaan alat pelindung diri (APD) bagi pekerja instalasi jaringan luar ruang.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "4 pekerja"
+          ],
+          "sektor_terdampak": [
+            "Informasi & Komunikasi",
+            "Pengadaan Listrik"
+          ],
+          "kata_kunci": [
+            "tersengat listrik",
+            "jaringan internet",
+            "Pekalongan",
+            "K3"
+          ],
+          "_source_url": "https://pekalongan.suaramerdeka.com/pekalongan-raya/18118096225/empat-pekerja-tersengat-listrik-saat-pasang-tiang-jaringan-internet-di-pekalongan",
+          "_scraped_at": "2026-12-29T21:01:02.192Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Perhitungan Weton Senin Wage 28 Desember 2026, Dikenal Sederhana, Sabar, dan Memiliki Jiwa Pekerja Keras - Suara Merdeka Banyumas - Suara Merdeka Banyumas",
+          "link": "https://banyumas.suaramerdeka.com/gaya-hidup/0918096997/perhitungan-weton-senin-wage-28-desember-2026-dikenal-sederhana-sabar-dan-memiliki-jiwa-pekerja-keras",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Artikel ini mengulas ramalan weton Jawa untuk Senin Wage 28 Desember 2026 yang mengasosiasikan pemilik weton dengan sifat sederhana, sabar, dan pekerja keras. Berita ini bersifat ramalan kebudayaan dan gaya hidup.",
+          "dampak_tenaga_kerja": "Tidak memberikan dampak langsung pada regulasi ketenagakerjaan atau kondisi pasar kerja nasional.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Kebudayaan & Hiburan"
+          ],
+          "kata_kunci": [
+            "weton",
+            "Senin Wage",
+            "pekerja keras",
+            "gaya hidup"
+          ],
+          "_source_url": "https://banyumas.suaramerdeka.com/gaya-hidup/0918096997/perhitungan-weton-senin-wage-28-desember-2026-dikenal-sederhana-sabar-dan-memiliki-jiwa-pekerja-keras",
+          "_scraped_at": "2026-12-29T21:01:02.192Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Kemnaker Rinci Syarat Pengajuan dan Perpanjangan SKP PJK3, Ini Dokumen yang Wajib Disiapkan - Suara Merdeka - Suara Merdeka",
+          "link": "https://www.suaramerdeka.com/nasional/0418085167/kemnaker-rinci-syarat-pengajuan-dan-perpanjangan-skp-pjk3-ini-dokumen-yang-wajib-disiapkan",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Kementerian Ketenagakerjaan merinci persyaratan dokumen yang wajib disiapkan untuk pengajuan dan perpanjangan SKP PJK3. Langkah ini bertujuan meningkatkan kepatuhan lembaga pemeriksa dan pengawas K3.",
+          "dampak_tenaga_kerja": "Mempermudah dan memperjelas proses regulasi bagi Perusahaan Jasa K3 (PJK3) dalam mendukung standar keselamatan kerja nasional.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Jasa Profesional & Teknis",
+            "Pemerintahan"
+          ],
+          "kata_kunci": [
+            "Kemnaker",
+            "SKP PJK3",
+            "K3",
+            "perizinan kerja"
+          ],
+          "_source_url": "https://www.suaramerdeka.com/nasional/0418085167/kemnaker-rinci-syarat-pengajuan-dan-perpanjangan-skp-pjk3-ini-dokumen-yang-wajib-disiapkan",
+          "_scraped_at": "2026-12-29T21:01:02.193Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Menaker Yassierli Targetkan 1.000 Ahli Produktivitas pada 2027, Ini Strateginya - Suara Merdeka - Suara Merdeka",
+          "link": "https://www.suaramerdeka.com/nasional/0418078313/menaker-yassierli-targetkan-1000-ahli-produktivitas-pada-2027-ini-strateginya",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Menteri Ketenagakerjaan Yassierli menetapkan target pencetakan 1.000 Ahli Produktivitas pada tahun 2027. Program ini didukung oleh strategi peningkatan kompetensi dan pelatihan terintegrasi.",
+          "dampak_tenaga_kerja": "Meningkatkan daya saing dan efisiensi tenaga kerja Indonesia melalui penciptaan tenaga ahli teruji di bidang produktivitas.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "1.000 Ahli Produktivitas",
+            "tahun 2027"
+          ],
+          "sektor_terdampak": [
+            "Jasa Pendidikan & Pelatihan",
+            "Pemerintahan"
+          ],
+          "kata_kunci": [
+            "Menaker Yassierli",
+            "Ahli Produktivitas",
+            "pelatihan kerja",
+            "produktivitas"
+          ],
+          "_source_url": "https://www.suaramerdeka.com/nasional/0418078313/menaker-yassierli-targetkan-1000-ahli-produktivitas-pada-2027-ini-strateginya",
+          "_scraped_at": "2026-12-29T21:01:02.193Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "BSU 2026 Rp600 Ribu Sudah Cair ke 1,75 Juta Pekerja Lewat Kantor Pos, Cek Progres Penyalurannya - Suara Merdeka - Suara Merdeka",
+          "link": "https://www.suaramerdeka.com/nasional/0418073686/bsu-2026-rp600-ribu-sudah-cair-ke-175-juta-pekerja-lewat-kantor-pos-cek-progres-penyalurannya",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Bantuan Subsidi Upah (BSU) 2026 sebesar Rp600 ribu telah dicairkan kepada 1,75 juta pekerja melalui Kantor Pos. Pemerintah terus memantau progres penyaluran agar tepat sasaran.",
+          "dampak_tenaga_kerja": "Menjaga daya beli pekerja berpenghasilan rendah dan memberikan jaringan pengaman sosial finansial.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Rp600 ribu",
+            "1,75 juta pekerja"
+          ],
+          "sektor_terdampak": [
+            "Jaminan Sosial",
+            "Pos & Logistik"
+          ],
+          "kata_kunci": [
+            "BSU 2026",
+            "subsidi upah",
+            "Kantor Pos",
+            "bantuan pekerja"
+          ],
+          "_source_url": "https://www.suaramerdeka.com/nasional/0418073686/bsu-2026-rp600-ribu-sudah-cair-ke-175-juta-pekerja-lewat-kantor-pos-cek-progres-penyalurannya",
+          "_scraped_at": "2026-12-29T21:01:02.193Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Belum Ada Titik Terang, Ribuan Eks Buruh Freeport Tuntut Upah 115 Bulan dan Pesangon - Suara Merdeka Jakarta - Suara Merdeka Jakarta",
+          "link": "https://jakarta.suaramerdeka.com/nasional/13418075618/belum-ada-titik-terang-ribuan-eks-buruh-freeport-tuntut-upah-115-bulan-dan-pesangon",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Ribuan mantan buruh PT Freeport Indonesia terus menuntut pembayaran upah yang tertunggak selama 115 bulan serta kejelasan uang pesangon. Hingga saat ini belum ada solusi atau titik terang atas perselisihan tersebut.",
+          "dampak_tenaga_kerja": "Berdampak signifikan pada perlindungan hak pesangon dan kepastian hukum ketenagakerjaan di sektor industri ekstraktif/pertambangan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "ribuan eks buruh",
+            "upah 115 bulan"
+          ],
+          "sektor_terdampak": [
+            "Pertambangan & Penggalian"
+          ],
+          "kata_kunci": [
+            "eks buruh Freeport",
+            "tuntutan upah",
+            "pesangon",
+            "sengketa kerja"
+          ],
+          "_source_url": "https://jakarta.suaramerdeka.com/nasional/13418075618/belum-ada-titik-terang-ribuan-eks-buruh-freeport-tuntut-upah-115-bulan-dan-pesangon",
+          "_scraped_at": "2026-12-29T21:01:02.194Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Sopir Bus AKAP Diperiksa Tingkat Stres Jelang Nataru 2026, Ini Hasil Pemeriksaan Kemnaker - Suara Merdeka - Suara Merdeka",
+          "link": "https://www.suaramerdeka.com/nasional/0418079373/sopir-bus-akap-diperiksa-tingkat-stres-jelang-nataru-2026-ini-hasil-pemeriksaan-kemnaker",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Kemnaker menggelar pemeriksaan tingkat stres dan kondisi kesehatan bagi sopir bus AKAP menjelang periode Nataru 2026. Pemeriksaan dilakukan untuk memastikan kelayakan fisik dan mental pengemudi.",
+          "dampak_tenaga_kerja": "Meningkatkan perlindungan kesehatan kerja bagi pengemudi transportasi publik serta mengurangi risiko kecelakaan akibat kelelahan kerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Nataru 2026"
+          ],
+          "sektor_terdampak": [
+            "Transportasi & Pergudangan"
+          ],
+          "kata_kunci": [
+            "sopir bus AKAP",
+            "pemeriksaan stres",
+            "Kemnaker",
+            "Nataru 2026",
+            "K3 transportasi"
+          ],
+          "_source_url": "https://www.suaramerdeka.com/nasional/0418079373/sopir-bus-akap-diperiksa-tingkat-stres-jelang-nataru-2026-ini-hasil-pemeriksaan-kemnaker",
+          "_scraped_at": "2026-12-29T21:01:02.195Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2537,
+        "completionTokens": 2182,
+        "totalTokens": 7447
+      }
+    },
+    {
+      "batchIndex": 9,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Proyek Ruang Bilas dan Loker Manahan Jadi Polemik, Subkontraktor Klaim Belum Dibayar - Suara Merdeka Solo - Suara Merdeka Solo",
+          "link": "https://solo.suaramerdeka.com/solo-raya/0518089769/proyek-ruang-bilas-dan-loker-manahan-jadi-polemik-subkontraktor-klaim-belum-dibayar",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Proyek Ruang Bilas dan Loker Manahan di Solo menjadi polemik karena subkontraktor mengklaim belum dibayar atas pekerjaannya.",
+          "dampak_tenaga_kerja": "Masalah pembayaran dapat memengaruhi kesejahteraan pekerja dan kepercayaan dalam proyek konstruksi.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Konstruksi"
+          ],
+          "kata_kunci": [
+            "pembayaran",
+            "subkontraktor",
+            "polemik"
+          ],
+          "_source_url": "https://solo.suaramerdeka.com/solo-raya/0518089769/proyek-ruang-bilas-dan-loker-manahan-jadi-polemik-subkontraktor-klaim-belum-dibayar",
+          "_scraped_at": "2026-12-29T21:03:21.412Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Presiden Perintahkan Jajaran Dampingi Petani dan Nelayan Tingkatkan Produktivitas - Suara Merdeka Pekalongan - Suara Merdeka Pekalongan",
+          "link": "https://pekalongan.suaramerdeka.com/ekonomi/18118076786/presiden-perintahkan-jajaran-dampingi-petani-dan-nelayan-tingkatkan-produktivitas",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Presiden memerintahkan jajarannya untuk mendampingi petani dan nelayan dalam meningkatkan produktivitas.",
+          "dampak_tenaga_kerja": "Dukungan pemerintah dapat meningkatkan pendapatan dan kesejahteraan petani serta nelayan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Pertanian"
+          ],
+          "kata_kunci": [
+            "produktivitas",
+            "petani",
+            "nelayan"
+          ],
+          "_source_url": "https://pekalongan.suaramerdeka.com/ekonomi/18118076786/presiden-perintahkan-jajaran-dampingi-petani-dan-nelayan-tingkatkan-produktivitas",
+          "_scraped_at": "2026-12-29T21:03:21.413Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Lebih dari 1.000 UMKM Ikuti Pelatihan, Pelaku Usaha Yogyakarta Didorong Naik Kelas - Krjogja - Kr Jogja",
+          "link": "https://www.krjogja.com/yogyakarta/1247724269/lebih-dari-1000-umkm-ikuti-pelatihan-pelaku-usaha-yogyakarta-didorong-naik-kelas",
+          "outlet": "Kedaulatan Rakyat (DIY)",
+          "ringkasan": "Lebih dari 1.000 UMKM di Yogyakarta mengikuti pelatihan untuk meningkatkan kualitas usaha mereka.",
+          "dampak_tenaga_kerja": "Pelatihan dapat meningkatkan keterampilan pelaku UMKM, mendorong pertumbuhan usaha, dan menciptakan lapangan kerja baru.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "1.000 UMKM"
+          ],
+          "sektor_terdampak": [
+            "Perdagangan"
+          ],
+          "kata_kunci": [
+            "UMKM",
+            "pelatihan",
+            "naik kelas"
+          ],
+          "_source_url": "https://www.krjogja.com/yogyakarta/1247724269/lebih-dari-1000-umkm-ikuti-pelatihan-pelaku-usaha-yogyakarta-didorong-naik-kelas",
+          "_scraped_at": "2026-12-29T21:03:21.413Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BTN Integrasikan Layanan Keuangan bagi Pekerja Migran, dari Remitansi hingga Punya Rumah - Krjogja - Kr Jogja",
+          "link": "https://www.krjogja.com/keuangan/1247718739/btn-integrasikan-layanan-keuangan-bagi-pekerja-migran-dari-remitansi-hingga-punya-rumah",
+          "outlet": "Kedaulatan Rakyat (DIY)",
+          "ringkasan": "BTN mengintegrasikan layanan keuangan untuk pekerja migran, mulai dari remitansi hingga kepemilikan rumah.",
+          "dampak_tenaga_kerja": "Layanan ini dapat meningkatkan kesejahteraan pekerja migran dan keluarga mereka di Indonesia.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Keuangan & Asuransi"
+          ],
+          "kata_kunci": [
+            "pekerja migran",
+            "remitansi",
+            "layanan keuangan"
+          ],
+          "_source_url": "https://www.krjogja.com/keuangan/1247718739/btn-integrasikan-layanan-keuangan-bagi-pekerja-migran-dari-remitansi-hingga-punya-rumah",
+          "_scraped_at": "2026-12-29T21:03:21.413Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "PPPK Paruh Waktu Denpasar akan Dapat Tambahan Gaji Rp500 Ribu - BALIPOST.com",
+          "link": "https://www.balipost.com/news/2026/12/29/609006/PPPK-Paruh-Waktu-Denpasar-akan...html",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "PPPK Paruh Waktu di Denpasar akan menerima tambahan gaji sebesar Rp500 ribu.",
+          "dampak_tenaga_kerja": "Penambahan gaji dapat meningkatkan motivasi dan kesejahteraan PPPK paruh waktu.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp500 ribu"
+          ],
+          "sektor_terdampak": [
+            "Administrasi Pemerintahan"
+          ],
+          "kata_kunci": [
+            "PPPK",
+            "tambahan gaji",
+            "paruh waktu"
+          ],
+          "_source_url": "https://www.balipost.com/news/2026/12/29/609006/PPPK-Paruh-Waktu-Denpasar-akan...html",
+          "_scraped_at": "2026-12-29T21:03:21.414Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "KSP Mendekat Tindaklanjuti Aduan Warga, dari Sertifikat 55 Bidang Tanah hingga Pekerja di Riyadh - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/features/2612280081/ksp-mendekat-tindaklanjuti-aduan-warga-dari-sertifikat-55-bidang-tanah-hingga-pekerja-di-riyadh",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "KSP menindaklanjuti aduan warga terkait sertifikat tanah dan masalah pekerja di Riyadh.",
+          "dampak_tenaga_kerja": "Penyelesaian masalah sertifikat tanah dapat meningkatkan kepastian hukum, sementara bantuan untuk pekerja di luar negeri melindungi hak-hak mereka.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "55 bidang tanah"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "sertifikat tanah",
+            "pekerja migran",
+            "aduan warga"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/features/2612280081/ksp-mendekat-tindaklanjuti-aduan-warga-dari-sertifikat-55-bidang-tanah-hingga-pekerja-di-riyadh",
+          "_scraped_at": "2026-12-29T21:03:21.414Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Heri Mustamin Bagikan Paket Sembako kepada Dhuafa, Buruh Pasar dan Pekerja Jalanan di Pontianak - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/metropolis/2612260054/heri-mustamin-bagikan-paket-sembako-kepada-dhuafa-buruh-pasar-dan-pekerja-jalanan-di-pontianak",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Heri Mustamin membagikan paket sembako kepada dhuafa, buruh pasar, dan pekerja jalanan di Pontianak.",
+          "dampak_tenaga_kerja": "Bantuan sembako dapat meringankan beban ekonomi kelompok rentan, terutama pekerja informal.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "sembako",
+            "buruh pasar",
+            "pekerja jalanan"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/metropolis/2612260054/heri-mustamin-bagikan-paket-sembako-kepada-dhuafa-buruh-pasar-dan-pekerja-jalanan-di-pontianak",
+          "_scraped_at": "2026-12-29T21:03:21.415Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Ratusan Warga Desa Limbung Padati Program Poliran, Tak Hanya Loker tapi Juga Pelatihan Keterampilan - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/kubu-raya/2612250012/ratusan-warga-desa-limbung-padati-program-poliran-tak-hanya-loker-tapi-juga-pelatihan-keterampilan",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Ratusan warga Desa Limbung mengikuti program Poliran yang menawarkan lowongan kerja dan pelatihan keterampilan.",
+          "dampak_tenaga_kerja": "Program ini dapat meningkatkan keterampilan dan kesempatan kerja bagi warga desa.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "ratusan warga"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "pelatihan keterampilan",
+            "lowongan kerja",
+            "program Poliran"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/kubu-raya/2612250012/ratusan-warga-desa-limbung-padati-program-poliran-tak-hanya-loker-tapi-juga-pelatihan-keterampilan",
+          "_scraped_at": "2026-12-29T21:03:21.415Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pekerja di Sanggau Mengadu THR Natal 2026, Disnakertrans Tegaskan Wajib Dibayar dengan Uang - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/sanggau/2612230108/pekerja-di-sanggau-mengadu-thr-natal-2026-disnakertrans-tegaskan-wajib-dibayar-dengan-uang",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Pekerja di Sanggau mengadukan THR Natal 2026 yang belum dibayar, Disnakertrans menegaskan wajib dibayar dengan uang.",
+          "dampak_tenaga_kerja": "Penegakan pembayaran THR dapat melindungi hak pekerja dan meningkatkan kesejahteraan mereka.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "THR",
+            "hak pekerja",
+            "Disnakertrans"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/sanggau/2612230108/pekerja-di-sanggau-mengadu-thr-natal-2026-disnakertrans-tegaskan-wajib-dibayar-dengan-uang",
+          "_scraped_at": "2026-12-29T21:03:21.415Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Sempat Dievakuasi Warga ke RSUD SSA Pontianak, Pekerja Jaringan Asal Mempawah Berpulang - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/kubu-raya/2612230157/sempat-dievakuasi-warga-ke-rsud-ssa-pontianak-pekerja-jaringan-asal-mempawah-berpulang",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Pekerja jaringan asal Mempawah yang dievakuasi ke RSUD SSA Pontianak akhirnya meninggal dunia.",
+          "dampak_tenaga_kerja": "Insiden ini menyoroti pentingnya keselamatan kerja, terutama di sektor yang berisiko tinggi.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "keselamatan kerja",
+            "pekerja jaringan",
+            "meninggal"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/kubu-raya/2612230157/sempat-dievakuasi-warga-ke-rsud-ssa-pontianak-pekerja-jaringan-asal-mempawah-berpulang",
+          "_scraped_at": "2026-12-29T21:03:21.415Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2706,
+        "completionTokens": 1334,
+        "totalTokens": 4040
+      }
+    },
+    {
+      "batchIndex": 10,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "BSU 2026 Rp600 Ribu Disalurkan ke 1,75 Juta Pekerja via Kantor Pos, Kemnaker Evaluasi Penyaluran - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/nasional/2612220120/bsu-2026-rp600-ribu-disalurkan-ke-175-juta-pekerja-via-kantor-pos-kemnaker-evaluasi-penyaluran",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Bantuan Sosial UMKM (BSU) tahun 2026 sebesar Rp600 ribu disalurkan ke 1,75 juta pekerja melalui Kantor Pos. Kemnaker sedang mengevaluasi proses penyaluran ini.",
+          "dampak_tenaga_kerja": "Bantuan ini dapat meringankan beban ekonomi pekerja, terutama di tengah tekanan biaya hidup.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp600 ribu",
+            "1,75 juta pekerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "bantuan sosial",
+            "penyaluran"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/nasional/2612220120/bsu-2026-rp600-ribu-disalurkan-ke-175-juta-pekerja-via-kantor-pos-kemnaker-evaluasi-penyaluran",
+          "_scraped_at": "2026-12-29T21:05:17.933Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tag# Eks pekerja judi online Kamboja - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/tag/eks-pekerja-judi-online-kamboja",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Artikel ini membahas tentang eks pekerja judi online dari Kamboja, kemungkinan terkait dengan repatriasi atau isu ketenagakerjaan.",
+          "dampak_tenaga_kerja": "Dapat mempengaruhi pasar tenaga kerja lokal jika eks pekerja ini kembali ke Indonesia dan mencari pekerjaan baru.",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "eks pekerja",
+            "judi online",
+            "Kamboja"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/tag/eks-pekerja-judi-online-kamboja",
+          "_scraped_at": "2026-12-29T21:05:17.933Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BRI BO Singkawang Jemput Bola ke Pasar, Edukasi Pedagang Gunakan QRIS dan Tawarkan Kredit Usaha - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/singkawang/2612230060/bri-bo-singkawang-jemput-bola-ke-pasar-edukasi-pedagang-gunakan-qris-dan-tawarkan-kredit-usaha",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "BRI BO Singkawang melakukan sosialisasi penggunaan QRIS dan menawarkan kredit usaha kepada pedagang di pasar.",
+          "dampak_tenaga_kerja": "Meningkatkan inklusi keuangan dan akses modal bagi pedagang kecil, potensial meningkatkan produktifitas dan lapangan kerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Keuangan & Asuransi",
+            "Perdagangan"
+          ],
+          "kata_kunci": [
+            "QRIS",
+            "kredit usaha",
+            "pedagang"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/singkawang/2612230060/bri-bo-singkawang-jemput-bola-ke-pasar-edukasi-pedagang-gunakan-qris-dan-tawarkan-kredit-usaha",
+          "_scraped_at": "2026-12-29T21:05:17.933Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tag# Dinas Tenaga Kerja Paser - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/tag/dinas-tenaga-kerja-paser",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Artikel ini terkait dengan Dinas Tenaga Kerja Paser, namun detailnya tidak tersedia.",
+          "dampak_tenaga_kerja": "tidak tersedia",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "Dinas Tenaga Kerja",
+            "Paser"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/tag/dinas-tenaga-kerja-paser",
+          "_scraped_at": "2026-12-29T21:05:17.933Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UMK Kutim 2027 Naik Jadi Rp4,3 Juta, Ini Ketentuan yang Wajib Dipatuhi Perusahaan - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/kutai-timur/2612290046/umk-kutim-2027-naik-jadi-rp43-juta-ini-ketentuan-yang-wajib-dipatuhi-perusahaan",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Upah Minimum Kabupaten (UMK) Kutai Timur tahun 2027 naik menjadi Rp4,3 juta dengan ketentuan yang wajib dipatuhi perusahaan.",
+          "dampak_tenaga_kerja": "Peningkatan UMK dapat meningkatkan daya beli pekerja namun juga berpotensi meningkatkan biaya operasional perusahaan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp4,3 juta"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "upah minimum",
+            "Kutai Timur"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/kutai-timur/2612290046/umk-kutim-2027-naik-jadi-rp43-juta-ini-ketentuan-yang-wajib-dipatuhi-perusahaan",
+          "_scraped_at": "2026-12-29T21:05:17.934Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Tag# Hak pekerja swasta - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/tag/hak-pekerja-swasta",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Artikel ini membahas hak pekerja swasta, namun detailnya tidak tersedia.",
+          "dampak_tenaga_kerja": "tidak tersedia",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "hak pekerja",
+            "swasta"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/tag/hak-pekerja-swasta",
+          "_scraped_at": "2026-12-29T21:05:17.935Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Wajah Baru Aturan PHK di UU Perlindungan Ketenagakerjaan: Pengali Pesangon 0,5 Kali Resmi Dihapus - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/nasional/2612270026/wajah-baru-aturan-phk-di-uu-perlindungan-ketenagakerjaan-pengali-pesangon-05-kali-resmi-dihapus",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Aturan PHK dalam UU Perlindungan Ketenagakerjaan direvisi dengan penghapusan pengali pesangon 0,5 kali.",
+          "dampak_tenaga_kerja": "Perubahan ini dapat mempengaruhi negosiasi pesangon dan perlindungan pekerja yang di-PHK.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "0,5 kali"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "pesangon",
+            "UU Perlindungan Ketenagakerjaan"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/nasional/2612270026/wajah-baru-aturan-phk-di-uu-perlindungan-ketenagakerjaan-pengali-pesangon-05-kali-resmi-dihapus",
+          "_scraped_at": "2026-12-29T21:05:17.935Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Program Poliran Cara Baru Tekan Angka Pengangguran - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/kutai-kartanegara/2612240052/program-poliran-cara-baru-tekan-angka-pengangguran",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Program Poliran diperkenalkan sebagai cara baru untuk menekan angka pengangguran di Kutai Kartanegara.",
+          "dampak_tenaga_kerja": "Potensial mengurangi pengangguran dan meningkatkan keterampilan tenaga kerja lokal.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "Program Poliran",
+            "pengangguran",
+            "Kutai Kartanegara"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/kutai-kartanegara/2612240052/program-poliran-cara-baru-tekan-angka-pengangguran",
+          "_scraped_at": "2026-12-29T21:05:17.936Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Batas Pencairan BSU Sebelum 26 Desember, Pekerja di Balikpapan Soroti Tekanan Biaya Hidup - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/balikpapan/2612230056/batas-pencairan-bsu-sebelum-26-desember-pekerja-di-balikpapan-soroti-tekanan-biaya-hidup",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Pekerja di Balikpapan menyoroti tekanan biaya hidup terkait batas pencairan BSU sebelum 26 Desember.",
+          "dampak_tenaga_kerja": "Menunjukkan kebutuhan akan dukungan ekonomi yang lebih konsisten bagi pekerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "tekanan biaya hidup",
+            "Balikpapan"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/balikpapan/2612230056/batas-pencairan-bsu-sebelum-26-desember-pekerja-di-balikpapan-soroti-tekanan-biaya-hidup",
+          "_scraped_at": "2026-12-29T21:05:17.936Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Badak LNG Buka Lowongan untuk 35 Tenaga Kerja di 21 Posisi - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/bontang/2612230043/badak-lng-buka-lowongan-untuk-35-tenaga-kerja-di-21-posisi",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "Badak LNG membuka lowongan untuk 35 tenaga kerja di 21 posisi.",
+          "dampak_tenaga_kerja": "Menciptakan kesempatan kerja baru di sektor energi.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "35 tenaga kerja",
+            "21 posisi"
+          ],
+          "sektor_terdampak": [
+            "Energi"
+          ],
+          "kata_kunci": [
+            "lowongan kerja",
+            "Badak LNG",
+            "tenaga kerja"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/bontang/2612230043/badak-lng-buka-lowongan-untuk-35-tenaga-kerja-di-21-posisi",
+          "_scraped_at": "2026-12-29T21:05:17.937Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2481,
+        "completionTokens": 1305,
+        "totalTokens": 3786
+      }
+    },
+    {
+      "batchIndex": 11,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Lowongan Kerja Bontang, PT Energi Unggul Persada Cari Admin Proyek - Kaltim Post",
+          "link": "https://kaltimpost.jawapos.com/bontang/2612280071/lowongan-kerja-bontang-pt-energi-unggul-persada-cari-admin-proyek",
+          "outlet": "Kaltim Post (Kaltim)",
+          "ringkasan": "PT Energi Unggul Persada membuka lowongan kerja untuk posisi Admin Proyek di Bontang, Kalimantan Timur.",
+          "dampak_tenaga_kerja": "Menciptakan kesempatan kerja baru di sektor energi, khususnya untuk posisi administratif proyek.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pengadaan Listrik & Gas"
+          ],
+          "kata_kunci": [
+            "lowongan kerja",
+            "admin proyek",
+            "Bontang"
+          ],
+          "_source_url": "https://kaltimpost.jawapos.com/bontang/2612280071/lowongan-kerja-bontang-pt-energi-unggul-persada-cari-admin-proyek",
+          "_scraped_at": "2026-12-29T21:07:08.464Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pemerintah Siapkan KPR Khusus Kelas Menengah, Gaji Maksimal Rp20 Juta Bisa Beli ",
+          "link": "https://katadata.co.id/finansial/keuangan/6b335faf1f737/pemerintah-siapkan-kpr-khusus-kelas-menengah-gaji-maksimal-rp20-juta-bisa-beli",
+          "outlet": "Katadata",
+          "ringkasan": "Pemerintah menyiapkan program KPR khusus untuk kelas menengah dengan gaji maksimal Rp20 juta, dengan dana sebesar Rp15,4 triliun.",
+          "dampak_tenaga_kerja": "Dapat meningkatkan permintaan tenaga kerja di sektor konstruksi dan real estat akibat peningkatan aktivitas pembelian properti.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp15,4 triliun",
+            "Rp20 juta"
+          ],
+          "sektor_terdampak": [
+            "Real Estat"
+          ],
+          "kata_kunci": [
+            "KPR",
+            "kelas menengah",
+            "real estat"
+          ],
+          "_source_url": "https://katadata.co.id/finansial/keuangan/6b335faf1f737/pemerintah-siapkan-kpr-khusus-kelas-menengah-gaji-maksimal-rp20-juta-bisa-beli",
+          "_scraped_at": "2026-12-29T21:07:08.464Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Dari Petani hingga Warung Kelontong, Ekonomi di Balik Tembakau",
+          "link": "https://katadata.co.id/infografik/6b3356e82572a/dari-petani-hingga-warung-kelontong-ekonomi-di-balik-tembakau",
+          "outlet": "Katadata",
+          "ringkasan": "Industri hasil tembakau (IHT) memiliki rantai ekonomi yang panjang, mulai dari perkebunan hingga perdagangan, dan berkontribusi signifikan terhadap perekonomian nasional.",
+          "dampak_tenaga_kerja": "Menyerap tenaga kerja dalam berbagai tahap produksi dan distribusi, dari petani hingga pedagang.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pertanian",
+            "Industri",
+            "Perdagangan"
+          ],
+          "kata_kunci": [
+            "tembakau",
+            "rantai ekonomi",
+            "tenaga kerja"
+          ],
+          "_source_url": "https://katadata.co.id/infografik/6b3356e82572a/dari-petani-hingga-warung-kelontong-ekonomi-di-balik-tembakau",
+          "_scraped_at": "2026-12-29T21:07:08.464Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Wapres Genjot Investasi Nasional, Dorong Lapangan Kerja dan Indonesia Emas 2045",
+          "link": "https://katadata.co.id/video/news/6b3332aa1c9e3/wapres-genjot-investasi-nasional-dorong-lapangan-kerja-dan-indonesia-emas-2045",
+          "outlet": "Katadata",
+          "ringkasan": "Wakil Presiden Andi Amran Sulaiman memimpin rapat percepatan investasi untuk mendorong lapangan kerja dan mencapai Indonesia Emas 2045.",
+          "dampak_tenaga_kerja": "Upaya meningkatkan investasi diharapkan menciptakan lebih banyak lapangan kerja dan mengurangi pengangguran.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "investasi",
+            "lapangan kerja",
+            "Indonesia Emas 2045"
+          ],
+          "_source_url": "https://katadata.co.id/video/news/6b3332aa1c9e3/wapres-genjot-investasi-nasional-dorong-lapangan-kerja-dan-indonesia-emas-2045",
+          "_scraped_at": "2026-12-29T21:07:08.465Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pemkot Jayapura Bantu Alat Olah Sabut Kelapa Kepada Kelompok Usaha Kampung Skow Mabo - Cepos Online",
+          "link": "https://www.ceposonline.com/jopalala/2612190027/pemkot-jayapura-bantu-alat-olah-sabut-kelapa-kepada-kelompok-usaha-kampung-skow-mabo",
+          "outlet": "Cenderawasih Pos (Papua)",
+          "ringkasan": "Pemkot Jayapura memberikan bantuan alat olah sabut kelapa kepada kelompok usaha di Kampung Skow Mabo.",
+          "dampak_tenaga_kerja": "Meningkatkan kapasitas produksi dan potensi penyerapan tenaga kerja lokal di sektor pengolahan sabut kelapa.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "sabut kelapa",
+            "bantuan alat",
+            "Jayapura"
+          ],
+          "_source_url": "https://www.ceposonline.com/jopalala/2612190027/pemkot-jayapura-bantu-alat-olah-sabut-kelapa-kepada-kelompok-usaha-kampung-skow-mabo",
+          "_scraped_at": "2026-12-29T21:07:08.465Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pertumbuhan Ekonomi Rendah, UMP Papua Tengah 2027 Tetap Rp4.285.848 - Cepos Online",
+          "link": "https://www.ceposonline.com/papua-tengah/2612220013/pertumbuhan-ekonomi-rendah-ump-papua-tengah-2027-tetap-rp4285848",
+          "outlet": "Cenderawasih Pos (Papua)",
+          "ringkasan": "UMP Papua Tengah tahun 2027 tetap sebesar Rp4.285.848 meskipun pertumbuhan ekonomi rendah.",
+          "dampak_tenaga_kerja": "Menjaga daya beli pekerja di tengah pertumbuhan ekonomi yang lambat, tetapi tidak secara langsung menciptakan lapangan kerja baru.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Rp4.285.848"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "UMP",
+            "Papua Tengah",
+            "pertumbuhan ekonomi"
+          ],
+          "_source_url": "https://www.ceposonline.com/papua-tengah/2612220013/pertumbuhan-ekonomi-rendah-ump-papua-tengah-2027-tetap-rp4285848",
+          "_scraped_at": "2026-12-29T21:07:08.465Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Cara Mencairkan BSU Kemnaker di Bank Himbara dan Kantor Pos - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/130627/cara-mencairkan-bsu-kemnaker-di-bank-himbara-dan-kantor-pos",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Artikel menjelaskan cara mencairkan BSU Kemnaker di Bank Himbara dan Kantor Pos.",
+          "dampak_tenaga_kerja": "Memudahkan pekerja mengakses bantuan sosial, tetapi tidak langsung berdampak pada penciptaan lapangan kerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Keuangan & Asuransi"
+          ],
+          "kata_kunci": [
+            "BSU Kemnaker",
+            "pencairan",
+            "Bank Himbara"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/130627/cara-mencairkan-bsu-kemnaker-di-bank-himbara-dan-kantor-pos",
+          "_scraped_at": "2026-12-29T21:07:08.465Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Suahasil Buka Suara Soal Polemik Gaji Dosen Setara UMR - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/131496/suahasil-buka-suara-soal-polemik-gaji-dosen-setara-umr",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Suahasil memberikan penjelasan terkait polemik gaji dosen yang setara UMR.",
+          "dampak_tenaga_kerja": "Dapat memengaruhi motivasi dan kinerja dosen, serta kualitas pendidikan tinggi di Indonesia.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pendidikan"
+          ],
+          "kata_kunci": [
+            "gaji dosen",
+            "UMR",
+            "polemik"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/131496/suahasil-buka-suara-soal-polemik-gaji-dosen-setara-umr",
+          "_scraped_at": "2026-12-29T21:07:08.466Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kapal PIS—PTK Mau Dialihkan ke Arnantara, Serikat Pekerja Menolak - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/131252/kapal-pis-ptk-mau-dialihkan-ke-arnantara-serikat-pekerja-menolak",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "Serikat pekerja menolak rencana pengalihan kapal PIS-PTK ke Arnantara.",
+          "dampak_tenaga_kerja": "Potensi konflik industrial dan ketidakpastian bagi pekerja yang terlibat dalam pengalihan tersebut.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "serikat pekerja",
+            "pengalihan kapal",
+            "Arnantara"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/131252/kapal-pis-ptk-mau-dialihkan-ke-arnantara-serikat-pekerja-menolak",
+          "_scraped_at": "2026-12-29T21:07:08.466Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BRI Salurkan BSU Rp1,96 Triliun kepada 3,25 Juta Pekerja - Finansial - Bloomberg Technoz",
+          "link": "https://www.bloombergtechnoz.com/detail-news/131089/bri-salurkan-bsu-rp1-96-triliun-kepada-3-25-juta-pekerja/2",
+          "outlet": "Bloomberg Technoz",
+          "ringkasan": "BRI menyalurkan BSU sebesar Rp1,96 triliun kepada 3,25 juta pekerja.",
+          "dampak_tenaga_kerja": "Membantu pekerja dalam memenuhi kebutuhan finansial, tetapi tidak langsung menciptakan lapangan kerja baru.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Rp1,96 triliun",
+            "3,25 juta pekerja"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "BRI",
+            "pekerja"
+          ],
+          "_source_url": "https://www.bloombergtechnoz.com/detail-news/131089/bri-salurkan-bsu-rp1-96-triliun-kepada-3-25-juta-pekerja/2",
+          "_scraped_at": "2026-12-29T21:07:08.467Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2507,
+        "completionTokens": 1355,
+        "totalTokens": 3862
+      }
     }
   ],
   "summaries": [
@@ -2816,8 +4285,1405 @@
       "_scraped_at": "2026-12-29T08:43:24.597Z",
       "_ai_provider": "cohere",
       "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kemnaker Raih 30 Penghargaan Sepanjang Tahun 2026 - Kabar DKI",
+      "link": "https://dki.pikiran-rakyat.com/news/pr-30910638078/kemnaker-raih-30-penghargaan-sepanjang-tahun-2026",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kementerian Ketenagakerjaan (Kemnaker) meraih 30 penghargaan sepanjang tahun 2026 atas berbagai pencapaian dan inovasi tata kelola instansi. Penghargaan ini mencerminkan komitmen Kemnaker dalam perbaikan kinerja birokrasi dan pelayanan publik. Penilaian positif ini memperkuat reputasi kementerian di mata masyarakat.",
+      "dampak_tenaga_kerja": "Peningkatan efisiensi dan kelembagaan Kemnaker berpotensi memperbaiki kualitas pelayanan publik serta tata kelola regulasi ketenagakerjaan bagi pekerja dan pengusaha.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "30 penghargaan"
+      ],
+      "sektor_terdampak": [
+        "Administrasi Pemerintahan"
+      ],
+      "kata_kunci": [
+        "Kemnaker",
+        "penghargaan",
+        "tata kelola",
+        "layanan publik"
+      ],
+      "_source_url": "https://dki.pikiran-rakyat.com/news/pr-30910638078/kemnaker-raih-30-penghargaan-sepanjang-tahun-2026",
+      "_scraped_at": "2026-12-29T20:57:05.288Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Kemnaker Jelaskan Kelengkapan Pengajuan SKP PJK3 Pembinaan dan Konsultasi K3 - Kilas Cimahi",
+      "link": "https://cimahi.pikiran-rakyat.com/news/pr-5110635098/kemnaker-jelaskan-kelengkapan-pengajuan-skp-pjk3-pembinaan-dan-konsultasi-k3",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kemnaker memberikan sosialisasi mengenai persyaratan kelengkapan berkas untuk pengajuan Surat Keterangan Penunjukan (SKP) PJK3 bidang pembinaan dan konsultasi K3. Langkah ini dilakukan untuk memastikan kepatuhan standar keselamatan kerja serta legalitas penyedia jasa K3. Informasi ini bertujuan mempermudah mekanisme perizinan bagi perusahaan jasa K3.",
+      "dampak_tenaga_kerja": "Memastikan standar Keselamatan dan Kesehatan Kerja (K3) terpenuhi melalui standarisasi PJK3, yang berdampak pada peningkatan keamaman lingkungan kerja buruh.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Jasa Profesional, Ilmiah Dan Teknis",
+        "Kesehatan Manusia Dan Aktivitas Sosial"
+      ],
+      "kata_kunci": [
+        "K3",
+        "SKP PJK3",
+        "Kemnaker",
+        "keselamatan kerja",
+        "perizinan"
+      ],
+      "_source_url": "https://cimahi.pikiran-rakyat.com/news/pr-5110635098/kemnaker-jelaskan-kelengkapan-pengajuan-skp-pjk3-pembinaan-dan-konsultasi-k3",
+      "_scraped_at": "2026-12-29T20:57:05.292Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "KP2MI Catat 363.711 PMI Ditempatkan Sepanjang 2026, Remitansi Capai Rp243,28 Triliun - Pikiran-Rakyat.com",
+      "link": "https://www.pikiran-rakyat.com/news/pr-0110636852/kp2mi-catat-363711-pmi-ditempatkan-sepanjang-2026-remitansi-capai-rp24328-triliun",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "KP2MI mencatat sebanyak 363.711 Pekerja Migran Indonesia (PMI) telah ditempatkan di luar negeri sepanjang tahun 2026. Penempatan ini memberikan dampak ekonomi signifikan dengan capaian nilai remitansi sebesar Rp243,28 triliun. Hal ini menegaskan kontribusi PMI terhadap perekonomian nasional.",
+      "dampak_tenaga_kerja": "Membuka perluasan kesempatan kerja di luar negeri untuk menyerap pengangguran serta meningkatkan kesejahteraan keluarga pekerja melalui masifnya remitansi.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "363.711 PMI ditempatkan",
+        "Remitansi Rp243,28 triliun"
+      ],
+      "sektor_terdampak": [
+        "Jasa Ketenagakerjaan",
+        "Aktivitas Jasa Lainnya"
+      ],
+      "kata_kunci": [
+        "PMI",
+        "KP2MI",
+        "remitansi",
+        "penempatan tenaga kerja",
+        "pekerja migran"
+      ],
+      "_source_url": "https://www.pikiran-rakyat.com/news/pr-0110636852/kp2mi-catat-363711-pmi-ditempatkan-sepanjang-2026-remitansi-capai-rp24328-triliun",
+      "_scraped_at": "2026-12-29T20:57:05.292Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Kemnaker Targetkan 1.000 Ahli Produktivitas pada 2027 untuk Perluas Pendampingan Perusahaan - Kilas Cimahi",
+      "link": "https://cimahi.pikiran-rakyat.com/news/pr-5110635140/kemnaker-targetkan-1000-ahli-produktivitas-pada-2027-untuk-perluas-pendampingan-perusahaan",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kemnaker mematok target pembentukan 1.000 Ahli Produktivitas pada tahun 2027 untuk memperluas pendampingan bagi dunia usaha dan industri. Program ini bertujuan mendorong efisiensi dan peningkatan kinerja operasional perusahaan secara nasional. Langkah ini diharapkan mampu memperkuat efektivitas ketenagakerjaan di berbagai sektor industri.",
+      "dampak_tenaga_kerja": "Meningkatkan daya saing dan kapasitas produktivitas tenaga kerja nasional melalui pelatihan dan bimbingan teknis oleh para ahli.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "1.000 Ahli Produktivitas",
+        "Target tahun 2027"
+      ],
+      "sektor_terdampak": [
+        "Jasa Perusahaan",
+        "Industri Pengolahan"
+      ],
+      "kata_kunci": [
+        "ahli produktivitas",
+        "Kemnaker",
+        "pendampingan perusahaan",
+        "produktivitas kerja"
+      ],
+      "_source_url": "https://cimahi.pikiran-rakyat.com/news/pr-5110635140/kemnaker-targetkan-1000-ahli-produktivitas-pada-2027-untuk-perluas-pendampingan-perusahaan",
+      "_scraped_at": "2026-12-29T20:57:05.292Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Wapres Amran Kebut Regulasi Investasi Akhir Pekan, Perluasan KEK Galang Batang Rp166,93 Triliun Serap pekerja - Potensi Bisnis",
+      "link": "https://potensibisnis.pikiran-rakyat.com/ekbis/pr-6910636785/wapres-amran-kebut-regulasi-investasi-akhir-pekan-perluasan-kek-galang-batang-rp16693-triliun-serap-pekerja",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Wakil Presiden Amran mempercepat regulasi kemudahan investasi untuk mendorong perluasan Kawasan Ekonomi Khusus (KEK) Galang Batang dengan dana Rp166,93 triliun. Proyek ekspansi besar ini dirancang untuk menyerap ribuan tenaga kerja baru di kawasan tersebut. Langkah efisiensi regulasi ini diambil demi menjaga tren pertumbuhan investasi nasional.",
+      "dampak_tenaga_kerja": "Menciptakan lapangan kerja baru secara signifikan melalui realisasi investasi dan ekspansi wilayah industri KEK Galang Batang.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Investasi Rp166,93 triliun"
+      ],
+      "sektor_terdampak": [
+        "Industri Pengolahan",
+        "Konstruksi",
+        "Kawasan Ekonomi Khusus"
+      ],
+      "kata_kunci": [
+        "KEK Galang Batang",
+        "investasi",
+        "penyerapan tenaga kerja",
+        "regulasi"
+      ],
+      "_source_url": "https://potensibisnis.pikiran-rakyat.com/ekbis/pr-6910636785/wapres-amran-kebut-regulasi-investasi-akhir-pekan-perluasan-kek-galang-batang-rp16693-triliun-serap-pekerja",
+      "_scraped_at": "2026-12-29T20:57:05.293Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Kemnaker Panen Puluhan Penghargaan Sepanjang Tahun 2026, Salah Satunya Dari PRMN - Kilas Cimahi",
+      "link": "https://cimahi.pikiran-rakyat.com/news/pr-5110638240/kemnaker-panen-puluhan-penghargaan-sepanjang-tahun-2026-salah-satunya-dari-prmn",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kemnaker menerima puluhan apresiasi dan penghargaan sepanjang tahun 2026, termasuk dari media massa nasional Pikiran Rakyat Media Network (PRMN). Penghargaan tersebut didapatkan atas komitmen kementerian dalam tata kelola komunikasi publik dan pelayanan publik. Capaian ini menutup rangkaian evaluasi kinerja kementerian di akhir tahun.",
+      "dampak_tenaga_kerja": "Meningkatkan kepercayan publik dan pemangku kepentingan terhadap transparansi serta efektivitas regulasi ketenagakerjaan Kemnaker.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Puluhan penghargaan"
+      ],
+      "sektor_terdampak": [
+        "Administrasi Pemerintahan",
+        "Informasi Dan Komunikasi"
+      ],
+      "kata_kunci": [
+        "Kemnaker",
+        "penghargaan",
+        "PRMN",
+        "komunikasi publik"
+      ],
+      "_source_url": "https://cimahi.pikiran-rakyat.com/news/pr-5110638240/kemnaker-panen-puluhan-penghargaan-sepanjang-tahun-2026-salah-satunya-dari-prmn",
+      "_scraped_at": "2026-12-29T20:57:05.293Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "UMP 2027 Resmi Berlaku 1 Januari: UMP DKI Jakarta Tembus Rp6,13 Juta, Pengusaha Pelanggar Terancam Penjara - Potensi Bisnis",
+      "link": "https://potensibisnis.pikiran-rakyat.com/ekbis/pr-6910638130/ump-2027-resmi-berlaku-1-januari-ump-dki-jakarta-tembus-rp613-juta-pengusaha-pelanggar-terancam-penjara",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "UMP 2027 dipastikan mulai berlaku per 1 Januari, dengan UMP DKI Jakarta naik dan menembus angka Rp6,13 juta per bulan. Pemerintah menegaskan bahwa pengusaha yang melanggar aturan pengupahan minimum ini terancam sanksi pidana penjara. Penetapan ini bertujuan menjaga daya beli buruh di tengah dinamika inflasi.",
+      "dampak_tenaga_kerja": "Meningkatkan pendapatan minimum pekerja di DKI Jakarta dan menuntut kepatuhan pengusaha dalam penyesuaian upah berlandaskan hukum.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "UMP DKI Jakarta Rp6,13 juta",
+        "Berlaku 1 Januari 2027"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor",
+        "Perdagangan Besar Dan Eceran",
+        "Jasa Perusahaan"
+      ],
+      "kata_kunci": [
+        "UMP 2027",
+        "UMP DKI Jakarta",
+        "upah minimum",
+        "sanksi pengusaha"
+      ],
+      "_source_url": "https://potensibisnis.pikiran-rakyat.com/ekbis/pr-6910638130/ump-2027-resmi-berlaku-1-januari-ump-dki-jakarta-tembus-rp613-juta-pengusaha-pelanggar-terancam-penjara",
+      "_scraped_at": "2026-12-29T20:57:05.293Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Perkuat Budaya Antikorupsi, BRI Kukuhkan Penyuluh Antikorupsi dan Tingkatkan Kapabilitas Pekerja - Pikiran-Rakyat.com",
+      "link": "https://www.pikiran-rakyat.com/ekonomi/pr-0110634889/perkuat-budaya-antikorupsi-bri-kukuhkan-penyuluh-antikorupsi-dan-tingkatkan-kapabilitas-pekerja",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Bank Rakyat Indonesia (BRI) mengukuhkan Penyuluh Antikorupsi sebagai bentuk komitmen memperkuat integritas di lingkungan kerja. Program ini juga dibarengi dengan peningkatan kapabilitas dan kualitas SDM pekerja secara berkelanjutan. Langkah ini dilakukan guna meminimalisir risiko kecurangan dan pelanggaran etik di sektor perbankan.",
+      "dampak_tenaga_kerja": "Meningkatkan profesionalisme, kapabilitas kerja, dan budaya integritas bagi pekerja perbankan di lingkungan BRI.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Jasa Keuangan Dan Asuransi"
+      ],
+      "kata_kunci": [
+        "BRI",
+        "penyuluh antikorupsi",
+        "integritas",
+        "kapabilitas pekerja"
+      ],
+      "_source_url": "https://www.pikiran-rakyat.com/ekonomi/pr-0110634889/perkuat-budaya-antikorupsi-bri-kukuhkan-penyuluh-antikorupsi-dan-tingkatkan-kapabilitas-pekerja",
+      "_scraped_at": "2026-12-29T20:57:05.294Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Status Ojol Jadi Pekerja Ditolak Driver, Ini Alasannya - Pikiran Rakyat Purwakarta",
+      "link": "https://purwakarta.pikiran-rakyat.com/news/pr-5510631867/status-ojol-jadi-pekerja-ditolak-driver-ini-alasannya",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Para pengemudi ojek online (ojol) menolak wacana pengubahan status hukum mereka dari mitra menjadi pekerja formal. Alasan utama penolakan tersebut adalah kekhawatiran akan kehilangan fleksibilitas jam kerja yang menjadi daya tarik utama pekerjaan ojol. Mereka lebih mendorong evaluasi dan perbaikan skema kemitraan ketimbang menjadi buruh terikat.",
+      "dampak_tenaga_kerja": "Mempengaruhi dinamika perumusan regulasi hubungan kerja pada ekonomi gig (gig economy) dan sistem kemitraan pekerja platform digital.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pengangkutan Dan Pergudangan",
+        "Informasi Dan Komunikasi"
+      ],
+      "kata_kunci": [
+        "ojol",
+        "driver ojek online",
+        "status pekerja",
+        "kemitraan",
+        "gig economy"
+      ],
+      "_source_url": "https://purwakarta.pikiran-rakyat.com/news/pr-5510631867/status-ojol-jadi-pekerja-ditolak-driver-ini-alasannya",
+      "_scraped_at": "2026-12-29T20:57:05.294Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "HUT ke-131 BRI, 168 Pekerja di Bali -Nusra Terima Penghargaan Masa Kerja - Denpasar Update",
+      "link": "https://denpasarupdate.pikiran-rakyat.com/ekonomi-bisnis/pr-7110616758/hut-ke-131-bri-168-pekerja-di-bali-nusra-terima-penghargaan-masa-kerja",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Dalam rangka HUT ke-131 BRI, sebanyak 168 pekerja di wilayah Bali dan Nusa Tenggara (Bali-Nusra) menerima penghargaan masa kerja atas dedikasi mereka. Penghargaan ini menjadi wujud apresiasi manajemen terhadap loyalitas karyawan yang telah mengabdi lama di perusahaan. Acara peringatan tersebut diselenggarakan sebagai bentuk motivasi kepegawaian.",
+      "dampak_tenaga_kerja": "Meningkatkan retensi dan keharmonisan hubungan industrial serta memberikan dorongan motivasi kerja bagi karyawan internal.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "168 pekerja",
+        "HUT ke-131 BRI"
+      ],
+      "sektor_terdampak": [
+        "Jasa Keuangan Dan Asuransi"
+      ],
+      "kata_kunci": [
+        "BRI",
+        "penghargaan masa kerja",
+        "loyalitas pekerja",
+        "Bali-Nusra"
+      ],
+      "_source_url": "https://denpasarupdate.pikiran-rakyat.com/ekonomi-bisnis/pr-7110616758/hut-ke-131-bri-168-pekerja-di-bali-nusra-terima-penghargaan-masa-kerja",
+      "_scraped_at": "2026-12-29T20:57:05.294Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Berawal dari Modal Rp2 Juta, Fitriani Kini Kelola Empat Outlet BRILink Agen dan Buka Lapangan Kerja - Pikiran-Rakyat.com",
+      "link": "https://www.pikiran-rakyat.com/ekonomi/pr-0110634229/berawal-dari-modal-rp2-juta-fitriani-kini-kelola-empat-outlet-brilink-agen-dan-buka-lapangan-kerja",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Fitriani berhasil mengembangkan bisnis BRILink Agen dari modal awal Rp2 juta menjadi empat outlet, menciptakan lapangan kerja baru.",
+      "dampak_tenaga_kerja": "Menciptakan lapangan kerja baru dan memberdayakan masyarakat lokal melalui usaha mikro.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Rp2 juta",
+        "4 outlet"
+      ],
+      "sektor_terdampak": [
+        "Jasa Keuangan"
+      ],
+      "kata_kunci": [
+        "BRILink",
+        "lapangan kerja",
+        "usaha mikro"
+      ],
+      "_source_url": "https://www.pikiran-rakyat.com/ekonomi/pr-0110634229/berawal-dari-modal-rp2-juta-fitriani-kini-kelola-empat-outlet-brilink-agen-dan-buka-lapangan-kerja",
+      "_scraped_at": "2026-12-29T20:59:26.320Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pastikan Keselamatan Selama Libur Nataru, Kemnaker Periksa Kesiapan Awak Bus AKAP di Pulo Gebang - Kilas Cimahi",
+      "link": "https://cimahi.pikiran-rakyat.com/news/pr-5110635129/pastikan-keselamatan-selama-libur-nataru-kemnaker-periksa-kesiapan-awak-bus-akap-di-pulo-gebang",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kemnaker memeriksa kesiapan awak bus AKAP di Pulo Gebang untuk memastikan keselamatan selama libur Nataru.",
+      "dampak_tenaga_kerja": "Meningkatkan keselamatan pekerja transportasi dan mengurangi risiko kecelakaan kerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Transportasi"
+      ],
+      "kata_kunci": [
+        "keselamatan kerja",
+        "transportasi",
+        "Nataru"
+      ],
+      "_source_url": "https://cimahi.pikiran-rakyat.com/news/pr-5110635129/pastikan-keselamatan-selama-libur-nataru-kemnaker-periksa-kesiapan-awak-bus-akap-di-pulo-gebang",
+      "_scraped_at": "2026-12-29T20:59:26.320Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "PT Mondelēz Indonesia Buka Lowongan Kerja Magang Terbaru, Simak Posisi yang Dibutuhkan dan Cara Daftarnya - Portal Magetan",
+      "link": "https://magetan.pikiran-rakyat.com/ekonomi/pr-22410635162/pt-mondel%C4%93z-indonesia-buka-lowongan-kerja-magang-terbaru-simak-posisi-yang-dibutuhkan-dan-cara-daftarnya",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "PT Mondelēz Indonesia membuka lowongan magang terbaru dengan berbagai posisi yang dibutuhkan.",
+      "dampak_tenaga_kerja": "Menyediakan kesempatan magang bagi tenaga kerja muda untuk meningkatkan keterampilan.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Manufaktur"
+      ],
+      "kata_kunci": [
+        "lowongan magang",
+        "keterampilan",
+        "tenaga kerja muda"
+      ],
+      "_source_url": "https://magetan.pikiran-rakyat.com/ekonomi/pr-22410635162/pt-mondel%C4%93z-indonesia-buka-lowongan-kerja-magang-terbaru-simak-posisi-yang-dibutuhkan-dan-cara-daftarnya",
+      "_scraped_at": "2026-12-29T20:59:26.324Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kemnaker Sabet 30 Penghargaan Sepanjang 2026, dari Reformasi Birokrasi hingga Layanan Publik - Berita KBB",
+      "link": "https://beritakbb.pikiran-rakyat.com/ekonomi/pr-9610637498/kemnaker-sabet-30-penghargaan-sepanjang-2026-dari-reformasi-birokrasi-hingga-layanan-publik",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kemnaker meraih 30 penghargaan sepanjang 2026 atas reformasi birokrasi dan layanan publik.",
+      "dampak_tenaga_kerja": "Meningkatkan efisiensi layanan ketenagakerjaan dan kepercayaan publik terhadap institusi pemerintah.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "30 penghargaan"
+      ],
+      "sektor_terdampak": [
+        "Administrasi Pemerintahan"
+      ],
+      "kata_kunci": [
+        "penghargaan",
+        "reformasi birokrasi",
+        "layanan publik"
+      ],
+      "_source_url": "https://beritakbb.pikiran-rakyat.com/ekonomi/pr-9610637498/kemnaker-sabet-30-penghargaan-sepanjang-2026-dari-reformasi-birokrasi-hingga-layanan-publik",
+      "_scraped_at": "2026-12-29T20:59:26.324Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Daftar Lengkap UMP 2027 di 38 Provinsi dari Aceh hingga Papua, Jakarta Tembus Rp6,1 Juta! - Jurnal Aceh",
+      "link": "https://jurnalaceh.pikiran-rakyat.com/ekonomi/pr-17910635310/daftar-lengkap-ump-2027-di-38-provinsi-dari-aceh-hingga-papua-jakarta-tembus-rp61-juta",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "UMP 2027 di 38 provinsi diumumkan, dengan Jakarta mencapai Rp6,1 juta.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan pekerja dengan upah minimum yang lebih tinggi.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp6,1 juta"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "upah minimum",
+        "kesejahteraan pekerja"
+      ],
+      "_source_url": "https://jurnalaceh.pikiran-rakyat.com/ekonomi/pr-17910635310/daftar-lengkap-ump-2027-di-38-provinsi-dari-aceh-hingga-papua-jakarta-tembus-rp61-juta",
+      "_scraped_at": "2026-12-29T20:59:26.324Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Hari Ibu 2026, Erwan Soroti Ketimpangan Upah dan Perlindungan Perempuan - Sumedang Bagus",
+      "link": "https://sumedang.pikiran-rakyat.com/news/pr-5610627622/hari-ibu-2026-erwan-soroti-ketimpangan-upah-dan-perlindungan-perempuan",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Erwan menyoroti ketimpangan upah dan perlindungan perempuan pada Hari Ibu 2026.",
+      "dampak_tenaga_kerja": "Mendorong perbaikan kebijakan upah dan perlindungan tenaga kerja perempuan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "ketimpangan upah",
+        "perlindungan perempuan",
+        "Hari Ibu"
+      ],
+      "_source_url": "https://sumedang.pikiran-rakyat.com/news/pr-5610627622/hari-ibu-2026-erwan-soroti-ketimpangan-upah-dan-perlindungan-perempuan",
+      "_scraped_at": "2026-12-29T20:59:26.325Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Gandeng Perusahaan Swasta, Polres Tasikmalaya Sasar Sektor Pertanian untuk Atasi Pengangguran - Kabar Singaparna",
+      "link": "https://kabarsingaparna.pikiran-rakyat.com/kabar-singaparna/pr-32310630912/gandeng-perusahaan-swasta-polres-tasikmalaya-sasar-sektor-pertanian-untuk-atasi-pengangguran",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Polres Tasikmalaya bekerja sama dengan perusahaan swasta untuk mengurangi pengangguran melalui sektor pertanian.",
+      "dampak_tenaga_kerja": "Menciptakan lapangan kerja baru di sektor pertanian dan mengurangi pengangguran.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Pertanian"
+      ],
+      "kata_kunci": [
+        "pengangguran",
+        "pertanian",
+        "lapangan kerja"
+      ],
+      "_source_url": "https://kabarsingaparna.pikiran-rakyat.com/kabar-singaparna/pr-32310630912/gandeng-perusahaan-swasta-polres-tasikmalaya-sasar-sektor-pertanian-untuk-atasi-pengangguran",
+      "_scraped_at": "2026-12-29T20:59:26.325Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kawal Investasi Lewat Perda 1/2023, DPRD Subang Tekankan Kemitraan UMKM dan Pekerja Lokal - Pikiran Rakyat Subang",
+      "link": "https://subang.pikiran-rakyat.com/subang-raya/pr-6510632515/kawal-investasi-lewat-perda-12023-dprd-subang-tekankan-kemitraan-umkm-dan-pekerja-lokal",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "DPRD Subang menekankan kemitraan UMKM dan pekerja lokal dalam kawal investasi melalui Perda 1/2023.",
+      "dampak_tenaga_kerja": "Meningkatkan peran UMKM dan pekerja lokal dalam investasi, menciptakan lapangan kerja lokal.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Perdagangan"
+      ],
+      "kata_kunci": [
+        "UMKM",
+        "pekerja lokal",
+        "investasi"
+      ],
+      "_source_url": "https://subang.pikiran-rakyat.com/subang-raya/pr-6510632515/kawal-investasi-lewat-perda-12023-dprd-subang-tekankan-kemitraan-umkm-dan-pekerja-lokal",
+      "_scraped_at": "2026-12-29T20:59:26.325Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Terjerat Lowongan Kerja Facebook hingga Ditipu Perusahaan di Kamboja, PMI Asal Bandung Akhirnya Pulang - Mudanesia",
+      "link": "https://mudanesia.pikiran-rakyat.com/berita/pr-13410632619/terjerat-lowongan-kerja-facebook-hingga-ditipu-perusahaan-di-kamboja-pmi-asal-bandung-akhirnya-pulang",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "PMI asal Bandung tertipu lowongan kerja di Facebook dan akhirnya pulang dari Kamboja.",
+      "dampak_tenaga_kerja": "Meningkatkan kesadaran akan risiko penipuan lowongan kerja luar negeri.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "penipuan lowongan kerja",
+        "PMI",
+        "Facebook"
+      ],
+      "_source_url": "https://mudanesia.pikiran-rakyat.com/berita/pr-13410632619/terjerat-lowongan-kerja-facebook-hingga-ditipu-perusahaan-di-kamboja-pmi-asal-bandung-akhirnya-pulang",
+      "_scraped_at": "2026-12-29T20:59:26.325Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BPJS Ketenagakerjaan Masuk Tiga Besar Badan Publik Terbaik 2026, Raih Predikat Informatif - Kabar Priangan",
+      "link": "https://kabarpriangan.pikiran-rakyat.com/nasional/pr-14810636131/bpjs-ketenagakerjaan-masuk-tiga-besar-badan-publik-terbaik-2026-raih-predikat-informatif",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "BPJS Ketenagakerjaan masuk tiga besar badan publik terbaik 2026 dengan predikat informatif.",
+      "dampak_tenaga_kerja": "Meningkatkan kepercayaan publik terhadap layanan BPJS Ketenagakerjaan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Jasa Sosial"
+      ],
+      "kata_kunci": [
+        "BPJS Ketenagakerjaan",
+        "badan publik terbaik",
+        "informatif"
+      ],
+      "_source_url": "https://kabarpriangan.pikiran-rakyat.com/nasional/pr-14810636131/bpjs-ketenagakerjaan-masuk-tiga-besar-badan-publik-terbaik-2026-raih-predikat-informatif",
+      "_scraped_at": "2026-12-29T20:59:26.326Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Soal Klaim Kerugian Rp250 Juta Siti Muhajiroh, Mantan Pekerja NWS Kebumen Buka Fakta di Lokasi - Pikiran Rakyat Jateng",
+      "link": "https://jateng.pikiran-rakyat.com/jawa-tengah/pr-37310636232/soal-klaim-kerugian-rp250-juta-siti-muhajiroh-mantan-pekerja-nws-kebumen-buka-fakta-di-lokasi",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Artikel ini membahas perselisihan terkait klaim kerugian sebesar Rp250 juta yang melibatkan Siti Muhajiroh dan mantan pekerja NWS Kebumen. Mantan pekerja memberikan penjelasan dan fakta di lokasi untuk mengklarifikasi masalah tersebut.",
+      "dampak_tenaga_kerja": "Berdampak pada penyelesaian sengketa individu di tingkat lokal serta perlindungan hak keuangaan mantan pekerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Rp250 juta"
+      ],
+      "sektor_terdampak": [
+        "Jasa Lainnya"
+      ],
+      "kata_kunci": [
+        "sengketa pekerja",
+        "klaim kerugian",
+        "hubungan industrial",
+        "Kebumen"
+      ],
+      "_source_url": "https://jateng.pikiran-rakyat.com/jawa-tengah/pr-37310636232/soal-klaim-kerugian-rp250-juta-siti-muhajiroh-mantan-pekerja-nws-kebumen-buka-fakta-di-lokasi",
+      "_scraped_at": "2026-12-29T21:01:02.191Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Peringati Hakordia 2026, BPJS Ketenagakerjaan Tasikmalaya Teguhkan Komitmen Berantas Korupsi - Kabar Priangan",
+      "link": "https://kabarpriangan.pikiran-rakyat.com/kabar-priangan/pr-14810636155/peringati-hakordia-2026-bpjs-ketenagakerjaan-tasikmalaya-teguhkan-komitmen-berantas-korupsi",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "BPJS Ketenagakerjaan Tasikmalaya memperingati Hari Antikorupsi Sedunia (Hakordia) 2026 dengan menegaskan komitmen memberantas korupsi. Langkah ini dilakukan untuk memperkuat integritas dalam tata kelola jaminan sosial ketenagakerjaan.",
+      "dampak_tenaga_kerja": "Meningkatkan kepercayaan pekerja terhadap tata kelola dana jaminan sosial ketenagakerjaan dan transparansi pelayanan publik.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Hakordia 2026"
+      ],
+      "sektor_terdampak": [
+        "Jasa Keuangan & Asuransi"
+      ],
+      "kata_kunci": [
+        "BPJS Ketenagakerjaan",
+        "Hakordia 2026",
+        "anti korupsi",
+        "Tasikmalaya"
+      ],
+      "_source_url": "https://kabarpriangan.pikiran-rakyat.com/kabar-priangan/pr-14810636155/peringati-hakordia-2026-bpjs-ketenagakerjaan-tasikmalaya-teguhkan-komitmen-berantas-korupsi",
+      "_scraped_at": "2026-12-29T21:01:02.191Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Mual dan Pusing Karna Keracunan Gas, 96 Pekerja Pabrik di Cikarang Dirawat di Enam Rumah Sakit - Suara Merdeka Pekalongan - Suara Merdeka Pekalongan",
+      "link": "https://pekalongan.suaramerdeka.com/megapolitan/18118101538/mual-dan-pusing-karna-keracunan-gas-96-pekerja-pabrik-di-cikarang-dirawat-di-enam-rumah-sakit",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Sebanyak 96 pekerja pabrik di Cikarang mengalami mual dan pusing akibat keracunan gas di lingkungan kerja. Para korban dilarikan dan mendapat perawatan medis intensif di enam rumah sakit.",
+      "dampak_tenaga_kerja": "Sorotan tajam terhadap penerapan protokol Kesehatan dan Keselamatan Kerja (K3) di sektor industri pabrik untuk mencegah kecelakaan kerja massal.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "96 pekerja",
+        "6 rumah sakit"
+      ],
+      "sektor_terdampak": [
+        "Industri Pengolahan",
+        "Kesehatan & Sosial"
+      ],
+      "kata_kunci": [
+        "keracunan gas",
+        "pekerja pabrik",
+        "Cikarang",
+        "K3",
+        "kecelakaan kerja"
+      ],
+      "_source_url": "https://pekalongan.suaramerdeka.com/megapolitan/18118101538/mual-dan-pusing-karna-keracunan-gas-96-pekerja-pabrik-di-cikarang-dirawat-di-enam-rumah-sakit",
+      "_scraped_at": "2026-12-29T21:01:02.191Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Empat Pekerja Tersengat Listrik Saat Pasang Tiang Jaringan Internet di Pekalongan - Suara Merdeka Pekalongan - Suara Merdeka Pekalongan",
+      "link": "https://pekalongan.suaramerdeka.com/pekalongan-raya/18118096225/empat-pekerja-tersengat-listrik-saat-pasang-tiang-jaringan-internet-di-pekalongan",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Empat pekerja tersengat aliran listrik saat memasang tiang jaringan internet di kawasan Pekalongan. Kejadian kecelakaan kerja ini membutuhkan evaluasi prosedur keselamatan teknisi di lapangan.",
+      "dampak_tenaga_kerja": "Menegaskan perlunya pengawasan ketat perlindungan K3 dan penggunaan alat pelindung diri (APD) bagi pekerja instalasi jaringan luar ruang.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "4 pekerja"
+      ],
+      "sektor_terdampak": [
+        "Informasi & Komunikasi",
+        "Pengadaan Listrik"
+      ],
+      "kata_kunci": [
+        "tersengat listrik",
+        "jaringan internet",
+        "Pekalongan",
+        "K3"
+      ],
+      "_source_url": "https://pekalongan.suaramerdeka.com/pekalongan-raya/18118096225/empat-pekerja-tersengat-listrik-saat-pasang-tiang-jaringan-internet-di-pekalongan",
+      "_scraped_at": "2026-12-29T21:01:02.192Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Perhitungan Weton Senin Wage 28 Desember 2026, Dikenal Sederhana, Sabar, dan Memiliki Jiwa Pekerja Keras - Suara Merdeka Banyumas - Suara Merdeka Banyumas",
+      "link": "https://banyumas.suaramerdeka.com/gaya-hidup/0918096997/perhitungan-weton-senin-wage-28-desember-2026-dikenal-sederhana-sabar-dan-memiliki-jiwa-pekerja-keras",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Artikel ini mengulas ramalan weton Jawa untuk Senin Wage 28 Desember 2026 yang mengasosiasikan pemilik weton dengan sifat sederhana, sabar, dan pekerja keras. Berita ini bersifat ramalan kebudayaan dan gaya hidup.",
+      "dampak_tenaga_kerja": "Tidak memberikan dampak langsung pada regulasi ketenagakerjaan atau kondisi pasar kerja nasional.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Kebudayaan & Hiburan"
+      ],
+      "kata_kunci": [
+        "weton",
+        "Senin Wage",
+        "pekerja keras",
+        "gaya hidup"
+      ],
+      "_source_url": "https://banyumas.suaramerdeka.com/gaya-hidup/0918096997/perhitungan-weton-senin-wage-28-desember-2026-dikenal-sederhana-sabar-dan-memiliki-jiwa-pekerja-keras",
+      "_scraped_at": "2026-12-29T21:01:02.192Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Kemnaker Rinci Syarat Pengajuan dan Perpanjangan SKP PJK3, Ini Dokumen yang Wajib Disiapkan - Suara Merdeka - Suara Merdeka",
+      "link": "https://www.suaramerdeka.com/nasional/0418085167/kemnaker-rinci-syarat-pengajuan-dan-perpanjangan-skp-pjk3-ini-dokumen-yang-wajib-disiapkan",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Kementerian Ketenagakerjaan merinci persyaratan dokumen yang wajib disiapkan untuk pengajuan dan perpanjangan SKP PJK3. Langkah ini bertujuan meningkatkan kepatuhan lembaga pemeriksa dan pengawas K3.",
+      "dampak_tenaga_kerja": "Mempermudah dan memperjelas proses regulasi bagi Perusahaan Jasa K3 (PJK3) dalam mendukung standar keselamatan kerja nasional.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Jasa Profesional & Teknis",
+        "Pemerintahan"
+      ],
+      "kata_kunci": [
+        "Kemnaker",
+        "SKP PJK3",
+        "K3",
+        "perizinan kerja"
+      ],
+      "_source_url": "https://www.suaramerdeka.com/nasional/0418085167/kemnaker-rinci-syarat-pengajuan-dan-perpanjangan-skp-pjk3-ini-dokumen-yang-wajib-disiapkan",
+      "_scraped_at": "2026-12-29T21:01:02.193Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Menaker Yassierli Targetkan 1.000 Ahli Produktivitas pada 2027, Ini Strateginya - Suara Merdeka - Suara Merdeka",
+      "link": "https://www.suaramerdeka.com/nasional/0418078313/menaker-yassierli-targetkan-1000-ahli-produktivitas-pada-2027-ini-strateginya",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Menteri Ketenagakerjaan Yassierli menetapkan target pencetakan 1.000 Ahli Produktivitas pada tahun 2027. Program ini didukung oleh strategi peningkatan kompetensi dan pelatihan terintegrasi.",
+      "dampak_tenaga_kerja": "Meningkatkan daya saing dan efisiensi tenaga kerja Indonesia melalui penciptaan tenaga ahli teruji di bidang produktivitas.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "1.000 Ahli Produktivitas",
+        "tahun 2027"
+      ],
+      "sektor_terdampak": [
+        "Jasa Pendidikan & Pelatihan",
+        "Pemerintahan"
+      ],
+      "kata_kunci": [
+        "Menaker Yassierli",
+        "Ahli Produktivitas",
+        "pelatihan kerja",
+        "produktivitas"
+      ],
+      "_source_url": "https://www.suaramerdeka.com/nasional/0418078313/menaker-yassierli-targetkan-1000-ahli-produktivitas-pada-2027-ini-strateginya",
+      "_scraped_at": "2026-12-29T21:01:02.193Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "BSU 2026 Rp600 Ribu Sudah Cair ke 1,75 Juta Pekerja Lewat Kantor Pos, Cek Progres Penyalurannya - Suara Merdeka - Suara Merdeka",
+      "link": "https://www.suaramerdeka.com/nasional/0418073686/bsu-2026-rp600-ribu-sudah-cair-ke-175-juta-pekerja-lewat-kantor-pos-cek-progres-penyalurannya",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Bantuan Subsidi Upah (BSU) 2026 sebesar Rp600 ribu telah dicairkan kepada 1,75 juta pekerja melalui Kantor Pos. Pemerintah terus memantau progres penyaluran agar tepat sasaran.",
+      "dampak_tenaga_kerja": "Menjaga daya beli pekerja berpenghasilan rendah dan memberikan jaringan pengaman sosial finansial.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Rp600 ribu",
+        "1,75 juta pekerja"
+      ],
+      "sektor_terdampak": [
+        "Jaminan Sosial",
+        "Pos & Logistik"
+      ],
+      "kata_kunci": [
+        "BSU 2026",
+        "subsidi upah",
+        "Kantor Pos",
+        "bantuan pekerja"
+      ],
+      "_source_url": "https://www.suaramerdeka.com/nasional/0418073686/bsu-2026-rp600-ribu-sudah-cair-ke-175-juta-pekerja-lewat-kantor-pos-cek-progres-penyalurannya",
+      "_scraped_at": "2026-12-29T21:01:02.193Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Belum Ada Titik Terang, Ribuan Eks Buruh Freeport Tuntut Upah 115 Bulan dan Pesangon - Suara Merdeka Jakarta - Suara Merdeka Jakarta",
+      "link": "https://jakarta.suaramerdeka.com/nasional/13418075618/belum-ada-titik-terang-ribuan-eks-buruh-freeport-tuntut-upah-115-bulan-dan-pesangon",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Ribuan mantan buruh PT Freeport Indonesia terus menuntut pembayaran upah yang tertunggak selama 115 bulan serta kejelasan uang pesangon. Hingga saat ini belum ada solusi atau titik terang atas perselisihan tersebut.",
+      "dampak_tenaga_kerja": "Berdampak signifikan pada perlindungan hak pesangon dan kepastian hukum ketenagakerjaan di sektor industri ekstraktif/pertambangan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "ribuan eks buruh",
+        "upah 115 bulan"
+      ],
+      "sektor_terdampak": [
+        "Pertambangan & Penggalian"
+      ],
+      "kata_kunci": [
+        "eks buruh Freeport",
+        "tuntutan upah",
+        "pesangon",
+        "sengketa kerja"
+      ],
+      "_source_url": "https://jakarta.suaramerdeka.com/nasional/13418075618/belum-ada-titik-terang-ribuan-eks-buruh-freeport-tuntut-upah-115-bulan-dan-pesangon",
+      "_scraped_at": "2026-12-29T21:01:02.194Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Sopir Bus AKAP Diperiksa Tingkat Stres Jelang Nataru 2026, Ini Hasil Pemeriksaan Kemnaker - Suara Merdeka - Suara Merdeka",
+      "link": "https://www.suaramerdeka.com/nasional/0418079373/sopir-bus-akap-diperiksa-tingkat-stres-jelang-nataru-2026-ini-hasil-pemeriksaan-kemnaker",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Kemnaker menggelar pemeriksaan tingkat stres dan kondisi kesehatan bagi sopir bus AKAP menjelang periode Nataru 2026. Pemeriksaan dilakukan untuk memastikan kelayakan fisik dan mental pengemudi.",
+      "dampak_tenaga_kerja": "Meningkatkan perlindungan kesehatan kerja bagi pengemudi transportasi publik serta mengurangi risiko kecelakaan akibat kelelahan kerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Nataru 2026"
+      ],
+      "sektor_terdampak": [
+        "Transportasi & Pergudangan"
+      ],
+      "kata_kunci": [
+        "sopir bus AKAP",
+        "pemeriksaan stres",
+        "Kemnaker",
+        "Nataru 2026",
+        "K3 transportasi"
+      ],
+      "_source_url": "https://www.suaramerdeka.com/nasional/0418079373/sopir-bus-akap-diperiksa-tingkat-stres-jelang-nataru-2026-ini-hasil-pemeriksaan-kemnaker",
+      "_scraped_at": "2026-12-29T21:01:02.195Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Proyek Ruang Bilas dan Loker Manahan Jadi Polemik, Subkontraktor Klaim Belum Dibayar - Suara Merdeka Solo - Suara Merdeka Solo",
+      "link": "https://solo.suaramerdeka.com/solo-raya/0518089769/proyek-ruang-bilas-dan-loker-manahan-jadi-polemik-subkontraktor-klaim-belum-dibayar",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Proyek Ruang Bilas dan Loker Manahan di Solo menjadi polemik karena subkontraktor mengklaim belum dibayar atas pekerjaannya.",
+      "dampak_tenaga_kerja": "Masalah pembayaran dapat memengaruhi kesejahteraan pekerja dan kepercayaan dalam proyek konstruksi.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Konstruksi"
+      ],
+      "kata_kunci": [
+        "pembayaran",
+        "subkontraktor",
+        "polemik"
+      ],
+      "_source_url": "https://solo.suaramerdeka.com/solo-raya/0518089769/proyek-ruang-bilas-dan-loker-manahan-jadi-polemik-subkontraktor-klaim-belum-dibayar",
+      "_scraped_at": "2026-12-29T21:03:21.412Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Presiden Perintahkan Jajaran Dampingi Petani dan Nelayan Tingkatkan Produktivitas - Suara Merdeka Pekalongan - Suara Merdeka Pekalongan",
+      "link": "https://pekalongan.suaramerdeka.com/ekonomi/18118076786/presiden-perintahkan-jajaran-dampingi-petani-dan-nelayan-tingkatkan-produktivitas",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Presiden memerintahkan jajarannya untuk mendampingi petani dan nelayan dalam meningkatkan produktivitas.",
+      "dampak_tenaga_kerja": "Dukungan pemerintah dapat meningkatkan pendapatan dan kesejahteraan petani serta nelayan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Pertanian"
+      ],
+      "kata_kunci": [
+        "produktivitas",
+        "petani",
+        "nelayan"
+      ],
+      "_source_url": "https://pekalongan.suaramerdeka.com/ekonomi/18118076786/presiden-perintahkan-jajaran-dampingi-petani-dan-nelayan-tingkatkan-produktivitas",
+      "_scraped_at": "2026-12-29T21:03:21.413Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Lebih dari 1.000 UMKM Ikuti Pelatihan, Pelaku Usaha Yogyakarta Didorong Naik Kelas - Krjogja - Kr Jogja",
+      "link": "https://www.krjogja.com/yogyakarta/1247724269/lebih-dari-1000-umkm-ikuti-pelatihan-pelaku-usaha-yogyakarta-didorong-naik-kelas",
+      "outlet": "Kedaulatan Rakyat (DIY)",
+      "ringkasan": "Lebih dari 1.000 UMKM di Yogyakarta mengikuti pelatihan untuk meningkatkan kualitas usaha mereka.",
+      "dampak_tenaga_kerja": "Pelatihan dapat meningkatkan keterampilan pelaku UMKM, mendorong pertumbuhan usaha, dan menciptakan lapangan kerja baru.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "1.000 UMKM"
+      ],
+      "sektor_terdampak": [
+        "Perdagangan"
+      ],
+      "kata_kunci": [
+        "UMKM",
+        "pelatihan",
+        "naik kelas"
+      ],
+      "_source_url": "https://www.krjogja.com/yogyakarta/1247724269/lebih-dari-1000-umkm-ikuti-pelatihan-pelaku-usaha-yogyakarta-didorong-naik-kelas",
+      "_scraped_at": "2026-12-29T21:03:21.413Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BTN Integrasikan Layanan Keuangan bagi Pekerja Migran, dari Remitansi hingga Punya Rumah - Krjogja - Kr Jogja",
+      "link": "https://www.krjogja.com/keuangan/1247718739/btn-integrasikan-layanan-keuangan-bagi-pekerja-migran-dari-remitansi-hingga-punya-rumah",
+      "outlet": "Kedaulatan Rakyat (DIY)",
+      "ringkasan": "BTN mengintegrasikan layanan keuangan untuk pekerja migran, mulai dari remitansi hingga kepemilikan rumah.",
+      "dampak_tenaga_kerja": "Layanan ini dapat meningkatkan kesejahteraan pekerja migran dan keluarga mereka di Indonesia.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Keuangan & Asuransi"
+      ],
+      "kata_kunci": [
+        "pekerja migran",
+        "remitansi",
+        "layanan keuangan"
+      ],
+      "_source_url": "https://www.krjogja.com/keuangan/1247718739/btn-integrasikan-layanan-keuangan-bagi-pekerja-migran-dari-remitansi-hingga-punya-rumah",
+      "_scraped_at": "2026-12-29T21:03:21.413Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "PPPK Paruh Waktu Denpasar akan Dapat Tambahan Gaji Rp500 Ribu - BALIPOST.com",
+      "link": "https://www.balipost.com/news/2026/12/29/609006/PPPK-Paruh-Waktu-Denpasar-akan...html",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "PPPK Paruh Waktu di Denpasar akan menerima tambahan gaji sebesar Rp500 ribu.",
+      "dampak_tenaga_kerja": "Penambahan gaji dapat meningkatkan motivasi dan kesejahteraan PPPK paruh waktu.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp500 ribu"
+      ],
+      "sektor_terdampak": [
+        "Administrasi Pemerintahan"
+      ],
+      "kata_kunci": [
+        "PPPK",
+        "tambahan gaji",
+        "paruh waktu"
+      ],
+      "_source_url": "https://www.balipost.com/news/2026/12/29/609006/PPPK-Paruh-Waktu-Denpasar-akan...html",
+      "_scraped_at": "2026-12-29T21:03:21.414Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "KSP Mendekat Tindaklanjuti Aduan Warga, dari Sertifikat 55 Bidang Tanah hingga Pekerja di Riyadh - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/features/2612280081/ksp-mendekat-tindaklanjuti-aduan-warga-dari-sertifikat-55-bidang-tanah-hingga-pekerja-di-riyadh",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "KSP menindaklanjuti aduan warga terkait sertifikat tanah dan masalah pekerja di Riyadh.",
+      "dampak_tenaga_kerja": "Penyelesaian masalah sertifikat tanah dapat meningkatkan kepastian hukum, sementara bantuan untuk pekerja di luar negeri melindungi hak-hak mereka.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "55 bidang tanah"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "sertifikat tanah",
+        "pekerja migran",
+        "aduan warga"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/features/2612280081/ksp-mendekat-tindaklanjuti-aduan-warga-dari-sertifikat-55-bidang-tanah-hingga-pekerja-di-riyadh",
+      "_scraped_at": "2026-12-29T21:03:21.414Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Heri Mustamin Bagikan Paket Sembako kepada Dhuafa, Buruh Pasar dan Pekerja Jalanan di Pontianak - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/metropolis/2612260054/heri-mustamin-bagikan-paket-sembako-kepada-dhuafa-buruh-pasar-dan-pekerja-jalanan-di-pontianak",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Heri Mustamin membagikan paket sembako kepada dhuafa, buruh pasar, dan pekerja jalanan di Pontianak.",
+      "dampak_tenaga_kerja": "Bantuan sembako dapat meringankan beban ekonomi kelompok rentan, terutama pekerja informal.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "sembako",
+        "buruh pasar",
+        "pekerja jalanan"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/metropolis/2612260054/heri-mustamin-bagikan-paket-sembako-kepada-dhuafa-buruh-pasar-dan-pekerja-jalanan-di-pontianak",
+      "_scraped_at": "2026-12-29T21:03:21.415Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Ratusan Warga Desa Limbung Padati Program Poliran, Tak Hanya Loker tapi Juga Pelatihan Keterampilan - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/kubu-raya/2612250012/ratusan-warga-desa-limbung-padati-program-poliran-tak-hanya-loker-tapi-juga-pelatihan-keterampilan",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Ratusan warga Desa Limbung mengikuti program Poliran yang menawarkan lowongan kerja dan pelatihan keterampilan.",
+      "dampak_tenaga_kerja": "Program ini dapat meningkatkan keterampilan dan kesempatan kerja bagi warga desa.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "ratusan warga"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "pelatihan keterampilan",
+        "lowongan kerja",
+        "program Poliran"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/kubu-raya/2612250012/ratusan-warga-desa-limbung-padati-program-poliran-tak-hanya-loker-tapi-juga-pelatihan-keterampilan",
+      "_scraped_at": "2026-12-29T21:03:21.415Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pekerja di Sanggau Mengadu THR Natal 2026, Disnakertrans Tegaskan Wajib Dibayar dengan Uang - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/sanggau/2612230108/pekerja-di-sanggau-mengadu-thr-natal-2026-disnakertrans-tegaskan-wajib-dibayar-dengan-uang",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Pekerja di Sanggau mengadukan THR Natal 2026 yang belum dibayar, Disnakertrans menegaskan wajib dibayar dengan uang.",
+      "dampak_tenaga_kerja": "Penegakan pembayaran THR dapat melindungi hak pekerja dan meningkatkan kesejahteraan mereka.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "THR",
+        "hak pekerja",
+        "Disnakertrans"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/sanggau/2612230108/pekerja-di-sanggau-mengadu-thr-natal-2026-disnakertrans-tegaskan-wajib-dibayar-dengan-uang",
+      "_scraped_at": "2026-12-29T21:03:21.415Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Sempat Dievakuasi Warga ke RSUD SSA Pontianak, Pekerja Jaringan Asal Mempawah Berpulang - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/kubu-raya/2612230157/sempat-dievakuasi-warga-ke-rsud-ssa-pontianak-pekerja-jaringan-asal-mempawah-berpulang",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Pekerja jaringan asal Mempawah yang dievakuasi ke RSUD SSA Pontianak akhirnya meninggal dunia.",
+      "dampak_tenaga_kerja": "Insiden ini menyoroti pentingnya keselamatan kerja, terutama di sektor yang berisiko tinggi.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "keselamatan kerja",
+        "pekerja jaringan",
+        "meninggal"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/kubu-raya/2612230157/sempat-dievakuasi-warga-ke-rsud-ssa-pontianak-pekerja-jaringan-asal-mempawah-berpulang",
+      "_scraped_at": "2026-12-29T21:03:21.415Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BSU 2026 Rp600 Ribu Disalurkan ke 1,75 Juta Pekerja via Kantor Pos, Kemnaker Evaluasi Penyaluran - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/nasional/2612220120/bsu-2026-rp600-ribu-disalurkan-ke-175-juta-pekerja-via-kantor-pos-kemnaker-evaluasi-penyaluran",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Bantuan Sosial UMKM (BSU) tahun 2026 sebesar Rp600 ribu disalurkan ke 1,75 juta pekerja melalui Kantor Pos. Kemnaker sedang mengevaluasi proses penyaluran ini.",
+      "dampak_tenaga_kerja": "Bantuan ini dapat meringankan beban ekonomi pekerja, terutama di tengah tekanan biaya hidup.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp600 ribu",
+        "1,75 juta pekerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "bantuan sosial",
+        "penyaluran"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/nasional/2612220120/bsu-2026-rp600-ribu-disalurkan-ke-175-juta-pekerja-via-kantor-pos-kemnaker-evaluasi-penyaluran",
+      "_scraped_at": "2026-12-29T21:05:17.933Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tag# Eks pekerja judi online Kamboja - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/tag/eks-pekerja-judi-online-kamboja",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Artikel ini membahas tentang eks pekerja judi online dari Kamboja, kemungkinan terkait dengan repatriasi atau isu ketenagakerjaan.",
+      "dampak_tenaga_kerja": "Dapat mempengaruhi pasar tenaga kerja lokal jika eks pekerja ini kembali ke Indonesia dan mencari pekerjaan baru.",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "eks pekerja",
+        "judi online",
+        "Kamboja"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/tag/eks-pekerja-judi-online-kamboja",
+      "_scraped_at": "2026-12-29T21:05:17.933Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BRI BO Singkawang Jemput Bola ke Pasar, Edukasi Pedagang Gunakan QRIS dan Tawarkan Kredit Usaha - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/singkawang/2612230060/bri-bo-singkawang-jemput-bola-ke-pasar-edukasi-pedagang-gunakan-qris-dan-tawarkan-kredit-usaha",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "BRI BO Singkawang melakukan sosialisasi penggunaan QRIS dan menawarkan kredit usaha kepada pedagang di pasar.",
+      "dampak_tenaga_kerja": "Meningkatkan inklusi keuangan dan akses modal bagi pedagang kecil, potensial meningkatkan produktifitas dan lapangan kerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Keuangan & Asuransi",
+        "Perdagangan"
+      ],
+      "kata_kunci": [
+        "QRIS",
+        "kredit usaha",
+        "pedagang"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/singkawang/2612230060/bri-bo-singkawang-jemput-bola-ke-pasar-edukasi-pedagang-gunakan-qris-dan-tawarkan-kredit-usaha",
+      "_scraped_at": "2026-12-29T21:05:17.933Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tag# Dinas Tenaga Kerja Paser - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/tag/dinas-tenaga-kerja-paser",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Artikel ini terkait dengan Dinas Tenaga Kerja Paser, namun detailnya tidak tersedia.",
+      "dampak_tenaga_kerja": "tidak tersedia",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "Dinas Tenaga Kerja",
+        "Paser"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/tag/dinas-tenaga-kerja-paser",
+      "_scraped_at": "2026-12-29T21:05:17.933Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UMK Kutim 2027 Naik Jadi Rp4,3 Juta, Ini Ketentuan yang Wajib Dipatuhi Perusahaan - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/kutai-timur/2612290046/umk-kutim-2027-naik-jadi-rp43-juta-ini-ketentuan-yang-wajib-dipatuhi-perusahaan",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Upah Minimum Kabupaten (UMK) Kutai Timur tahun 2027 naik menjadi Rp4,3 juta dengan ketentuan yang wajib dipatuhi perusahaan.",
+      "dampak_tenaga_kerja": "Peningkatan UMK dapat meningkatkan daya beli pekerja namun juga berpotensi meningkatkan biaya operasional perusahaan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp4,3 juta"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "upah minimum",
+        "Kutai Timur"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/kutai-timur/2612290046/umk-kutim-2027-naik-jadi-rp43-juta-ini-ketentuan-yang-wajib-dipatuhi-perusahaan",
+      "_scraped_at": "2026-12-29T21:05:17.934Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Tag# Hak pekerja swasta - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/tag/hak-pekerja-swasta",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Artikel ini membahas hak pekerja swasta, namun detailnya tidak tersedia.",
+      "dampak_tenaga_kerja": "tidak tersedia",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "hak pekerja",
+        "swasta"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/tag/hak-pekerja-swasta",
+      "_scraped_at": "2026-12-29T21:05:17.935Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Wajah Baru Aturan PHK di UU Perlindungan Ketenagakerjaan: Pengali Pesangon 0,5 Kali Resmi Dihapus - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/nasional/2612270026/wajah-baru-aturan-phk-di-uu-perlindungan-ketenagakerjaan-pengali-pesangon-05-kali-resmi-dihapus",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Aturan PHK dalam UU Perlindungan Ketenagakerjaan direvisi dengan penghapusan pengali pesangon 0,5 kali.",
+      "dampak_tenaga_kerja": "Perubahan ini dapat mempengaruhi negosiasi pesangon dan perlindungan pekerja yang di-PHK.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "0,5 kali"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "pesangon",
+        "UU Perlindungan Ketenagakerjaan"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/nasional/2612270026/wajah-baru-aturan-phk-di-uu-perlindungan-ketenagakerjaan-pengali-pesangon-05-kali-resmi-dihapus",
+      "_scraped_at": "2026-12-29T21:05:17.935Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Program Poliran Cara Baru Tekan Angka Pengangguran - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/kutai-kartanegara/2612240052/program-poliran-cara-baru-tekan-angka-pengangguran",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Program Poliran diperkenalkan sebagai cara baru untuk menekan angka pengangguran di Kutai Kartanegara.",
+      "dampak_tenaga_kerja": "Potensial mengurangi pengangguran dan meningkatkan keterampilan tenaga kerja lokal.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "Program Poliran",
+        "pengangguran",
+        "Kutai Kartanegara"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/kutai-kartanegara/2612240052/program-poliran-cara-baru-tekan-angka-pengangguran",
+      "_scraped_at": "2026-12-29T21:05:17.936Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Batas Pencairan BSU Sebelum 26 Desember, Pekerja di Balikpapan Soroti Tekanan Biaya Hidup - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/balikpapan/2612230056/batas-pencairan-bsu-sebelum-26-desember-pekerja-di-balikpapan-soroti-tekanan-biaya-hidup",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Pekerja di Balikpapan menyoroti tekanan biaya hidup terkait batas pencairan BSU sebelum 26 Desember.",
+      "dampak_tenaga_kerja": "Menunjukkan kebutuhan akan dukungan ekonomi yang lebih konsisten bagi pekerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "tekanan biaya hidup",
+        "Balikpapan"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/balikpapan/2612230056/batas-pencairan-bsu-sebelum-26-desember-pekerja-di-balikpapan-soroti-tekanan-biaya-hidup",
+      "_scraped_at": "2026-12-29T21:05:17.936Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Badak LNG Buka Lowongan untuk 35 Tenaga Kerja di 21 Posisi - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/bontang/2612230043/badak-lng-buka-lowongan-untuk-35-tenaga-kerja-di-21-posisi",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "Badak LNG membuka lowongan untuk 35 tenaga kerja di 21 posisi.",
+      "dampak_tenaga_kerja": "Menciptakan kesempatan kerja baru di sektor energi.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "35 tenaga kerja",
+        "21 posisi"
+      ],
+      "sektor_terdampak": [
+        "Energi"
+      ],
+      "kata_kunci": [
+        "lowongan kerja",
+        "Badak LNG",
+        "tenaga kerja"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/bontang/2612230043/badak-lng-buka-lowongan-untuk-35-tenaga-kerja-di-21-posisi",
+      "_scraped_at": "2026-12-29T21:05:17.937Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Lowongan Kerja Bontang, PT Energi Unggul Persada Cari Admin Proyek - Kaltim Post",
+      "link": "https://kaltimpost.jawapos.com/bontang/2612280071/lowongan-kerja-bontang-pt-energi-unggul-persada-cari-admin-proyek",
+      "outlet": "Kaltim Post (Kaltim)",
+      "ringkasan": "PT Energi Unggul Persada membuka lowongan kerja untuk posisi Admin Proyek di Bontang, Kalimantan Timur.",
+      "dampak_tenaga_kerja": "Menciptakan kesempatan kerja baru di sektor energi, khususnya untuk posisi administratif proyek.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pengadaan Listrik & Gas"
+      ],
+      "kata_kunci": [
+        "lowongan kerja",
+        "admin proyek",
+        "Bontang"
+      ],
+      "_source_url": "https://kaltimpost.jawapos.com/bontang/2612280071/lowongan-kerja-bontang-pt-energi-unggul-persada-cari-admin-proyek",
+      "_scraped_at": "2026-12-29T21:07:08.464Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pemerintah Siapkan KPR Khusus Kelas Menengah, Gaji Maksimal Rp20 Juta Bisa Beli ",
+      "link": "https://katadata.co.id/finansial/keuangan/6b335faf1f737/pemerintah-siapkan-kpr-khusus-kelas-menengah-gaji-maksimal-rp20-juta-bisa-beli",
+      "outlet": "Katadata",
+      "ringkasan": "Pemerintah menyiapkan program KPR khusus untuk kelas menengah dengan gaji maksimal Rp20 juta, dengan dana sebesar Rp15,4 triliun.",
+      "dampak_tenaga_kerja": "Dapat meningkatkan permintaan tenaga kerja di sektor konstruksi dan real estat akibat peningkatan aktivitas pembelian properti.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp15,4 triliun",
+        "Rp20 juta"
+      ],
+      "sektor_terdampak": [
+        "Real Estat"
+      ],
+      "kata_kunci": [
+        "KPR",
+        "kelas menengah",
+        "real estat"
+      ],
+      "_source_url": "https://katadata.co.id/finansial/keuangan/6b335faf1f737/pemerintah-siapkan-kpr-khusus-kelas-menengah-gaji-maksimal-rp20-juta-bisa-beli",
+      "_scraped_at": "2026-12-29T21:07:08.464Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Dari Petani hingga Warung Kelontong, Ekonomi di Balik Tembakau",
+      "link": "https://katadata.co.id/infografik/6b3356e82572a/dari-petani-hingga-warung-kelontong-ekonomi-di-balik-tembakau",
+      "outlet": "Katadata",
+      "ringkasan": "Industri hasil tembakau (IHT) memiliki rantai ekonomi yang panjang, mulai dari perkebunan hingga perdagangan, dan berkontribusi signifikan terhadap perekonomian nasional.",
+      "dampak_tenaga_kerja": "Menyerap tenaga kerja dalam berbagai tahap produksi dan distribusi, dari petani hingga pedagang.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pertanian",
+        "Industri",
+        "Perdagangan"
+      ],
+      "kata_kunci": [
+        "tembakau",
+        "rantai ekonomi",
+        "tenaga kerja"
+      ],
+      "_source_url": "https://katadata.co.id/infografik/6b3356e82572a/dari-petani-hingga-warung-kelontong-ekonomi-di-balik-tembakau",
+      "_scraped_at": "2026-12-29T21:07:08.464Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Wapres Genjot Investasi Nasional, Dorong Lapangan Kerja dan Indonesia Emas 2045",
+      "link": "https://katadata.co.id/video/news/6b3332aa1c9e3/wapres-genjot-investasi-nasional-dorong-lapangan-kerja-dan-indonesia-emas-2045",
+      "outlet": "Katadata",
+      "ringkasan": "Wakil Presiden Andi Amran Sulaiman memimpin rapat percepatan investasi untuk mendorong lapangan kerja dan mencapai Indonesia Emas 2045.",
+      "dampak_tenaga_kerja": "Upaya meningkatkan investasi diharapkan menciptakan lebih banyak lapangan kerja dan mengurangi pengangguran.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "investasi",
+        "lapangan kerja",
+        "Indonesia Emas 2045"
+      ],
+      "_source_url": "https://katadata.co.id/video/news/6b3332aa1c9e3/wapres-genjot-investasi-nasional-dorong-lapangan-kerja-dan-indonesia-emas-2045",
+      "_scraped_at": "2026-12-29T21:07:08.465Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pemkot Jayapura Bantu Alat Olah Sabut Kelapa Kepada Kelompok Usaha Kampung Skow Mabo - Cepos Online",
+      "link": "https://www.ceposonline.com/jopalala/2612190027/pemkot-jayapura-bantu-alat-olah-sabut-kelapa-kepada-kelompok-usaha-kampung-skow-mabo",
+      "outlet": "Cenderawasih Pos (Papua)",
+      "ringkasan": "Pemkot Jayapura memberikan bantuan alat olah sabut kelapa kepada kelompok usaha di Kampung Skow Mabo.",
+      "dampak_tenaga_kerja": "Meningkatkan kapasitas produksi dan potensi penyerapan tenaga kerja lokal di sektor pengolahan sabut kelapa.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "sabut kelapa",
+        "bantuan alat",
+        "Jayapura"
+      ],
+      "_source_url": "https://www.ceposonline.com/jopalala/2612190027/pemkot-jayapura-bantu-alat-olah-sabut-kelapa-kepada-kelompok-usaha-kampung-skow-mabo",
+      "_scraped_at": "2026-12-29T21:07:08.465Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pertumbuhan Ekonomi Rendah, UMP Papua Tengah 2027 Tetap Rp4.285.848 - Cepos Online",
+      "link": "https://www.ceposonline.com/papua-tengah/2612220013/pertumbuhan-ekonomi-rendah-ump-papua-tengah-2027-tetap-rp4285848",
+      "outlet": "Cenderawasih Pos (Papua)",
+      "ringkasan": "UMP Papua Tengah tahun 2027 tetap sebesar Rp4.285.848 meskipun pertumbuhan ekonomi rendah.",
+      "dampak_tenaga_kerja": "Menjaga daya beli pekerja di tengah pertumbuhan ekonomi yang lambat, tetapi tidak secara langsung menciptakan lapangan kerja baru.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Rp4.285.848"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "UMP",
+        "Papua Tengah",
+        "pertumbuhan ekonomi"
+      ],
+      "_source_url": "https://www.ceposonline.com/papua-tengah/2612220013/pertumbuhan-ekonomi-rendah-ump-papua-tengah-2027-tetap-rp4285848",
+      "_scraped_at": "2026-12-29T21:07:08.465Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Cara Mencairkan BSU Kemnaker di Bank Himbara dan Kantor Pos - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/130627/cara-mencairkan-bsu-kemnaker-di-bank-himbara-dan-kantor-pos",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Artikel menjelaskan cara mencairkan BSU Kemnaker di Bank Himbara dan Kantor Pos.",
+      "dampak_tenaga_kerja": "Memudahkan pekerja mengakses bantuan sosial, tetapi tidak langsung berdampak pada penciptaan lapangan kerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Keuangan & Asuransi"
+      ],
+      "kata_kunci": [
+        "BSU Kemnaker",
+        "pencairan",
+        "Bank Himbara"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/130627/cara-mencairkan-bsu-kemnaker-di-bank-himbara-dan-kantor-pos",
+      "_scraped_at": "2026-12-29T21:07:08.465Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Suahasil Buka Suara Soal Polemik Gaji Dosen Setara UMR - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/131496/suahasil-buka-suara-soal-polemik-gaji-dosen-setara-umr",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Suahasil memberikan penjelasan terkait polemik gaji dosen yang setara UMR.",
+      "dampak_tenaga_kerja": "Dapat memengaruhi motivasi dan kinerja dosen, serta kualitas pendidikan tinggi di Indonesia.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pendidikan"
+      ],
+      "kata_kunci": [
+        "gaji dosen",
+        "UMR",
+        "polemik"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/131496/suahasil-buka-suara-soal-polemik-gaji-dosen-setara-umr",
+      "_scraped_at": "2026-12-29T21:07:08.466Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kapal PIS—PTK Mau Dialihkan ke Arnantara, Serikat Pekerja Menolak - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/131252/kapal-pis-ptk-mau-dialihkan-ke-arnantara-serikat-pekerja-menolak",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "Serikat pekerja menolak rencana pengalihan kapal PIS-PTK ke Arnantara.",
+      "dampak_tenaga_kerja": "Potensi konflik industrial dan ketidakpastian bagi pekerja yang terlibat dalam pengalihan tersebut.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "serikat pekerja",
+        "pengalihan kapal",
+        "Arnantara"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/131252/kapal-pis-ptk-mau-dialihkan-ke-arnantara-serikat-pekerja-menolak",
+      "_scraped_at": "2026-12-29T21:07:08.466Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BRI Salurkan BSU Rp1,96 Triliun kepada 3,25 Juta Pekerja - Finansial - Bloomberg Technoz",
+      "link": "https://www.bloombergtechnoz.com/detail-news/131089/bri-salurkan-bsu-rp1-96-triliun-kepada-3-25-juta-pekerja/2",
+      "outlet": "Bloomberg Technoz",
+      "ringkasan": "BRI menyalurkan BSU sebesar Rp1,96 triliun kepada 3,25 juta pekerja.",
+      "dampak_tenaga_kerja": "Membantu pekerja dalam memenuhi kebutuhan finansial, tetapi tidak langsung menciptakan lapangan kerja baru.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Rp1,96 triliun",
+        "3,25 juta pekerja"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "BRI",
+        "pekerja"
+      ],
+      "_source_url": "https://www.bloombergtechnoz.com/detail-news/131089/bri-salurkan-bsu-rp1-96-triliun-kepada-3-25-juta-pekerja/2",
+      "_scraped_at": "2026-12-29T21:07:08.467Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
     }
   ],
   "_source_url": "/home/runner/work/DashboadPercobaan/DashboadPercobaan/data/news/2026-12-29.json",
-  "_scraped_at": "2026-12-29T08:43:27.599Z"
+  "_scraped_at": "2026-12-29T21:07:11.468Z"
 }
