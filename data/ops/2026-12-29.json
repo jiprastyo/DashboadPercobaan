@@ -12,5 +12,19 @@
     ],
     "_source_url": "ops:news-aggregator",
     "_scraped_at": "2026-12-29T08:30:24.159Z"
+  },
+  {
+    "scraper": "gemini-summarize",
+    "status": "partial",
+    "started_at": "2026-12-29T08:31:04.705Z",
+    "finished_at": "2026-12-29T08:43:27.600Z",
+    "latency_ms": 742894,
+    "items_fetched": 60,
+    "items_new": 6,
+    "errors": [
+      "partial: 6/19 batch(es) done; re-run to resume; Gemini unavailable; 6 batch(es) served by fallback provider(s)"
+    ],
+    "_source_url": "ops:gemini-summarize",
+    "_scraped_at": "2026-12-29T08:43:27.600Z"
   }
 ]
