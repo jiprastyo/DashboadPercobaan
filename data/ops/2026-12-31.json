@@ -38,5 +38,19 @@
     "errors": [],
     "_source_url": "ops:bps-html",
     "_scraped_at": "2026-12-31T13:05:48.848Z"
+  },
+  {
+    "scraper": "news-aggregator",
+    "status": "partial",
+    "started_at": "2026-12-31T20:36:38.605Z",
+    "finished_at": "2026-12-31T20:44:26.086Z",
+    "latency_ms": 467480,
+    "items_fetched": 123,
+    "items_new": 0,
+    "errors": [
+      "25 source request(s) failed (Kontan, Bisnis.com, CNBC Indonesia, CNN Indonesia, Waspada (Sumut), Haluan (Sumbar), Riau Pos (Riau), Pikiran Rakyat (Jabar), Suara Merdeka (Jateng), Kedaulatan Rakyat (DIY), Bali Post (Bali), Kabar Banten, Pontianak Post (Kalbar), Kaltim Post (Kaltim), Fajar (Sulsel), Manado Post (Sulut), Kabar Makassar, Ambon Ekspres (Maluku), Cenderawasih Pos (Papua), Bloomberg Technoz, Jakarta Post, IDN Financials, Kumparan, Tirto.id, Detik.com)"
+    ],
+    "_source_url": "ops:news-aggregator",
+    "_scraped_at": "2026-12-31T20:44:26.086Z"
   }
 ]
