@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-10-31T21:26:07.832Z",
+  "fetchedAt": "2026-12-31T23:27:03.833Z",
   "indicators": [
     {
       "code": "SL.UEM.TOTL.ZS",
       "name": "Unemployment rate (%)",
-      "dataPoints": 385,
-      "success": true,
-      "error": null
+      "dataPoints": 0,
+      "success": false,
+      "error": "This operation was aborted"
     },
     {
       "code": "SL.TLF.CACT.ZS",
@@ -30,7 +30,7 @@
       "error": null
     }
   ],
-  "totalDataPoints": 1540,
+  "totalDataPoints": 1155,
   "countries": [
     "IDN",
     "MYS",
@@ -46,5 +46,5 @@
   ],
   "dateRange": "1991:2026",
   "_source_url": "https://api.worldbank.org/v2",
-  "_scraped_at": "2026-10-31T21:26:07.833Z"
+  "_scraped_at": "2026-12-31T23:27:03.833Z"
 }

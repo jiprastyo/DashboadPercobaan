@@ -66,5 +66,53 @@
     ],
     "_source_url": "ops:gemini-summarize",
     "_scraped_at": "2026-12-31T20:57:31.615Z"
+  },
+  {
+    "scraper": "bi-pmi",
+    "status": "success",
+    "started_at": "2026-12-31T23:25:57.157Z",
+    "finished_at": "2026-12-31T23:26:17.271Z",
+    "latency_ms": 20113,
+    "items_fetched": 66,
+    "items_new": 0,
+    "errors": [],
+    "_source_url": "ops:bi-pmi",
+    "_scraped_at": "2026-12-31T23:26:17.271Z"
+  },
+  {
+    "scraper": "asean-fallback",
+    "status": "success",
+    "started_at": "2026-12-31T23:26:17.272Z",
+    "finished_at": "2026-12-31T23:27:03.834Z",
+    "latency_ms": 46562,
+    "items_fetched": 1155,
+    "items_new": 0,
+    "errors": [],
+    "_source_url": "ops:asean-fallback",
+    "_scraped_at": "2026-12-31T23:27:03.834Z"
+  },
+  {
+    "scraper": "asean-tiered",
+    "status": "success",
+    "started_at": "2026-12-31T23:27:03.835Z",
+    "finished_at": "2026-12-31T23:27:34.160Z",
+    "latency_ms": 30325,
+    "items_fetched": 11,
+    "items_new": 0,
+    "errors": [],
+    "_source_url": "ops:asean-tiered",
+    "_scraped_at": "2026-12-31T23:27:34.160Z"
+  },
+  {
+    "scraper": "bi-pmi-backfill",
+    "status": "success",
+    "started_at": "2026-12-31T23:27:34.160Z",
+    "finished_at": "2026-12-31T23:27:35.473Z",
+    "latency_ms": 1312,
+    "items_fetched": 66,
+    "items_new": 0,
+    "errors": [],
+    "_source_url": "ops:bi-pmi-backfill",
+    "_scraped_at": "2026-12-31T23:27:35.473Z"
   }
 ]
