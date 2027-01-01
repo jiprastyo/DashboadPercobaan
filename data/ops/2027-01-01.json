@@ -38,5 +38,19 @@
     "errors": [],
     "_source_url": "ops:bps-html",
     "_scraped_at": "2027-01-01T13:39:46.328Z"
+  },
+  {
+    "scraper": "news-aggregator",
+    "status": "partial",
+    "started_at": "2027-01-01T20:55:47.906Z",
+    "finished_at": "2027-01-01T20:57:32.121Z",
+    "latency_ms": 104214,
+    "items_fetched": 223,
+    "items_new": 19,
+    "errors": [
+      "2 source request(s) failed (Fajar (Sulsel), Kabar Makassar)"
+    ],
+    "_source_url": "ops:news-aggregator",
+    "_scraped_at": "2027-01-01T20:57:32.121Z"
   }
 ]
