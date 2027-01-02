@@ -1,11 +1,11 @@
 {
   "date": "2027-01-02",
-  "totalArticles": 70,
-  "totalBatches": 7,
-  "expectedBatches": 14,
+  "totalArticles": 130,
+  "totalBatches": 13,
+  "expectedBatches": 23,
   "complete": false,
   "failedBatches": 0,
-  "totalTokensUsed": 33673,
+  "totalTokensUsed": 72167,
   "providerChain": [
     {
       "provider": "gemini",
@@ -1735,6 +1735,1555 @@
         "completionTokens": 1530,
         "totalTokens": 3995
       }
+    },
+    {
+      "batchIndex": 7,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "3 Peraturan Mulai Berlaku 1 Januari 2027: Zero ODOL hingga UMP - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/ekonomi/20270101074042-532-1445110/3-peraturan-mulai-berlaku-1-januari-2027-zero-odol-hingga-ump",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "Tiga peraturan baru mulai berlaku pada 1 Januari 2027, meliputi penghapusan truk ODOL, penerapan UMP, dan kebijakan lain yang belum spesifik.",
+          "dampak_tenaga_kerja": "Penghapusan truk ODOL dapat mengurangi lapangan kerja informal di sektor transportasi, sementara penerapan UMP berpotensi meningkatkan kesejahteraan pekerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Transportasi",
+            "Industri Umum"
+          ],
+          "kata_kunci": [
+            "ODOL",
+            "UMP",
+            "peraturan baru"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/ekonomi/20270101074042-532-1445110/3-peraturan-mulai-berlaku-1-januari-2027-zero-odol-hingga-ump",
+          "_scraped_at": "2027-01-02T19:04:04.305Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Menko PM Tekankan Penyerapan Tenaga Kerja dalam Program SMK Go Global - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/nasional/20261229174805-25-1444164/menko-pm-tekankan-penyerapan-tenaga-kerja-dalam-program-smk-go-global",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "Menko PM menekankan pentingnya penyerapan tenaga kerja melalui program SMK Go Global untuk meningkatkan keterampilan dan daya saing pekerja.",
+          "dampak_tenaga_kerja": "Program ini diharapkan meningkatkan kualitas SDM dan membuka peluang kerja di pasar global.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Pendidikan",
+            "Industri Umum"
+          ],
+          "kata_kunci": [
+            "SMK Go Global",
+            "penyerapan tenaga kerja",
+            "keterampilan"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/nasional/20261229174805-25-1444164/menko-pm-tekankan-penyerapan-tenaga-kerja-dalam-program-smk-go-global",
+          "_scraped_at": "2027-01-02T19:04:04.308Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Menko PM Minta Pekerja Informal Dapatkan Perlindungan Sosial Setara - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/nasional/20261229180616-25-1444170/menko-pm-minta-pekerja-informal-dapatkan-perlindungan-sosial-setara",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "Menko PM meminta pekerja informal mendapatkan perlindungan sosial setara dengan pekerja formal.",
+          "dampak_tenaga_kerja": "Kebijakan ini dapat meningkatkan kesejahteraan pekerja informal dan mengurangi kesenjangan perlindungan sosial.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Kesehatan & Sosial"
+          ],
+          "kata_kunci": [
+            "pekerja informal",
+            "perlindungan sosial",
+            "kesetaraan"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/nasional/20261229180616-25-1444170/menko-pm-minta-pekerja-informal-dapatkan-perlindungan-sosial-setara",
+          "_scraped_at": "2027-01-02T19:04:04.308Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "P2MI Ungkap Modus Calon Pekerja Migran Ilegal Berangkat ke Luar Negeri - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/ekonomi/20261228153305-92-1443691/p2mi-ungkap-modus-calon-pekerja-migran-ilegal-berangkat-ke-luar-negeri",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "P2MI mengungkap modus calon pekerja migran ilegal yang berusaha berangkat ke luar negeri tanpa prosedur resmi.",
+          "dampak_tenaga_kerja": "Praktik ilegal ini berisiko tinggi bagi pekerja dan dapat merusak reputasi tenaga kerja Indonesia di luar negeri.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Tenaga Kerja Migran"
+          ],
+          "kata_kunci": [
+            "pekerja migran ilegal",
+            "P2MI",
+            "modus"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/ekonomi/20261228153305-92-1443691/p2mi-ungkap-modus-calon-pekerja-migran-ilegal-berangkat-ke-luar-negeri",
+          "_scraped_at": "2027-01-02T19:04:04.309Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Berita Harian Mobilitas Pekerja - CNN Indonesia",
+          "link": "https://www.cnnindonesia.com/tag/mobilitas-pekerja",
+          "outlet": "CNN Indonesia",
+          "ringkasan": "Berita harian membahas isu mobilitas pekerja di Indonesia tanpa detail spesifik.",
+          "dampak_tenaga_kerja": "tidak tersedia",
+          "tingkat_dampak": "tidak_diketahui",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "J. Penerbitan & Penyiaran"
+          ],
+          "kata_kunci": [
+            "mobilitas pekerja"
+          ],
+          "_source_url": "https://www.cnnindonesia.com/tag/mobilitas-pekerja",
+          "_scraped_at": "2027-01-02T19:04:04.309Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kapolda Aceh: Pelatihan Kerja Cegah Generasi Muda Terjerumus Narkoba - Waspada Online",
+          "link": "https://waspada.co.id/kapolda-aceh-pelatihan-kerja-cegah-generasi-muda-terjerumus-narkoba/",
+          "outlet": "Waspada (Sumut)",
+          "ringkasan": "Kapolda Aceh menyatakan pelatihan kerja dapat mencegah generasi muda terjerumus narkoba.",
+          "dampak_tenaga_kerja": "Pelatihan kerja dapat mengurangi pengangguran dan meningkatkan produktivitas generasi muda.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Pendidikan",
+            "Sosial"
+          ],
+          "kata_kunci": [
+            "pelatihan kerja",
+            "pencegahan narkoba",
+            "generasi muda"
+          ],
+          "_source_url": "https://waspada.co.id/kapolda-aceh-pelatihan-kerja-cegah-generasi-muda-terjerumus-narkoba/",
+          "_scraped_at": "2027-01-02T19:04:04.310Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Audiensi KAMMI Batam dengan BP Batam: Dari Air Bersih hingga Lapangan Kerja - Haluan Kepri - Haluan Kepri",
+          "link": "https://kepri.harianhaluan.com/daerah/1318114347/audiensi-kammi-batam-dengan-bp-batam-dari-air-bersih-hingga-lapangan-kerja",
+          "outlet": "Haluan (Sumbar)",
+          "ringkasan": "KAMMI Batam berdiskusi dengan BP Batam mengenai isu air bersih dan lapangan kerja.",
+          "dampak_tenaga_kerja": "Pembahasan ini dapat membuka peluang kerja baru di sektor pengelolaan air dan infrastruktur.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Treatment Air & Sampah"
+          ],
+          "kata_kunci": [
+            "air bersih",
+            "lapangan kerja",
+            "BP Batam"
+          ],
+          "_source_url": "https://kepri.harianhaluan.com/daerah/1318114347/audiensi-kammi-batam-dengan-bp-batam-dari-air-bersih-hingga-lapangan-kerja",
+          "_scraped_at": "2027-01-02T19:04:04.310Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Sembunyi di Pohon Pisang, Pelarian Terduga Pembunuh Pekerja Bangunan di Dumai Berakhir - Haluan Riau - Haluan Riau",
+          "link": "https://riau.harianhaluan.com/hukrim/1118093341/sembunyi-di-pohon-pisang-pelarian-terduga-pembunuh-pekerja-bangunan-di-dumai-berakhir",
+          "outlet": "Haluan (Sumbar)",
+          "ringkasan": "Pelarian terduga pembunuh pekerja bangunan di Dumai berakhir setelah bersembunyi di pohon pisang.",
+          "dampak_tenaga_kerja": "Insiden ini tidak berdampak langsung pada pasar kerja, tetapi mencerminkan isu keamanan di tempat kerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Konstruksi"
+          ],
+          "kata_kunci": [
+            "pembunuhan",
+            "pekerja bangunan",
+            "keamanan"
+          ],
+          "_source_url": "https://riau.harianhaluan.com/hukrim/1118093341/sembunyi-di-pohon-pisang-pelarian-terduga-pembunuh-pekerja-bangunan-di-dumai-berakhir",
+          "_scraped_at": "2027-01-02T19:04:04.311Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "DPRD Minta Disnaker Maksimalkan Pendataan Tenaga Kerja - Riau Pos",
+          "link": "https://riaupos.jawapos.com/ekonomi/2612290010/dprd-minta-disnaker-maksimalkan-pendataan-tenaga-kerja",
+          "outlet": "Riau Pos (Riau)",
+          "ringkasan": "DPRD meminta Disnaker memaksimalkan pendataan tenaga kerja untuk meningkatkan efisiensi pengelolaan SDM.",
+          "dampak_tenaga_kerja": "Pendataan yang akurat dapat membantu perencanaan kebijakan tenaga kerja dan mengurangi pengangguran.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Administrasi Publik"
+          ],
+          "kata_kunci": [
+            "pendataan tenaga kerja",
+            "Disnaker",
+            "efisiensi"
+          ],
+          "_source_url": "https://riaupos.jawapos.com/ekonomi/2612290010/dprd-minta-disnaker-maksimalkan-pendataan-tenaga-kerja",
+          "_scraped_at": "2027-01-02T19:04:04.311Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Prediksi Ekonomi Indonesia 2027: Daya Beli, Lapangan Kerja, Investasi, AI, dan Ancaman Siber - Kilas Cimahi",
+          "link": "https://cimahi.pikiran-rakyat.com/news/pr-5110645041/prediksi-ekonomi-indonesia-2027-daya-beli-lapangan-kerja-investasi-ai-dan-ancaman-siber?page=all",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Prediksi ekonomi Indonesia 2027 membahas daya beli, lapangan kerja, investasi, AI, dan ancaman siber.",
+          "dampak_tenaga_kerja": "Perkembangan AI dan investasi dapat menciptakan lapangan kerja baru tetapi juga berisiko menggeser pekerja di sektor tertentu.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Telekomunikasi & IT",
+            "Industri Umum"
+          ],
+          "kata_kunci": [
+            "daya beli",
+            "lapangan kerja",
+            "AI",
+            "ancaman siber"
+          ],
+          "_source_url": "https://cimahi.pikiran-rakyat.com/news/pr-5110645041/prediksi-ekonomi-indonesia-2027-daya-beli-lapangan-kerja-investasi-ai-dan-ancaman-siber?page=all",
+          "_scraped_at": "2027-01-02T19:04:04.311Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2485,
+        "completionTokens": 1326,
+        "totalTokens": 3811
+      }
+    },
+    {
+      "batchIndex": 8,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash",
+      "articles": [
+        {
+          "title": "Ekonomi Kreatif Tumbuh 6,86 Persen, Serap 63 Persen Tenaga Kerja Milenial dan Gen Z - Saba Cirebon",
+          "link": "https://cirebon.pikiran-rakyat.com/ekonomi/pr-0410644381/ekonomi-kreatif-tumbuh-686-persen-serap-63-persen-tenaga-kerja-milenial-dan-gen-z?utm_source=msn&utm_medium=msn&utm_campaign=partner",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Sektor ekonomi kreatif mencatatkan pertumbuhan sebesar 6,86 persen dan berhasil menyerap 63 persen tenaga kerja dari kalangan Milenial dan Gen Z. Pertumbuhan ini menunjukkan peran vital sektor kreatif sebagai penopang utama penyerapan tenaga kerja muda di Indonesia.",
+          "dampak_tenaga_kerja": "Meningkatkan penyerapan tenaga kerja usia muda (Milenial dan Gen Z) serta memperluas peluang kerja mandiri dan berbasis kreativitas di wilayah daerah.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "6,86 persen pertumbuhan ekonomi kreatif",
+            "63 persen penyerapan tenaga kerja Milenial dan Gen Z"
+          ],
+          "sektor_terdampak": [
+            "Ekonomi Kreatif",
+            "Kesenian dan Hiburan",
+            "Jasa Digital"
+          ],
+          "kata_kunci": [
+            "ekonomi kreatif",
+            "Milenial",
+            "Gen Z",
+            "penyerapan tenaga kerja",
+            "Cirebon"
+          ],
+          "_source_url": "https://cirebon.pikiran-rakyat.com/ekonomi/pr-0410644381/ekonomi-kreatif-tumbuh-686-persen-serap-63-persen-tenaga-kerja-milenial-dan-gen-z?utm_source=msn&utm_medium=msn&utm_campaign=partner",
+          "_scraped_at": "2027-01-02T19:05:00.810Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Pengangguran Papua Tertinggi 7,12 Persen, Amran Dorong SDA Jadi Sumber Lapangan Kerja - Berita KBB",
+          "link": "https://beritakbb.pikiran-rakyat.com/nasional/pr-9610645666/pengangguran-papua-tertinggi-712-persen-amran-dorong-sda-jadi-sumber-lapangan-kerja",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Tingkat pengangguran di Papua tercatat sebagai yang tertinggi mencapai 7,12 persen. Menteri Amran mendorong pembukaan lapangan kerja berbasis pengolahan dan pemanfaatan Sumber Daya Alam (SDA) untuk mengatasi masalah tersebut.",
+          "dampak_tenaga_kerja": "Mendorong pergeseran dan penyerapan tenaga kerja lokal di wilayah Papua ke sektor pengelolaan sumber daya alam untuk menekan angka pengangguran daerah.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "7,12 persen tingkat pengangguran Papua"
+          ],
+          "sektor_terdampak": [
+            "Pertanian",
+            "Pertambangan",
+            "Pengelolaan Sumber Daya Alam"
+          ],
+          "kata_kunci": [
+            "pengangguran",
+            "Papua",
+            "Sumber Daya Alam",
+            "lapangan kerja"
+          ],
+          "_source_url": "https://beritakbb.pikiran-rakyat.com/nasional/pr-9610645666/pengangguran-papua-tertinggi-712-persen-amran-dorong-sda-jadi-sumber-lapangan-kerja",
+          "_scraped_at": "2027-01-02T19:05:00.810Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Jabar Siapkan Jalan Provinsi Tanpa Reklame, Upah Petugas Kebersihan Ikut Disesuaikan - Berita KBB",
+          "link": "https://beritakbb.pikiran-rakyat.com/jawa-barat/pr-9610645291/jabar-siapkan-jalan-provinsi-tanpa-reklame-upah-petugas-kebersihan-ikut-disesuaikan",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Pemerintah Provinsi Jawa Barat menyiapkan kebijakan pembersihan jalan provinsi dari reklame penataan area publik. Kebijakan ini diiringi dengan rencana penyesuaian upah bagi para petugas kebersihan jalan yang bertugas.",
+          "dampak_tenaga_kerja": "Memberikan kepastian peningkatan kesejahteraan dan penyesuaian pendapatan bagi pekerja lapangan/petugas kebersihan di Jawa Barat.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pengolahan Sampah dan Kebersihan",
+            "Pemerintahan / Layanan Publik"
+          ],
+          "kata_kunci": [
+            "Jawa Barat",
+            "upah petugas kebersihan",
+            "jalan provinsi",
+            "penyesuaian upah"
+          ],
+          "_source_url": "https://beritakbb.pikiran-rakyat.com/jawa-barat/pr-9610645291/jabar-siapkan-jalan-provinsi-tanpa-reklame-upah-petugas-kebersihan-ikut-disesuaikan",
+          "_scraped_at": "2027-01-02T19:05:00.810Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Padat Karya Kemnaker Libatkan 5.580 Pekerja di 186 Lembaga Sepanjang 2026 - Kabar DKI",
+          "link": "https://dki.pikiran-rakyat.com/news/pr-30910644935/padat-karya-kemnaker-libatkan-5580-pekerja-di-186-lembaga-sepanjang-2026",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kementerian Ketenagakerjaan mencatat program Padat Karya telah melibatkan 5.580 pekerja yang tersebar di 186 lembaga sepanjang tahun 2026. Program ini difokuskan untuk pemberdayaan masyarakat dan penciptaan penghasilan sementara.",
+          "dampak_tenaga_kerja": "Menyediakan lapangan kerja sementara dan menambah penghasilan bagi pekerja informal atau masyarakat berpenghasilan rendah.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "5.580 pekerja",
+            "186 lembaga",
+            "tahun 2026"
+          ],
+          "sektor_terdampak": [
+            "Infrastruktur Komunitas",
+            "Pemerintahan / Layanan Publik"
+          ],
+          "kata_kunci": [
+            "Padat Karya",
+            "Kemnaker",
+            "penyerapan tenaga kerja",
+            "pemberdayaan masyarakat"
+          ],
+          "_source_url": "https://dki.pikiran-rakyat.com/news/pr-30910644935/padat-karya-kemnaker-libatkan-5580-pekerja-di-186-lembaga-sepanjang-2026",
+          "_scraped_at": "2027-01-02T19:05:00.810Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Prediksi Ekonomi 2027: Investasi Rp 1 Triliun Dulu Serap 5.000 Pekerja, Kini Hanya Sekitar 1.400 Orang - Kilas Cimahi",
+          "link": "https://cimahi.pikiran-rakyat.com/news/pr-5110645009/prediksi-ekonomi-2027-investasi-rp-1-triliun-dulu-serap-5000-pekerja-kini-hanya-sekitar-1400-orang?page=all",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Proyeksi ekonomi 2027 menunjukkan penurunan efisiensi penyerapan tenaga kerja per nilai investasi modal. Investasi sebesar Rp 1 triliun yang sebelumnya mampu menyerap 5.000 pekerja, kini diperkirakan hanya menyerap sekitar 1.400 orang akibat tren otomatisasi.",
+          "dampak_tenaga_kerja": "Penurunan elastisitas kesempatan kerja yang dapat memicu ketimpangan antara pertumbuhan investasi dan jumlah ketersediaan lapangan kerja baru.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Investasi Rp 1 Triliun",
+            "5.000 pekerja (dahulu)",
+            "1.400 pekerja (kini/prediksi 2027)"
+          ],
+          "sektor_terdampak": [
+            "Manufaktur",
+            "Industri Pengolahan",
+            "Investasi"
+          ],
+          "kata_kunci": [
+            "investasi",
+            "penyerapan tenaga kerja",
+            "otomatisasi",
+            "prediksi ekonomi 2027"
+          ],
+          "_source_url": "https://cimahi.pikiran-rakyat.com/news/pr-5110645009/prediksi-ekonomi-2027-investasi-rp-1-triliun-dulu-serap-5000-pekerja-kini-hanya-sekitar-1400-orang?page=all",
+          "_scraped_at": "2027-01-02T19:05:00.810Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Menaker Yassierli Ajak Industri Tak Hanya Andalkan Lowongan: Buka Peluang Kerja Lebih Luas! - Media Blitar",
+          "link": "https://mediablitar.pikiran-rakyat.com/nasional/pr-3210643056/menaker-yassierli-ajak-industri-tak-hanya-andalkan-lowongan-buka-peluang-kerja-lebih-luas",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Menaker Yassierli meminta sektor industri tidak hanya berfokus pada pembukaan lowongan formal konvensional, tetapi juga menciptakan ekosistem peluang kerja yang lebih luas dan fleksibel. Hal ini penting untuk merespons dinamika angkatan kerja baru.",
+          "dampak_tenaga_kerja": "Mendorong industri menciptakan berbagai bentuk peluang kerja alternatif seperti kemitraan dan magang guna menyerap tenaga kerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Industri Pengolahan",
+            "Jasa Perusahaan"
+          ],
+          "kata_kunci": [
+            "Menaker",
+            "Yassierli",
+            "peluang kerja",
+            "lowongan kerja",
+            "industri"
+          ],
+          "_source_url": "https://mediablitar.pikiran-rakyat.com/nasional/pr-3210643056/menaker-yassierli-ajak-industri-tak-hanya-andalkan-lowongan-buka-peluang-kerja-lebih-luas",
+          "_scraped_at": "2027-01-02T19:05:00.811Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Resolusi 2027: Timothy Ronald Ingatkan Ancaman PHK dan AI, Ini 3 Langkah untuk Bertahan - Kilas Cimahi",
+          "link": "https://cimahi.pikiran-rakyat.com/ragam/pr-5110642669/resolusi-2027-timothy-ronald-ingatkan-ancaman-phk-dan-ai-ini-3-langkah-untuk-bertahan?page=all",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Pengamat Timothy Ronald mengingatkan ancaman peningkatan gelombang PHK di tahun 2027 akibat pesatnya adopsi Artificial Intelligence (AI). Pekerja disarankan melakukan tiga langkah adaptasi untuk memitigasi risiko kehilangan pekerjaan.",
+          "dampak_tenaga_kerja": "Meningkatkan risiko PHK pada pekerjaan repetitif dan menuntut pekerja untuk segera melakukan upskilling/reskilling teknologi.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Teknologi Informasi",
+            "Jasa Keuangan dan Profesional",
+            "Telekomunikasi"
+          ],
+          "kata_kunci": [
+            "PHK",
+            "Artificial Intelligence",
+            "AI",
+            "resolusi 2027",
+            "upskilling"
+          ],
+          "_source_url": "https://cimahi.pikiran-rakyat.com/ragam/pr-5110642669/resolusi-2027-timothy-ronald-ingatkan-ancaman-phk-dan-ai-ini-3-langkah-untuk-bertahan?page=all",
+          "_scraped_at": "2027-01-02T19:05:00.811Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Bukan Sekadar Pertumbuhan Ekonomi, UGM Soroti Kualitas Lapangan Kerja dan Nasib Kelas Menengah pada 2027 - Pikiran-Rakyat.com",
+          "link": "https://portaljogja.pikiran-rakyat.com/yogyaistimewa/pr-2510645794/bukan-sekadar-pertumbuhan-ekonomi-ugm-soroti-kualitas-lapangan-kerja-dan-nasib-kelas-menengah-pada-2027",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Pakar dari UGM menyoroti pentingnya menjaga kualitas lapangan kerja pada tahun 2027 ketimbang sekadar mengejar pertumbuhan ekonomi. Ketiadaan pekerjaan formal berkualitas berpotensi menekan kesejahteraan kelompok kelas menengah di Indonesia.",
+          "dampak_tenaga_kerja": "Ancaman penurunan kualitas hidup kelas menengah akibat pergeseran ke pekerjaan informal berupah rendah dan minim perlindungan sosial.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Sektor Informal",
+            "Ketenagakerjaan Umum"
+          ],
+          "kata_kunci": [
+            "kualitas lapangan kerja",
+            "kelas menengah",
+            "UGM",
+            "pekerjaan formal"
+          ],
+          "_source_url": "https://portaljogja.pikiran-rakyat.com/yogyaistimewa/pr-2510645794/bukan-sekadar-pertumbuhan-ekonomi-ugm-soroti-kualitas-lapangan-kerja-dan-nasib-kelas-menengah-pada-2027",
+          "_scraped_at": "2027-01-02T19:05:00.812Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Targetkan 450 Ribu Peserta, Kemnaker Buka Pintu Magang Nasional hingga Pelatihan Vokasi - Media Blitar",
+          "link": "https://mediablitar.pikiran-rakyat.com/nasional/pr-3210643051/targetkan-450-ribu-peserta-kemnaker-buka-pintu-magang-nasional-hingga-pelatihan-vokasi",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kemnaker menargetkan 450 ribu peserta untuk program Magang Nasional dan pelatihan vokasi guna menekan kesenjangan keterampilan. Program ini disiapkan untuk mencetak angkatan kerja yang sesuai dengan kebutuhan industri saat ini.",
+          "dampak_tenaga_kerja": "Meningkatkan kesiapan kerja dan daya saing angkatan kerja muda melalui peningkatan keterampilan (skilling dan reskilling).",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "450 ribu peserta"
+          ],
+          "sektor_terdampak": [
+            "Pendidikan dan Pelatihan Vokasi",
+            "Ketenagakerjaan"
+          ],
+          "kata_kunci": [
+            "Kemnaker",
+            "Magang Nasional",
+            "pelatihan vokasi",
+            "keterampilan kerja"
+          ],
+          "_source_url": "https://mediablitar.pikiran-rakyat.com/nasional/pr-3210643051/targetkan-450-ribu-peserta-kemnaker-buka-pintu-magang-nasional-hingga-pelatihan-vokasi",
+          "_scraped_at": "2027-01-02T19:05:00.812Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Kelola 155 Juta Angkatan Kerja, Ini Tiga Jurus Besar Kemnaker Dorong Inklusivitas dan Daya Saing - Media Blitar",
+          "link": "https://mediablitar.pikiran-rakyat.com/nasional/pr-3210643041/kelola-155-juta-angkatan-kerja-ini-tiga-jurus-besar-kemnaker-dorong-inklusivitas-dan-daya-saing",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Untuk mengelola 155 juta angkatan kerja nasional, Kemnaker meluncurkan tiga strategi utama guna mendorong inklusivitas dan daya saing. Strategi ini mencakup penguatan SDM, pemerataan peluang kerja, serta keharmonisan hubungan industrial.",
+          "dampak_tenaga_kerja": "Meningkatkan aksesibilitas pasar kerja yang lebih inklusif dan mempermudah penyerapan 155 juta angkatan kerja nasional.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "155 juta angkatan kerja"
+          ],
+          "sektor_terdampak": [
+            "Ketenagakerjaan",
+            "Pemerintahan"
+          ],
+          "kata_kunci": [
+            "Kemnaker",
+            "155 juta angkatan kerja",
+            "inklusivitas",
+            "daya saing"
+          ],
+          "_source_url": "https://mediablitar.pikiran-rakyat.com/nasional/pr-3210643041/kelola-155-juta-angkatan-kerja-ini-tiga-jurus-besar-kemnaker-dorong-inklusivitas-dan-daya-saing",
+          "_scraped_at": "2027-01-02T19:05:00.812Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2416,
+        "completionTokens": 2326,
+        "totalTokens": 7582
+      }
+    },
+    {
+      "batchIndex": 9,
+      "provider": "cohere",
+      "model": "command-a-03-2025",
+      "articles": [
+        {
+          "title": "Dedi Mulyadi Targetkan Upah Petugas Kebersihan Naik Rp 4,2 Juta - Pikiran Rakyat Purwakarta",
+          "link": "https://purwakarta.pikiran-rakyat.com/news/pr-5510643461/dedi-mulyadi-targetkan-upah-petugas-kebersihan-naik-rp-42-juta?page=all",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Dedi Mulyadi menargetkan kenaikan upah petugas kebersihan di Purwakarta menjadi Rp 4,2 juta. Ini sebagai upaya meningkatkan kesejahteraan pekerja sektor kebersihan.",
+          "dampak_tenaga_kerja": "Meningkatkan kesejahteraan dan motivasi petugas kebersihan, serta mengurangi ketimpangan upah.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp 4,2 juta"
+          ],
+          "sektor_terdampak": [
+            "Kebersihan"
+          ],
+          "kata_kunci": [
+            "upah",
+            "petugas kebersihan",
+            "kesejahteraan"
+          ],
+          "_source_url": "https://purwakarta.pikiran-rakyat.com/news/pr-5510643461/dedi-mulyadi-targetkan-upah-petugas-kebersihan-naik-rp-42-juta?page=all",
+          "_scraped_at": "2027-01-02T19:07:50.823Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Kemnaker Targetkan 300 Ribu Peserta Ikuti Pelatihan Vokasi pada 2027, Gaet Lulusan SMA/SMK - Kabar DKI",
+          "link": "https://dki.pikiran-rakyat.com/news/pr-30910643406/kemnaker-targetkan-300-ribu-peserta-ikuti-pelatihan-vokasi-pada-2027-gaet-lulusan-smasmk",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kemnaker menargetkan 300 ribu peserta pelatihan vokasi pada 2027, terutama lulusan SMA/SMK, untuk meningkatkan keterampilan tenaga kerja.",
+          "dampak_tenaga_kerja": "Meningkatkan kualitas SDM dan daya saing lulusan SMA/SMK di pasar kerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "300 ribu peserta"
+          ],
+          "sektor_terdampak": [
+            "Pendidikan dan Pelatihan"
+          ],
+          "kata_kunci": [
+            "pelatihan vokasi",
+            "lulusan SMA/SMK",
+            "keterampilan"
+          ],
+          "_source_url": "https://dki.pikiran-rakyat.com/news/pr-30910643406/kemnaker-targetkan-300-ribu-peserta-ikuti-pelatihan-vokasi-pada-2027-gaet-lulusan-smasmk",
+          "_scraped_at": "2027-01-02T19:07:50.823Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "UU Perlindungan Ketenagakerjaan Disahkan, Dasco Sebut Pekerja Disabilitas hingga Magang Ikut Diuntungkan - Berita KBB",
+          "link": "https://beritakbb.pikiran-rakyat.com/nasional/pr-9610641806/uu-perlindungan-ketenagakerjaan-disahkan-dasco-sebut-pekerja-disabilitas-hingga-magang-ikut-diuntungkan",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "UU Perlindungan Ketenagakerjaan disahkan, memberikan perlindungan tambahan bagi pekerja disabilitas dan magang.",
+          "dampak_tenaga_kerja": "Meningkatkan inklusi dan perlindungan hukum bagi pekerja rentan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "UU Perlindungan Ketenagakerjaan",
+            "pekerja disabilitas",
+            "magang"
+          ],
+          "_source_url": "https://beritakbb.pikiran-rakyat.com/nasional/pr-9610641806/uu-perlindungan-ketenagakerjaan-disahkan-dasco-sebut-pekerja-disabilitas-hingga-magang-ikut-diuntungkan",
+          "_scraped_at": "2027-01-02T19:07:50.823Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "AI Sebabkan Perubahan Kebutuhan Tenaga Kerja dan Pekerjaan Pemula - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/pendidikan/pr-30310638838/ai-sebabkan-perubahan-kebutuhan-tenaga-kerja-dan-pekerjaan-pemula",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "AI menyebabkan perubahan kebutuhan tenaga kerja, terutama untuk pekerjaan pemula, dengan permintaan lebih tinggi pada keterampilan teknologi.",
+          "dampak_tenaga_kerja": "Mendorong kebutuhan reskilling dan upskilling pekerja, terutama di sektor teknologi.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Telekomunikasi & IT"
+          ],
+          "kata_kunci": [
+            "AI",
+            "tenaga kerja",
+            "pekerjaan pemula"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/pendidikan/pr-30310638838/ai-sebabkan-perubahan-kebutuhan-tenaga-kerja-dan-pekerjaan-pemula",
+          "_scraped_at": "2027-01-02T19:07:50.823Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Pengangguran Tinggi, Amran Ingin Kekayaan Alam Papua Jadi Sumber Kesejahteraan Warga - Pikiran-Rakyat.com",
+          "link": "https://www.pikiran-rakyat.com/news/pr-0110645018/pengangguran-tinggi-amran-ingin-kekayaan-alam-papua-jadi-sumber-kesejahteraan-warga",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Amran ingin memanfaatkan kekayaan alam Papua untuk mengurangi pengangguran dan meningkatkan kesejahteraan warga.",
+          "dampak_tenaga_kerja": "Potensi penciptaan lapangan kerja baru di sektor sumber daya alam Papua.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Pertambangan dan Kehutanan"
+          ],
+          "kata_kunci": [
+            "pengangguran",
+            "kekayaan alam",
+            "Papua"
+          ],
+          "_source_url": "https://www.pikiran-rakyat.com/news/pr-0110645018/pengangguran-tinggi-amran-ingin-kekayaan-alam-papua-jadi-sumber-kesejahteraan-warga",
+          "_scraped_at": "2027-01-02T19:07:50.824Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Cek BSU 2027! Sisa Dana Rp 300 Ribu Cair Januari Ini, Kemnaker Bongkar Hoaks Pencairan Diundur Akhir Tahun - Aksara Jabar",
+          "link": "https://aksarajabar.pikiran-rakyat.com/nasional/pr-9910645945/cek-bsu-2027-sisa-dana-rp-300-ribu-cair-januari-ini-kemnaker-bongkar-hoaks-pencairan-diundur-akhir-tahun",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kemnaker mengonfirmasi sisa dana BSU 2027 sebesar Rp 300 ribu akan cair Januari, membantah hoaks pencairan diundur.",
+          "dampak_tenaga_kerja": "Meningkatkan kepastian dan kepercayaan pekerja terhadap program perlindungan sosial.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Rp 300 ribu"
+          ],
+          "sektor_terdampak": [
+            "tidak tersedia"
+          ],
+          "kata_kunci": [
+            "BSU",
+            "sisa dana",
+            "pencairan"
+          ],
+          "_source_url": "https://aksarajabar.pikiran-rakyat.com/nasional/pr-9910645945/cek-bsu-2027-sisa-dana-rp-300-ribu-cair-januari-ini-kemnaker-bongkar-hoaks-pencairan-diundur-akhir-tahun",
+          "_scraped_at": "2027-01-02T19:07:50.825Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Melalui Program Unggulan, Kemnaker Akan Lebih Memperluas Kesempatan Kerja, Ini Program Besarnya di Tahun 2027 - Pikiran Rakyat Indramayu",
+          "link": "https://indramayu.pikiran-rakyat.com/nusantara/pr-1110641696/melalui-program-unggulan-kemnaker-akan-lebih-memperluas-kesempatan-kerja-ini-program-besarnya-di-tahun-2027",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kemnaker akan memperluas kesempatan kerja melalui program unggulan pada 2027, fokus pada peningkatan akses dan kualitas pekerjaan.",
+          "dampak_tenaga_kerja": "Meningkatkan kesempatan kerja dan mengurangi pengangguran.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "kesempatan kerja",
+            "program unggulan",
+            "2027"
+          ],
+          "_source_url": "https://indramayu.pikiran-rakyat.com/nusantara/pr-1110641696/melalui-program-unggulan-kemnaker-akan-lebih-memperluas-kesempatan-kerja-ini-program-besarnya-di-tahun-2027",
+          "_scraped_at": "2027-01-02T19:07:50.825Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Layanan Terbatas jelang Tahun Baru, BPJS Ketenagakerjaan Sumedang Ajak Peserta Klaim Online Tanpa Calo - Kabar Sumedang",
+          "link": "https://kabarsumedang.pikiran-rakyat.com/kabar-sumedang/pr-32410637531/layanan-terbatas-jelang-tahun-baru-bpjs-ketenagakerjaan-sumedang-ajak-peserta-klaim-online-tanpa-calo",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "BPJS Ketenagakerjaan Sumedang mengajak peserta klaim online tanpa calo jelang Tahun Baru akibat layanan terbatas.",
+          "dampak_tenaga_kerja": "Meningkatkan efisiensi dan transparansi dalam proses klaim BPJS Ketenagakerjaan.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Jasa Keuangan"
+          ],
+          "kata_kunci": [
+            "BPJS Ketenagakerjaan",
+            "klaim online",
+            "tanpa calo"
+          ],
+          "_source_url": "https://kabarsumedang.pikiran-rakyat.com/kabar-sumedang/pr-32410637531/layanan-terbatas-jelang-tahun-baru-bpjs-ketenagakerjaan-sumedang-ajak-peserta-klaim-online-tanpa-calo",
+          "_scraped_at": "2027-01-02T19:07:50.825Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "Ekonomi Indonesia 2027 Diuji Daya Beli, Pengangguran, dan Beban Utang - Pikiran Rakyat Koran",
+          "link": "https://koran.pikiran-rakyat.com/ekonomi/pr-30310635785/ekonomi-indonesia-2027-diuji-daya-beli-pengangguran-dan-beban-utang",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Ekonomi Indonesia 2027 diuji oleh daya beli yang lemah, tingginya pengangguran, dan beban utang.",
+          "dampak_tenaga_kerja": "Meningkatkan tekanan pada pasar kerja dan kesejahteraan pekerja.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "tidak tersedia"
+          ],
+          "sektor_terdampak": [
+            "Semua Sektor"
+          ],
+          "kata_kunci": [
+            "daya beli",
+            "pengangguran",
+            "beban utang"
+          ],
+          "_source_url": "https://koran.pikiran-rakyat.com/ekonomi/pr-30310635785/ekonomi-indonesia-2027-diuji-daya-beli-pengangguran-dan-beban-utang",
+          "_scraped_at": "2027-01-02T19:07:50.825Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        },
+        {
+          "title": "BPJS Ketenagakerjaan Salurkan Santunan Rp660 Juta kepada 3 Keluarga Korban Kecelakaan Kerja di Sumedang - Sumedang Bagus",
+          "link": "https://sumedang.pikiran-rakyat.com/news/pr-5610640679/bpjs-ketenagakerjaan-salurkan-santunan-rp660-juta-kepada-3-keluarga-korban-kecelakaan-kerja-di-sumedang",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "BPJS Ketenagakerjaan menyalurkan santunan Rp 660 juta kepada 3 keluarga korban kecelakaan kerja di Sumedang.",
+          "dampak_tenaga_kerja": "Meningkatkan perlindungan sosial bagi pekerja dan keluarga korban kecelakaan kerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Rp 660 juta",
+            "3 keluarga"
+          ],
+          "sektor_terdampak": [
+            "Jasa Keuangan"
+          ],
+          "kata_kunci": [
+            "BPJS Ketenagakerjaan",
+            "santunan",
+            "kecelakaan kerja"
+          ],
+          "_source_url": "https://sumedang.pikiran-rakyat.com/news/pr-5610640679/bpjs-ketenagakerjaan-salurkan-santunan-rp660-juta-kepada-3-keluarga-korban-kecelakaan-kerja-di-sumedang",
+          "_scraped_at": "2027-01-02T19:07:50.826Z",
+          "_ai_provider": "cohere",
+          "_ai_model": "command-a-03-2025"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2829,
+        "completionTokens": 1407,
+        "totalTokens": 4236
+      }
+    },
+    {
+      "batchIndex": 10,
+      "provider": "gemini",
+      "model": "gemini-3.6-flash",
+      "articles": [
+        {
+          "title": "AI dan Otomatisasi Ubah Dunia Kerja, Ini 5 Kompetensi yang Wajib Disiapkan Pekerja - Pikiran-Rakyat.com",
+          "link": "https://www.pikiran-rakyat.com/teknologi/pr-0110641710/ai-dan-otomatisasi-ubah-dunia-kerja-ini-5-kompetensi-yang-wajib-disiapkan-pekerja",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Perkembangan AI dan otomatisasi secara signifikan mengubah lanskap dunia kerja global dan nasional. Pekerja diimbau untuk menguasai 5 kompetensi utama agar tetap adaptif dan memiliki daya saing tinggi menghadapi transformasi digital.",
+          "dampak_tenaga_kerja": "Mendorong pergeseran kebutuhan keterampilan (skills mismatch), mewajibkan program reskilling/upskilling secara masif, serta mengancam posisi pekerjaan rutin yang berpotensi tergantikan oleh otomatisasi.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "5 kompetensi wajib"
+          ],
+          "sektor_terdampak": [
+            "Telekomunikasi dan IT",
+            "Jasa Perusahaan",
+            "Teknologi Informasi"
+          ],
+          "kata_kunci": [
+            "AI",
+            "otomatisasi",
+            "kompetensi",
+            "upskilling",
+            "pasar kerja"
+          ],
+          "_source_url": "https://www.pikiran-rakyat.com/teknologi/pr-0110641710/ai-dan-otomatisasi-ubah-dunia-kerja-ini-5-kompetensi-yang-wajib-disiapkan-pekerja",
+          "_scraped_at": "2027-01-02T19:10:48.699Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Panduan Lengkap UMP 2027: Deretan Sektor Padat Karya yang Paling Terdampak Penyesuaian Upah - Potensi Bisnis",
+          "link": "https://potensibisnis.pikiran-rakyat.com/news/pr-6910640247/panduan-lengkap-ump-2027-deretan-sektor-padat-karya-yang-paling-terdampak-penyesuaian-upah",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Artikel ini menyajikan panduan penyesuaian UMP 2027 dan memetakan sektor-sektor padat karya yang paling terdampak oleh kebijakan upah baru. Penyesuaian UMP menjadi krusial karena sektor padat karya sangat sensitif terhadap perubahan komponen biaya tenaga kerja.",
+          "dampak_tenaga_kerja": "Meningkatkan beban operasional industri padat karya yang berisiko memicu efisiensi tenaga kerja, penyesuaian jam kerja, atau rasionalisasi jumlah karyawan jika tidak diimbangi kenaikan produktivitas.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "UMP 2027"
+          ],
+          "sektor_terdampak": [
+            "Industri Padat Karya",
+            "Tekstil dan Produk Tekstil",
+            "Manufaktur"
+          ],
+          "kata_kunci": [
+            "UMP 2027",
+            "padat karya",
+            "penyesuaian upah",
+            "upah minimum",
+            "efisiensi"
+          ],
+          "_source_url": "https://potensibisnis.pikiran-rakyat.com/news/pr-6910640247/panduan-lengkap-ump-2027-deretan-sektor-padat-karya-yang-paling-terdampak-penyesuaian-upah",
+          "_scraped_at": "2027-01-02T19:10:48.699Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Wali Kota Batu Beri Penguatan, Salurkan Santunan Jaminan Sosial untuk Pekerja Pariwisata dan Marbot Masjid - Pikiran-Rakyat.com",
+          "link": "https://malangraya.pikiran-rakyat.com/kota-batu/pr-36210642553/wali-kota-batu-beri-penguatan-salurkan-santunan-jaminan-sosial-untuk-pekerja-pariwisata-dan-marbot-masjid",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Wali Kota Batu memberikan penguatan moral sekaligus menyalurkan santunan jaminan sosial ketenagakerjaan bagi pekerja sektor pariwisata dan marbot masjid. Inisiatif ini merupakan bagian dari perluasan jaring pengaman sosial di tingkat daerah.",
+          "dampak_tenaga_kerja": "Meningkatkan perlindungan sosial dan rasa aman bagi pekerja informal dan sektor jasa, yang selama ini memiliki kerentanan tinggi terhadap risiko kerja.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Akomodasi dan Makan Minum",
+            "Pariwisata",
+            "Jasa Keagamaan dan Sosial"
+          ],
+          "kata_kunci": [
+            "jaminan sosial",
+            "santunan",
+            "pekerja pariwisata",
+            "marbot masjid",
+            "Kota Batu"
+          ],
+          "_source_url": "https://malangraya.pikiran-rakyat.com/kota-batu/pr-36210642553/wali-kota-batu-beri-penguatan-salurkan-santunan-jaminan-sosial-untuk-pekerja-pariwisata-dan-marbot-masjid",
+          "_scraped_at": "2027-01-02T19:10:48.699Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "UMK Sumedang 2027 Naik Jadi Rp 4,26 Juta, Ini Dasar Perhitungannya - Kabar Sumedang",
+          "link": "https://kabarsumedang.pikiran-rakyat.com/kabar-sumedang/pr-32410635192/umk-sumedang-2027-naik-jadi-rp-426-juta-ini-dasar-perhitungannya",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "UMK Sumedang untuk tahun 2027 ditetapkan naik menjadi Rp 4,26 juta per bulan berdasarkan formulasi perhitungan resmi. Penetapan ini memperhitungkan indikator ekonomi daerah seperti inflasi dan pertumbuhan ekonomi.",
+          "dampak_tenaga_kerja": "Meningkatkan daya beli dan kesejahteraan buruh di Sumedang, namun menuntut perusahaan lokal penyesuaian struktur dan skala upah secara adil.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Rp 4,26 juta (UMK Sumedang 2027)"
+          ],
+          "sektor_terdampak": [
+            "Manufaktur",
+            "Perdagangan",
+            "Jasa"
+          ],
+          "kata_kunci": [
+            "UMK 2027",
+            "Sumedang",
+            "upah minimum",
+            "inflasi",
+            "kesejahteraan buruh"
+          ],
+          "_source_url": "https://kabarsumedang.pikiran-rakyat.com/kabar-sumedang/pr-32410635192/umk-sumedang-2027-naik-jadi-rp-426-juta-ini-dasar-perhitungannya",
+          "_scraped_at": "2027-01-02T19:10:48.700Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "UMK 2027 di Daerah Ini Masih Jadi Polemik, Apindo dan Buruh Belum Sepakat soal Pengecualian - Pikiran Rakyat Indramayu",
+          "link": "https://indramayu.pikiran-rakyat.com/jawa-barat/pr-1110638881/umk-2027-di-daerah-ini-masih-jadi-polemik-apindo-dan-buruh-belum-sepakat-soal-pengecualian",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Penetapan UMK 2027 di wilayah Indramayu masih memicu polemik karena belum ada titik temu antara Apindo dan serikat buruh mengenai klausul pengecualian. Perbedaan sudut pandang berpusat pada daya tahan keuangan pengusaha versus tuntutan hidup layak buruh.",
+          "dampak_tenaga_kerja": "Menciptakan ketidakpastian iklim usaha dan berpotensi memicu ketegangan hubungan industrial seperti aksi mogok kerja atau demonstrasi buruh.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Industri Pengolahan",
+            "Perdagangan",
+            "Usaha Kecil dan Menengah"
+          ],
+          "kata_kunci": [
+            "UMK 2027",
+            "Apindo",
+            "buruh",
+            "polemik upah",
+            "hubungan industrial"
+          ],
+          "_source_url": "https://indramayu.pikiran-rakyat.com/jawa-barat/pr-1110638881/umk-2027-di-daerah-ini-masih-jadi-polemik-apindo-dan-buruh-belum-sepakat-soal-pengecualian",
+          "_scraped_at": "2027-01-02T19:10:48.700Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Irham Jayadi Ungkap 70 Kasus Pengaduan PMI di Lombok Timur, 116 Orang Terdampak - Warta Lombok",
+          "link": "https://wartalombok.pikiran-rakyat.com/sasambo/pr-10710641695/irham-jayadi-ungkap-70-kasus-pengaduan-pmi-di-lombok-timur-116-orang-terdampak",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Disnaker Lombok Timur mencatat 70 kasus pengaduan yang melibatkan 116 Pekerja Migran Indonesia (PMI) sepanjang periode pemantauan. Permasalahan didominasi oleh kasus penempatan, sengketa hak ketenagakerjaan, dan dugaan pelanggaran prosdur.",
+          "dampak_tenaga_kerja": "Menegaskan perlunya penguatan sistem tata kelola penempatan, perlindungan hukum, dan pengawasan P3MI untuk melindungi tenaga kerja migran dari perlakuan unprosedural.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "70 kasus pengaduan",
+            "116 orang PMI terdampak"
+          ],
+          "sektor_terdampak": [
+            "Jasa Penempatan Tenaga Kerja",
+            "Jasa Domestik"
+          ],
+          "kata_kunci": [
+            "PMI",
+            "Lombok Timur",
+            "pengaduan",
+            "perlindungan PMI",
+            "buruh migran"
+          ],
+          "_source_url": "https://wartalombok.pikiran-rakyat.com/sasambo/pr-10710641695/irham-jayadi-ungkap-70-kasus-pengaduan-pmi-di-lombok-timur-116-orang-terdampak",
+          "_scraped_at": "2027-01-02T19:10:48.700Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Kemnaker: Kuota Maganghub 2026 Sebanyak 150 Ribu Peserta, Peminat 1,2 Juta Orang - Kilas Cimahi",
+          "link": "https://cimahi.pikiran-rakyat.com/news/pr-5110639455/kemnaker-kuota-maganghub-2026-sebanyak-150-ribu-peserta-peminat-12-juta-orang",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Program Maganghub 2026 Kemnaker mencatat lonjakan peminat hingga 1,2 juta orang, sementara kuota yang tersedia hanya untuk 150 ribu peserta. Ketimpangan ini menunjukkan tingginya antusiasme pencari kerja muda terhadap program penyerapan kerja.",
+          "dampak_tenaga_kerja": "Menunjukkan besarnya jurang pemisah (*gap*) antara pencari kerja yang membutuhkan pengalaman kerja dengan ketersediaan lapangan kerja/magang di industri.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "150 ribu kuota Maganghub 2026",
+            "1,2 juta orang peminat"
+          ],
+          "sektor_terdampak": [
+            "Pendidikan dan Pelatihan",
+            "Lintas Sektor Industri"
+          ],
+          "kata_kunci": [
+            "Kemnaker",
+            "Maganghub",
+            "kuota magang",
+            "pencari kerja",
+            "pemagangan"
+          ],
+          "_source_url": "https://cimahi.pikiran-rakyat.com/news/pr-5110639455/kemnaker-kuota-maganghub-2026-sebanyak-150-ribu-peserta-peminat-12-juta-orang",
+          "_scraped_at": "2027-01-02T19:10:48.701Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Kemnaker Raih 30 Penghargaan Sepanjang Tahun 2026 - Kabar DKI",
+          "link": "https://dki.pikiran-rakyat.com/news/pr-30910638078/kemnaker-raih-30-penghargaan-sepanjang-tahun-2026",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Kementerian Ketenagakerjaan berhasil meraih 30 penghargaan atas kinerja dan inovasi pelayanan publik sepanjang tahun 2026. Capaian ini menunjukkan apresiasi pihak luar terhadap perbaikan tata kelola di lingkungan Kemnaker.",
+          "dampak_tenaga_kerja": "Memberikan sentimen positif terhadap efektivitas regulasi dan birokrasi ketenagakerjaan, meskipun dampak langsungnya terhadap pembukaan lapangan kerja relatif terbatas.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "30 penghargaan sepanjang tahun 2026"
+          ],
+          "sektor_terdampak": [
+            "Pemerintahan dan Pelayanan Publik"
+          ],
+          "kata_kunci": [
+            "Kemnaker",
+            "penghargaan",
+            "tata kelola",
+            "pelayanan publik"
+          ],
+          "_source_url": "https://dki.pikiran-rakyat.com/news/pr-30910638078/kemnaker-raih-30-penghargaan-sepanjang-tahun-2026",
+          "_scraped_at": "2027-01-02T19:10:48.701Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Ide Menyusun Target Tahun Baru 2027 untuk Anak Muda dan Pekerja - Lingkar Madura",
+          "link": "https://lingkarmadura.pikiran-rakyat.com/life-style/pr-18910643410/ide-menyusun-target-tahun-baru-2027-untuk-anak-muda-dan-pekerja",
+          "outlet": "Pikiran Rakyat (Jabar)",
+          "ringkasan": "Artikel lifestyle ini memuat ide dan panduan penyusunan sasaran tahun baru 2027 yang difokuskan pada anak muda serta pekerja profesional. Topik difokuskan pada pengembangan potensi diri, keseimbangan kerja, dan peningkatan produktivitas.",
+          "dampak_tenaga_kerja": "Mendorong kesadaran mandiri pekerja untuk merencanakan pengembangan karier dan peningkatan keterampilan secara individual.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Pendidikan",
+            "Jasa Perorangan"
+          ],
+          "kata_kunci": [
+            "target tahun baru",
+            "pengembangan karier",
+            "anak muda",
+            "pekerja",
+            "produktivitas"
+          ],
+          "_source_url": "https://lingkarmadura.pikiran-rakyat.com/life-style/pr-18910643410/ide-menyusun-target-tahun-baru-2027-untuk-anak-muda-dan-pekerja",
+          "_scraped_at": "2027-01-02T19:10:48.701Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Peluang Kerja Lulusan SMA/SMK Diperluas, Kemnaker Targetkan 300 Ribu Peserta Vokasi - Suara Merdeka - Suara Merdeka",
+          "link": "https://www.suaramerdeka.com/ekonomi/0418112147/peluang-kerja-lulusan-smasmk-diperluas-kemnaker-targetkan-300-ribu-peserta-vokasi",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Kemnaker menargetkan 300 ribu peserta mengikuti pelatihan vokasi untuk memperluas akses penyerapan kerja lulusan SMA/SMK. Program ini dirancang untuk menjawab tantangan pengangguran usia muda di Indonesia.",
+          "dampak_tenaga_kerja": "Secara langsung membantu meningkatkan kesiapan kerja (*employability*) lulusan menengah, memperkecil angka pengangguran terdidik, serta memenuhi kebutuhan tenaga kerja terampil di industri.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "300 ribu peserta vokasi"
+          ],
+          "sektor_terdampak": [
+            "Pendidikan Vokasi",
+            "Industri Manufaktur",
+            "Jasa dan Perdagangan"
+          ],
+          "kata_kunci": [
+            "lulusan SMA/SMK",
+            "pelatihan vokasi",
+            "Kemnaker",
+            "peluang kerja",
+            "pengangguran"
+          ],
+          "_source_url": "https://www.suaramerdeka.com/ekonomi/0418112147/peluang-kerja-lulusan-smasmk-diperluas-kemnaker-targetkan-300-ribu-peserta-vokasi",
+          "_scraped_at": "2027-01-02T19:10:48.702Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2318,
+        "completionTokens": 2448,
+        "totalTokens": 7700
+      }
+    },
+    {
+      "batchIndex": 11,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash",
+      "articles": [
+        {
+          "title": "Jembatan Gantung Ambro, Bupati Kendal Tegaskan Kontraktor Harus Bertanggung Jawab atas Nasib Dua Pekerja - Suara Merdeka Kendal - Suara Merdeka Kendal",
+          "link": "https://kendal.suaramerdeka.com/kendal-raya/103618111979/jembatan-gantung-ambro-bupati-kendal-tegaskan-kontraktor-harus-bertanggung-jawab-atas-nasib-dua-pekerja",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Bupati Kendal menegaskan kontraktor proyek Jembatan Gantung Ambro harus bertanggung jawab penuh atas keselamatan dan nasib dua pekerja yang menjadi korban insiden proyek. Pemerintah daerah menuntut adanya kepastian hak dan jaminan perlindungan bagi para pekerja konstruksi tersebut.",
+          "dampak_tenaga_kerja": "Menegaskan kewajiban kontraktor dalam menerapkan standar K3 serta memberikan perlindungan sosial dan ganti rugi bagi pekerja yang mengalami kecelakaan kerja.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "2 pekerja"
+          ],
+          "sektor_terdampak": [
+            "Konstruksi"
+          ],
+          "kata_kunci": [
+            "K3",
+            "keselamatan kerja",
+            "kontraktor",
+            "pekerja konstruksi",
+            "tanggung jawab"
+          ],
+          "_source_url": "https://kendal.suaramerdeka.com/kendal-raya/103618111979/jembatan-gantung-ambro-bupati-kendal-tegaskan-kontraktor-harus-bertanggung-jawab-atas-nasib-dua-pekerja",
+          "_scraped_at": "2027-01-02T19:11:14.490Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Target Pemagangan Nasional 150 Ribu Peserta, Kemnaker Siapkan Pelatihan Vokasi untuk 300 Ribu Orang - Suara Merdeka - Suara Merdeka",
+          "link": "https://www.suaramerdeka.com/nasional/0418109210/target-pemagangan-nasional-150-ribu-peserta-kemnaker-siapkan-pelatihan-vokasi-untuk-300-ribu-orang",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Kementerian Ketenagakerjaan menetapkan target program pemagangan nasional sebanyak 150 ribu peserta pada tahun 2026. Selain itu, Kemnaker juga menyiapkan pelatihan vokasi yang menargetkan 300 ribu orang untuk meningkatkan keterampilan tenaga kerja.",
+          "dampak_tenaga_kerja": "Meningkatkan kualitas SDM dan daya saing pencari kerja melalui jalur pemagangan serta pelatihan vokasi guna menekan angka pengangguran.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "150.000 peserta pemagangan",
+            "300.000 peserta pelatihan vokasi"
+          ],
+          "sektor_terdampak": [
+            "Jasa Pendidikan",
+            "Industri Pengolahan",
+            "Ketenagakerjaan"
+          ],
+          "kata_kunci": [
+            "pemagangan",
+            "pelatihan vokasi",
+            "Kemnaker",
+            "kompetensi",
+            "pasar kerja"
+          ],
+          "_source_url": "https://www.suaramerdeka.com/nasional/0418109210/target-pemagangan-nasional-150-ribu-peserta-kemnaker-siapkan-pelatihan-vokasi-untuk-300-ribu-orang",
+          "_scraped_at": "2027-01-02T19:11:14.491Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Kemnaker Identifikasi 159 Pekerjaan Kritis 2026, Profesi Ini Dibutuhkan Industri - Suara Merdeka - Suara Merdeka",
+          "link": "https://www.suaramerdeka.com/nasional/0418062972/kemnaker-identifikasi-159-pekerjaan-kritis-2026-profesi-ini-dibutuhkan-industri?page=1",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Kemnaker mengidentifikasi 159 jenis pekerjaan kritis yang diperkirakan paling dibutuhkan oleh industri pada tahun 2026. Identifikasi ini bertujuan untuk menyelaraskan kurikulum pelatihan vokasi dan pendidikan dengan kebutuhan riil dunia kerja.",
+          "dampak_tenaga_kerja": "Memberikan rujukan strategis bagi calon pekerja dan lembaga pelatihan untuk fokus pada keterampilan tinggi yang paling dicari dunia industri.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "159 pekerjaan kritis"
+          ],
+          "sektor_terdampak": [
+            "Industri Pengolahan",
+            "Teknologi Informasi dan Komunikasi",
+            "Jasa Profesional"
+          ],
+          "kata_kunci": [
+            "pekerjaan kritis",
+            "Kemnaker",
+            "kebutuhan industri",
+            "keterampilan kerja",
+            "pasar kerja"
+          ],
+          "_source_url": "https://www.suaramerdeka.com/nasional/0418062972/kemnaker-identifikasi-159-pekerjaan-kritis-2026-profesi-ini-dibutuhkan-industri?page=1",
+          "_scraped_at": "2027-01-02T19:11:14.491Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Berita Seputar usaha Terbaru dan Terkini Hari Ini - Suara Merdeka - Halaman 89 - Suara Merdeka",
+          "link": "https://www.suaramerdeka.com/tag/usaha?page=89",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Halaman indeks berita yang mengompilasi berita-berita terkini seputar dunia bisnis, usaha mikro, dan kewirausahaan. Publikasi ini memuat informasi umum perkembangan dunia usaha lokal.",
+          "dampak_tenaga_kerja": "Dampak terhadap pasar kerja tidak terinci secara spesifik karena merupakan kumpulan indeks berita usaha umum.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Penerbitan",
+            "Perdagangan Besar dan Eceran"
+          ],
+          "kata_kunci": [
+            "usaha",
+            "bisnis",
+            "kewirausahaan",
+            "berita usaha"
+          ],
+          "_source_url": "https://www.suaramerdeka.com/tag/usaha?page=89",
+          "_scraped_at": "2027-01-02T19:11:14.491Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Naik Rp 19,2 Juta, Bulan Dana PMI Batang 2026 Capai Rp 1,72 Miliar - Suara Merdeka Pantura - Suara Merdeka Pantura",
+          "link": "https://pantura.suaramerdeka.com/pantura-raya/0618103875/naik-rp-192-juta-bulan-dana-pmi-batang-2026-capai-rp-172-miliar",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Perolehan Bulan Dana PMI Kabupaten Batang tahun 2026 mencapai Rp 1,72 miliar, mengalami kenaikan sebesar Rp 19,2 juta dibanding tahun sebelumnya. Dana tersebut dimanfaatkan untuk program kemanusiaan dan penanggulangan bencana sosial.",
+          "dampak_tenaga_kerja": "Mendukung jaring pengaman sosial dan kesiapsiagaan bantuan kemanusiaan bagi masyarakat serta pekerja di wilayah terdampak bencana.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [
+            "Rp 1,72 miliar",
+            "Kenaikan Rp 19,2 juta"
+          ],
+          "sektor_terdampak": [
+            "Jasa Kesehatan dan Kegiatan Sosial"
+          ],
+          "kata_kunci": [
+            "PMI",
+            "Bulan Dana",
+            "kemanusiaan",
+            "Batang"
+          ],
+          "_source_url": "https://pantura.suaramerdeka.com/pantura-raya/0618103875/naik-rp-192-juta-bulan-dana-pmi-batang-2026-capai-rp-172-miliar",
+          "_scraped_at": "2027-01-02T19:11:14.491Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Perhitungan Weton Senin Wage 28 Desember 2026, Dikenal Sederhana, Sabar, dan Memiliki Jiwa Pekerja Keras - Suara Merdeka Banyumas - Suara Merdeka Banyumas",
+          "link": "https://banyumas.suaramerdeka.com/gaya-hidup/0918096997/perhitungan-weton-senin-wage-28-desember-2026-dikenal-sederhana-sabar-dan-memiliki-jiwa-pekerja-keras",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Artikel gaya hidup yang mengulas ramalan weton Jawa Senin Wage pada 28 Desember 2026. Ulasan menggarisbawahi karakter individu yang digambarkan sabar, sederhana, dan memiliki ethos pekerja keras.",
+          "dampak_tenaga_kerja": "Tidak memiliki dampak langsung terhadap regulasi, pasar kerja, maupun kondisi ketenagakerjaan secara substantif.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [],
+          "kata_kunci": [
+            "weton",
+            "pekerja keras",
+            "gaya hidup",
+            "Senin Wage"
+          ],
+          "_source_url": "https://banyumas.suaramerdeka.com/gaya-hidup/0918096997/perhitungan-weton-senin-wage-28-desember-2026-dikenal-sederhana-sabar-dan-memiliki-jiwa-pekerja-keras",
+          "_scraped_at": "2027-01-02T19:11:14.491Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Kemnaker Terapkan Sistem Promosi Jabatan ASN, Penilaian Talenta 70 Persen dan Kompetensi Teknis 30 Persen - Suara Merdeka - Suara Merdeka",
+          "link": "https://www.suaramerdeka.com/nasional/0418104631/kemnaker-terapkan-sistem-promosi-jabatan-asn-penilaian-talenta-70-persen-dan-kompetensi-teknis-30-persen",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Kemnaker menerapkan sistem promosi jabatan baru bagi ASN berbasis meritokrasi, dengan bobot penilaian talenta 70 persen dan kompetensi teknis 30 persen. Kebijakan ini dirancang untuk menciptakan tata kelola birokrasi ketenagakerjaan yang profesional dan transparan.",
+          "dampak_tenaga_kerja": "Meningkatkan profesionalisme, keterukuran jenjang karier, dan efisiensi kinerja ASN di lingkungan Kementerian Ketenagakerjaan.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "70 persen penilaian talenta",
+            "30 persen kompetensi teknis"
+          ],
+          "sektor_terdampak": [
+            "Administrasi Pemerintahan, Pertahanan dan Jaminan Sosial Wajib"
+          ],
+          "kata_kunci": [
+            "ASN",
+            "promosi jabatan",
+            "Kemnaker",
+            "meritokrasi",
+            "kompetensi teknis"
+          ],
+          "_source_url": "https://www.suaramerdeka.com/nasional/0418104631/kemnaker-terapkan-sistem-promosi-jabatan-asn-penilaian-talenta-70-persen-dan-kompetensi-teknis-30-persen",
+          "_scraped_at": "2027-01-02T19:11:14.492Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Proyek Ruang Bilas dan Loker Manahan Jadi Polemik, Subkontraktor Klaim Belum Dibayar - Suara Merdeka Solo - Suara Merdeka Solo",
+          "link": "https://solo.suaramerdeka.com/solo-raya/0518089769/proyek-ruang-bilas-dan-loker-manahan-jadi-polemik-subkontraktor-klaim-belum-dibayar",
+          "outlet": "Suara Merdeka (Jateng)",
+          "ringkasan": "Proyek pembangunan ruang bilas dan loker di kawasan Manahan menuai polemik setelah subkontraktor mengklaim belum menerima pembayaran. Kondisi ini memicu kekhawatiran terkait kepastian pembayaran upah pekerja proyek di lapangan.",
+          "dampak_tenaga_kerja": "Keterlambatan pembayaran proyek berisiko menghambat penyaluran upah buruh harian/pekerja konstruksi yang terlibat.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Konstruksi"
+          ],
+          "kata_kunci": [
+            "subkontraktor",
+            "pembayaran proyek",
+            "upah pekerja",
+            "konstruksi",
+            "sengketa"
+          ],
+          "_source_url": "https://solo.suaramerdeka.com/solo-raya/0518089769/proyek-ruang-bilas-dan-loker-manahan-jadi-polemik-subkontraktor-klaim-belum-dibayar",
+          "_scraped_at": "2027-01-02T19:11:14.492Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "BTN Integrasikan Layanan Keuangan bagi Pekerja Migran, dari Remitansi hingga Punya Rumah - Krjogja - Kr Jogja",
+          "link": "https://www.krjogja.com/keuangan/1247718739/btn-integrasikan-layanan-keuangan-bagi-pekerja-migran-dari-remitansi-hingga-punya-rumah",
+          "outlet": "Kedaulatan Rakyat (DIY)",
+          "ringkasan": "Bank BTN menghadirkan layanan keuangan terintegrasi bagi Pekerja Migran Indonesia (PMI), mulai dari kemudahan pengiriman uang (remitansi) hingga akses pembiayaan perumahan. Program ini bertujuan memperkuat ketahanan finansial PMI dan keluarga di tanah air.",
+          "dampak_tenaga_kerja": "Meningkatkan akses inklusi keuangan dan kesejahteraan jangka panjang bagi tenaga kerja Indonesia yang bekerja di luar negeri.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Jasa Keuangan dan Asuransi",
+            "Ketenagakerjaan"
+          ],
+          "kata_kunci": [
+            "Pekerja Migran Indonesia",
+            "PMI",
+            "remitansi",
+            "KPR BTN",
+            "layanan keuangan"
+          ],
+          "_source_url": "https://www.krjogja.com/keuangan/1247718739/btn-integrasikan-layanan-keuangan-bagi-pekerja-migran-dari-remitansi-hingga-punya-rumah",
+          "_scraped_at": "2027-01-02T19:11:14.492Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        },
+        {
+          "title": "Kemiskinan di Jawa Timur Berkurang 476 Ribu Jiwa dalam Tiga Tahun, Pengangguran Ikut Turun",
+          "link": "https://suryamalang.tribunnews.com/jawa-timur/291618/kemiskinan-di-jawa-timur-berkurang-476-ribu-jiwa-dalam-tiga-tahun-pengangguran-ikut-turun",
+          "outlet": "Surya (Jatim)",
+          "ringkasan": "Jumlah penduduk miskin di Provinsi Jawa Timur berkurang sebanyak 476.580 jiwa dalam rentang waktu tiga tahun menjadi 3,71 juta jiwa. Penurunan tingkat kemiskinan tersebut selaras dengan menurunnya angka pengangguran di wilayah tersebut.",
+          "dampak_tenaga_kerja": "Penurunan pengangguran mengindikasikan adanya perbaikan penyerapan tenaga kerja dan pemulihan ekonomi daerah yang berdampak positif pada penurunan kemiskinan.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "476.580 jiwa penurunan kemiskinan",
+            "3.712.230 jiwa penduduk miskin"
+          ],
+          "sektor_terdampak": [
+            "Ketenagakerjaan"
+          ],
+          "kata_kunci": [
+            "pengangguran turun",
+            "kemiskinan",
+            "Jawa Timur",
+            "penyerapan tenaga kerja",
+            "TPT"
+          ],
+          "_source_url": "https://suryamalang.tribunnews.com/jawa-timur/291618/kemiskinan-di-jawa-timur-berkurang-476-ribu-jiwa-dalam-tiga-tahun-pengangguran-ikut-turun",
+          "_scraped_at": "2027-01-02T19:11:14.492Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.5-flash"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2378,
+        "completionTokens": 2254,
+        "totalTokens": 7022
+      }
+    },
+    {
+      "batchIndex": 12,
+      "provider": "gemini",
+      "model": "gemini-3.6-flash",
+      "articles": [
+        {
+          "title": "Pengalihan Penyeberangan Nataru Pangkas Penghasilan 740 Buruh Pelabuhan Celukan Bawang - BALIPOST.com",
+          "link": "https://www.balipost.com/news/2026/12/29/609162/Pengalihan-Penyeberangan-Nataru-Pangkas...html",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "Pengalihan rute penyeberangan saat periode Natal dan Tahun Baru (Nataru) berdampak langsung terhadap pendapatan 740 buruh di Pelabuhan Celukan Bawang. Kebijakan pemindahan alur moda penyeberangan ini memicu penurunan penghasilan buruh bongkar muat secara signifikan. Para pekerja mengharapkan adanya solusi penyeimbang untuk menopang kebutuhan ekonomi mereka selama masa pengalihan.",
+          "dampak_tenaga_kerja": "Terjadi penurunan pendapatan yang signifikan bagi buruh pelabuhan akibat berkurangnya aktivitas bongkar muat secara mendadak.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "740 buruh pelabuhan"
+          ],
+          "sektor_terdampak": [
+            "Transportasi & Penyimpanan",
+            "Logistik Pelabuhan"
+          ],
+          "kata_kunci": [
+            "buruh pelabuhan",
+            "penurunan penghasilan",
+            "pengalihan penyeberangan",
+            "Celukan Bawang",
+            "Nataru"
+          ],
+          "_source_url": "https://www.balipost.com/news/2026/12/29/609162/Pengalihan-Penyeberangan-Nataru-Pangkas...html",
+          "_scraped_at": "2027-01-02T19:14:15.639Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Defisit Rp111 Miliar, Klungkung Naikkan UMK Sesuai Kemampuan Keuangan - BALIPOST.com",
+          "link": "https://www.balipost.com/news/2027/01/01/609791/Defisit-Rp111-Miliar,Klungkung-Naikkan...html",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "Pemerintah Kabupaten Klungkung tetap menaikkan Upah Minimum Kabupaten (UMK) meskipun sedang mengalami defisit anggaran APBD sebesar Rp111 miliar. Penyesuaian UMK dihitung berdasarkan formulasi penyesuaian upah dengan mempertimbangkan kemampuan keuangan daerah dan kelangsungan usaha. Langkah ini diambil guna menjaga keseimbangan daya beli pekerja di tengah keterbatasan anggaran pemerintah.",
+          "dampak_tenaga_kerja": "Pekerja di Klungkung tetap mendapatkan penyesuaian kenaikan upah minimum meskipun nominalnya disesuaikan dengan kemampuan fiskal daerah.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Defisit Rp111 Miliar"
+          ],
+          "sektor_terdampak": [
+            "Keuangan & Asuransi",
+            "Lintas Sektor"
+          ],
+          "kata_kunci": [
+            "UMK",
+            "defisit anggaran",
+            "Klungkung",
+            "upah minimum",
+            "kemampuan keuangan"
+          ],
+          "_source_url": "https://www.balipost.com/news/2027/01/01/609791/Defisit-Rp111-Miliar,Klungkung-Naikkan...html",
+          "_scraped_at": "2027-01-02T19:14:15.639Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "PPPK Paruh Waktu Denpasar akan Dapat Tambahan Gaji Rp500 Ribu - BALIPOST.com",
+          "link": "https://www.balipost.com/news/2026/12/29/609006/PPPK-Paruh-Waktu-Denpasar-akan...html",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "Pemerintah Kota Denpasar berencana memberikan tambahan insentif gaji sebesar Rp500 ribu bagi Pegawai Pemerintah dengan Perjanjian Kerja (PPPK) paruh waktu. Kebijakan ini ditujukan untuk meningkatkan kesejahteraan operasional tenaga non-ASN yang dialihkan menjadi status paruh waktu. Skema ini diharapkan dapat menjaga semangat kerja serta kinerja pelayanan publik di lingkungan Pemkot Denpasar.",
+          "dampak_tenaga_kerja": "Meningkatkan tingkat kesejahteraan finansial dan kepastian pendapatan bagi PPPK paruh waktu di sektor pelayanan publik.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Tambahan gaji Rp500 ribu"
+          ],
+          "sektor_terdampak": [
+            "Administrasi Pemerintahan"
+          ],
+          "kata_kunci": [
+            "PPPK paruh waktu",
+            "tambahan gaji",
+            "Denpasar",
+            "ASN",
+            "insentif"
+          ],
+          "_source_url": "https://www.balipost.com/news/2026/12/29/609006/PPPK-Paruh-Waktu-Denpasar-akan...html",
+          "_scraped_at": "2027-01-02T19:14:15.639Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Pengusaha Badung Tak Ajukan Penundaan UMK, Hotel Bintang 4 dan 5 Wajib Bayar Rp5 Juta - BALIPOST.com",
+          "link": "https://www.balipost.com/news/2026/12/29/609130/Pengusaha-Badung-Tak-Ajukan-Penundaan...html",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "Para pengusaha di Kabupaten Badung menyepakati pelaksanaan UMK tanpa ada yang mengajukan penundaan pembayaran. Hotel berbintang 4 dan 5 di kawasan Badung diwajibkan membayar upah minimum pekerja mencapai kisaran Rp5 juta. Hal ini menegaskan komitmen kepatuhan pengusaha sektor pariwisata terhadap regulasi pengupahan daerah.",
+          "dampak_tenaga_kerja": "Kepastian penerimaan upah minimum Rp5 juta bagi pekerja perhotelan kelas atas tanpa ada skema penangguhan UMK.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "Wajib bayar Rp5 juta",
+            "Hotel bintang 4 dan 5"
+          ],
+          "sektor_terdampak": [
+            "Akomodasi & Makan Minum",
+            "Pariwisata"
+          ],
+          "kata_kunci": [
+            "UMK Badung",
+            "hotel bintang 4 dan 5",
+            "penundaan UMK",
+            "upah minimum"
+          ],
+          "_source_url": "https://www.balipost.com/news/2026/12/29/609130/Pengusaha-Badung-Tak-Ajukan-Penundaan...html",
+          "_scraped_at": "2027-01-02T19:14:15.639Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Video: Segini Upah Kurir Narkoba Medan-Batam-Bali - BALIPOST.com",
+          "link": "https://www.balipost.com/page/13001?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnm7O9B3mkqY7aQZeBTcSCaY_Ft1BlLxWHuUauelfYPNQuH25uPt2SG_TjmWI_aem_PCIs0x62I25jIB_JaiwnVA",
+          "outlet": "Bali Post (Bali)",
+          "ringkasan": "Artikel mengulas rekaman fenomena keterlibatan kurir dalam jaringan pengedaran narkoba lintas wilayah Medan-Batam-Bali beserta nominal upah yang ditawarkan. Tinggi resiko hukum tidak menyurutkan individu tergiur upah instan akibat impitan ekonomi. Kepolisian terus memperketat pengawasan lintas jalur distribusi untuk memutus mata rantai tindak pidana tersebut.",
+          "dampak_tenaga_kerja": "Mengindikasikan dorongan masalah ekonomi yang memicu sebagian angkatan kerja terjerumus ke dalam lapangan kerja ilegal berisiko tinggi.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Informal"
+          ],
+          "kata_kunci": [
+            "upah kurir",
+            "narkoba",
+            "sektor ilegal",
+            "kriminalitas"
+          ],
+          "_source_url": "https://www.balipost.com/page/13001?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnm7O9B3mkqY7aQZeBTcSCaY_Ft1BlLxWHuUauelfYPNQuH25uPt2SG_TjmWI_aem_PCIs0x62I25jIB_JaiwnVA",
+          "_scraped_at": "2027-01-02T19:14:15.639Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Teraju Bongkar Paradoks Pembangunan Kalbar: Ekonomi Tumbuh, Lingkungan dan Buruh Tertekan - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/ekonomi/2612300072/teraju-bongkar-paradoks-pembangunan-kalbar-ekonomi-tumbuh-lingkungan-dan-buruh-tertekan",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Lembaga Teraju mengungkap adanya paradoks pembangunan di Kalimantan Barat di mana pertumbuhan ekonomi daerah tidak berbanding lurus dengan kesejahteraan buruh dan kelestarian lingkungan. Kesejahteraan buruh dinilai masih tertekan akibat pengabaian standar kerja layak dan eksploitasi lingkungan. Laporan ini mendorong evaluasi kebijakan investasi agar lebih berkeadilan bagi tenaga kerja lokal.",
+          "dampak_tenaga_kerja": "Terjadinya tekanan pada kondisi kerja dan hak-hak buruh lokal di tengah pertumbuhan ekonomi yang tidak inklusif.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Konstruksi",
+            "Pertanian, Kehutanan & Perikanan",
+            "Pertambangan"
+          ],
+          "kata_kunci": [
+            "paradoks pembangunan",
+            "buruh tertekan",
+            "Kalimantan Barat",
+            "kesejahteraan buruh",
+            "lingkungan"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/ekonomi/2612300072/teraju-bongkar-paradoks-pembangunan-kalbar-ekonomi-tumbuh-lingkungan-dan-buruh-tertekan",
+          "_scraped_at": "2027-01-02T19:14:15.640Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "KSP Mendekat Tindaklanjuti Aduan Warga, dari Sertifikat 55 Bidang Tanah hingga Pekerja di Riyadh - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/features/2612280081/ksp-mendekat-tindaklanjuti-aduan-warga-dari-sertifikat-55-bidang-tanah-hingga-pekerja-di-riyadh",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Kantor Staf Presiden (KSP) memproses aduan warga terkait berbagai permasalahan, termasuk perlindungan hukum bagi Pekerja Migran Indonesia (PMI) yang berhadapan dengan masalah di Riyadh. Program penyerapan aduan langsung ini bertujuan mempercepat penanganan kasus hak ketenagakerjaan PMI di luar negeri. Pemerintah berkomitmen memastikan keamanan dan pemenuhan hak-hak PMI.",
+          "dampak_tenaga_kerja": "Memperkuat perlindungan hukum dan penanganan advokasi bagi Pekerja Migran Indonesia yang mengalami kendala di luar negeri.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "55 bidang tanah"
+          ],
+          "sektor_terdampak": [
+            "Jasa Perorangan",
+            "Pekerja Migran Indonesia"
+          ],
+          "kata_kunci": [
+            "KSP Mendekat",
+            "Pekerja Migran Indonesia",
+            "PMI Riyadh",
+            "perlindungan tenaga kerja"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/features/2612280081/ksp-mendekat-tindaklanjuti-aduan-warga-dari-sertifikat-55-bidang-tanah-hingga-pekerja-di-riyadh",
+          "_scraped_at": "2027-01-02T19:14:15.640Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Heri Mustamin Bagikan Paket Sembako kepada Dhuafa, Buruh Pasar dan Pekerja Jalanan di Pontianak - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/metropolis/2612260054/heri-mustamin-bagikan-paket-sembako-kepada-dhuafa-buruh-pasar-dan-pekerja-jalanan-di-pontianak",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Tokoh masyarakat Pontianak Heri Mustamin menyalurkan bantuan paket sembako bagi masyarakat dhuafa, buruh pasar, dan pekerja jalanan. Kegiatan sosial ini dimaksudkan untuk meringankan beban ekonomi keluarga buruh informal berpenghasilan tidak tetap. Bantuan ini mendapat respon positif dari kelompok pekerja sektor informal di Pontianak.",
+          "dampak_tenaga_kerja": "Memberikan jaring pengaman sosial sementara bagi buruh informal dan pekerja harian berpenghasilan rendah.",
+          "tingkat_dampak": "rendah",
+          "angka_penting": [],
+          "sektor_terdampak": [
+            "Perdagangan Eceran",
+            "Sektor Informal"
+          ],
+          "kata_kunci": [
+            "buruh pasar",
+            "pekerja jalanan",
+            "paket sembako",
+            "Pontianak",
+            "pekerja informal"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/metropolis/2612260054/heri-mustamin-bagikan-paket-sembako-kepada-dhuafa-buruh-pasar-dan-pekerja-jalanan-di-pontianak",
+          "_scraped_at": "2027-01-02T19:14:15.640Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "BSU 2026 Rp600 Ribu Disalurkan ke 1,75 Juta Pekerja via Kantor Pos, Kemnaker Evaluasi Penyaluran - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/nasional/2612220120/bsu-2026-rp600-ribu-disalurkan-ke-175-juta-pekerja-via-kantor-pos-kemnaker-evaluasi-penyaluran",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Kementerian Ketenagakerjaan menyalurkan Bantuan Subsidi Upah (BSU) tahun 2026 sebesar Rp600 ribu kepada 1,75 juta pekerja melalui jaringan PT Pos Indonesia. Kemnaker sekaligus melakukan evaluasi terhadap skema penyaluran guna meminimalisir kendala teknis dan menjamin ketepatan sasaran penerima. Program BSU bertujuan untuk menjaga daya beli pekerja dalam menghadapi gejolak inflasi.",
+          "dampak_tenaga_kerja": "Meningkatkan konsumsi rumah tangga serta menjaga stabilitas daya beli bagi 1,75 juta pekerja berpendapatan rendah.",
+          "tingkat_dampak": "tinggi",
+          "angka_penting": [
+            "BSU Rp600 Ribu",
+            "1,75 juta pekerja"
+          ],
+          "sektor_terdampak": [
+            "Lintas Sektor",
+            "Ketenagakerjaan Umum"
+          ],
+          "kata_kunci": [
+            "BSU 2026",
+            "Kemnaker",
+            "subsidi upah",
+            "Kantor Pos",
+            "daya beli"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/nasional/2612220120/bsu-2026-rp600-ribu-disalurkan-ke-175-juta-pekerja-via-kantor-pos-kemnaker-evaluasi-penyaluran",
+          "_scraped_at": "2027-01-02T19:14:15.640Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        },
+        {
+          "title": "Ratusan Warga Desa Limbung Padati Program Poliran, Tak Hanya Loker tapi Juga Pelatihan Keterampilan - Pontianak Post",
+          "link": "https://pontianakpost.jawapos.com/kubu-raya/2612250012/ratusan-warga-desa-limbung-padati-program-poliran-tak-hanya-loker-tapi-juga-pelatihan-keterampilan",
+          "outlet": "Pontianak Post (Kalbar)",
+          "ringkasan": "Ratusan warga Desa Limbung mendatangi pelaksanaan program Poliran yang menyajikan informasi lowongan kerja sekaligus pelatihan keterampilan kerja secara gratis. Program ini mengombinasikan pembukaan penyerapan tenaga kerja dengan peningkatan kapasitas (upskilling) warga desa. Inisiatif tersebut diharapkan mengurangi tingkat pengangguran terbuka di wilayah perdesaan.",
+          "dampak_tenaga_kerja": "Memperluas kesempatan kerja dan meningkatkan kualitas keterampilan (skilling/upskilling) bagi tenaga kerja tingkat desa.",
+          "tingkat_dampak": "sedang",
+          "angka_penting": [
+            "Ratusan warga Desa Limbung"
+          ],
+          "sektor_terdampak": [
+            "Jasa Pendidikan & Pelatihan",
+            "Ketenagakerjaan Umum"
+          ],
+          "kata_kunci": [
+            "lowongan kerja",
+            "pelatihan keterampilan",
+            "Desa Limbung",
+            "Poliran",
+            "upskilling"
+          ],
+          "_source_url": "https://pontianakpost.jawapos.com/kubu-raya/2612250012/ratusan-warga-desa-limbung-padati-program-poliran-tak-hanya-loker-tapi-juga-pelatihan-keterampilan",
+          "_scraped_at": "2027-01-02T19:14:15.641Z",
+          "_ai_provider": "gemini",
+          "_ai_model": "gemini-3.6-flash"
+        }
+      ],
+      "_token_usage": {
+        "promptTokens": 2296,
+        "completionTokens": 2550,
+        "totalTokens": 8143
+      }
     }
   ],
   "summaries": [
@@ -3340,8 +4889,1485 @@
       "_scraped_at": "2027-01-02T08:11:14.909Z",
       "_ai_provider": "cohere",
       "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "3 Peraturan Mulai Berlaku 1 Januari 2027: Zero ODOL hingga UMP - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/ekonomi/20270101074042-532-1445110/3-peraturan-mulai-berlaku-1-januari-2027-zero-odol-hingga-ump",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "Tiga peraturan baru mulai berlaku pada 1 Januari 2027, meliputi penghapusan truk ODOL, penerapan UMP, dan kebijakan lain yang belum spesifik.",
+      "dampak_tenaga_kerja": "Penghapusan truk ODOL dapat mengurangi lapangan kerja informal di sektor transportasi, sementara penerapan UMP berpotensi meningkatkan kesejahteraan pekerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Transportasi",
+        "Industri Umum"
+      ],
+      "kata_kunci": [
+        "ODOL",
+        "UMP",
+        "peraturan baru"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/ekonomi/20270101074042-532-1445110/3-peraturan-mulai-berlaku-1-januari-2027-zero-odol-hingga-ump",
+      "_scraped_at": "2027-01-02T19:04:04.305Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Menko PM Tekankan Penyerapan Tenaga Kerja dalam Program SMK Go Global - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/nasional/20261229174805-25-1444164/menko-pm-tekankan-penyerapan-tenaga-kerja-dalam-program-smk-go-global",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "Menko PM menekankan pentingnya penyerapan tenaga kerja melalui program SMK Go Global untuk meningkatkan keterampilan dan daya saing pekerja.",
+      "dampak_tenaga_kerja": "Program ini diharapkan meningkatkan kualitas SDM dan membuka peluang kerja di pasar global.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Pendidikan",
+        "Industri Umum"
+      ],
+      "kata_kunci": [
+        "SMK Go Global",
+        "penyerapan tenaga kerja",
+        "keterampilan"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/nasional/20261229174805-25-1444164/menko-pm-tekankan-penyerapan-tenaga-kerja-dalam-program-smk-go-global",
+      "_scraped_at": "2027-01-02T19:04:04.308Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Menko PM Minta Pekerja Informal Dapatkan Perlindungan Sosial Setara - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/nasional/20261229180616-25-1444170/menko-pm-minta-pekerja-informal-dapatkan-perlindungan-sosial-setara",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "Menko PM meminta pekerja informal mendapatkan perlindungan sosial setara dengan pekerja formal.",
+      "dampak_tenaga_kerja": "Kebijakan ini dapat meningkatkan kesejahteraan pekerja informal dan mengurangi kesenjangan perlindungan sosial.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Kesehatan & Sosial"
+      ],
+      "kata_kunci": [
+        "pekerja informal",
+        "perlindungan sosial",
+        "kesetaraan"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/nasional/20261229180616-25-1444170/menko-pm-minta-pekerja-informal-dapatkan-perlindungan-sosial-setara",
+      "_scraped_at": "2027-01-02T19:04:04.308Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "P2MI Ungkap Modus Calon Pekerja Migran Ilegal Berangkat ke Luar Negeri - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261228153305-92-1443691/p2mi-ungkap-modus-calon-pekerja-migran-ilegal-berangkat-ke-luar-negeri",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "P2MI mengungkap modus calon pekerja migran ilegal yang berusaha berangkat ke luar negeri tanpa prosedur resmi.",
+      "dampak_tenaga_kerja": "Praktik ilegal ini berisiko tinggi bagi pekerja dan dapat merusak reputasi tenaga kerja Indonesia di luar negeri.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Tenaga Kerja Migran"
+      ],
+      "kata_kunci": [
+        "pekerja migran ilegal",
+        "P2MI",
+        "modus"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/ekonomi/20261228153305-92-1443691/p2mi-ungkap-modus-calon-pekerja-migran-ilegal-berangkat-ke-luar-negeri",
+      "_scraped_at": "2027-01-02T19:04:04.309Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Berita Harian Mobilitas Pekerja - CNN Indonesia",
+      "link": "https://www.cnnindonesia.com/tag/mobilitas-pekerja",
+      "outlet": "CNN Indonesia",
+      "ringkasan": "Berita harian membahas isu mobilitas pekerja di Indonesia tanpa detail spesifik.",
+      "dampak_tenaga_kerja": "tidak tersedia",
+      "tingkat_dampak": "tidak_diketahui",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "J. Penerbitan & Penyiaran"
+      ],
+      "kata_kunci": [
+        "mobilitas pekerja"
+      ],
+      "_source_url": "https://www.cnnindonesia.com/tag/mobilitas-pekerja",
+      "_scraped_at": "2027-01-02T19:04:04.309Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kapolda Aceh: Pelatihan Kerja Cegah Generasi Muda Terjerumus Narkoba - Waspada Online",
+      "link": "https://waspada.co.id/kapolda-aceh-pelatihan-kerja-cegah-generasi-muda-terjerumus-narkoba/",
+      "outlet": "Waspada (Sumut)",
+      "ringkasan": "Kapolda Aceh menyatakan pelatihan kerja dapat mencegah generasi muda terjerumus narkoba.",
+      "dampak_tenaga_kerja": "Pelatihan kerja dapat mengurangi pengangguran dan meningkatkan produktivitas generasi muda.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Pendidikan",
+        "Sosial"
+      ],
+      "kata_kunci": [
+        "pelatihan kerja",
+        "pencegahan narkoba",
+        "generasi muda"
+      ],
+      "_source_url": "https://waspada.co.id/kapolda-aceh-pelatihan-kerja-cegah-generasi-muda-terjerumus-narkoba/",
+      "_scraped_at": "2027-01-02T19:04:04.310Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Audiensi KAMMI Batam dengan BP Batam: Dari Air Bersih hingga Lapangan Kerja - Haluan Kepri - Haluan Kepri",
+      "link": "https://kepri.harianhaluan.com/daerah/1318114347/audiensi-kammi-batam-dengan-bp-batam-dari-air-bersih-hingga-lapangan-kerja",
+      "outlet": "Haluan (Sumbar)",
+      "ringkasan": "KAMMI Batam berdiskusi dengan BP Batam mengenai isu air bersih dan lapangan kerja.",
+      "dampak_tenaga_kerja": "Pembahasan ini dapat membuka peluang kerja baru di sektor pengelolaan air dan infrastruktur.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Treatment Air & Sampah"
+      ],
+      "kata_kunci": [
+        "air bersih",
+        "lapangan kerja",
+        "BP Batam"
+      ],
+      "_source_url": "https://kepri.harianhaluan.com/daerah/1318114347/audiensi-kammi-batam-dengan-bp-batam-dari-air-bersih-hingga-lapangan-kerja",
+      "_scraped_at": "2027-01-02T19:04:04.310Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Sembunyi di Pohon Pisang, Pelarian Terduga Pembunuh Pekerja Bangunan di Dumai Berakhir - Haluan Riau - Haluan Riau",
+      "link": "https://riau.harianhaluan.com/hukrim/1118093341/sembunyi-di-pohon-pisang-pelarian-terduga-pembunuh-pekerja-bangunan-di-dumai-berakhir",
+      "outlet": "Haluan (Sumbar)",
+      "ringkasan": "Pelarian terduga pembunuh pekerja bangunan di Dumai berakhir setelah bersembunyi di pohon pisang.",
+      "dampak_tenaga_kerja": "Insiden ini tidak berdampak langsung pada pasar kerja, tetapi mencerminkan isu keamanan di tempat kerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Konstruksi"
+      ],
+      "kata_kunci": [
+        "pembunuhan",
+        "pekerja bangunan",
+        "keamanan"
+      ],
+      "_source_url": "https://riau.harianhaluan.com/hukrim/1118093341/sembunyi-di-pohon-pisang-pelarian-terduga-pembunuh-pekerja-bangunan-di-dumai-berakhir",
+      "_scraped_at": "2027-01-02T19:04:04.311Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "DPRD Minta Disnaker Maksimalkan Pendataan Tenaga Kerja - Riau Pos",
+      "link": "https://riaupos.jawapos.com/ekonomi/2612290010/dprd-minta-disnaker-maksimalkan-pendataan-tenaga-kerja",
+      "outlet": "Riau Pos (Riau)",
+      "ringkasan": "DPRD meminta Disnaker memaksimalkan pendataan tenaga kerja untuk meningkatkan efisiensi pengelolaan SDM.",
+      "dampak_tenaga_kerja": "Pendataan yang akurat dapat membantu perencanaan kebijakan tenaga kerja dan mengurangi pengangguran.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Administrasi Publik"
+      ],
+      "kata_kunci": [
+        "pendataan tenaga kerja",
+        "Disnaker",
+        "efisiensi"
+      ],
+      "_source_url": "https://riaupos.jawapos.com/ekonomi/2612290010/dprd-minta-disnaker-maksimalkan-pendataan-tenaga-kerja",
+      "_scraped_at": "2027-01-02T19:04:04.311Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Prediksi Ekonomi Indonesia 2027: Daya Beli, Lapangan Kerja, Investasi, AI, dan Ancaman Siber - Kilas Cimahi",
+      "link": "https://cimahi.pikiran-rakyat.com/news/pr-5110645041/prediksi-ekonomi-indonesia-2027-daya-beli-lapangan-kerja-investasi-ai-dan-ancaman-siber?page=all",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Prediksi ekonomi Indonesia 2027 membahas daya beli, lapangan kerja, investasi, AI, dan ancaman siber.",
+      "dampak_tenaga_kerja": "Perkembangan AI dan investasi dapat menciptakan lapangan kerja baru tetapi juga berisiko menggeser pekerja di sektor tertentu.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Telekomunikasi & IT",
+        "Industri Umum"
+      ],
+      "kata_kunci": [
+        "daya beli",
+        "lapangan kerja",
+        "AI",
+        "ancaman siber"
+      ],
+      "_source_url": "https://cimahi.pikiran-rakyat.com/news/pr-5110645041/prediksi-ekonomi-indonesia-2027-daya-beli-lapangan-kerja-investasi-ai-dan-ancaman-siber?page=all",
+      "_scraped_at": "2027-01-02T19:04:04.311Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Ekonomi Kreatif Tumbuh 6,86 Persen, Serap 63 Persen Tenaga Kerja Milenial dan Gen Z - Saba Cirebon",
+      "link": "https://cirebon.pikiran-rakyat.com/ekonomi/pr-0410644381/ekonomi-kreatif-tumbuh-686-persen-serap-63-persen-tenaga-kerja-milenial-dan-gen-z?utm_source=msn&utm_medium=msn&utm_campaign=partner",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Sektor ekonomi kreatif mencatatkan pertumbuhan sebesar 6,86 persen dan berhasil menyerap 63 persen tenaga kerja dari kalangan Milenial dan Gen Z. Pertumbuhan ini menunjukkan peran vital sektor kreatif sebagai penopang utama penyerapan tenaga kerja muda di Indonesia.",
+      "dampak_tenaga_kerja": "Meningkatkan penyerapan tenaga kerja usia muda (Milenial dan Gen Z) serta memperluas peluang kerja mandiri dan berbasis kreativitas di wilayah daerah.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "6,86 persen pertumbuhan ekonomi kreatif",
+        "63 persen penyerapan tenaga kerja Milenial dan Gen Z"
+      ],
+      "sektor_terdampak": [
+        "Ekonomi Kreatif",
+        "Kesenian dan Hiburan",
+        "Jasa Digital"
+      ],
+      "kata_kunci": [
+        "ekonomi kreatif",
+        "Milenial",
+        "Gen Z",
+        "penyerapan tenaga kerja",
+        "Cirebon"
+      ],
+      "_source_url": "https://cirebon.pikiran-rakyat.com/ekonomi/pr-0410644381/ekonomi-kreatif-tumbuh-686-persen-serap-63-persen-tenaga-kerja-milenial-dan-gen-z?utm_source=msn&utm_medium=msn&utm_campaign=partner",
+      "_scraped_at": "2027-01-02T19:05:00.810Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Pengangguran Papua Tertinggi 7,12 Persen, Amran Dorong SDA Jadi Sumber Lapangan Kerja - Berita KBB",
+      "link": "https://beritakbb.pikiran-rakyat.com/nasional/pr-9610645666/pengangguran-papua-tertinggi-712-persen-amran-dorong-sda-jadi-sumber-lapangan-kerja",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Tingkat pengangguran di Papua tercatat sebagai yang tertinggi mencapai 7,12 persen. Menteri Amran mendorong pembukaan lapangan kerja berbasis pengolahan dan pemanfaatan Sumber Daya Alam (SDA) untuk mengatasi masalah tersebut.",
+      "dampak_tenaga_kerja": "Mendorong pergeseran dan penyerapan tenaga kerja lokal di wilayah Papua ke sektor pengelolaan sumber daya alam untuk menekan angka pengangguran daerah.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "7,12 persen tingkat pengangguran Papua"
+      ],
+      "sektor_terdampak": [
+        "Pertanian",
+        "Pertambangan",
+        "Pengelolaan Sumber Daya Alam"
+      ],
+      "kata_kunci": [
+        "pengangguran",
+        "Papua",
+        "Sumber Daya Alam",
+        "lapangan kerja"
+      ],
+      "_source_url": "https://beritakbb.pikiran-rakyat.com/nasional/pr-9610645666/pengangguran-papua-tertinggi-712-persen-amran-dorong-sda-jadi-sumber-lapangan-kerja",
+      "_scraped_at": "2027-01-02T19:05:00.810Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Jabar Siapkan Jalan Provinsi Tanpa Reklame, Upah Petugas Kebersihan Ikut Disesuaikan - Berita KBB",
+      "link": "https://beritakbb.pikiran-rakyat.com/jawa-barat/pr-9610645291/jabar-siapkan-jalan-provinsi-tanpa-reklame-upah-petugas-kebersihan-ikut-disesuaikan",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Pemerintah Provinsi Jawa Barat menyiapkan kebijakan pembersihan jalan provinsi dari reklame penataan area publik. Kebijakan ini diiringi dengan rencana penyesuaian upah bagi para petugas kebersihan jalan yang bertugas.",
+      "dampak_tenaga_kerja": "Memberikan kepastian peningkatan kesejahteraan dan penyesuaian pendapatan bagi pekerja lapangan/petugas kebersihan di Jawa Barat.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pengolahan Sampah dan Kebersihan",
+        "Pemerintahan / Layanan Publik"
+      ],
+      "kata_kunci": [
+        "Jawa Barat",
+        "upah petugas kebersihan",
+        "jalan provinsi",
+        "penyesuaian upah"
+      ],
+      "_source_url": "https://beritakbb.pikiran-rakyat.com/jawa-barat/pr-9610645291/jabar-siapkan-jalan-provinsi-tanpa-reklame-upah-petugas-kebersihan-ikut-disesuaikan",
+      "_scraped_at": "2027-01-02T19:05:00.810Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Padat Karya Kemnaker Libatkan 5.580 Pekerja di 186 Lembaga Sepanjang 2026 - Kabar DKI",
+      "link": "https://dki.pikiran-rakyat.com/news/pr-30910644935/padat-karya-kemnaker-libatkan-5580-pekerja-di-186-lembaga-sepanjang-2026",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kementerian Ketenagakerjaan mencatat program Padat Karya telah melibatkan 5.580 pekerja yang tersebar di 186 lembaga sepanjang tahun 2026. Program ini difokuskan untuk pemberdayaan masyarakat dan penciptaan penghasilan sementara.",
+      "dampak_tenaga_kerja": "Menyediakan lapangan kerja sementara dan menambah penghasilan bagi pekerja informal atau masyarakat berpenghasilan rendah.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "5.580 pekerja",
+        "186 lembaga",
+        "tahun 2026"
+      ],
+      "sektor_terdampak": [
+        "Infrastruktur Komunitas",
+        "Pemerintahan / Layanan Publik"
+      ],
+      "kata_kunci": [
+        "Padat Karya",
+        "Kemnaker",
+        "penyerapan tenaga kerja",
+        "pemberdayaan masyarakat"
+      ],
+      "_source_url": "https://dki.pikiran-rakyat.com/news/pr-30910644935/padat-karya-kemnaker-libatkan-5580-pekerja-di-186-lembaga-sepanjang-2026",
+      "_scraped_at": "2027-01-02T19:05:00.810Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Prediksi Ekonomi 2027: Investasi Rp 1 Triliun Dulu Serap 5.000 Pekerja, Kini Hanya Sekitar 1.400 Orang - Kilas Cimahi",
+      "link": "https://cimahi.pikiran-rakyat.com/news/pr-5110645009/prediksi-ekonomi-2027-investasi-rp-1-triliun-dulu-serap-5000-pekerja-kini-hanya-sekitar-1400-orang?page=all",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Proyeksi ekonomi 2027 menunjukkan penurunan efisiensi penyerapan tenaga kerja per nilai investasi modal. Investasi sebesar Rp 1 triliun yang sebelumnya mampu menyerap 5.000 pekerja, kini diperkirakan hanya menyerap sekitar 1.400 orang akibat tren otomatisasi.",
+      "dampak_tenaga_kerja": "Penurunan elastisitas kesempatan kerja yang dapat memicu ketimpangan antara pertumbuhan investasi dan jumlah ketersediaan lapangan kerja baru.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Investasi Rp 1 Triliun",
+        "5.000 pekerja (dahulu)",
+        "1.400 pekerja (kini/prediksi 2027)"
+      ],
+      "sektor_terdampak": [
+        "Manufaktur",
+        "Industri Pengolahan",
+        "Investasi"
+      ],
+      "kata_kunci": [
+        "investasi",
+        "penyerapan tenaga kerja",
+        "otomatisasi",
+        "prediksi ekonomi 2027"
+      ],
+      "_source_url": "https://cimahi.pikiran-rakyat.com/news/pr-5110645009/prediksi-ekonomi-2027-investasi-rp-1-triliun-dulu-serap-5000-pekerja-kini-hanya-sekitar-1400-orang?page=all",
+      "_scraped_at": "2027-01-02T19:05:00.810Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Menaker Yassierli Ajak Industri Tak Hanya Andalkan Lowongan: Buka Peluang Kerja Lebih Luas! - Media Blitar",
+      "link": "https://mediablitar.pikiran-rakyat.com/nasional/pr-3210643056/menaker-yassierli-ajak-industri-tak-hanya-andalkan-lowongan-buka-peluang-kerja-lebih-luas",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Menaker Yassierli meminta sektor industri tidak hanya berfokus pada pembukaan lowongan formal konvensional, tetapi juga menciptakan ekosistem peluang kerja yang lebih luas dan fleksibel. Hal ini penting untuk merespons dinamika angkatan kerja baru.",
+      "dampak_tenaga_kerja": "Mendorong industri menciptakan berbagai bentuk peluang kerja alternatif seperti kemitraan dan magang guna menyerap tenaga kerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Industri Pengolahan",
+        "Jasa Perusahaan"
+      ],
+      "kata_kunci": [
+        "Menaker",
+        "Yassierli",
+        "peluang kerja",
+        "lowongan kerja",
+        "industri"
+      ],
+      "_source_url": "https://mediablitar.pikiran-rakyat.com/nasional/pr-3210643056/menaker-yassierli-ajak-industri-tak-hanya-andalkan-lowongan-buka-peluang-kerja-lebih-luas",
+      "_scraped_at": "2027-01-02T19:05:00.811Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Resolusi 2027: Timothy Ronald Ingatkan Ancaman PHK dan AI, Ini 3 Langkah untuk Bertahan - Kilas Cimahi",
+      "link": "https://cimahi.pikiran-rakyat.com/ragam/pr-5110642669/resolusi-2027-timothy-ronald-ingatkan-ancaman-phk-dan-ai-ini-3-langkah-untuk-bertahan?page=all",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Pengamat Timothy Ronald mengingatkan ancaman peningkatan gelombang PHK di tahun 2027 akibat pesatnya adopsi Artificial Intelligence (AI). Pekerja disarankan melakukan tiga langkah adaptasi untuk memitigasi risiko kehilangan pekerjaan.",
+      "dampak_tenaga_kerja": "Meningkatkan risiko PHK pada pekerjaan repetitif dan menuntut pekerja untuk segera melakukan upskilling/reskilling teknologi.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Teknologi Informasi",
+        "Jasa Keuangan dan Profesional",
+        "Telekomunikasi"
+      ],
+      "kata_kunci": [
+        "PHK",
+        "Artificial Intelligence",
+        "AI",
+        "resolusi 2027",
+        "upskilling"
+      ],
+      "_source_url": "https://cimahi.pikiran-rakyat.com/ragam/pr-5110642669/resolusi-2027-timothy-ronald-ingatkan-ancaman-phk-dan-ai-ini-3-langkah-untuk-bertahan?page=all",
+      "_scraped_at": "2027-01-02T19:05:00.811Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Bukan Sekadar Pertumbuhan Ekonomi, UGM Soroti Kualitas Lapangan Kerja dan Nasib Kelas Menengah pada 2027 - Pikiran-Rakyat.com",
+      "link": "https://portaljogja.pikiran-rakyat.com/yogyaistimewa/pr-2510645794/bukan-sekadar-pertumbuhan-ekonomi-ugm-soroti-kualitas-lapangan-kerja-dan-nasib-kelas-menengah-pada-2027",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Pakar dari UGM menyoroti pentingnya menjaga kualitas lapangan kerja pada tahun 2027 ketimbang sekadar mengejar pertumbuhan ekonomi. Ketiadaan pekerjaan formal berkualitas berpotensi menekan kesejahteraan kelompok kelas menengah di Indonesia.",
+      "dampak_tenaga_kerja": "Ancaman penurunan kualitas hidup kelas menengah akibat pergeseran ke pekerjaan informal berupah rendah dan minim perlindungan sosial.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Sektor Informal",
+        "Ketenagakerjaan Umum"
+      ],
+      "kata_kunci": [
+        "kualitas lapangan kerja",
+        "kelas menengah",
+        "UGM",
+        "pekerjaan formal"
+      ],
+      "_source_url": "https://portaljogja.pikiran-rakyat.com/yogyaistimewa/pr-2510645794/bukan-sekadar-pertumbuhan-ekonomi-ugm-soroti-kualitas-lapangan-kerja-dan-nasib-kelas-menengah-pada-2027",
+      "_scraped_at": "2027-01-02T19:05:00.812Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Targetkan 450 Ribu Peserta, Kemnaker Buka Pintu Magang Nasional hingga Pelatihan Vokasi - Media Blitar",
+      "link": "https://mediablitar.pikiran-rakyat.com/nasional/pr-3210643051/targetkan-450-ribu-peserta-kemnaker-buka-pintu-magang-nasional-hingga-pelatihan-vokasi",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kemnaker menargetkan 450 ribu peserta untuk program Magang Nasional dan pelatihan vokasi guna menekan kesenjangan keterampilan. Program ini disiapkan untuk mencetak angkatan kerja yang sesuai dengan kebutuhan industri saat ini.",
+      "dampak_tenaga_kerja": "Meningkatkan kesiapan kerja dan daya saing angkatan kerja muda melalui peningkatan keterampilan (skilling dan reskilling).",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "450 ribu peserta"
+      ],
+      "sektor_terdampak": [
+        "Pendidikan dan Pelatihan Vokasi",
+        "Ketenagakerjaan"
+      ],
+      "kata_kunci": [
+        "Kemnaker",
+        "Magang Nasional",
+        "pelatihan vokasi",
+        "keterampilan kerja"
+      ],
+      "_source_url": "https://mediablitar.pikiran-rakyat.com/nasional/pr-3210643051/targetkan-450-ribu-peserta-kemnaker-buka-pintu-magang-nasional-hingga-pelatihan-vokasi",
+      "_scraped_at": "2027-01-02T19:05:00.812Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Kelola 155 Juta Angkatan Kerja, Ini Tiga Jurus Besar Kemnaker Dorong Inklusivitas dan Daya Saing - Media Blitar",
+      "link": "https://mediablitar.pikiran-rakyat.com/nasional/pr-3210643041/kelola-155-juta-angkatan-kerja-ini-tiga-jurus-besar-kemnaker-dorong-inklusivitas-dan-daya-saing",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Untuk mengelola 155 juta angkatan kerja nasional, Kemnaker meluncurkan tiga strategi utama guna mendorong inklusivitas dan daya saing. Strategi ini mencakup penguatan SDM, pemerataan peluang kerja, serta keharmonisan hubungan industrial.",
+      "dampak_tenaga_kerja": "Meningkatkan aksesibilitas pasar kerja yang lebih inklusif dan mempermudah penyerapan 155 juta angkatan kerja nasional.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "155 juta angkatan kerja"
+      ],
+      "sektor_terdampak": [
+        "Ketenagakerjaan",
+        "Pemerintahan"
+      ],
+      "kata_kunci": [
+        "Kemnaker",
+        "155 juta angkatan kerja",
+        "inklusivitas",
+        "daya saing"
+      ],
+      "_source_url": "https://mediablitar.pikiran-rakyat.com/nasional/pr-3210643041/kelola-155-juta-angkatan-kerja-ini-tiga-jurus-besar-kemnaker-dorong-inklusivitas-dan-daya-saing",
+      "_scraped_at": "2027-01-02T19:05:00.812Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Dedi Mulyadi Targetkan Upah Petugas Kebersihan Naik Rp 4,2 Juta - Pikiran Rakyat Purwakarta",
+      "link": "https://purwakarta.pikiran-rakyat.com/news/pr-5510643461/dedi-mulyadi-targetkan-upah-petugas-kebersihan-naik-rp-42-juta?page=all",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Dedi Mulyadi menargetkan kenaikan upah petugas kebersihan di Purwakarta menjadi Rp 4,2 juta. Ini sebagai upaya meningkatkan kesejahteraan pekerja sektor kebersihan.",
+      "dampak_tenaga_kerja": "Meningkatkan kesejahteraan dan motivasi petugas kebersihan, serta mengurangi ketimpangan upah.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp 4,2 juta"
+      ],
+      "sektor_terdampak": [
+        "Kebersihan"
+      ],
+      "kata_kunci": [
+        "upah",
+        "petugas kebersihan",
+        "kesejahteraan"
+      ],
+      "_source_url": "https://purwakarta.pikiran-rakyat.com/news/pr-5510643461/dedi-mulyadi-targetkan-upah-petugas-kebersihan-naik-rp-42-juta?page=all",
+      "_scraped_at": "2027-01-02T19:07:50.823Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Kemnaker Targetkan 300 Ribu Peserta Ikuti Pelatihan Vokasi pada 2027, Gaet Lulusan SMA/SMK - Kabar DKI",
+      "link": "https://dki.pikiran-rakyat.com/news/pr-30910643406/kemnaker-targetkan-300-ribu-peserta-ikuti-pelatihan-vokasi-pada-2027-gaet-lulusan-smasmk",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kemnaker menargetkan 300 ribu peserta pelatihan vokasi pada 2027, terutama lulusan SMA/SMK, untuk meningkatkan keterampilan tenaga kerja.",
+      "dampak_tenaga_kerja": "Meningkatkan kualitas SDM dan daya saing lulusan SMA/SMK di pasar kerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "300 ribu peserta"
+      ],
+      "sektor_terdampak": [
+        "Pendidikan dan Pelatihan"
+      ],
+      "kata_kunci": [
+        "pelatihan vokasi",
+        "lulusan SMA/SMK",
+        "keterampilan"
+      ],
+      "_source_url": "https://dki.pikiran-rakyat.com/news/pr-30910643406/kemnaker-targetkan-300-ribu-peserta-ikuti-pelatihan-vokasi-pada-2027-gaet-lulusan-smasmk",
+      "_scraped_at": "2027-01-02T19:07:50.823Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "UU Perlindungan Ketenagakerjaan Disahkan, Dasco Sebut Pekerja Disabilitas hingga Magang Ikut Diuntungkan - Berita KBB",
+      "link": "https://beritakbb.pikiran-rakyat.com/nasional/pr-9610641806/uu-perlindungan-ketenagakerjaan-disahkan-dasco-sebut-pekerja-disabilitas-hingga-magang-ikut-diuntungkan",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "UU Perlindungan Ketenagakerjaan disahkan, memberikan perlindungan tambahan bagi pekerja disabilitas dan magang.",
+      "dampak_tenaga_kerja": "Meningkatkan inklusi dan perlindungan hukum bagi pekerja rentan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "UU Perlindungan Ketenagakerjaan",
+        "pekerja disabilitas",
+        "magang"
+      ],
+      "_source_url": "https://beritakbb.pikiran-rakyat.com/nasional/pr-9610641806/uu-perlindungan-ketenagakerjaan-disahkan-dasco-sebut-pekerja-disabilitas-hingga-magang-ikut-diuntungkan",
+      "_scraped_at": "2027-01-02T19:07:50.823Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "AI Sebabkan Perubahan Kebutuhan Tenaga Kerja dan Pekerjaan Pemula - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/pendidikan/pr-30310638838/ai-sebabkan-perubahan-kebutuhan-tenaga-kerja-dan-pekerjaan-pemula",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "AI menyebabkan perubahan kebutuhan tenaga kerja, terutama untuk pekerjaan pemula, dengan permintaan lebih tinggi pada keterampilan teknologi.",
+      "dampak_tenaga_kerja": "Mendorong kebutuhan reskilling dan upskilling pekerja, terutama di sektor teknologi.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Telekomunikasi & IT"
+      ],
+      "kata_kunci": [
+        "AI",
+        "tenaga kerja",
+        "pekerjaan pemula"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/pendidikan/pr-30310638838/ai-sebabkan-perubahan-kebutuhan-tenaga-kerja-dan-pekerjaan-pemula",
+      "_scraped_at": "2027-01-02T19:07:50.823Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Pengangguran Tinggi, Amran Ingin Kekayaan Alam Papua Jadi Sumber Kesejahteraan Warga - Pikiran-Rakyat.com",
+      "link": "https://www.pikiran-rakyat.com/news/pr-0110645018/pengangguran-tinggi-amran-ingin-kekayaan-alam-papua-jadi-sumber-kesejahteraan-warga",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Amran ingin memanfaatkan kekayaan alam Papua untuk mengurangi pengangguran dan meningkatkan kesejahteraan warga.",
+      "dampak_tenaga_kerja": "Potensi penciptaan lapangan kerja baru di sektor sumber daya alam Papua.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Pertambangan dan Kehutanan"
+      ],
+      "kata_kunci": [
+        "pengangguran",
+        "kekayaan alam",
+        "Papua"
+      ],
+      "_source_url": "https://www.pikiran-rakyat.com/news/pr-0110645018/pengangguran-tinggi-amran-ingin-kekayaan-alam-papua-jadi-sumber-kesejahteraan-warga",
+      "_scraped_at": "2027-01-02T19:07:50.824Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Cek BSU 2027! Sisa Dana Rp 300 Ribu Cair Januari Ini, Kemnaker Bongkar Hoaks Pencairan Diundur Akhir Tahun - Aksara Jabar",
+      "link": "https://aksarajabar.pikiran-rakyat.com/nasional/pr-9910645945/cek-bsu-2027-sisa-dana-rp-300-ribu-cair-januari-ini-kemnaker-bongkar-hoaks-pencairan-diundur-akhir-tahun",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kemnaker mengonfirmasi sisa dana BSU 2027 sebesar Rp 300 ribu akan cair Januari, membantah hoaks pencairan diundur.",
+      "dampak_tenaga_kerja": "Meningkatkan kepastian dan kepercayaan pekerja terhadap program perlindungan sosial.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Rp 300 ribu"
+      ],
+      "sektor_terdampak": [
+        "tidak tersedia"
+      ],
+      "kata_kunci": [
+        "BSU",
+        "sisa dana",
+        "pencairan"
+      ],
+      "_source_url": "https://aksarajabar.pikiran-rakyat.com/nasional/pr-9910645945/cek-bsu-2027-sisa-dana-rp-300-ribu-cair-januari-ini-kemnaker-bongkar-hoaks-pencairan-diundur-akhir-tahun",
+      "_scraped_at": "2027-01-02T19:07:50.825Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Melalui Program Unggulan, Kemnaker Akan Lebih Memperluas Kesempatan Kerja, Ini Program Besarnya di Tahun 2027 - Pikiran Rakyat Indramayu",
+      "link": "https://indramayu.pikiran-rakyat.com/nusantara/pr-1110641696/melalui-program-unggulan-kemnaker-akan-lebih-memperluas-kesempatan-kerja-ini-program-besarnya-di-tahun-2027",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kemnaker akan memperluas kesempatan kerja melalui program unggulan pada 2027, fokus pada peningkatan akses dan kualitas pekerjaan.",
+      "dampak_tenaga_kerja": "Meningkatkan kesempatan kerja dan mengurangi pengangguran.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "kesempatan kerja",
+        "program unggulan",
+        "2027"
+      ],
+      "_source_url": "https://indramayu.pikiran-rakyat.com/nusantara/pr-1110641696/melalui-program-unggulan-kemnaker-akan-lebih-memperluas-kesempatan-kerja-ini-program-besarnya-di-tahun-2027",
+      "_scraped_at": "2027-01-02T19:07:50.825Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Layanan Terbatas jelang Tahun Baru, BPJS Ketenagakerjaan Sumedang Ajak Peserta Klaim Online Tanpa Calo - Kabar Sumedang",
+      "link": "https://kabarsumedang.pikiran-rakyat.com/kabar-sumedang/pr-32410637531/layanan-terbatas-jelang-tahun-baru-bpjs-ketenagakerjaan-sumedang-ajak-peserta-klaim-online-tanpa-calo",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "BPJS Ketenagakerjaan Sumedang mengajak peserta klaim online tanpa calo jelang Tahun Baru akibat layanan terbatas.",
+      "dampak_tenaga_kerja": "Meningkatkan efisiensi dan transparansi dalam proses klaim BPJS Ketenagakerjaan.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Jasa Keuangan"
+      ],
+      "kata_kunci": [
+        "BPJS Ketenagakerjaan",
+        "klaim online",
+        "tanpa calo"
+      ],
+      "_source_url": "https://kabarsumedang.pikiran-rakyat.com/kabar-sumedang/pr-32410637531/layanan-terbatas-jelang-tahun-baru-bpjs-ketenagakerjaan-sumedang-ajak-peserta-klaim-online-tanpa-calo",
+      "_scraped_at": "2027-01-02T19:07:50.825Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "Ekonomi Indonesia 2027 Diuji Daya Beli, Pengangguran, dan Beban Utang - Pikiran Rakyat Koran",
+      "link": "https://koran.pikiran-rakyat.com/ekonomi/pr-30310635785/ekonomi-indonesia-2027-diuji-daya-beli-pengangguran-dan-beban-utang",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Ekonomi Indonesia 2027 diuji oleh daya beli yang lemah, tingginya pengangguran, dan beban utang.",
+      "dampak_tenaga_kerja": "Meningkatkan tekanan pada pasar kerja dan kesejahteraan pekerja.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "tidak tersedia"
+      ],
+      "sektor_terdampak": [
+        "Semua Sektor"
+      ],
+      "kata_kunci": [
+        "daya beli",
+        "pengangguran",
+        "beban utang"
+      ],
+      "_source_url": "https://koran.pikiran-rakyat.com/ekonomi/pr-30310635785/ekonomi-indonesia-2027-diuji-daya-beli-pengangguran-dan-beban-utang",
+      "_scraped_at": "2027-01-02T19:07:50.825Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "BPJS Ketenagakerjaan Salurkan Santunan Rp660 Juta kepada 3 Keluarga Korban Kecelakaan Kerja di Sumedang - Sumedang Bagus",
+      "link": "https://sumedang.pikiran-rakyat.com/news/pr-5610640679/bpjs-ketenagakerjaan-salurkan-santunan-rp660-juta-kepada-3-keluarga-korban-kecelakaan-kerja-di-sumedang",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "BPJS Ketenagakerjaan menyalurkan santunan Rp 660 juta kepada 3 keluarga korban kecelakaan kerja di Sumedang.",
+      "dampak_tenaga_kerja": "Meningkatkan perlindungan sosial bagi pekerja dan keluarga korban kecelakaan kerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Rp 660 juta",
+        "3 keluarga"
+      ],
+      "sektor_terdampak": [
+        "Jasa Keuangan"
+      ],
+      "kata_kunci": [
+        "BPJS Ketenagakerjaan",
+        "santunan",
+        "kecelakaan kerja"
+      ],
+      "_source_url": "https://sumedang.pikiran-rakyat.com/news/pr-5610640679/bpjs-ketenagakerjaan-salurkan-santunan-rp660-juta-kepada-3-keluarga-korban-kecelakaan-kerja-di-sumedang",
+      "_scraped_at": "2027-01-02T19:07:50.826Z",
+      "_ai_provider": "cohere",
+      "_ai_model": "command-a-03-2025"
+    },
+    {
+      "title": "AI dan Otomatisasi Ubah Dunia Kerja, Ini 5 Kompetensi yang Wajib Disiapkan Pekerja - Pikiran-Rakyat.com",
+      "link": "https://www.pikiran-rakyat.com/teknologi/pr-0110641710/ai-dan-otomatisasi-ubah-dunia-kerja-ini-5-kompetensi-yang-wajib-disiapkan-pekerja",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Perkembangan AI dan otomatisasi secara signifikan mengubah lanskap dunia kerja global dan nasional. Pekerja diimbau untuk menguasai 5 kompetensi utama agar tetap adaptif dan memiliki daya saing tinggi menghadapi transformasi digital.",
+      "dampak_tenaga_kerja": "Mendorong pergeseran kebutuhan keterampilan (skills mismatch), mewajibkan program reskilling/upskilling secara masif, serta mengancam posisi pekerjaan rutin yang berpotensi tergantikan oleh otomatisasi.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "5 kompetensi wajib"
+      ],
+      "sektor_terdampak": [
+        "Telekomunikasi dan IT",
+        "Jasa Perusahaan",
+        "Teknologi Informasi"
+      ],
+      "kata_kunci": [
+        "AI",
+        "otomatisasi",
+        "kompetensi",
+        "upskilling",
+        "pasar kerja"
+      ],
+      "_source_url": "https://www.pikiran-rakyat.com/teknologi/pr-0110641710/ai-dan-otomatisasi-ubah-dunia-kerja-ini-5-kompetensi-yang-wajib-disiapkan-pekerja",
+      "_scraped_at": "2027-01-02T19:10:48.699Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Panduan Lengkap UMP 2027: Deretan Sektor Padat Karya yang Paling Terdampak Penyesuaian Upah - Potensi Bisnis",
+      "link": "https://potensibisnis.pikiran-rakyat.com/news/pr-6910640247/panduan-lengkap-ump-2027-deretan-sektor-padat-karya-yang-paling-terdampak-penyesuaian-upah",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Artikel ini menyajikan panduan penyesuaian UMP 2027 dan memetakan sektor-sektor padat karya yang paling terdampak oleh kebijakan upah baru. Penyesuaian UMP menjadi krusial karena sektor padat karya sangat sensitif terhadap perubahan komponen biaya tenaga kerja.",
+      "dampak_tenaga_kerja": "Meningkatkan beban operasional industri padat karya yang berisiko memicu efisiensi tenaga kerja, penyesuaian jam kerja, atau rasionalisasi jumlah karyawan jika tidak diimbangi kenaikan produktivitas.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "UMP 2027"
+      ],
+      "sektor_terdampak": [
+        "Industri Padat Karya",
+        "Tekstil dan Produk Tekstil",
+        "Manufaktur"
+      ],
+      "kata_kunci": [
+        "UMP 2027",
+        "padat karya",
+        "penyesuaian upah",
+        "upah minimum",
+        "efisiensi"
+      ],
+      "_source_url": "https://potensibisnis.pikiran-rakyat.com/news/pr-6910640247/panduan-lengkap-ump-2027-deretan-sektor-padat-karya-yang-paling-terdampak-penyesuaian-upah",
+      "_scraped_at": "2027-01-02T19:10:48.699Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Wali Kota Batu Beri Penguatan, Salurkan Santunan Jaminan Sosial untuk Pekerja Pariwisata dan Marbot Masjid - Pikiran-Rakyat.com",
+      "link": "https://malangraya.pikiran-rakyat.com/kota-batu/pr-36210642553/wali-kota-batu-beri-penguatan-salurkan-santunan-jaminan-sosial-untuk-pekerja-pariwisata-dan-marbot-masjid",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Wali Kota Batu memberikan penguatan moral sekaligus menyalurkan santunan jaminan sosial ketenagakerjaan bagi pekerja sektor pariwisata dan marbot masjid. Inisiatif ini merupakan bagian dari perluasan jaring pengaman sosial di tingkat daerah.",
+      "dampak_tenaga_kerja": "Meningkatkan perlindungan sosial dan rasa aman bagi pekerja informal dan sektor jasa, yang selama ini memiliki kerentanan tinggi terhadap risiko kerja.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Akomodasi dan Makan Minum",
+        "Pariwisata",
+        "Jasa Keagamaan dan Sosial"
+      ],
+      "kata_kunci": [
+        "jaminan sosial",
+        "santunan",
+        "pekerja pariwisata",
+        "marbot masjid",
+        "Kota Batu"
+      ],
+      "_source_url": "https://malangraya.pikiran-rakyat.com/kota-batu/pr-36210642553/wali-kota-batu-beri-penguatan-salurkan-santunan-jaminan-sosial-untuk-pekerja-pariwisata-dan-marbot-masjid",
+      "_scraped_at": "2027-01-02T19:10:48.699Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "UMK Sumedang 2027 Naik Jadi Rp 4,26 Juta, Ini Dasar Perhitungannya - Kabar Sumedang",
+      "link": "https://kabarsumedang.pikiran-rakyat.com/kabar-sumedang/pr-32410635192/umk-sumedang-2027-naik-jadi-rp-426-juta-ini-dasar-perhitungannya",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "UMK Sumedang untuk tahun 2027 ditetapkan naik menjadi Rp 4,26 juta per bulan berdasarkan formulasi perhitungan resmi. Penetapan ini memperhitungkan indikator ekonomi daerah seperti inflasi dan pertumbuhan ekonomi.",
+      "dampak_tenaga_kerja": "Meningkatkan daya beli dan kesejahteraan buruh di Sumedang, namun menuntut perusahaan lokal penyesuaian struktur dan skala upah secara adil.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Rp 4,26 juta (UMK Sumedang 2027)"
+      ],
+      "sektor_terdampak": [
+        "Manufaktur",
+        "Perdagangan",
+        "Jasa"
+      ],
+      "kata_kunci": [
+        "UMK 2027",
+        "Sumedang",
+        "upah minimum",
+        "inflasi",
+        "kesejahteraan buruh"
+      ],
+      "_source_url": "https://kabarsumedang.pikiran-rakyat.com/kabar-sumedang/pr-32410635192/umk-sumedang-2027-naik-jadi-rp-426-juta-ini-dasar-perhitungannya",
+      "_scraped_at": "2027-01-02T19:10:48.700Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "UMK 2027 di Daerah Ini Masih Jadi Polemik, Apindo dan Buruh Belum Sepakat soal Pengecualian - Pikiran Rakyat Indramayu",
+      "link": "https://indramayu.pikiran-rakyat.com/jawa-barat/pr-1110638881/umk-2027-di-daerah-ini-masih-jadi-polemik-apindo-dan-buruh-belum-sepakat-soal-pengecualian",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Penetapan UMK 2027 di wilayah Indramayu masih memicu polemik karena belum ada titik temu antara Apindo dan serikat buruh mengenai klausul pengecualian. Perbedaan sudut pandang berpusat pada daya tahan keuangan pengusaha versus tuntutan hidup layak buruh.",
+      "dampak_tenaga_kerja": "Menciptakan ketidakpastian iklim usaha dan berpotensi memicu ketegangan hubungan industrial seperti aksi mogok kerja atau demonstrasi buruh.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Industri Pengolahan",
+        "Perdagangan",
+        "Usaha Kecil dan Menengah"
+      ],
+      "kata_kunci": [
+        "UMK 2027",
+        "Apindo",
+        "buruh",
+        "polemik upah",
+        "hubungan industrial"
+      ],
+      "_source_url": "https://indramayu.pikiran-rakyat.com/jawa-barat/pr-1110638881/umk-2027-di-daerah-ini-masih-jadi-polemik-apindo-dan-buruh-belum-sepakat-soal-pengecualian",
+      "_scraped_at": "2027-01-02T19:10:48.700Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Irham Jayadi Ungkap 70 Kasus Pengaduan PMI di Lombok Timur, 116 Orang Terdampak - Warta Lombok",
+      "link": "https://wartalombok.pikiran-rakyat.com/sasambo/pr-10710641695/irham-jayadi-ungkap-70-kasus-pengaduan-pmi-di-lombok-timur-116-orang-terdampak",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Disnaker Lombok Timur mencatat 70 kasus pengaduan yang melibatkan 116 Pekerja Migran Indonesia (PMI) sepanjang periode pemantauan. Permasalahan didominasi oleh kasus penempatan, sengketa hak ketenagakerjaan, dan dugaan pelanggaran prosdur.",
+      "dampak_tenaga_kerja": "Menegaskan perlunya penguatan sistem tata kelola penempatan, perlindungan hukum, dan pengawasan P3MI untuk melindungi tenaga kerja migran dari perlakuan unprosedural.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "70 kasus pengaduan",
+        "116 orang PMI terdampak"
+      ],
+      "sektor_terdampak": [
+        "Jasa Penempatan Tenaga Kerja",
+        "Jasa Domestik"
+      ],
+      "kata_kunci": [
+        "PMI",
+        "Lombok Timur",
+        "pengaduan",
+        "perlindungan PMI",
+        "buruh migran"
+      ],
+      "_source_url": "https://wartalombok.pikiran-rakyat.com/sasambo/pr-10710641695/irham-jayadi-ungkap-70-kasus-pengaduan-pmi-di-lombok-timur-116-orang-terdampak",
+      "_scraped_at": "2027-01-02T19:10:48.700Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Kemnaker: Kuota Maganghub 2026 Sebanyak 150 Ribu Peserta, Peminat 1,2 Juta Orang - Kilas Cimahi",
+      "link": "https://cimahi.pikiran-rakyat.com/news/pr-5110639455/kemnaker-kuota-maganghub-2026-sebanyak-150-ribu-peserta-peminat-12-juta-orang",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Program Maganghub 2026 Kemnaker mencatat lonjakan peminat hingga 1,2 juta orang, sementara kuota yang tersedia hanya untuk 150 ribu peserta. Ketimpangan ini menunjukkan tingginya antusiasme pencari kerja muda terhadap program penyerapan kerja.",
+      "dampak_tenaga_kerja": "Menunjukkan besarnya jurang pemisah (*gap*) antara pencari kerja yang membutuhkan pengalaman kerja dengan ketersediaan lapangan kerja/magang di industri.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "150 ribu kuota Maganghub 2026",
+        "1,2 juta orang peminat"
+      ],
+      "sektor_terdampak": [
+        "Pendidikan dan Pelatihan",
+        "Lintas Sektor Industri"
+      ],
+      "kata_kunci": [
+        "Kemnaker",
+        "Maganghub",
+        "kuota magang",
+        "pencari kerja",
+        "pemagangan"
+      ],
+      "_source_url": "https://cimahi.pikiran-rakyat.com/news/pr-5110639455/kemnaker-kuota-maganghub-2026-sebanyak-150-ribu-peserta-peminat-12-juta-orang",
+      "_scraped_at": "2027-01-02T19:10:48.701Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Kemnaker Raih 30 Penghargaan Sepanjang Tahun 2026 - Kabar DKI",
+      "link": "https://dki.pikiran-rakyat.com/news/pr-30910638078/kemnaker-raih-30-penghargaan-sepanjang-tahun-2026",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Kementerian Ketenagakerjaan berhasil meraih 30 penghargaan atas kinerja dan inovasi pelayanan publik sepanjang tahun 2026. Capaian ini menunjukkan apresiasi pihak luar terhadap perbaikan tata kelola di lingkungan Kemnaker.",
+      "dampak_tenaga_kerja": "Memberikan sentimen positif terhadap efektivitas regulasi dan birokrasi ketenagakerjaan, meskipun dampak langsungnya terhadap pembukaan lapangan kerja relatif terbatas.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "30 penghargaan sepanjang tahun 2026"
+      ],
+      "sektor_terdampak": [
+        "Pemerintahan dan Pelayanan Publik"
+      ],
+      "kata_kunci": [
+        "Kemnaker",
+        "penghargaan",
+        "tata kelola",
+        "pelayanan publik"
+      ],
+      "_source_url": "https://dki.pikiran-rakyat.com/news/pr-30910638078/kemnaker-raih-30-penghargaan-sepanjang-tahun-2026",
+      "_scraped_at": "2027-01-02T19:10:48.701Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Ide Menyusun Target Tahun Baru 2027 untuk Anak Muda dan Pekerja - Lingkar Madura",
+      "link": "https://lingkarmadura.pikiran-rakyat.com/life-style/pr-18910643410/ide-menyusun-target-tahun-baru-2027-untuk-anak-muda-dan-pekerja",
+      "outlet": "Pikiran Rakyat (Jabar)",
+      "ringkasan": "Artikel lifestyle ini memuat ide dan panduan penyusunan sasaran tahun baru 2027 yang difokuskan pada anak muda serta pekerja profesional. Topik difokuskan pada pengembangan potensi diri, keseimbangan kerja, dan peningkatan produktivitas.",
+      "dampak_tenaga_kerja": "Mendorong kesadaran mandiri pekerja untuk merencanakan pengembangan karier dan peningkatan keterampilan secara individual.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Pendidikan",
+        "Jasa Perorangan"
+      ],
+      "kata_kunci": [
+        "target tahun baru",
+        "pengembangan karier",
+        "anak muda",
+        "pekerja",
+        "produktivitas"
+      ],
+      "_source_url": "https://lingkarmadura.pikiran-rakyat.com/life-style/pr-18910643410/ide-menyusun-target-tahun-baru-2027-untuk-anak-muda-dan-pekerja",
+      "_scraped_at": "2027-01-02T19:10:48.701Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Peluang Kerja Lulusan SMA/SMK Diperluas, Kemnaker Targetkan 300 Ribu Peserta Vokasi - Suara Merdeka - Suara Merdeka",
+      "link": "https://www.suaramerdeka.com/ekonomi/0418112147/peluang-kerja-lulusan-smasmk-diperluas-kemnaker-targetkan-300-ribu-peserta-vokasi",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Kemnaker menargetkan 300 ribu peserta mengikuti pelatihan vokasi untuk memperluas akses penyerapan kerja lulusan SMA/SMK. Program ini dirancang untuk menjawab tantangan pengangguran usia muda di Indonesia.",
+      "dampak_tenaga_kerja": "Secara langsung membantu meningkatkan kesiapan kerja (*employability*) lulusan menengah, memperkecil angka pengangguran terdidik, serta memenuhi kebutuhan tenaga kerja terampil di industri.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "300 ribu peserta vokasi"
+      ],
+      "sektor_terdampak": [
+        "Pendidikan Vokasi",
+        "Industri Manufaktur",
+        "Jasa dan Perdagangan"
+      ],
+      "kata_kunci": [
+        "lulusan SMA/SMK",
+        "pelatihan vokasi",
+        "Kemnaker",
+        "peluang kerja",
+        "pengangguran"
+      ],
+      "_source_url": "https://www.suaramerdeka.com/ekonomi/0418112147/peluang-kerja-lulusan-smasmk-diperluas-kemnaker-targetkan-300-ribu-peserta-vokasi",
+      "_scraped_at": "2027-01-02T19:10:48.702Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Jembatan Gantung Ambro, Bupati Kendal Tegaskan Kontraktor Harus Bertanggung Jawab atas Nasib Dua Pekerja - Suara Merdeka Kendal - Suara Merdeka Kendal",
+      "link": "https://kendal.suaramerdeka.com/kendal-raya/103618111979/jembatan-gantung-ambro-bupati-kendal-tegaskan-kontraktor-harus-bertanggung-jawab-atas-nasib-dua-pekerja",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Bupati Kendal menegaskan kontraktor proyek Jembatan Gantung Ambro harus bertanggung jawab penuh atas keselamatan dan nasib dua pekerja yang menjadi korban insiden proyek. Pemerintah daerah menuntut adanya kepastian hak dan jaminan perlindungan bagi para pekerja konstruksi tersebut.",
+      "dampak_tenaga_kerja": "Menegaskan kewajiban kontraktor dalam menerapkan standar K3 serta memberikan perlindungan sosial dan ganti rugi bagi pekerja yang mengalami kecelakaan kerja.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "2 pekerja"
+      ],
+      "sektor_terdampak": [
+        "Konstruksi"
+      ],
+      "kata_kunci": [
+        "K3",
+        "keselamatan kerja",
+        "kontraktor",
+        "pekerja konstruksi",
+        "tanggung jawab"
+      ],
+      "_source_url": "https://kendal.suaramerdeka.com/kendal-raya/103618111979/jembatan-gantung-ambro-bupati-kendal-tegaskan-kontraktor-harus-bertanggung-jawab-atas-nasib-dua-pekerja",
+      "_scraped_at": "2027-01-02T19:11:14.490Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Target Pemagangan Nasional 150 Ribu Peserta, Kemnaker Siapkan Pelatihan Vokasi untuk 300 Ribu Orang - Suara Merdeka - Suara Merdeka",
+      "link": "https://www.suaramerdeka.com/nasional/0418109210/target-pemagangan-nasional-150-ribu-peserta-kemnaker-siapkan-pelatihan-vokasi-untuk-300-ribu-orang",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Kementerian Ketenagakerjaan menetapkan target program pemagangan nasional sebanyak 150 ribu peserta pada tahun 2026. Selain itu, Kemnaker juga menyiapkan pelatihan vokasi yang menargetkan 300 ribu orang untuk meningkatkan keterampilan tenaga kerja.",
+      "dampak_tenaga_kerja": "Meningkatkan kualitas SDM dan daya saing pencari kerja melalui jalur pemagangan serta pelatihan vokasi guna menekan angka pengangguran.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "150.000 peserta pemagangan",
+        "300.000 peserta pelatihan vokasi"
+      ],
+      "sektor_terdampak": [
+        "Jasa Pendidikan",
+        "Industri Pengolahan",
+        "Ketenagakerjaan"
+      ],
+      "kata_kunci": [
+        "pemagangan",
+        "pelatihan vokasi",
+        "Kemnaker",
+        "kompetensi",
+        "pasar kerja"
+      ],
+      "_source_url": "https://www.suaramerdeka.com/nasional/0418109210/target-pemagangan-nasional-150-ribu-peserta-kemnaker-siapkan-pelatihan-vokasi-untuk-300-ribu-orang",
+      "_scraped_at": "2027-01-02T19:11:14.491Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Kemnaker Identifikasi 159 Pekerjaan Kritis 2026, Profesi Ini Dibutuhkan Industri - Suara Merdeka - Suara Merdeka",
+      "link": "https://www.suaramerdeka.com/nasional/0418062972/kemnaker-identifikasi-159-pekerjaan-kritis-2026-profesi-ini-dibutuhkan-industri?page=1",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Kemnaker mengidentifikasi 159 jenis pekerjaan kritis yang diperkirakan paling dibutuhkan oleh industri pada tahun 2026. Identifikasi ini bertujuan untuk menyelaraskan kurikulum pelatihan vokasi dan pendidikan dengan kebutuhan riil dunia kerja.",
+      "dampak_tenaga_kerja": "Memberikan rujukan strategis bagi calon pekerja dan lembaga pelatihan untuk fokus pada keterampilan tinggi yang paling dicari dunia industri.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "159 pekerjaan kritis"
+      ],
+      "sektor_terdampak": [
+        "Industri Pengolahan",
+        "Teknologi Informasi dan Komunikasi",
+        "Jasa Profesional"
+      ],
+      "kata_kunci": [
+        "pekerjaan kritis",
+        "Kemnaker",
+        "kebutuhan industri",
+        "keterampilan kerja",
+        "pasar kerja"
+      ],
+      "_source_url": "https://www.suaramerdeka.com/nasional/0418062972/kemnaker-identifikasi-159-pekerjaan-kritis-2026-profesi-ini-dibutuhkan-industri?page=1",
+      "_scraped_at": "2027-01-02T19:11:14.491Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Berita Seputar usaha Terbaru dan Terkini Hari Ini - Suara Merdeka - Halaman 89 - Suara Merdeka",
+      "link": "https://www.suaramerdeka.com/tag/usaha?page=89",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Halaman indeks berita yang mengompilasi berita-berita terkini seputar dunia bisnis, usaha mikro, dan kewirausahaan. Publikasi ini memuat informasi umum perkembangan dunia usaha lokal.",
+      "dampak_tenaga_kerja": "Dampak terhadap pasar kerja tidak terinci secara spesifik karena merupakan kumpulan indeks berita usaha umum.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Penerbitan",
+        "Perdagangan Besar dan Eceran"
+      ],
+      "kata_kunci": [
+        "usaha",
+        "bisnis",
+        "kewirausahaan",
+        "berita usaha"
+      ],
+      "_source_url": "https://www.suaramerdeka.com/tag/usaha?page=89",
+      "_scraped_at": "2027-01-02T19:11:14.491Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Naik Rp 19,2 Juta, Bulan Dana PMI Batang 2026 Capai Rp 1,72 Miliar - Suara Merdeka Pantura - Suara Merdeka Pantura",
+      "link": "https://pantura.suaramerdeka.com/pantura-raya/0618103875/naik-rp-192-juta-bulan-dana-pmi-batang-2026-capai-rp-172-miliar",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Perolehan Bulan Dana PMI Kabupaten Batang tahun 2026 mencapai Rp 1,72 miliar, mengalami kenaikan sebesar Rp 19,2 juta dibanding tahun sebelumnya. Dana tersebut dimanfaatkan untuk program kemanusiaan dan penanggulangan bencana sosial.",
+      "dampak_tenaga_kerja": "Mendukung jaring pengaman sosial dan kesiapsiagaan bantuan kemanusiaan bagi masyarakat serta pekerja di wilayah terdampak bencana.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [
+        "Rp 1,72 miliar",
+        "Kenaikan Rp 19,2 juta"
+      ],
+      "sektor_terdampak": [
+        "Jasa Kesehatan dan Kegiatan Sosial"
+      ],
+      "kata_kunci": [
+        "PMI",
+        "Bulan Dana",
+        "kemanusiaan",
+        "Batang"
+      ],
+      "_source_url": "https://pantura.suaramerdeka.com/pantura-raya/0618103875/naik-rp-192-juta-bulan-dana-pmi-batang-2026-capai-rp-172-miliar",
+      "_scraped_at": "2027-01-02T19:11:14.491Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Perhitungan Weton Senin Wage 28 Desember 2026, Dikenal Sederhana, Sabar, dan Memiliki Jiwa Pekerja Keras - Suara Merdeka Banyumas - Suara Merdeka Banyumas",
+      "link": "https://banyumas.suaramerdeka.com/gaya-hidup/0918096997/perhitungan-weton-senin-wage-28-desember-2026-dikenal-sederhana-sabar-dan-memiliki-jiwa-pekerja-keras",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Artikel gaya hidup yang mengulas ramalan weton Jawa Senin Wage pada 28 Desember 2026. Ulasan menggarisbawahi karakter individu yang digambarkan sabar, sederhana, dan memiliki ethos pekerja keras.",
+      "dampak_tenaga_kerja": "Tidak memiliki dampak langsung terhadap regulasi, pasar kerja, maupun kondisi ketenagakerjaan secara substantif.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [],
+      "kata_kunci": [
+        "weton",
+        "pekerja keras",
+        "gaya hidup",
+        "Senin Wage"
+      ],
+      "_source_url": "https://banyumas.suaramerdeka.com/gaya-hidup/0918096997/perhitungan-weton-senin-wage-28-desember-2026-dikenal-sederhana-sabar-dan-memiliki-jiwa-pekerja-keras",
+      "_scraped_at": "2027-01-02T19:11:14.491Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Kemnaker Terapkan Sistem Promosi Jabatan ASN, Penilaian Talenta 70 Persen dan Kompetensi Teknis 30 Persen - Suara Merdeka - Suara Merdeka",
+      "link": "https://www.suaramerdeka.com/nasional/0418104631/kemnaker-terapkan-sistem-promosi-jabatan-asn-penilaian-talenta-70-persen-dan-kompetensi-teknis-30-persen",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Kemnaker menerapkan sistem promosi jabatan baru bagi ASN berbasis meritokrasi, dengan bobot penilaian talenta 70 persen dan kompetensi teknis 30 persen. Kebijakan ini dirancang untuk menciptakan tata kelola birokrasi ketenagakerjaan yang profesional dan transparan.",
+      "dampak_tenaga_kerja": "Meningkatkan profesionalisme, keterukuran jenjang karier, dan efisiensi kinerja ASN di lingkungan Kementerian Ketenagakerjaan.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "70 persen penilaian talenta",
+        "30 persen kompetensi teknis"
+      ],
+      "sektor_terdampak": [
+        "Administrasi Pemerintahan, Pertahanan dan Jaminan Sosial Wajib"
+      ],
+      "kata_kunci": [
+        "ASN",
+        "promosi jabatan",
+        "Kemnaker",
+        "meritokrasi",
+        "kompetensi teknis"
+      ],
+      "_source_url": "https://www.suaramerdeka.com/nasional/0418104631/kemnaker-terapkan-sistem-promosi-jabatan-asn-penilaian-talenta-70-persen-dan-kompetensi-teknis-30-persen",
+      "_scraped_at": "2027-01-02T19:11:14.492Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Proyek Ruang Bilas dan Loker Manahan Jadi Polemik, Subkontraktor Klaim Belum Dibayar - Suara Merdeka Solo - Suara Merdeka Solo",
+      "link": "https://solo.suaramerdeka.com/solo-raya/0518089769/proyek-ruang-bilas-dan-loker-manahan-jadi-polemik-subkontraktor-klaim-belum-dibayar",
+      "outlet": "Suara Merdeka (Jateng)",
+      "ringkasan": "Proyek pembangunan ruang bilas dan loker di kawasan Manahan menuai polemik setelah subkontraktor mengklaim belum menerima pembayaran. Kondisi ini memicu kekhawatiran terkait kepastian pembayaran upah pekerja proyek di lapangan.",
+      "dampak_tenaga_kerja": "Keterlambatan pembayaran proyek berisiko menghambat penyaluran upah buruh harian/pekerja konstruksi yang terlibat.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Konstruksi"
+      ],
+      "kata_kunci": [
+        "subkontraktor",
+        "pembayaran proyek",
+        "upah pekerja",
+        "konstruksi",
+        "sengketa"
+      ],
+      "_source_url": "https://solo.suaramerdeka.com/solo-raya/0518089769/proyek-ruang-bilas-dan-loker-manahan-jadi-polemik-subkontraktor-klaim-belum-dibayar",
+      "_scraped_at": "2027-01-02T19:11:14.492Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "BTN Integrasikan Layanan Keuangan bagi Pekerja Migran, dari Remitansi hingga Punya Rumah - Krjogja - Kr Jogja",
+      "link": "https://www.krjogja.com/keuangan/1247718739/btn-integrasikan-layanan-keuangan-bagi-pekerja-migran-dari-remitansi-hingga-punya-rumah",
+      "outlet": "Kedaulatan Rakyat (DIY)",
+      "ringkasan": "Bank BTN menghadirkan layanan keuangan terintegrasi bagi Pekerja Migran Indonesia (PMI), mulai dari kemudahan pengiriman uang (remitansi) hingga akses pembiayaan perumahan. Program ini bertujuan memperkuat ketahanan finansial PMI dan keluarga di tanah air.",
+      "dampak_tenaga_kerja": "Meningkatkan akses inklusi keuangan dan kesejahteraan jangka panjang bagi tenaga kerja Indonesia yang bekerja di luar negeri.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Jasa Keuangan dan Asuransi",
+        "Ketenagakerjaan"
+      ],
+      "kata_kunci": [
+        "Pekerja Migran Indonesia",
+        "PMI",
+        "remitansi",
+        "KPR BTN",
+        "layanan keuangan"
+      ],
+      "_source_url": "https://www.krjogja.com/keuangan/1247718739/btn-integrasikan-layanan-keuangan-bagi-pekerja-migran-dari-remitansi-hingga-punya-rumah",
+      "_scraped_at": "2027-01-02T19:11:14.492Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Kemiskinan di Jawa Timur Berkurang 476 Ribu Jiwa dalam Tiga Tahun, Pengangguran Ikut Turun",
+      "link": "https://suryamalang.tribunnews.com/jawa-timur/291618/kemiskinan-di-jawa-timur-berkurang-476-ribu-jiwa-dalam-tiga-tahun-pengangguran-ikut-turun",
+      "outlet": "Surya (Jatim)",
+      "ringkasan": "Jumlah penduduk miskin di Provinsi Jawa Timur berkurang sebanyak 476.580 jiwa dalam rentang waktu tiga tahun menjadi 3,71 juta jiwa. Penurunan tingkat kemiskinan tersebut selaras dengan menurunnya angka pengangguran di wilayah tersebut.",
+      "dampak_tenaga_kerja": "Penurunan pengangguran mengindikasikan adanya perbaikan penyerapan tenaga kerja dan pemulihan ekonomi daerah yang berdampak positif pada penurunan kemiskinan.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "476.580 jiwa penurunan kemiskinan",
+        "3.712.230 jiwa penduduk miskin"
+      ],
+      "sektor_terdampak": [
+        "Ketenagakerjaan"
+      ],
+      "kata_kunci": [
+        "pengangguran turun",
+        "kemiskinan",
+        "Jawa Timur",
+        "penyerapan tenaga kerja",
+        "TPT"
+      ],
+      "_source_url": "https://suryamalang.tribunnews.com/jawa-timur/291618/kemiskinan-di-jawa-timur-berkurang-476-ribu-jiwa-dalam-tiga-tahun-pengangguran-ikut-turun",
+      "_scraped_at": "2027-01-02T19:11:14.492Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.5-flash"
+    },
+    {
+      "title": "Pengalihan Penyeberangan Nataru Pangkas Penghasilan 740 Buruh Pelabuhan Celukan Bawang - BALIPOST.com",
+      "link": "https://www.balipost.com/news/2026/12/29/609162/Pengalihan-Penyeberangan-Nataru-Pangkas...html",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "Pengalihan rute penyeberangan saat periode Natal dan Tahun Baru (Nataru) berdampak langsung terhadap pendapatan 740 buruh di Pelabuhan Celukan Bawang. Kebijakan pemindahan alur moda penyeberangan ini memicu penurunan penghasilan buruh bongkar muat secara signifikan. Para pekerja mengharapkan adanya solusi penyeimbang untuk menopang kebutuhan ekonomi mereka selama masa pengalihan.",
+      "dampak_tenaga_kerja": "Terjadi penurunan pendapatan yang signifikan bagi buruh pelabuhan akibat berkurangnya aktivitas bongkar muat secara mendadak.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "740 buruh pelabuhan"
+      ],
+      "sektor_terdampak": [
+        "Transportasi & Penyimpanan",
+        "Logistik Pelabuhan"
+      ],
+      "kata_kunci": [
+        "buruh pelabuhan",
+        "penurunan penghasilan",
+        "pengalihan penyeberangan",
+        "Celukan Bawang",
+        "Nataru"
+      ],
+      "_source_url": "https://www.balipost.com/news/2026/12/29/609162/Pengalihan-Penyeberangan-Nataru-Pangkas...html",
+      "_scraped_at": "2027-01-02T19:14:15.639Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Defisit Rp111 Miliar, Klungkung Naikkan UMK Sesuai Kemampuan Keuangan - BALIPOST.com",
+      "link": "https://www.balipost.com/news/2027/01/01/609791/Defisit-Rp111-Miliar,Klungkung-Naikkan...html",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "Pemerintah Kabupaten Klungkung tetap menaikkan Upah Minimum Kabupaten (UMK) meskipun sedang mengalami defisit anggaran APBD sebesar Rp111 miliar. Penyesuaian UMK dihitung berdasarkan formulasi penyesuaian upah dengan mempertimbangkan kemampuan keuangan daerah dan kelangsungan usaha. Langkah ini diambil guna menjaga keseimbangan daya beli pekerja di tengah keterbatasan anggaran pemerintah.",
+      "dampak_tenaga_kerja": "Pekerja di Klungkung tetap mendapatkan penyesuaian kenaikan upah minimum meskipun nominalnya disesuaikan dengan kemampuan fiskal daerah.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Defisit Rp111 Miliar"
+      ],
+      "sektor_terdampak": [
+        "Keuangan & Asuransi",
+        "Lintas Sektor"
+      ],
+      "kata_kunci": [
+        "UMK",
+        "defisit anggaran",
+        "Klungkung",
+        "upah minimum",
+        "kemampuan keuangan"
+      ],
+      "_source_url": "https://www.balipost.com/news/2027/01/01/609791/Defisit-Rp111-Miliar,Klungkung-Naikkan...html",
+      "_scraped_at": "2027-01-02T19:14:15.639Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "PPPK Paruh Waktu Denpasar akan Dapat Tambahan Gaji Rp500 Ribu - BALIPOST.com",
+      "link": "https://www.balipost.com/news/2026/12/29/609006/PPPK-Paruh-Waktu-Denpasar-akan...html",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "Pemerintah Kota Denpasar berencana memberikan tambahan insentif gaji sebesar Rp500 ribu bagi Pegawai Pemerintah dengan Perjanjian Kerja (PPPK) paruh waktu. Kebijakan ini ditujukan untuk meningkatkan kesejahteraan operasional tenaga non-ASN yang dialihkan menjadi status paruh waktu. Skema ini diharapkan dapat menjaga semangat kerja serta kinerja pelayanan publik di lingkungan Pemkot Denpasar.",
+      "dampak_tenaga_kerja": "Meningkatkan tingkat kesejahteraan finansial dan kepastian pendapatan bagi PPPK paruh waktu di sektor pelayanan publik.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Tambahan gaji Rp500 ribu"
+      ],
+      "sektor_terdampak": [
+        "Administrasi Pemerintahan"
+      ],
+      "kata_kunci": [
+        "PPPK paruh waktu",
+        "tambahan gaji",
+        "Denpasar",
+        "ASN",
+        "insentif"
+      ],
+      "_source_url": "https://www.balipost.com/news/2026/12/29/609006/PPPK-Paruh-Waktu-Denpasar-akan...html",
+      "_scraped_at": "2027-01-02T19:14:15.639Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Pengusaha Badung Tak Ajukan Penundaan UMK, Hotel Bintang 4 dan 5 Wajib Bayar Rp5 Juta - BALIPOST.com",
+      "link": "https://www.balipost.com/news/2026/12/29/609130/Pengusaha-Badung-Tak-Ajukan-Penundaan...html",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "Para pengusaha di Kabupaten Badung menyepakati pelaksanaan UMK tanpa ada yang mengajukan penundaan pembayaran. Hotel berbintang 4 dan 5 di kawasan Badung diwajibkan membayar upah minimum pekerja mencapai kisaran Rp5 juta. Hal ini menegaskan komitmen kepatuhan pengusaha sektor pariwisata terhadap regulasi pengupahan daerah.",
+      "dampak_tenaga_kerja": "Kepastian penerimaan upah minimum Rp5 juta bagi pekerja perhotelan kelas atas tanpa ada skema penangguhan UMK.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "Wajib bayar Rp5 juta",
+        "Hotel bintang 4 dan 5"
+      ],
+      "sektor_terdampak": [
+        "Akomodasi & Makan Minum",
+        "Pariwisata"
+      ],
+      "kata_kunci": [
+        "UMK Badung",
+        "hotel bintang 4 dan 5",
+        "penundaan UMK",
+        "upah minimum"
+      ],
+      "_source_url": "https://www.balipost.com/news/2026/12/29/609130/Pengusaha-Badung-Tak-Ajukan-Penundaan...html",
+      "_scraped_at": "2027-01-02T19:14:15.639Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Video: Segini Upah Kurir Narkoba Medan-Batam-Bali - BALIPOST.com",
+      "link": "https://www.balipost.com/page/13001?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnm7O9B3mkqY7aQZeBTcSCaY_Ft1BlLxWHuUauelfYPNQuH25uPt2SG_TjmWI_aem_PCIs0x62I25jIB_JaiwnVA",
+      "outlet": "Bali Post (Bali)",
+      "ringkasan": "Artikel mengulas rekaman fenomena keterlibatan kurir dalam jaringan pengedaran narkoba lintas wilayah Medan-Batam-Bali beserta nominal upah yang ditawarkan. Tinggi resiko hukum tidak menyurutkan individu tergiur upah instan akibat impitan ekonomi. Kepolisian terus memperketat pengawasan lintas jalur distribusi untuk memutus mata rantai tindak pidana tersebut.",
+      "dampak_tenaga_kerja": "Mengindikasikan dorongan masalah ekonomi yang memicu sebagian angkatan kerja terjerumus ke dalam lapangan kerja ilegal berisiko tinggi.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Informal"
+      ],
+      "kata_kunci": [
+        "upah kurir",
+        "narkoba",
+        "sektor ilegal",
+        "kriminalitas"
+      ],
+      "_source_url": "https://www.balipost.com/page/13001?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnm7O9B3mkqY7aQZeBTcSCaY_Ft1BlLxWHuUauelfYPNQuH25uPt2SG_TjmWI_aem_PCIs0x62I25jIB_JaiwnVA",
+      "_scraped_at": "2027-01-02T19:14:15.639Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Teraju Bongkar Paradoks Pembangunan Kalbar: Ekonomi Tumbuh, Lingkungan dan Buruh Tertekan - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/ekonomi/2612300072/teraju-bongkar-paradoks-pembangunan-kalbar-ekonomi-tumbuh-lingkungan-dan-buruh-tertekan",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Lembaga Teraju mengungkap adanya paradoks pembangunan di Kalimantan Barat di mana pertumbuhan ekonomi daerah tidak berbanding lurus dengan kesejahteraan buruh dan kelestarian lingkungan. Kesejahteraan buruh dinilai masih tertekan akibat pengabaian standar kerja layak dan eksploitasi lingkungan. Laporan ini mendorong evaluasi kebijakan investasi agar lebih berkeadilan bagi tenaga kerja lokal.",
+      "dampak_tenaga_kerja": "Terjadinya tekanan pada kondisi kerja dan hak-hak buruh lokal di tengah pertumbuhan ekonomi yang tidak inklusif.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Konstruksi",
+        "Pertanian, Kehutanan & Perikanan",
+        "Pertambangan"
+      ],
+      "kata_kunci": [
+        "paradoks pembangunan",
+        "buruh tertekan",
+        "Kalimantan Barat",
+        "kesejahteraan buruh",
+        "lingkungan"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/ekonomi/2612300072/teraju-bongkar-paradoks-pembangunan-kalbar-ekonomi-tumbuh-lingkungan-dan-buruh-tertekan",
+      "_scraped_at": "2027-01-02T19:14:15.640Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "KSP Mendekat Tindaklanjuti Aduan Warga, dari Sertifikat 55 Bidang Tanah hingga Pekerja di Riyadh - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/features/2612280081/ksp-mendekat-tindaklanjuti-aduan-warga-dari-sertifikat-55-bidang-tanah-hingga-pekerja-di-riyadh",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Kantor Staf Presiden (KSP) memproses aduan warga terkait berbagai permasalahan, termasuk perlindungan hukum bagi Pekerja Migran Indonesia (PMI) yang berhadapan dengan masalah di Riyadh. Program penyerapan aduan langsung ini bertujuan mempercepat penanganan kasus hak ketenagakerjaan PMI di luar negeri. Pemerintah berkomitmen memastikan keamanan dan pemenuhan hak-hak PMI.",
+      "dampak_tenaga_kerja": "Memperkuat perlindungan hukum dan penanganan advokasi bagi Pekerja Migran Indonesia yang mengalami kendala di luar negeri.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "55 bidang tanah"
+      ],
+      "sektor_terdampak": [
+        "Jasa Perorangan",
+        "Pekerja Migran Indonesia"
+      ],
+      "kata_kunci": [
+        "KSP Mendekat",
+        "Pekerja Migran Indonesia",
+        "PMI Riyadh",
+        "perlindungan tenaga kerja"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/features/2612280081/ksp-mendekat-tindaklanjuti-aduan-warga-dari-sertifikat-55-bidang-tanah-hingga-pekerja-di-riyadh",
+      "_scraped_at": "2027-01-02T19:14:15.640Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Heri Mustamin Bagikan Paket Sembako kepada Dhuafa, Buruh Pasar dan Pekerja Jalanan di Pontianak - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/metropolis/2612260054/heri-mustamin-bagikan-paket-sembako-kepada-dhuafa-buruh-pasar-dan-pekerja-jalanan-di-pontianak",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Tokoh masyarakat Pontianak Heri Mustamin menyalurkan bantuan paket sembako bagi masyarakat dhuafa, buruh pasar, dan pekerja jalanan. Kegiatan sosial ini dimaksudkan untuk meringankan beban ekonomi keluarga buruh informal berpenghasilan tidak tetap. Bantuan ini mendapat respon positif dari kelompok pekerja sektor informal di Pontianak.",
+      "dampak_tenaga_kerja": "Memberikan jaring pengaman sosial sementara bagi buruh informal dan pekerja harian berpenghasilan rendah.",
+      "tingkat_dampak": "rendah",
+      "angka_penting": [],
+      "sektor_terdampak": [
+        "Perdagangan Eceran",
+        "Sektor Informal"
+      ],
+      "kata_kunci": [
+        "buruh pasar",
+        "pekerja jalanan",
+        "paket sembako",
+        "Pontianak",
+        "pekerja informal"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/metropolis/2612260054/heri-mustamin-bagikan-paket-sembako-kepada-dhuafa-buruh-pasar-dan-pekerja-jalanan-di-pontianak",
+      "_scraped_at": "2027-01-02T19:14:15.640Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "BSU 2026 Rp600 Ribu Disalurkan ke 1,75 Juta Pekerja via Kantor Pos, Kemnaker Evaluasi Penyaluran - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/nasional/2612220120/bsu-2026-rp600-ribu-disalurkan-ke-175-juta-pekerja-via-kantor-pos-kemnaker-evaluasi-penyaluran",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Kementerian Ketenagakerjaan menyalurkan Bantuan Subsidi Upah (BSU) tahun 2026 sebesar Rp600 ribu kepada 1,75 juta pekerja melalui jaringan PT Pos Indonesia. Kemnaker sekaligus melakukan evaluasi terhadap skema penyaluran guna meminimalisir kendala teknis dan menjamin ketepatan sasaran penerima. Program BSU bertujuan untuk menjaga daya beli pekerja dalam menghadapi gejolak inflasi.",
+      "dampak_tenaga_kerja": "Meningkatkan konsumsi rumah tangga serta menjaga stabilitas daya beli bagi 1,75 juta pekerja berpendapatan rendah.",
+      "tingkat_dampak": "tinggi",
+      "angka_penting": [
+        "BSU Rp600 Ribu",
+        "1,75 juta pekerja"
+      ],
+      "sektor_terdampak": [
+        "Lintas Sektor",
+        "Ketenagakerjaan Umum"
+      ],
+      "kata_kunci": [
+        "BSU 2026",
+        "Kemnaker",
+        "subsidi upah",
+        "Kantor Pos",
+        "daya beli"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/nasional/2612220120/bsu-2026-rp600-ribu-disalurkan-ke-175-juta-pekerja-via-kantor-pos-kemnaker-evaluasi-penyaluran",
+      "_scraped_at": "2027-01-02T19:14:15.640Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
+    },
+    {
+      "title": "Ratusan Warga Desa Limbung Padati Program Poliran, Tak Hanya Loker tapi Juga Pelatihan Keterampilan - Pontianak Post",
+      "link": "https://pontianakpost.jawapos.com/kubu-raya/2612250012/ratusan-warga-desa-limbung-padati-program-poliran-tak-hanya-loker-tapi-juga-pelatihan-keterampilan",
+      "outlet": "Pontianak Post (Kalbar)",
+      "ringkasan": "Ratusan warga Desa Limbung mendatangi pelaksanaan program Poliran yang menyajikan informasi lowongan kerja sekaligus pelatihan keterampilan kerja secara gratis. Program ini mengombinasikan pembukaan penyerapan tenaga kerja dengan peningkatan kapasitas (upskilling) warga desa. Inisiatif tersebut diharapkan mengurangi tingkat pengangguran terbuka di wilayah perdesaan.",
+      "dampak_tenaga_kerja": "Memperluas kesempatan kerja dan meningkatkan kualitas keterampilan (skilling/upskilling) bagi tenaga kerja tingkat desa.",
+      "tingkat_dampak": "sedang",
+      "angka_penting": [
+        "Ratusan warga Desa Limbung"
+      ],
+      "sektor_terdampak": [
+        "Jasa Pendidikan & Pelatihan",
+        "Ketenagakerjaan Umum"
+      ],
+      "kata_kunci": [
+        "lowongan kerja",
+        "pelatihan keterampilan",
+        "Desa Limbung",
+        "Poliran",
+        "upskilling"
+      ],
+      "_source_url": "https://pontianakpost.jawapos.com/kubu-raya/2612250012/ratusan-warga-desa-limbung-padati-program-poliran-tak-hanya-loker-tapi-juga-pelatihan-keterampilan",
+      "_scraped_at": "2027-01-02T19:14:15.641Z",
+      "_ai_provider": "gemini",
+      "_ai_model": "gemini-3.6-flash"
     }
   ],
   "_source_url": "/home/runner/work/DashboadPercobaan/DashboadPercobaan/data/news/2027-01-02.json",
-  "_scraped_at": "2027-01-02T08:11:17.911Z"
+  "_scraped_at": "2027-01-02T19:14:18.644Z"
 }
